@@ -14,6 +14,10 @@ This starter mirrors the Kinetiq Modules video ZIP plus schema-version-1 catalog
 
 ## Access and publishing
 
-The public catalog is at [repository.json](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json). It starts empty. Before adding a module, review package rights, test it in the target app, and coordinate any official signing with the maintainer. Never commit tokens, private keys or credentials.
+The public **development index (not yet a Player import)** is at [repository.json](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json). It starts empty. Before adding a module, review package rights, test it in the target app, and coordinate any official signing with the maintainer. Never commit tokens, private keys or credentials.
 
 The official Synthetiq catalog uses signatures. This starter is deliberately unsigned and does not use or imitate that publisher's signing identity. No compatibility claim is made for Synthetiq's official update channel.
+
+## Player repository import status
+
+**BLOCKED** for the signed Player publishing route. The existing `npm run check` only checks the development index. Use `npm run check:player` for a separate, deliberately conservative shape comparison to the official signed release envelope. It is not a native parser or cryptographic validator; even SHAPE_ONLY does not establish importability. See [Player import diagnosis](docs/player-import-validation.md). Local standalone ZIPs are a separate route; do not retry an unchanged development index as a production repository.
