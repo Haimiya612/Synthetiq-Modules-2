@@ -7,7 +7,7 @@ Target: Synthetiq Player 9.0.112+292, iOS. Stage: index validation, FormatExcept
 - Development index JSON parsed successfully; 0 entries.
 - The current official Player index (kas021/Synthetiq-Modules) has 45 entries and a signed release envelope with P-256 public JWK, signature, publishedAtMs, signed bundle, default-module declaration/signature and signed package descriptors. The local development index lacks those fields.
 - Local diagnostic gaps: publishedAtMs, publicKeyJwk.public-P256, signature, bundle, defaultModules, defaultModulesSignature, modules.nonempty.
-- Official snapshot diagnostic gaps: defaultModules.
+- Official snapshot diagnostic gaps: none (shape only; signatures not verified). Default modules are a content-type-to-module-ID object, not an array.
 - The exact native parser exception is not available; the report alone does not identify which field was rejected. The official shape is a reference, not proof every field is mandatory for every independently published repository.
 
 ## Required maintainer confirmation

@@ -21,7 +21,7 @@ export function inspectPlayerEnvelope(index){
  const bundle=index.bundle;
  require(object(bundle),"bundle");
  if(object(bundle)){require(Number.isSafeInteger(bundle.version)&&bundle.version>0,"bundle.version");require(string(bundle.minAppVersion),"bundle.minAppVersion");require(https(bundle.packageUrl),"bundle.packageUrl");require(string(bundle.packagePath),"bundle.packagePath");require(sha(bundle.sha256),"bundle.sha256");require(sig(bundle.signature),"bundle.signature");}
- require(Array.isArray(index.defaultModules),"defaultModules");
+ require(object(index.defaultModules)&&Object.values(index.defaultModules).every(string),"defaultModules");
  require(sig(index.defaultModulesSignature),"defaultModulesSignature");
  require(Array.isArray(index.modules)&&index.modules.length>0,"modules.nonempty");
  if(Array.isArray(index.modules)){const ids=new Set(),numbers=new Set(),identities=new Set();index.modules.forEach((m,i)=>{
