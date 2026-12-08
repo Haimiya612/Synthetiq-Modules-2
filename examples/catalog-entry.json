@@ -1,0 +1,17 @@
+{
+  "moduleId": "example-video-v1",
+  "name": "Example Video",
+  "moduleFamilyId": "example_video_v1",
+  "moduleIdentity": "EXAMPLE-VID-900101",
+  "moduleIdentityNumber": 900101,
+  "contentType": "video",
+  "version": "0.1.0",
+  "packageFile": "Example-Video-0.1.0.zip",
+  "presentation": {
+    "category": "Video",
+    "purpose": "Describe what the module does.",
+    "language": "English",
+    "recommended": false
+  },
+  "changelog": ["Initial contribution."]
+}
