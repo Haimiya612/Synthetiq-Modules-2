@@ -14,6 +14,6 @@ This starter mirrors the Kinetiq Modules video ZIP plus schema-version-1 catalog
 
 ## Access and publishing
 
-The repository is private initially. The raw catalog and ZIP URLs require GitHub access and are not an app-ready unauthenticated feed while private. Do not place a GitHub token in the catalog or share a tokenized URL. Before any distribution, agree on access, package rights, testing and signing with the maintainer.
+The public catalog is at [repository.json](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json). It starts empty. Before adding a module, review package rights, test it in the target app, and coordinate any official signing with the maintainer. Never commit tokens, private keys or credentials.
 
 The official Synthetiq catalog uses signatures. This starter is deliberately unsigned and does not use or imitate that publisher's signing identity. No compatibility claim is made for Synthetiq's official update channel.
