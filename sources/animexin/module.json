@@ -3,7 +3,7 @@
   "name": "AnimeXin",
   "contentType": "video",
   "contractVersion": 3,
-  "moduleVersion": "0.1.0-alpha.1",
+  "moduleVersion": "0.1.0-alpha.2",
   "config": {
     "baseUrl": "https://animexin.dev",
     "runtime": {
