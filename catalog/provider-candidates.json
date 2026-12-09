@@ -648,18 +648,19 @@
       "deliveryTypes": [
         "channel-directory"
       ],
-      "status": "prototype-tested",
+      "status": "experimental-package",
       "authorization": "unverified",
-      "playback": "not-tested",
-      "enabled": false,
+      "playback": "media-sample-verified-device-not-tested",
+      "enabled": true,
       "prototype": {
         "moduleId": "tvatlas-public-tv-v1",
         "version": "0.1.0-beta.1",
         "packagePath": "modules/tvatlas-public-tv-v1-0.1.0-beta.1.zip",
         "coverage": "9 direct public broadcaster channels matched against Famelack JSON, a documented TVAtlas upstream",
         "runtimeFixtureTests": "8 snapshot assertions and all 9 channel round trips passed",
-        "livePlayback": "pending GitHub Actions",
-        "appInstallation": "not-tested"
+        "livePlayback": "9/9 direct endpoint media samples passed Actions run 48387514633; device playback untested",
+        "appInstallation": "not-tested",
+        "upstreamChannelCount": 9
       }
     },
     {

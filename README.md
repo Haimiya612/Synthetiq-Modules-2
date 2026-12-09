@@ -2,8 +2,8 @@
 
 Public, beta-only video module repository. Use ONE of these URLs in Kinetiq or another compatible schema-version-1 importer:
 
-- [Experimental index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/experimental.json) — two real installable beta ZIPs plus the separate 78-provider research inventory.
-- [Compatibility index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json) — the same two beta ZIPs, without candidate metadata. Existing installations can retain this URL.
+- [Experimental index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/experimental.json) — three real installable beta ZIPs plus the separate 78-provider research inventory.
+- [Compatibility index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json) — the same three beta ZIPs, without candidate metadata. Existing installations can retain this URL.
 
 Both indices are enabled. All published packages are experimental, unsigned community packages; approval in the application is still required. No stable release or actual native-device playback is claimed.
 
@@ -13,12 +13,13 @@ Both indices are enabled. All published packages are experimental, unsigned comm
 | --- | --- | ---: |
 | IPTV-org Public TV | 0.3.0-beta.1 | 10 |
 | Free-TV Public TV | 0.3.0-beta.1 | 7 |
+| TVAtlas Public TV (Famelack data) | 0.1.0-beta.1 | 9 |
 
 The snapshot is restricted to public-broadcaster endpoints that passed the previous GitHub Actions HLS variant and media-byte probe and remain present in the relevant upstream list. It avoids fetching large third-party directories at startup or before playback. Geographic and programme access restrictions remain applicable. See [testing notes](testing/README.md).
 
 ## Candidate inventory
 
-All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 76 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Dedicated anime providers remain Phase 2.
+All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 75 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Dedicated anime providers remain Phase 2.
 
 ## Development
 

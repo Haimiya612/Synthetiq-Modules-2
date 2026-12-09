@@ -30,3 +30,7 @@ Two enabled beta entries are published in `experimental.json` and mirrored in `r
 ## TVAtlas data prototype
 
 An unofficial TVAtlas-upstream adapter uses the MIT-licensed Famelack JSON dataset documented on TVAtlas's methodology page. The versioned snapshot contains nine exact public broadcaster URLs and includes upstream copyright and source blob references inside index.js. Four channels (DW English, Arabic, Spanish and France 24 French) are new to this repository. No third-party player or site is embedded. The package is staged in modules/ for CI, not advertised in either installable index until live media checks pass.
+
+### TVAtlas upstream live qualification
+
+GitHub Actions run 48387514633 passed all 18 Node tests, reproducible ZIP checks, and 15/15 distinct HLS endpoint probes (including the nine TVAtlas-data endpoints). The beta package is now published in both public indices using the CI-generated SHA-256. Native device testing remains required. The adapter is unofficial and uses the public Famelack data source documented by TVAtlas, not a private TVAtlas API.

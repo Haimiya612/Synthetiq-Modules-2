@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "scope": "TVAtlas upstream beta qualification; HLS media bytes, not native playback",
+  "qualifiedCommit": "59b22220493015a5468f6c66125175da6cce5f04",
+  "runUrl": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48387514633",
+  "nodeTests": {
+    "pass": 18,
+    "fail": 0
+  },
+  "uniqueEndpointProbes": {
+    "pass": 15,
+    "fail": 0,
+    "blocked": 0
+  },
+  "module": {
+    "id": "tvatlas-public-tv-v1",
+    "version": "0.1.0-beta.1",
+    "sha256": "99a460a72566ec6c36f5d19b161ebd09851fff3a2d86ccb4797dd8aa4eac9d11",
+    "channels": 9
+  },
+  "nativePlayback": "not-tested"
+}

@@ -49,6 +49,31 @@
       "changelog": [
         "0.3.0-beta.1: Restrict catalogue to previously successful media probes and remove runtime dependence on upstream playlist downloads."
       ]
+    },
+    {
+      "moduleId": "tvatlas-public-tv-v1",
+      "name": "TVAtlas Public TV (Famelack data)",
+      "moduleFamilyId": "tvatlas_public_tv_v1",
+      "moduleIdentity": "STQ-VID-920103",
+      "moduleIdentityNumber": 920103,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "packageFile": "tvatlas-public-tv-v1-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Experimental IPTV",
+        "purpose": "Unofficial adapter to the Famelack upstream documented by TVAtlas. Nine public broadcaster channels; live HLS samples passed CI, native device playback untested.",
+        "languages": [
+          "DE",
+          "EN",
+          "AR",
+          "ES",
+          "FR"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.1.0-beta.1: Exact broadcaster URL snapshot sourced from Famelack JSON with MIT notice; adds Deutsche Welle and France 24 French."
+      ]
     }
   ]
 }
