@@ -3,7 +3,7 @@
   "name": "KinoGer",
   "contentType": "video",
   "contractVersion": 3,
-  "moduleVersion": "0.1.0-alpha.2",
+  "moduleVersion": "0.1.0-alpha.3",
   "config": {
     "baseUrl": "https://kinoger.bar",
     "runtime": {
@@ -19,11 +19,16 @@
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Experimental German catalogue, episodes and direct-media playback contract",
-      "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png"
+      "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png",
+      "language": "German catalogue"
     },
     "capabilities": {
       "discovery_v1": true
-    }
+    },
+    "language": "German",
+    "contentLanguage": "de",
+    "contentRegion": "DE",
+    "contentType": "video"
   },
   "moduleFamilyId": "sm2-kinoger",
   "moduleIdentity": "SP-VID-991013-SM2-KINOGER",
@@ -32,6 +37,7 @@
   "presentation": {
     "category": "Movies & TV",
     "purpose": "Experimental German catalogue, episodes and direct-media playback contract",
-    "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png"
+    "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png",
+    "language": "German catalogue"
   }
 }
