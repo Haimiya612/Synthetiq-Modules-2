@@ -597,21 +597,30 @@
   "supplemental": [
     {
       "name": "Open Film Reference",
-      "status": "staged",
+      "status": "staged-revised-media",
       "moduleId": "open-film-reference-v1",
       "notPartOfOriginal78": true,
       "licenseEvidence": [
         "https://peach.blender.org/about/",
         "https://durian.blender.org/sharing/",
         "https://mango.blender.org/about/"
-      ]
+      ],
+      "version": "0.1.1-beta.1",
+      "note": "Original Google sample bucket returned HTTP 403; replaced by three explicitly CC BY 3.0 archive copies. Await CI."
     },
     {
       "name": "Morevna",
-      "status": "source-research",
+      "status": "staged",
       "type": "independent open-source anime series",
       "evidence": "https://morevnaproject.org/anime/episode-4/",
-      "reason": "Creator licenses episodes CC BY-SA 4.0; direct public media file not yet verified. No package published."
+      "reason": "Creator licenses episodes CC BY-SA 4.0; direct public media file not yet verified. No package published.",
+      "moduleId": "morevna-open-anime-v1",
+      "version": "0.1.0-beta.1",
+      "episodes": [
+        3,
+        4
+      ],
+      "note": "Creator's Archive.org uploads; separate Russian and English MP4 for episode 3, Russian MP4 for episode 4; creator SRT files pinned by Git commit. Await CI."
     }
   ]
 }

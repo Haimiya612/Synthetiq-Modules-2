@@ -9,3 +9,7 @@ The 63 original candidates with a movie/series/aggregate/fork category are track
 Morevna's creator-published CC BY-SA anime series is recorded as a potential separate source; a usable public media interface remains to be verified. No synthetic episode is included in the shipped catalogue.
 
 Run `npm run build:vod`, `npm run check:vod`, `npm run probe:vod`, `npm test`. The real MP4 probe checks bounded byte-range responses and ISO BMFF signature, not actual device decoding. The staged reference package will not be advertised as an original candidate or native-playback verified.
+
+## Archive-backed VOD and anime beta
+
+The first VOD probe returned HTTP 403 for all three Google sample URLs; the reference module is not published on that basis. Version 0.1.1-beta.1 uses three CC BY 3.0 archive copies instead. Morevna is a new supplemental anime beta with only its real released episodes 3 and 4 from creator-uploaded Internet Archive records. Episode 3 has Russian and English audio; episode 4 only advertises Russian audio. English/German or English/Spanish community SRT tracks are pinned to the creator repository commit df5af1600a9fb11e30d77f8e5486e0b4bb327398. No fake episode 1 or 2. Media files are not included in the ZIP. Direct archive storage hosts are fixed in the snapshot; publisher-side relocation will require a new version. Device playback remains untested. All original 78 candidates remain separate from these supplemental modules.

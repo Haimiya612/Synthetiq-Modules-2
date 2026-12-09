@@ -5,7 +5,8 @@ export function installVod(config) {
   const base=config.baseUrl.replace(/\/$/,"");
   const fold=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
   const validId=s=>typeof s==="string"&&/^[a-z0-9][a-z0-9-]{0,100}$/.test(s);
-  function sourceOK(s){return s&&typeof s.url==="string"&&/^https:\/\/[a-z0-9.-]+\/[^\s\\#]*$/i.test(s.url)&&config.allowedOrigins.some(origin=>s.url.startsWith(origin+"/"))&&["mp4","hls"].includes(s.type)&&["original","sub","dub","softsub"].includes(s.language);}
+  function subtitleOK(t){return t&&typeof t.url==="string"&&/^https:\/\/[a-z0-9.-]+\/[^\s\\#]*$/i.test(t.url)&&(config.allowedSubtitleOrigins||[]).some(origin=>t.url.startsWith(origin+"/"))&&["srt","vtt"].includes(t.format)&&typeof t.label==="string"&&typeof t.language==="string";}
+  function sourceOK(s){return s&&typeof s.url==="string"&&/^https:\/\/[a-z0-9.-]+\/[^\s\\#]*$/i.test(s.url)&&config.allowedOrigins.some(origin=>s.url.startsWith(origin+"/"))&&["mp4","hls"].includes(s.type)&&["original","sub","dub","softsub"].includes(s.language)&&(!s.subtitles||(Array.isArray(s.subtitles)&&s.subtitles.length<=24&&s.subtitles.every(subtitleOK)));}
   for(const t of catalog){
     if(!validId(t.id)||titleMap[t.id]||!["movie","series","anime","collection"].includes(t.kind)||!Array.isArray(t.episodes)||!t.episodes.length)throw Error("Invalid title config");
     titleMap[t.id]=t;
@@ -77,19 +78,20 @@ export function installVod(config) {
     if(exact.length)return exact;
     // Original audio is a compatibility choice only for sub/original requests,
     // never a fabricated dub or a claim that subtitles exist.
+    if(want==="softsub")return ep.sources.filter(s=>s.language==="original"&&s.subtitles&&s.subtitles.length);
     return want==="sub"||want==="original"?ep.sources.filter(s=>s.language==="original"):[];
   }
   globalThis.searchResults=async function(query){
     const q=fold(query);return catalog.filter(t=>!q||fold([t.title,t.description,t.year,...(t.aliases||[]),...(t.genres||[])].join(" ")).includes(q)).slice(0,config.homeMaxResults).map(card);
   };
   globalThis.extractDetails=async function(value){return details(findTitle(value));};
-  globalThis.extractEpisodes=async function(value){return findTitle(value).episodes.slice().sort((a,b)=>a.number-b.number).map(ep=>({id:ep.id,number:ep.number,title:ep.title,href:ref("episode",ep.id),subAvailable:ep.sources.some(s=>["original","sub","softsub"].includes(s.language)),dubAvailable:ep.sources.some(s=>s.language==="dub"),softSubAvailable:ep.sources.some(s=>s.language==="softsub")}));};
+  globalThis.extractEpisodes=async function(value){return findTitle(value).episodes.slice().sort((a,b)=>a.number-b.number).map(ep=>({id:ep.id,number:ep.number,title:ep.title,href:ref("episode",ep.id),subAvailable:ep.sources.some(s=>["original","sub","softsub"].includes(s.language)),dubAvailable:ep.sources.some(s=>s.language==="dub"),softSubAvailable:ep.sources.some(s=>s.language==="softsub"||(s.subtitles&&s.subtitles.length))}));};
   globalThis.extractStreamUrl=async function(value,lang){
     const ep=findEpisode(value),sources=candidates(ep,lang);
     if(!sources.length)throw Error("Requested audio or subtitle variant unavailable");
     const failures=[];
     for(const s of sources){
-      try{await request(s);return{streams:[s.label,s.url],headers:{},streamType:s.type};}
+      try{await request(s);return{streams:[s.label,s.url],headers:{},streamType:s.type,...(s.subtitles&&s.subtitles.length?{subtitles:s.subtitles.map(t=>({...t}))}:{})};}
       catch(e){if([401,403,429,451].includes(e.status))throw Error("Media access denied (HTTP "+e.status+")");failures.push(s.label+": "+String(e.message||e));}
     }
     throw Error("No verified native media: "+failures.join("; "));

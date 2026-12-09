@@ -2,14 +2,16 @@
   "id": "open-film-reference-v1",
   "name": "Open Film Reference",
   "identityNumber": 920201,
-  "version": "0.1.0-beta.1",
+  "version": "0.1.1-beta.1",
   "baseUrl": "https://studio.blender.org",
   "homeMaxResults": 50,
   "maxResponseBytes": 2000000,
   "timeoutMs": 15000,
   "maxConcurrentRequests": 2,
   "allowedOrigins": [
-    "https://storage.googleapis.com"
+    "https://ia903203.us.archive.org",
+    "https://ia600809.us.archive.org",
+    "https://ia601909.us.archive.org"
   ],
   "titles": [
     {
@@ -31,14 +33,16 @@
           "title": "Full film",
           "sources": [
             {
-              "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+              "url": "https://ia903203.us.archive.org/9/items/satplus-big-buck-bunny/big_buck_bunny_1080p_h264.mp4",
               "type": "mp4",
               "language": "original",
               "label": "Original · MP4"
             }
           ]
         }
-      ]
+      ],
+      "archiveSource": "https://archive.org/details/satplus-big-buck-bunny",
+      "image": "https://archive.org/services/img/satplus-big-buck-bunny"
     },
     {
       "id": "sintel",
@@ -59,14 +63,16 @@
           "title": "Full film",
           "sources": [
             {
-              "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+              "url": "https://ia600809.us.archive.org/20/items/satplus-sintel/Sintel.2010.1080p.mp4",
               "type": "mp4",
               "language": "original",
               "label": "Original · MP4"
             }
           ]
         }
-      ]
+      ],
+      "archiveSource": "https://archive.org/details/satplus-sintel",
+      "image": "https://archive.org/services/img/satplus-sintel"
     },
     {
       "id": "tears-of-steel",
@@ -87,14 +93,16 @@
           "title": "Full film",
           "sources": [
             {
-              "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+              "url": "https://ia601909.us.archive.org/6/items/satplus-tears-of-steel/tears_of_steel_1080p.mp4",
               "type": "mp4",
               "language": "original",
               "label": "Original · MP4"
             }
           ]
         }
-      ]
+      ],
+      "archiveSource": "https://archive.org/details/satplus-tears-of-steel",
+      "image": "https://archive.org/services/img/satplus-tears-of-steel"
     }
   ],
   "scope": "Supplemental licensed VOD reference module; not one of the original 78 provider candidates. No commercial anime catalogue."

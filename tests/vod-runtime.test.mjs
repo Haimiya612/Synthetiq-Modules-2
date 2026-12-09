@@ -2,6 +2,7 @@ import {test} from "node:test";
 import {readFile} from "node:fs/promises";
 import {installVod} from "../src/vod-runtime.mjs";
 const config=JSON.parse(await readFile(new URL("../src/vod-reference.json",import.meta.url),"utf8"));
+const anime=JSON.parse(await readFile(new URL("../src/vod-anime.json",import.meta.url),"utf8"));
 async function verifyVod(config,install){
  const mp4=Uint8Array.from([0,0,0,24,102,116,121,112,105,115,111,109,0,0,0,0,105,115,111,109,0,0,0,0]);
  const hls="#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\nvariant.m3u8";
@@ -36,3 +37,29 @@ async function verifyVod(config,install){
  return assertions;
 }
 test("VOD movie, episodic anime, HLS/MP4, language selection and failure paths",async()=>{if(await verifyVod(config,installVod)!==15)throw Error("Assertion count mismatch");});
+
+async function verifyAnime(config,install){
+ const mp4=Uint8Array.from([0,0,0,24,102,116,121,112,105,115,111,109,0,0,0,0,105,115,111,109,0,0,0,0]);
+ let hits=0,assertions=0;
+ const ok=(v,m)=>{if(!v)throw Error(m);assertions++};
+ const g={fetchv2:async(url)=>{hits++;if(!config.titles[0].episodes.some(e=>e.sources.some(s=>s.url===url)))throw Error("unexpected URL");return{status:206,url,arrayBuffer:async()=>mp4.buffer};}};
+ new Function("globalThis","("+install.toString()+")("+JSON.stringify(config)+");")(g);
+ const cards=await g.searchResults("morevna");
+ ok(cards.length===1&&cards[0].metadataKind==="anime"&&hits===0,"Anime search");
+ const details=await g.extractDetails(cards[0].href);
+ ok(details.description.includes("CC BY-SA"),"License");
+ const episodes=await g.extractEpisodes(details.id);
+ ok(episodes.length===2&&episodes[0].number===3&&episodes[1].number===4,"Actual episode numbering");
+ ok(episodes[0].dubAvailable&&!episodes[1].dubAvailable,"Actual dub flags");
+ ok(episodes.every(e=>e.softSubAvailable),"Actual softsub flags");
+ const original=await g.extractStreamUrl(episodes[0].href,"softsub");
+ ok(original.subtitles.length===2&&original.subtitles[0].language==="en"&&original.streams[1].includes("-ru-"),"Russian with external subtitles");
+ const dub=await g.extractStreamUrl(episodes[0].href,"dub");
+ ok(dub.streams[1].includes("-en-")&&!dub.subtitles,"English dub");
+ const next=await g.extractStreamUrl(episodes[1].id,"sub");
+ ok(next.subtitles.length===2&&next.streams[1].includes("4.0.1-ru"),"Second real episode");
+ let rejected=false;const before=hits;try{await g.extractStreamUrl(episodes[1].id,"dub")}catch(e){rejected=/unavailable/.test(e.message);}
+ ok(rejected&&hits===before,"Missing dub not fabricated");
+ return assertions;
+}
+test('Morevna actual episode and subtitle configuration',async()=>{if(await verifyAnime(anime,installVod)!==9)throw Error('Assertion count mismatch');});
