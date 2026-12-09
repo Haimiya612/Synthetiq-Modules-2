@@ -3,13 +3,13 @@
   "repositoryId": "synthetiq-modules-2-experimental",
   "name": "Synthetiq Modules 2 Experimental",
   "enabled": true,
-  "publishedAtMs": 1796809383000,
+  "publishedAtMs": 1796810788000,
   "bundle": {
-    "version": 1,
+    "version": 2,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-1.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-1.zip",
-    "sha256": "87a578c92da7d0c5c88bb5280953a336172c2a47c0ce732798c6accda846d654",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-2.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-2.zip",
+    "sha256": "a3d6d8e6f494fcfb1b9b46c56365e9d815a72049f4283e7654fd62255ce29c65",
     "signature": ""
   },
   "modules": [
@@ -26,7 +26,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animetvplus-0.1.0-alpha.1.zip",
       "sha256": "32c01e905bb4d016db188de2bfaf6f253474774bcb4f422526c500574e0e1473",
       "signature": "",
-      "publishedAtMs": 1796809383000,
+      "publishedAtMs": 1796810788000,
       "presentation": {
         "category": "Anime",
         "purpose": "Alpha catalogue and featured anime titles",
@@ -49,7 +49,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/movy-0.1.0-alpha.1.zip",
       "sha256": "ab53f840fc94b5aa8abd83732ab1b3d0a050b27f3405892deeadf9054d0e786d",
       "signature": "",
-      "publishedAtMs": 1796809383000,
+      "publishedAtMs": 1796810788000,
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Alpha catalogue for movies, series and anime",
@@ -57,6 +57,29 @@
       },
       "changelog": [
         "Initial alpha with live catalogue metadata. Episodes and native playback are unavailable."
+      ]
+    },
+    {
+      "moduleId": "sm2-lmanime-local",
+      "name": "LMANIME",
+      "moduleFamilyId": "sm2-lmanime",
+      "moduleIdentity": "SP-VID-991006-SM2-LMANIME",
+      "moduleIdentityNumber": 991006,
+      "contentType": "video",
+      "version": "0.1.0-alpha.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.1.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.1.zip",
+      "sha256": "8f64f83563f5444f3e16d23cf2076ed4a2de9ffea5391753a8cd904def49deab",
+      "signature": "",
+      "publishedAtMs": 1796810788000,
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Experimental Donghua catalogue and public title metadata",
+        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/lmanime-forge-v1.png"
+      },
+      "changelog": [
+        "Initial alpha: public search, catalogue discovery, poster and title metadata. Episode and native playback unavailable."
       ]
     }
   ]
