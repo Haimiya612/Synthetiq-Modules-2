@@ -1,7 +1,56 @@
 {
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
-  "name": "Synthetiq Modules 2",
-  "enabled": false,
-  "modules": []
+  "name": "Synthetiq Modules 2 — Experimental",
+  "enabled": true,
+  "modules": [
+    {
+      "moduleId": "iptv-org-public-tv-v1",
+      "name": "IPTV-org Public TV",
+      "moduleFamilyId": "iptv_org_public_tv_v1",
+      "moduleIdentity": "STQ-VID-920101",
+      "moduleIdentityNumber": 920101,
+      "contentType": "video",
+      "version": "0.3.0-beta.1",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/iptv-org-public-tv-v1-0.3.0-beta.1.zip",
+      "sha256": "28c306a87ce6bd67602d644fc9f9e919b77a1db81d7b0da6a5d1719a4afc9554",
+      "presentation": {
+        "category": "Experimental IPTV",
+        "purpose": "Versioned public-broadcaster channel snapshot; media samples previously verified on GitHub Actions. Device playback not yet verified.",
+        "languages": [
+          "DE",
+          "ES",
+          "FR"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.3.0-beta.1: Restrict catalogue to previously successful media probes and remove runtime dependence on upstream playlist downloads."
+      ]
+    },
+    {
+      "moduleId": "free-tv-public-tv-v1",
+      "name": "Free-TV Public TV",
+      "moduleFamilyId": "free_tv_public_tv_v1",
+      "moduleIdentity": "STQ-VID-920102",
+      "moduleIdentityNumber": 920102,
+      "contentType": "video",
+      "version": "0.3.0-beta.1",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/free-tv-public-tv-v1-0.3.0-beta.1.zip",
+      "sha256": "f3b514587e111cf8368702a8e8bdba3135e1177de2f891412f65f11bbe0b7c48",
+      "presentation": {
+        "category": "Experimental IPTV",
+        "purpose": "Versioned public-broadcaster channel snapshot; media samples previously verified on GitHub Actions. Device playback not yet verified.",
+        "languages": [
+          "DE",
+          "ES",
+          "FR"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.3.0-beta.1: Restrict catalogue to previously successful media probes and remove runtime dependence on upstream playlist downloads."
+      ]
+    }
+  ]
 }

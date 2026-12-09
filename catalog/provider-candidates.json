@@ -528,19 +528,19 @@
       "deliveryTypes": [
         "m3u-playlists"
       ],
-      "status": "prototype-tested",
+      "status": "experimental-package",
       "authorization": "unverified",
-      "playback": "not-tested",
-      "enabled": false,
+      "playback": "media-sample-verified-device-not-tested",
+      "enabled": true,
       "prototype": {
         "moduleId": "iptv-org-public-tv-v1",
-        "version": "0.2.1-beta.1",
-        "packagePath": "testing/iptv-org-public-tv-v1-0.2.1-beta.1.zip",
-        "coverage": "Reviewed German, Spanish and French public broadcaster URLs present in upstream list",
-        "runtimeFixtureTests": "18 assertions passed",
-        "livePlayback": "not-tested",
+        "version": "0.3.0-beta.1",
+        "packagePath": "modules/iptv-org-public-tv-v1-0.3.0-beta.1.zip",
+        "coverage": "Previous successful HLS media sample and current upstream playlist intersection",
+        "runtimeFixtureTests": "26 assertions passed",
+        "livePlayback": "previous version's endpoint samples passed; device untested",
         "appInstallation": "not-tested",
-        "upstreamChannelCount": 22
+        "upstreamChannelCount": 10
       }
     },
     {
@@ -558,19 +558,19 @@
       "deliveryTypes": [
         "m3u-playlists"
       ],
-      "status": "prototype-tested",
+      "status": "experimental-package",
       "authorization": "unverified",
-      "playback": "not-tested",
-      "enabled": false,
+      "playback": "media-sample-verified-device-not-tested",
+      "enabled": true,
       "prototype": {
         "moduleId": "free-tv-public-tv-v1",
-        "version": "0.2.1-beta.1",
-        "packagePath": "testing/free-tv-public-tv-v1-0.2.1-beta.1.zip",
-        "coverage": "Reviewed German, Spanish and French public broadcaster URLs present in upstream list",
-        "runtimeFixtureTests": "18 assertions passed",
-        "livePlayback": "not-tested",
+        "version": "0.3.0-beta.1",
+        "packagePath": "modules/free-tv-public-tv-v1-0.3.0-beta.1.zip",
+        "coverage": "Previous successful HLS media sample and current upstream playlist intersection",
+        "runtimeFixtureTests": "26 assertions passed",
+        "livePlayback": "previous version's endpoint samples passed; device untested",
         "appInstallation": "not-tested",
-        "upstreamChannelCount": 14
+        "upstreamChannelCount": 7
       }
     },
     {

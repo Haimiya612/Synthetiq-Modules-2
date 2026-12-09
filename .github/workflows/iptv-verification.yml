@@ -9,6 +9,10 @@ on:
       - 'tests/**'
       - 'testing/**'
       - 'package.json'
+      - 'modules/**'
+      - 'catalog/**'
+      - 'repository.json'
+      - 'experimental.json'
       - '.github/workflows/iptv-verification.yml'
 permissions:
   contents: read
@@ -24,6 +28,7 @@ jobs:
       - run: npm test
       - run: npm run check
       - run: npm run check:iptv
+      - run: npm run check:public
       - run: npm run probe:iptv
       - uses: actions/upload-artifact@v4
         if: always()

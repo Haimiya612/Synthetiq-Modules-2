@@ -59,4 +59,29 @@ async function verifyRuntime(c,source){
   ok(!hits.includes(redirectLocation),"cross-origin redirect not requested");
   return checks;
 }
-for(const c of configs)test(c.id+" app-like contract, failure handling and restricted media requests",async()=>{const checks=await verifyRuntime(c,"("+installIptv.toString()+")("+JSON.stringify(c)+");");if(checks!==18)throw Error("Unexpected assertion count: "+checks);});
+for(const c of configs)test(c.id+" dynamic playlist compatibility",async()=>{
+ const fixture={...c,snapshot:false,channels:configs[0].channels};
+ const checks=await verifyRuntime(fixture,"("+installIptv.toString()+")("+JSON.stringify(fixture)+");");
+ if(checks!==18)throw Error("Unexpected assertion count: "+checks);
+});
+async function verifySnapshot(c,source){
+  let assertions=0;const ok=(v,m)=>{if(!v)throw Error(m);assertions++};
+  let hits=[],deny=false,invalid=false;
+  const g={fetchv2:async(url)=>{hits.push(url);if(!c.channels.some(ch=>ch.urls.includes(url)))throw Error("unexpected endpoint");return {status:deny?403:200,url,body:invalid?"<html>": "#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts"};}};
+  new Function("globalThis",source)(g);
+  const items=await g.searchResults("");ok(items.length===c.channels.length,"snapshot search");
+  ok((await g.liveHome()).length===items.length,"liveHome");
+  const item=items[0],detail=await g.extractDetails(item.href),episodes=await g.extractEpisodes(detail.id);
+  ok(detail.id===item.id&&episodes.length===1&&episodes[0].href===item.href,"details and episode");
+  ok(hits.length===0,"catalogue has no network dependency");
+  const stream=await g.extractStreamUrl(item.href);
+  ok(stream.streams.length===2&&stream.streams[1]===c.channels[0].urls[0]&&stream.streamType==="hls","flat stream");
+  deny=true;let caught=false;try{await g.extractStreamUrl(item.id)}catch(e){caught=/refused access/.test(e.message)}ok(caught,"access denial");
+  deny=false;invalid=true;caught=false;try{await g.extractStreamUrl(item.id)}catch(e){caught=/No valid live HLS/.test(e.message)}ok(caught,"HTML rejection");
+  caught=false;try{await g.extractStreamUrl("https://example.invalid/")}catch(e){caught=/Unknown channel/.test(e.message)}ok(caught,"unknown ref");
+  return assertions;
+}
+for(const c of configs)test(c.id+" published snapshot runtime",async()=>{
+ const checks=await verifySnapshot(c,"("+installIptv.toString()+")("+JSON.stringify(c)+");");
+ if(checks!==8)throw Error("Unexpected snapshot assertion count "+checks);
+});

@@ -1,27 +1,25 @@
 # Synthetiq Modules 2
 
-This independent module repository has been reset. No modules or install bundles are currently published in its catalogs.
+Public, beta-only video module repository. Use ONE of these URLs in Kinetiq or another compatible schema-version-1 importer:
 
-## Start again
+- [Experimental index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/experimental.json) — two real installable beta ZIPs plus the separate 78-provider research inventory.
+- [Compatibility index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json) — the same two beta ZIPs, without candidate metadata. Existing installations can retain this URL.
 
-Editable catalog metadata lives in `catalog/local-modules.json`; the empty public index is `repository.json`. The index is disabled until a new community bundle and its modules are ready. The retained local checks are `npm test` and `npm run check` (Node.js 22+). Before re-enabling app import, publish a versioned bootstrap bundle, verify package checksums, and test repository import in the app.
+Both indices are enabled. All published packages are experimental, unsigned community packages; approval in the application is still required. No stable release or actual native-device playback is claimed.
 
-## Provider development inventory
+## Coverage
 
-[`catalog/provider-candidates.json`](catalog/provider-candidates.json) records the approved 78 unique video provider candidates for investigation (79 category memberships, with Rive shared across two categories).
+| Module | Version | Snapshot channels |
+| --- | --- | ---: |
+| IPTV-org Public TV | 0.3.0-beta.1 | 10 |
+| Free-TV Public TV | 0.3.0-beta.1 | 7 |
 
-| Category | Candidates | Priority |
-| --- | ---: | --- |
-| Multi-server | 22 | P0 |
-| IPTV and live TV | 16 | P0 |
-| Dedicated-server | 13 | P1 |
-| Stream aggregators | 20 | P1 |
-| P-Stream forks | 8 | P2 |
+The snapshot is restricted to public-broadcaster endpoints that passed the previous GitHub Actions HLS variant and media-byte probe and remain present in the relevant upstream list. It avoids fetching large third-party directories at startup or before playback. Geographic and programme access restrictions remain applicable. See [testing notes](testing/README.md).
 
-These are candidate URLs, not installable modules or verified streams. All candidates remain disabled pending source authorization, current availability, a valid local runtime ZIP, checksum generation, app-like compatibility tests, and live media playback validation. Do not copy candidate records into `catalog/local-modules.json` or enable `repository.json` before the corresponding release requirements are met. Phase 2 will cover dedicated anime providers. Existing application repositories are not modified by this inventory.
+## Candidate inventory
 
-## IPTV beta implementation
+All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 76 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Dedicated anime providers remain Phase 2.
 
-Two restricted public-broadcaster IPTV prototypes are available in [`testing/`](testing/README.md). Offline fixture checks passed; live media and application installation remain unverified. These are not published in the production index. See the testing README for build and release gates.
+## Development
 
-The IPTV beta series now includes public broadcasters in three countries and a segment-level verification command. See `catalog/iptv-assessment.json` for source-specific integration decisions.
+`npm run build:iptv` rebuilds versioned ZIPs in modules/. `npm run sync` regenerates both indices with checksums. `npm test`, `npm run check`, `npm run check:iptv`, `npm run check:public`, and `npm run probe:iptv` validate offline behavior, package integrity, public downloadability and media samples. Older beta archives are kept in testing/ for reproducibility. No application repositories are changed.

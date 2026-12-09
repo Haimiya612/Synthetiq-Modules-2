@@ -83,6 +83,9 @@ export function installIptv(config) {
     return urls;
   }
   async function load(refresh) {
+    // Published experimental builds use a versioned, media-tested catalogue.
+    // No directory download is needed at startup or before playback.
+    if(config.snapshot===true)return config.channels;
     if (pending) return pending;
     if (!refresh && cache && Date.now()-cacheTime<300000) return cache;
     pending=(async()=>{
@@ -110,7 +113,7 @@ export function installIptv(config) {
     if(!channel) throw new Error("Channel is not present in the current reviewed playlist");
     return channel;
   }
-  function card(channel){return {id:channel.id,title:channel.title,href:reference(channel.id),image:"",metadataKind:"live"};}
+  function card(channel){return {id:channel.id,title:channel.title,href:reference(channel.id),image:"",metadataKind:"live",country:channel.country};}
   function fold(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();}
   function isHls(text){
     const lines=text.split(/\r?\n/).map(x=>x.trim());

@@ -1,7 +1,54 @@
 {
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
-  "name": "Synthetiq Modules 2",
-  "enabled": false,
-  "modules": []
+  "name": "Synthetiq Modules 2 — Experimental",
+  "enabled": true,
+  "modules": [
+    {
+      "moduleId": "iptv-org-public-tv-v1",
+      "name": "IPTV-org Public TV",
+      "moduleFamilyId": "iptv_org_public_tv_v1",
+      "moduleIdentity": "STQ-VID-920101",
+      "moduleIdentityNumber": 920101,
+      "contentType": "video",
+      "version": "0.3.0-beta.1",
+      "packageFile": "iptv-org-public-tv-v1-0.3.0-beta.1.zip",
+      "presentation": {
+        "category": "Experimental IPTV",
+        "purpose": "Versioned public-broadcaster channel snapshot; media samples previously verified on GitHub Actions. Device playback not yet verified.",
+        "languages": [
+          "DE",
+          "ES",
+          "FR"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.3.0-beta.1: Restrict catalogue to previously successful media probes and remove runtime dependence on upstream playlist downloads."
+      ]
+    },
+    {
+      "moduleId": "free-tv-public-tv-v1",
+      "name": "Free-TV Public TV",
+      "moduleFamilyId": "free_tv_public_tv_v1",
+      "moduleIdentity": "STQ-VID-920102",
+      "moduleIdentityNumber": 920102,
+      "contentType": "video",
+      "version": "0.3.0-beta.1",
+      "packageFile": "free-tv-public-tv-v1-0.3.0-beta.1.zip",
+      "presentation": {
+        "category": "Experimental IPTV",
+        "purpose": "Versioned public-broadcaster channel snapshot; media samples previously verified on GitHub Actions. Device playback not yet verified.",
+        "languages": [
+          "DE",
+          "ES",
+          "FR"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.3.0-beta.1: Restrict catalogue to previously successful media probes and remove runtime dependence on upstream playlist downloads."
+      ]
+    }
+  ]
 }

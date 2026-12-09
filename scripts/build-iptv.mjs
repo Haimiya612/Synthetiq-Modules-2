@@ -25,4 +25,5 @@ function zipStored(entries){
 }
 function packageBytes(c){return zipStored([{name:c.id+"/"+c.id+".json",content:JSON.stringify(manifest(c),null,2)+"\n"},{name:c.id+"/index.js",content:runtimeSource(c)}]);}
 await mkdir(new URL("../testing/",import.meta.url),{recursive:true});
-for(const c of configs){const bytes=packageBytes(c);const file=new URL("../testing/"+c.id+"-"+c.version+".zip",import.meta.url);if(process.argv.includes("--check")){const previous=await readFile(file);if(!previous.equals(Buffer.from(bytes)))throw Error("Outdated ZIP "+c.id);}else{await writeFile(file,bytes);}console.log(c.id+" SHA-256 "+createHash("sha256").update(bytes).digest("hex"));}
+await mkdir(new URL("../modules/",import.meta.url),{recursive:true});
+for(const c of configs){const bytes=packageBytes(c);const file=new URL("../modules/"+c.id+"-"+c.version+".zip",import.meta.url);if(process.argv.includes("--check")){const previous=await readFile(file);if(!previous.equals(Buffer.from(bytes)))throw Error("Outdated ZIP "+c.id);}else{await writeFile(file,bytes);}console.log(c.id+" SHA-256 "+createHash("sha256").update(bytes).digest("hex"));}

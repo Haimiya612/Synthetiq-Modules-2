@@ -22,3 +22,7 @@ Both modules now include reviewed public broadcaster endpoints in Germany, Spain
 ## 0.2.1-beta.1
 
 The first GitHub-hosted live report (run 48363029488) verified five actual MPEG-TS segment samples, recorded eight HTTP 403 responses and identified ten probe failures (nine redirects and one manifest size limit). The follow-up adds bounded same-origin redirect support and raises the HLS manifest cap to 2 MB. Cross-origin redirects remain blocked and are diagnosed separately; no regional or access restriction is bypassed. All 18 runtime fixture assertions per beta passed in an isolated JS environment. The updated GitHub Actions run must be checked before inferring additional live coverage.
+
+## 0.3.0-beta.1 — experimental public index
+
+Two enabled beta entries are published in `experimental.json` and mirrored in `repository.json`. Packages reside in `modules/`; older packages are retained under `testing/`. The versioned snapshot contains only the intersection of previous successful media samples (Actions run 48363892332) and each upstream's current listings. Counts: iptv-org-public-tv-v1 10; free-tv-public-tv-v1 7. This avoids large directory downloads during browsing and playback. The experimental document retains the 78 research candidates separately from its two real packages. Native playback and app installation remain unverified. No bypass of access restrictions is attempted.
