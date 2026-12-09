@@ -1,0 +1,244 @@
+[
+  {
+    "candidateId": "github-com-iptv-org-iptv",
+    "id": "iptv-org-public-tv-v1",
+    "name": "IPTV-org Public TV",
+    "identityNumber": 920101,
+    "baseUrl": "https://github.com/iptv-org/iptv",
+    "playlistUrl": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u",
+    "version": "0.1.0-beta.1",
+    "homeMaxResults": 50,
+    "maxResponseBytes": 2000000,
+    "timeoutMs": 15000,
+    "maxConcurrentRequests": 2,
+    "channels": [
+      {
+        "id": "das-erste",
+        "title": "Das Erste",
+        "urls": [
+          "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+          "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
+        ]
+      },
+      {
+        "id": "tagesschau24",
+        "title": "Tagesschau24",
+        "urls": [
+          "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+        ]
+      },
+      {
+        "id": "ard-alpha",
+        "title": "ARD alpha",
+        "urls": [
+          "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "br-nord",
+        "title": "BR Fernsehen Nord",
+        "urls": [
+          "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "br-sued",
+        "title": "BR Fernsehen Süd",
+        "urls": [
+          "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-hamburg",
+        "title": "NDR Hamburg",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-mv",
+        "title": "NDR Mecklenburg-Vorpommern",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-nds",
+        "title": "NDR Niedersachsen",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-sh",
+        "title": "NDR Schleswig-Holstein",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
+        ]
+      },
+      {
+        "id": "wdr",
+        "title": "WDR Fernsehen",
+        "urls": [
+          "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "zdf",
+        "title": "ZDF",
+        "urls": [
+          "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "zdfinfo",
+        "title": "ZDFinfo",
+        "urls": [
+          "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "zdfneo",
+        "title": "ZDFneo",
+        "urls": [
+          "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "phoenix",
+        "title": "Phoenix",
+        "urls": [
+          "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "3sat",
+        "title": "3sat",
+        "urls": [
+          "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+        ]
+      }
+    ]
+  },
+  {
+    "candidateId": "github-com-free-tv-iptv",
+    "id": "free-tv-public-tv-v1",
+    "name": "Free-TV Public TV",
+    "identityNumber": 920102,
+    "baseUrl": "https://github.com/Free-TV/IPTV",
+    "playlistUrl": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "version": "0.1.0-beta.1",
+    "homeMaxResults": 50,
+    "maxResponseBytes": 2000000,
+    "timeoutMs": 15000,
+    "maxConcurrentRequests": 2,
+    "channels": [
+      {
+        "id": "das-erste",
+        "title": "Das Erste",
+        "urls": [
+          "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+          "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
+        ]
+      },
+      {
+        "id": "tagesschau24",
+        "title": "Tagesschau24",
+        "urls": [
+          "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+        ]
+      },
+      {
+        "id": "ard-alpha",
+        "title": "ARD alpha",
+        "urls": [
+          "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "br-nord",
+        "title": "BR Fernsehen Nord",
+        "urls": [
+          "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "br-sued",
+        "title": "BR Fernsehen Süd",
+        "urls": [
+          "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-hamburg",
+        "title": "NDR Hamburg",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-mv",
+        "title": "NDR Mecklenburg-Vorpommern",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-nds",
+        "title": "NDR Niedersachsen",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
+        ]
+      },
+      {
+        "id": "ndr-sh",
+        "title": "NDR Schleswig-Holstein",
+        "urls": [
+          "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
+        ]
+      },
+      {
+        "id": "wdr",
+        "title": "WDR Fernsehen",
+        "urls": [
+          "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+        ]
+      },
+      {
+        "id": "zdf",
+        "title": "ZDF",
+        "urls": [
+          "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "zdfinfo",
+        "title": "ZDFinfo",
+        "urls": [
+          "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "zdfneo",
+        "title": "ZDFneo",
+        "urls": [
+          "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "phoenix",
+        "title": "Phoenix",
+        "urls": [
+          "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
+        ]
+      },
+      {
+        "id": "3sat",
+        "title": "3sat",
+        "urls": [
+          "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+export function installIptv(config) {
+  "use strict";
+  const allowed = Object.create(null);
+  for (const channel of config.channels) for (const url of channel.urls) allowed[url] = channel;
+  const playlistURL = config.playlistUrl;
+  const hlsHeaders = {Accept:"application/vnd.apple.mpegurl,application/x-mpegURL,*/*;q=0.1"};
+  let cache = null, cacheTime = 0, pending = null;
+  let active = 0;
+  const waiters = [];
+  async function acquire() {
+    if (active < config.maxConcurrentRequests) { active++; return; }
+    await new Promise(resolve => waiters.push(resolve));
+  }
+  function release() {
+    const next = waiters.shift();
+    if (next) next(); else active--;
+  }
+  async function getText(url, headers, maxBytes) {
+    await acquire();
+    try {
+      let response;
+      if (typeof globalThis.fetchv2 === "function") {
+        response = await globalThis.fetchv2(url, headers, "GET", null, {followRedirects:false,maxBytesHint:maxBytes,timeoutMs:config.timeoutMs});
+      } else if (typeof globalThis.fetch === "function") {
+        response = await globalThis.fetch(url, {method:"GET",headers,redirect:"error"});
+      } else throw new Error("No supported HTTP runtime");
+      if (!response) throw new Error("Empty HTTP response");
+      if (response.ok === false || (response.status != null && (Number(response.status)<200 || Number(response.status)>=300))) {
+        const e = new Error("HTTP "+response.status); e.status=Number(response.status); throw e;
+      }
+      if (response.url && response.url !== url) throw new Error("Unexpected redirect");
+      let body;
+      if (typeof response.text === "function") {
+        try { body = await response.text(); } catch (_) {}
+      }
+      if (typeof body !== "string" && typeof response.body === "string") body = response.body;
+      if (typeof body !== "string" && typeof response.json === "function") {
+        try { const json = await response.json(); if (typeof json === "string") body=json; } catch (_) {}
+      }
+      if (typeof body !== "string") throw new Error("Expected text playlist");
+      if (body.length > maxBytes || unescape(encodeURIComponent(body)).length > maxBytes) throw new Error("Playlist exceeds response limit");
+      return body.replace(/^\uFEFF/,"").trim();
+    } finally { release(); }
+  }
+  function parseList(text) {
+    const lines=text.split(/\r?\n/);
+    if (lines[0].trim().split(/\s+/)[0] !== "#EXTM3U" || /^#EXT-X-/m.test(text)) throw new Error("Expected IPTV channel playlist, not HTML or HLS media");
+    const urls = new Set();
+    let item = false;
+    for (const raw of lines.slice(1)) {
+      const line=raw.trim();
+      if (line.indexOf("#EXTINF:")===0) { item=true; continue; }
+      if (!line || line[0]==="#") continue;
+      if (item && Object.prototype.hasOwnProperty.call(allowed,line)) urls.add(line);
+      item=false;
+    }
+    const result = config.channels.map(c=>({id:c.id,title:c.title,urls:c.urls.filter(url=>urls.has(url))})).filter(c=>c.urls.length);
+    if (!result.length) throw new Error("No reviewed broadcaster channels found in source playlist");
+    return result;
+  }
+  async function load(refresh) {
+    if (pending) return pending;
+    if (!refresh && cache && Date.now()-cacheTime<300000) return cache;
+    pending=(async()=>{
+      const rows=parseList(await getText(playlistURL,{Accept:"application/x-mpegURL,text/plain,*/*;q=0.1"},config.maxResponseBytes));
+      cache=rows;cacheTime=Date.now();return rows;
+    })();
+    try { return await pending; } finally { pending=null; }
+  }
+  function reference(id){return playlistURL+"#channel="+id;}
+  function idFrom(value) {
+    const v=String(value==null?"":value).trim();
+    const prefix=playlistURL+"#channel=";
+    const id=v.indexOf(prefix)===0?v.slice(prefix.length):v;
+    if (!config.channels.some(c=>c.id===id)) throw new Error("Unknown channel reference");
+    return id;
+  }
+  async function channelFor(value,refresh) {
+    const id=idFrom(value);
+    const channel=(await load(refresh)).find(c=>c.id===id);
+    if(!channel) throw new Error("Channel is not present in the current reviewed playlist");
+    return channel;
+  }
+  function card(channel){return {id:channel.id,title:channel.title,href:reference(channel.id),image:"",metadataKind:"live"};}
+  function fold(v){return String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();}
+  function isHls(text){
+    const lines=text.split(/\r?\n/).map(x=>x.trim());
+    if (lines[0]!=="#EXTM3U") return false;
+    if (lines.some(x=>/^#EXT-X-(?:SESSION-)?KEY:/i.test(x)&&!/^#EXT-X-KEY:METHOD=NONE(?:,|$)/i.test(x))) return false;
+    const hasMediaDuration=lines.some(x=>/^#EXT-X-TARGETDURATION:\d/.test(x));
+    for(let i=1;i<lines.length;i++){
+      if(/^#EXT-X-STREAM-INF:/.test(lines[i])||(hasMediaDuration&&/^#EXTINF:/.test(lines[i]))){
+        let j=i+1;
+        while(j<lines.length&&(!lines[j]||lines[j][0]==="#"))j++;
+        if(j<lines.length&&!/^(?:<|javascript:|data:|file:|http:)/i.test(lines[j])) return true;
+      }
+    }
+    return false;
+  }
+  globalThis.searchResults=async function(query){
+    const q=fold(query);
+    return (await load(false)).filter(c=>!q||fold(c.title+" "+c.id).includes(q)).slice(0,config.homeMaxResults).map(card);
+  };
+  globalThis.liveHome=async function(){return globalThis.searchResults("");};
+  globalThis.extractDetails=async function(value){
+    const c=await channelFor(value,false);
+    return {...card(c),description:"Public broadcaster live television. Regional availability and programme rights apply."};
+  };
+  globalThis.extractEpisodes=async function(value){
+    const c=await channelFor(value,false);
+    return [{number:1,title:"Live",id:c.id,href:reference(c.id),subAvailable:true,dubAvailable:false}];
+  };
+  globalThis.extractStreamUrl=async function(value){
+    const c=await channelFor(value,true);
+    const errors=[];
+    // Only the reviewed URLs listed by the upstream may be requested.
+    // Do not try another regional variant when access is explicitly denied.
+    for(const url of c.urls){
+      try{
+        const text=await getText(url,hlsHeaders,262144);
+        if(!isHls(text))throw new Error("Not a supported clear HLS playlist");
+        return {streams:["Live",url],headers:{...hlsHeaders},streamType:"hls"};
+      }catch(e){
+        if(e.status===401||e.status===403||e.status===451||e.status===429)throw new Error("Broadcaster refused access (HTTP "+e.status+"); no bypass attempted");
+        errors.push(String(e.message||e));
+      }
+    }
+    throw new Error("No valid live HLS stream: "+errors.join("; "));
+  };
+}

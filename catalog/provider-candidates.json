@@ -528,10 +528,19 @@
       "deliveryTypes": [
         "m3u-playlists"
       ],
-      "status": "candidate",
+      "status": "prototype-tested",
       "authorization": "unverified",
       "playback": "not-tested",
-      "enabled": false
+      "enabled": false,
+      "prototype": {
+        "moduleId": "iptv-org-public-tv-v1",
+        "version": "0.1.0-beta.1",
+        "packagePath": "testing/iptv-org-public-tv-v1-0.1.0-beta.1.zip",
+        "coverage": "reviewed German public broadcaster endpoints present in upstream list",
+        "runtimeFixtureTests": "passed",
+        "livePlayback": "not-tested",
+        "appInstallation": "not-tested"
+      }
     },
     {
       "id": "github-com-free-tv-iptv",
@@ -548,10 +557,19 @@
       "deliveryTypes": [
         "m3u-playlists"
       ],
-      "status": "candidate",
+      "status": "prototype-tested",
       "authorization": "unverified",
       "playback": "not-tested",
-      "enabled": false
+      "enabled": false,
+      "prototype": {
+        "moduleId": "free-tv-public-tv-v1",
+        "version": "0.1.0-beta.1",
+        "packagePath": "testing/free-tv-public-tv-v1-0.1.0-beta.1.zip",
+        "coverage": "reviewed German public broadcaster endpoints present in upstream list",
+        "runtimeFixtureTests": "passed",
+        "livePlayback": "not-tested",
+        "appInstallation": "not-tested"
+      }
     },
     {
       "id": "pluto-tv",

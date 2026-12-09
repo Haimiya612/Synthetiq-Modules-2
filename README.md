@@ -19,3 +19,7 @@ Editable catalog metadata lives in `catalog/local-modules.json`; the empty publi
 | P-Stream forks | 8 | P2 |
 
 These are candidate URLs, not installable modules or verified streams. All candidates remain disabled pending source authorization, current availability, a valid local runtime ZIP, checksum generation, app-like compatibility tests, and live media playback validation. Do not copy candidate records into `catalog/local-modules.json` or enable `repository.json` before the corresponding release requirements are met. Phase 2 will cover dedicated anime providers. Existing application repositories are not modified by this inventory.
+
+## IPTV beta implementation
+
+Two restricted public-broadcaster IPTV prototypes are available in [`testing/`](testing/README.md). Offline fixture checks passed; live media and application installation remain unverified. These are not published in the production index. See the testing README for build and release gates.
