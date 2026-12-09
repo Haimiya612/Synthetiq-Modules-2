@@ -61,17 +61,18 @@
   ],
   "roadmap": {
     "phase2": {
-      "scope": "movies, series and dedicated anime providers",
+      "scope": "FMHY Anime Streaming section only",
       "status": "active",
       "requirements": [
-        "movie and season/episode discovery",
-        "sub/dub/softsub",
-        "direct HLS/MP4",
-        "source authorization",
-        "native playback validation"
+        "Provider-authorized catalogue and media",
+        "Episode discovery",
+        "Sub/dub/softsub capability verification",
+        "Native HLS/MP4 validation",
+        "SFW catalogue qualification",
+        "Device playback testing"
       ]
     },
-    "activeTrack": "on-demand",
+    "activeTrack": "anime-streaming",
     "liveTV": {
       "status": "paused",
       "publishedModulesPreserved": true,
@@ -79,6 +80,22 @@
         "global-free-tv-news-v1",
         "iptv-web-public-tv-v1"
       ]
+    },
+    "moviesAndSeries": {
+      "status": "paused",
+      "publishedModulesPreserved": true
+    },
+    "animeStreaming": {
+      "status": "active",
+      "sourceDirectory": "https://fmhy.net/video#anime-streaming",
+      "inventoryPath": "catalog/anime-streaming.json",
+      "listedGroups": 70,
+      "counts": {
+        "anime": 58,
+        "donghua": 7,
+        "directory": 4,
+        "search-index": 1
+      }
     }
   },
   "providers": [

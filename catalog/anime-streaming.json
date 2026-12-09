@@ -1,0 +1,1518 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "snapshotDate": "2026-12-09",
+  "scope": "Exact Anime Streaming subsection; excludes separate Anime Streaming Apps, movie/series and IPTV sections. Names and advertised capability flags are directory claims, not verified server details.",
+  "grouping": "One record per listed row; alternate names and numbered mirrors grouped, without claiming common ownership or infrastructure. Directory/search entries are research aids, not media modules.",
+  "counts": {
+    "anime": 58,
+    "donghua": 7,
+    "directory": 4,
+    "search-index": 1
+  },
+  "listedGroups": 70,
+  "providers": [
+    {
+      "id": "everythingmoe",
+      "name": "EverythingMoe",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "directory",
+      "listedCapabilities": {
+        "sub": false,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "discovery-only",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "wotaku",
+      "name": "Wotaku",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "directory",
+      "listedCapabilities": {
+        "sub": false,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "discovery-only",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "the-index",
+      "name": "The Index",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "directory",
+      "listedCapabilities": {
+        "sub": false,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "discovery-only",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "justindex",
+      "name": "JustIndex",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "directory",
+      "listedCapabilities": {
+        "sub": false,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "discovery-only",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animepahe",
+      "name": "animepahe",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": true,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": true
+      },
+      "delivery": "unverified",
+      "status": "content-safety-review",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested",
+      "assessment": {
+        "evidence": "https://fmhy.net/video#anime-streaming",
+        "finding": "Directory flags some adult material. Content policy review required before any adapter."
+      }
+    },
+    {
+      "id": "kotoplay",
+      "name": "KotoPlay",
+      "alternateNames": [
+        "Anisuge"
+      ],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested",
+      "assessment": {
+        "evidence": "https://kotoplay.to/",
+        "finding": "Frontend says it does not store video files. Media distribution authorization and an authorized native interface have not been established."
+      }
+    },
+    {
+      "id": "re-anime",
+      "name": "Re:ANIME",
+      "alternateNames": [
+        "AniDream"
+      ],
+      "listedMirrorCount": 1,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "miruro",
+      "name": "Miruro",
+      "alternateNames": [
+        "AniVault"
+      ],
+      "listedMirrorCount": 1,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": true,
+        "softSub": true,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested",
+      "assessment": {
+        "evidence": "https://miruro.org/about/",
+        "finding": "A similarly branded site describes third-party embeds. Relationship to the currently listed domain is not verified; no playback API or rights verified."
+      }
+    },
+    {
+      "id": "gotaku",
+      "name": "Gotaku",
+      "alternateNames": [],
+      "listedMirrorCount": 2,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "mkissa",
+      "name": "MKissa",
+      "alternateNames": [
+        "All Manga"
+      ],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "ani-pm",
+      "name": "Ani.pm",
+      "alternateNames": [],
+      "listedMirrorCount": 4,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animex",
+      "name": "AnimeX",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anilight",
+      "name": "AniLight",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "nekowatch",
+      "name": "NekoWatch",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anidap",
+      "name": "Anidap",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anixo",
+      "name": "AniXo",
+      "alternateNames": [],
+      "listedMirrorCount": 1,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anistream",
+      "name": "Anistream",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "weebtube",
+      "name": "WeebTube",
+      "alternateNames": [
+        "JJBA.lol"
+      ],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "justanime",
+      "name": "JustAnime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "kickassanime",
+      "name": "KickAssAnime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anime-nexus",
+      "name": "Anime Nexus",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "zanix",
+      "name": "Zanix",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "kuroko",
+      "name": "Kuroko",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anv",
+      "name": "anv",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "meguanimes",
+      "name": "MeguAnimes",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animey",
+      "name": "animeY",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "hinatatv",
+      "name": "HinataTV",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "banime",
+      "name": "bAnime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "lunar",
+      "name": "Lunar",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anisnatch",
+      "name": "AniSnatch",
+      "alternateNames": [],
+      "listedMirrorCount": 1,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animestream",
+      "name": "AnimeStream",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anigato",
+      "name": "AniGato",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anikage",
+      "name": "Anikage",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "yumezone",
+      "name": "YumeZone",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": true,
+        "softSub": true,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested",
+      "assessment": {
+        "evidence": "https://yumezone.live/legal",
+        "finding": "Service describes third-party media aggregation; that statement is not evidence of licensed distribution."
+      }
+    },
+    {
+      "id": "anichan",
+      "name": "AniChan",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animotvslash",
+      "name": "AnimoTVSlash",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "itasha",
+      "name": "Itasha",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "yenime",
+      "name": "Yenime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animetvplus",
+      "name": "animeTVplus",
+      "alternateNames": [
+        "AniHost"
+      ],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "2dhive",
+      "name": "2Dhive",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anikura",
+      "name": "Anikura",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animeparadise",
+      "name": "AnimeParadise",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anify",
+      "name": "Anify",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "tsukuyomi",
+      "name": "Tsukuyomi",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "kyren",
+      "name": "Kyren",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "watchanimex",
+      "name": "WatchAnimeX",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "koianime",
+      "name": "KOIanime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "shonen",
+      "name": "Shonen",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "way2movies-anime",
+      "name": "Way2Movies Anime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "tatakai",
+      "name": "Tatakai",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "aniclover",
+      "name": "Aniclover",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animedex",
+      "name": "AnimeDex",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "enma",
+      "name": "Enma",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "pahenime",
+      "name": "Pahenime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animeonsen",
+      "name": "AnimeOnsen",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "yomi",
+      "name": "Yomi",
+      "alternateNames": [
+        "sakusaku"
+      ],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "anihq",
+      "name": "AniHQ",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "kototv",
+      "name": "KoToTV",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "zenbu",
+      "name": "Zenbu",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": true,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "kawaii-anime",
+      "name": "Kawaii Anime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "9anime",
+      "name": "9anime",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "anime",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": true,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "kuroiru",
+      "name": "Kuroiru",
+      "alternateNames": [
+        "Anime Streaming CSE"
+      ],
+      "listedMirrorCount": 0,
+      "type": "search-index",
+      "listedCapabilities": {
+        "sub": false,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "discovery-only",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animexin",
+      "name": "AnimeXin",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "lucifer-donghua",
+      "name": "Lucifer Donghua",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "lmanime",
+      "name": "LMANIME",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "donghuastream",
+      "name": "DonghuaStream",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "cksub",
+      "name": "CKSub",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "animekhor",
+      "name": "AnimeKhor",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    },
+    {
+      "id": "crimson-subs",
+      "name": "Crimson Subs",
+      "alternateNames": [],
+      "listedMirrorCount": 0,
+      "type": "donghua",
+      "listedCapabilities": {
+        "sub": true,
+        "dub": false,
+        "hardSub": false,
+        "softSub": false,
+        "autoNext": false,
+        "adultContentFlag": false
+      },
+      "delivery": "unverified",
+      "status": "awaiting-source-qualification",
+      "enabled": false,
+      "adapter": null,
+      "authorization": "not-established",
+      "nativePlayback": "not-tested"
+    }
+  ]
+}

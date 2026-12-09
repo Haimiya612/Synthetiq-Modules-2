@@ -50,7 +50,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const next = JSON.stringify(await buildCatalog(input, join(root,'modules')), null, 2) + '\n';
   const destination = join(root,'repository.json');
   const inventory=JSON.parse(await readFile(join(root,'catalog/provider-candidates.json'),'utf8'));
-  const experimental=JSON.stringify({...JSON.parse(next),candidateCount:inventory.providers.length,candidates:inventory.providers},null,2)+'\n';
+  const anime=JSON.parse(await readFile(join(root,'catalog/anime-streaming.json'),'utf8'));
+  const experimental=JSON.stringify({...JSON.parse(next),candidateCount:inventory.providers.length,candidates:inventory.providers,animeCandidateCount:anime.providers.length,animeCandidates:anime.providers},null,2)+'\n';
   const experimentalDestination=join(root,'experimental.json');
   if (process.argv[2] === 'sync') { await writeFile(destination, next); await writeFile(experimentalDestination,experimental); }
   else if (process.argv[2] === 'check') {

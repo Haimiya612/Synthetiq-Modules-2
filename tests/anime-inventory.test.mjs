@@ -1,0 +1,22 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+const read=async p=>JSON.parse(await readFile(new URL("../"+p,import.meta.url),"utf8"));
+test("anime-only scope preserves original inventory and separates unqualified entries",async()=>{
+ const [anime,original,pub,experimental]=await Promise.all(["catalog/anime-streaming.json","catalog/provider-candidates.json","repository.json","experimental.json"].map(read));
+ assert.equal(original.roadmap.activeTrack,"anime-streaming");
+ assert.equal(original.roadmap.liveTV.status,"paused");
+ assert.equal(original.roadmap.moviesAndSeries.status,"paused");
+ assert.equal(original.providers.length,78);
+ assert.equal(anime.listedGroups,anime.providers.length);
+ assert.equal(new Set(anime.providers.map(x=>x.id)).size,anime.providers.length);
+ for(const type of ["anime","donghua","directory","search-index"])assert.equal(anime.counts[type],anime.providers.filter(p=>p.type===type).length);
+ assert.equal(anime.counts.donghua,7);
+ assert.deepEqual(experimental.animeCandidates,anime.providers);
+ assert.equal(experimental.animeCandidateCount,anime.providers.length);
+ assert.deepEqual(experimental.modules,pub.modules);
+ assert.equal(pub.enabled,true);
+ assert.ok(anime.providers.every(p=>!p.enabled&&p.adapter===null&&p.nativePlayback==="not-tested"));
+ assert.ok(anime.providers.filter(p=>p.type==="directory"||p.type==="search-index").every(p=>p.status==="discovery-only"));
+ assert.equal(anime.providers.find(p=>p.id==="animepahe").status,"content-safety-review");
+});

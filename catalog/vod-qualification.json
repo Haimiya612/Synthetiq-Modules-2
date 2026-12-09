@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "scope": "63 unique original VOD candidates including one shared live/aggregator provider; not individually proven or declared infringing",
-  "activeTrack": "on-demand",
+  "scope": "Original on-demand candidates retained but paused; only the separate FMHY Anime Streaming inventory is active.",
+  "activeTrack": "anime-streaming",
   "engine": "src/vod-runtime.mjs",
   "referencePackage": "open-film-reference-v1",
   "requirements": [
@@ -632,5 +632,7 @@
       "liveMedia": "PASS",
       "nativePlayback": "not-tested"
     }
-  ]
+  ],
+  "paused": true,
+  "activeInventory": "catalog/anime-streaming.json"
 }

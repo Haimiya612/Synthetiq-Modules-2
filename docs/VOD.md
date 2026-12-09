@@ -17,3 +17,7 @@ The first VOD probe returned HTTP 403 for all three Google sample URLs; the refe
 ## Publication qualification
 
 Run [48393432106](https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48393432106) passed 26 Node tests, reproducible ZIP checks, all 6 MP4 prefix probes and all 4 SRT downloads. The two exact tested blobs are published in modules/ and indexed with the CI-calculated SHA-256 values. The previous staging ZIPs are preserved. No IPTV package version or inventory record is changed.
+
+## Scope change — 2026-12-09
+
+FMHY's Anime Streaming subsection is now the only active research/implementation track. General film, series and live TV are paused. No packages have been removed or changed. See catalog/anime-streaming.json for candidate classifications and eligibility; directory/search tools are not video adapters. An authorized media interface and native playback testing remain necessary before publishing any newly collected provider.

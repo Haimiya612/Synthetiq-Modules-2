@@ -19,7 +19,7 @@ The snapshot is restricted to public-broadcaster endpoints that passed the previ
 
 ## Candidate inventory
 
-All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 75 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Movie, series and anime development is now the active track; live-TV feature development is paused.
+All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 75 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Only the FMHY Anime Streaming subsection is the active development track. Movies, general series, and live TV are paused; published packages remain available.
 
 ## Development
 
@@ -28,3 +28,7 @@ All 78 unique previously collected providers are retained in [catalog/provider-c
 ## On-demand development
 
 See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualification.json). Two supplemental on-demand modules are published: **Open Film Reference** (three films) and **Morevna — Open Anime** (two numbered episodes, original audio, one English dub, four subtitle tracks). They are not counted among the original 78 providers. All six MP4 byte-range probes and four SRT downloads passed the VOD CI run; native device playback remains untested.
+
+## Anime Streaming focus
+
+[Anime Streaming inventory](catalog/anime-streaming.json) captures 70 listed groups from the current FMHY subsection: 58 anime, 7 donghua, 4 directories and 1 multi-site search groups. The experimental index exposes these separately as `animeCandidates`, while preserving the original 78 candidates and all five existing installable modules. No unqualified source is advertised as a working module. Site claims about audio/subtitles are not verified and server delivery remains unknown.
