@@ -3,7 +3,7 @@
   const origin = "https://www.movy.sx";
   const pages = ["/browse/movie", "/browse/tv", "/browse/anime"];
   const itemPath = /^\/(?:movie|tv)\/\d{1,12}$|^\/anime\/[a-z\d][a-z\d-]{1,159}$/;
-  const limit = 393216;
+  const limit = 1572864;
   const entities = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " " };
 
   function plain(text) {
@@ -31,6 +31,7 @@
     }
     const html = await response.text();
     if (typeof html !== "string" || html.length > limit) throw new Error("Invalid Movy page");
+    if (/<title>\s*(?:Just a moment|One moment|Access denied)|id=["\']challenge-form/i.test(html)) throw new Error("Movy requires verification");
     return html;
   }
 
@@ -56,7 +57,7 @@
     if (inFlight) return inFlight;
     inFlight = (async () => {
       const results = await Promise.allSettled(pages.map(async page => cardsFrom(await read(page))));
-      const cards = results.flatMap(result => result.status === "fulfilled" ? result.value : []);
+      const cards = [...new Map(results.flatMap(result => result.status === "fulfilled" ? result.value : []).map(card => [card.href, card])).values()];
       if (!cards.length) throw results[0].reason ?? new Error("Movy catalogue unavailable");
       memo = { until: Date.now() + 180000, cards };
       return cards;
@@ -73,6 +74,7 @@
     const words = query.toLowerCase().trim().split(/\s+/);
     return (await catalogue()).filter(card => words.every(word => card.title.toLowerCase().includes(word))).slice(0, 30);
   };
+  globalThis.discoveryHome = async function () { return {sections:[{id:"movy-catalogue",title:"Browse Movy",style:"hero",items:(await catalogue()).slice(0,8)}]}; };
   globalThis.extractDetails = async function (ref) {
     if (typeof ref !== "string" || !ref.startsWith(origin) || !itemPath.test(ref.slice(origin.length))) {
       throw new Error("Unknown Movy item");
@@ -99,9 +101,32 @@
     if (card) return { ...card, description: "Title details are unavailable in this alpha." };
     throw new Error("Movy title metadata unavailable");
   };
-  globalThis.extractEpisodes = async function () {
-    throw new Error("Movy episode routes are excluded from automated catalogue access.");
+  globalThis.extractEpisodes = async function (ref) {
+    if(typeof ref!=="string"||!ref.startsWith(origin)||!itemPath.test(ref.slice(origin.length)))throw Error("Unknown Movy item");
+    const path=ref.slice(origin.length),raw=await read(path);
+    const h=raw.replace(/<!--[\s\S]*?-->/g,"").replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi,"").replace(/<style\b[^>]*>[\s\S]*?<\/style\s*>/gi,"");
+    if(path.startsWith("/movie/")){
+      const title=plain(h.match(/<h1\b[^>]*>([\s\S]{1,400}?)<\/h1\s*>/i)?.[1]);
+      if(!title)throw Error("Movie metadata unavailable");
+      return [{id:ref+"#metadata-movie",href:ref+"#metadata-movie",number:1,season:1,title,mediaType:"movie",isMovie:true,metadataOnly:true,subAvailable:false,dubAvailable:false}];
+    }
+    const start=h.search(/\bid=["']episodes-section["']/i);
+    if(start<0)throw Error("No readable public episode list");
+    const area=h.slice(start);
+    const season=Number(area.match(/<span\b[^>]*>\s*Season\s+(\d{1,3})\s*<\/span>/i)?.[1]);
+    if(!Number.isSafeInteger(season)||season<1)throw Error("No verified season label");
+    const out=new Map();
+    for(const m of area.matchAll(/<h3\b[^>]*>([\s\S]{1,500}?)<\/h3\s*>\s*<p\b[^>]*>\s*Episode\s+(\d{1,5})(?:\s*[^<]*)<\/p\s*>/gi)){
+      const number=Number(m[2]),title=plain(m[1]);
+      if(number<1||!title||title.length>240||out.has(number))continue;
+      const href=ref+"#metadata-s"+season+"e"+number;
+      out.set(number,{id:href,href,number,season,title,mediaType:"tv",isMovie:false,metadataOnly:true,subAvailable:false,dubAvailable:false});
+      if(out.size>=500)break;
+    }
+    if(!out.size)throw Error("No readable public episode list");
+    return [...out.values()].sort((a,b)=>a.number-b.number);
   };
+
   globalThis.extractStreamUrl = async function () {
     throw new Error("Movy's documented player is a browser embed. Native playback is unavailable in this alpha.");
   };

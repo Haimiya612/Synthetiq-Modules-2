@@ -178,7 +178,8 @@
       const list=safeHtml.match(/<div\b[^>]*class=["'][^"']*\beplister\b[^"']*["'][^>]*>[\s\S]*?<ul\b[^>]*>([\s\S]*?)<\/ul\s*>/i)?.[1]||"";
       for(const [,row] of list.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li\s*>/gi)){
         const n=field(row,"epl-num"),t=field(row,"epl-title");
-        add(n,t,1,/\bsub(?:title|bed)?s?\b/i.test(t+" "+field(row,"epl-sub")));
+        const explicit=Number(t.match(/\bSeason\s+(\d{1,3})\b/i)?.[1]||plain(safeHtml.match(/<h1\b[^>]*>([\s\S]{1,500}?)<\/h1>/i)?.[1]).match(/\bSeason\s+(\d{1,3})\b/i)?.[1]||1);
+        add(n,t,explicit>0?explicit:1,/\bsub(?:title|bed)?s?\b/i.test(t+" "+field(row,"epl-sub")));
       }
     } else if(kind==="drama") {
       const list=safeHtml.match(/<ul\b[^>]*class=["'][^"']*\ball-episode\b[^"']*["'][^>]*>([\s\S]*?)<\/ul\s*>/i)?.[1]||"";

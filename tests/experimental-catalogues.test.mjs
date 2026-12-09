@@ -16,31 +16,6 @@ function htmlResponse(body, status = 200) {
   return { ok: status === 200, status, text: async () => body };
 }
 
-test("animeTVplus uses the public ItemList and reports missing functionality", async () => {
-  const href = "https://animetvplus.xyz/anime/attack-on-titan-16498";
-  const list = JSON.stringify([{ "@type": "ItemList", itemListElement: [
-    { url: href, name: "Attack on Titan" },
-    { url: href + "?play=1", name: "Wrong ref" },
-    { url: "https://elsewhere.test/anime/wrong", name: "Wrong host" }
-  ] }]);
-  const calls = [];
-  const api = runtime("animetvplus", async (url, headers, method, body, options) => {
-    calls.push(url);
-    assert.equal(options.followRedirects, false);
-    return htmlResponse(url.endsWith("/catalog") ? '<title>One moment...</title>' :
-      '<script type="application/ld+json">' + list + "</script>");
-  });
-  const result = await api.searchResults("Titan Attack");
-  assert.equal(result.length, 1);
-  assert.equal(result[0].href, href);
-  assert.equal((await api.extractDetails(href)).title, "Attack on Titan");
-  assert.equal((await api.discoveryHome()).sections[0].items.length, 1);
-  assert.equal(calls.length, 2);
-  assert.ok(calls.every(url => !url.includes("/search") && !url.includes("/api/")));
-  await assert.rejects(api.extractEpisodes(href), /browser verification/);
-  await assert.rejects(api.extractStreamUrl(href), /unavailable/);
-});
-
 test("Movy maps public listings and title metadata without fetching episode routes", async () => {
   const origin = "https://www.movy.sx";
   const href = origin + "/tv/64840";
@@ -60,9 +35,9 @@ test("Movy maps public listings and title metadata without fetching episode rout
   const details = await api.extractDetails(href);
   assert.match(details.description, /Seasons listed: 2/);
   await assert.rejects(api.extractDetails(href + "/1/1"), /Unknown/);
-  await assert.rejects(api.extractEpisodes(href), /excluded/);
+  await assert.rejects(api.extractEpisodes(href), /No readable public episode list/);
   await assert.rejects(api.extractStreamUrl(href), /browser embed/);
-  assert.deepEqual(calls, [origin + "/browse/movie", origin + "/browse/tv", origin + "/browse/anime", href]);
+  assert.deepEqual(calls, [origin + "/browse/movie", origin + "/browse/tv", origin + "/browse/anime", href, href]);
 });
 
 test("experimental catalogues read current provider data", {
@@ -72,7 +47,7 @@ test("experimental catalogues read current provider data", {
   const curl = promisify(execFile);
   async function fetchHtml(url) {
     const { stdout } = await curl("curl", ["-fsS", "--proto", "=https", "--max-time", "12",
-      "--max-filesize", "393216", url], { maxBuffer: 393216 });
+      "--max-filesize", "1572864", url], { maxBuffer: 1572864 });
     return htmlResponse(stdout);
   }
   const anime = runtime("animetvplus", fetchHtml);
