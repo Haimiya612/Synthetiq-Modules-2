@@ -12,3 +12,13 @@ test("HTML cannot pass as a segment",async()=>assert.equal((await run({"segment.
 test("denied requests are blocked",async()=>assert.equal((await run({"variant.m3u8":403})).status,"BLOCKED"));
 test("encryption is blocked",async()=>assert.equal((await run({"variant.m3u8":"#EXTM3U\n#EXT-X-KEY:METHOD=SAMPLE-AES,URI=\"key\"\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts"})).status,"BLOCKED"));
 test("cross-origin requests are never made",async()=>assert.equal((await run({"master.m3u8":"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1\nhttps://other.invalid/stream.m3u8"})).status,"BLOCKED"));
+
+test("same-origin redirect resolves relative child paths from the final URL",async()=>{
+  const visited=[];
+  const result=await probeHls(u,{fetchImpl:async url=>{visited.push(url);if(url===u)return new Response("",{status:302,headers:{Location:"/next/master.m3u8"}});if(url.endsWith("/next/master.m3u8"))return new Response(master);if(url.endsWith("/next/variant.m3u8"))return new Response(media);if(url.endsWith("/next/segment.ts"))return new Response(ts);throw Error("Unexpected URL");}});
+  assert.equal(result.status,"PASS");assert.equal(visited.length,4);
+});
+test("cross-origin redirect is blocked before fetching target",async()=>{
+  let hits=0;const result=await probeHls(u,{fetchImpl:async()=>{hits++;return new Response("",{status:302,headers:{Location:"https://other.invalid/master.m3u8"}});}});
+  assert.equal(result.status,"BLOCKED");assert.equal(hits,1);
+});

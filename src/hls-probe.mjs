@@ -10,7 +10,22 @@ export async function probeHls(url, {fetchImpl=globalThis.fetch, timeoutMs=15000
     return next.href;
   }
   async function get(ref,limit,range) {
-    const response=await fetchImpl(ref,{redirect:"manual",signal:AbortSignal.timeout(timeoutMs),headers:range?{Range:"bytes=0-4095",Accept:"video/*,application/octet-stream,*/*;q=0.1"}:{Accept:"application/vnd.apple.mpegurl,application/x-mpegURL,*/*;q=0.1"}});
+    let response,finalURL=ref;const redirected=new Set();
+    for(let hop=0;hop<=4;hop++){
+    if(redirected.has(finalURL))throw Error("Redirect loop");
+    redirected.add(finalURL);
+    response=await fetchImpl(finalURL,{redirect:"manual",signal:AbortSignal.timeout(timeoutMs),headers:range?{Range:"bytes=0-4095",Accept:"video/*,application/octet-stream,*/*;q=0.1"}:{Accept:"application/vnd.apple.mpegurl,application/x-mpegURL,*/*;q=0.1"}});
+    if([301,302,303,307,308].includes(response.status)){
+      await response.body?.cancel();
+      if(hop===4)throw Error("Redirect limit exceeded");
+      const location=response.headers.get("location");
+      if(!location)throw Error("Redirect missing Location");
+      try {finalURL=target(location,finalURL);}
+      catch(error){const next=new URL(location,finalURL);throw Error("Cross-origin redirect to "+next.origin);}
+      continue;
+    }
+    break;
+    }
     if(!response.ok) {
       await response.body?.cancel();
       const e=Error("HTTP "+response.status);e.httpStatus=response.status;throw e;
@@ -27,14 +42,15 @@ export async function probeHls(url, {fetchImpl=globalThis.fetch, timeoutMs=15000
       if(!range&&total===limit){const tail=await reader.read();if(!tail.done)throw Error("Manifest exceeds byte cap");}
     } finally {await reader.cancel().catch(()=>{});}
     const bytes=new Uint8Array(total);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}
-    return {bytes,type:response.headers.get("content-type")||""};
+    return {bytes,type:response.headers.get("content-type")||"",finalURL};
   }
   try{
     let current=initial.href;
     for(let depth=0;depth<=maxDepth;depth++){
       if(visited.has(current))return fail("Manifest loop");
       visited.add(current);
-      const {bytes}=await get(current,262144,false);
+      const {bytes,finalURL}=await get(current,2000000,false);
+      current=finalURL;
       const lines=new TextDecoder().decode(bytes).replace(/^\uFEFF/,"").trim().split(/\r?\n/).map(x=>x.trim());
       if(lines[0]!=="#EXTM3U")return fail("Not HLS");
       if(lines.some(x=>/^#EXT-X-(?:SESSION-)?KEY:/i.test(x)&&!/^#EXT-X-KEY:METHOD=NONE(?:,|$)/i.test(x)))return fail("Encrypted stream not supported","BLOCKED");

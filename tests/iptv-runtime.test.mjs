@@ -12,13 +12,14 @@ async function verifyRuntime(c,source){
   const master="#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\nvariant.m3u8";
   const media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts";
   const hits=[];
-  let list=playlist, streamA=master, statusA=200,streamB=media, statusB=200;
+  let list=playlist, streamA=master, statusA=200,streamB=media, statusB=200,redirectLocation="";
   const g={fetchv2:async(url,headers,method,body,options)=>{
     hits.push(url);
     if(method!=="GET"||options.followRedirects!==false)throw Error("HTTP contract");
     if(url===c.playlistUrl)return {status:200,body:list,url};
     if((c.additionalPlaylistUrls||[]).includes(url))return {status:200,body:"#EXTM3U\n",url};
-    if(url===first)return {status:statusA,text:async()=>streamA,url};
+    if(url===first)return {status:statusA,text:async()=>streamA,url,headers:{location:redirectLocation}};
+    if(url===first.replace(/master\.m3u8$/,"redirected.m3u8"))return {status:200,body:master,url};
     if(url===second)return {status:statusB,json:async()=>streamB,url};
     if(url===news)return {status:200,body:media,url};
     throw Error("Unexpected HTTP request");
@@ -51,6 +52,11 @@ async function verifyRuntime(c,source){
   await rejects(()=>g.extractStreamUrl("das-erste"),/No reviewed broadcaster/);
   list=playlist;
   ok((await g.extractStreamUrl("tagesschau24")).streams[1]===news,"recover after failure");
+  statusA=302;redirectLocation=first.replace(/master\.m3u8$/,"redirected.m3u8");
+  ok((await g.extractStreamUrl("das-erste")).streams[1]===first,"same-origin redirect accepted");
+  redirectLocation="https://not-reviewed.example.invalid/stream.m3u8";
+  await rejects(()=>g.extractStreamUrl("das-erste"),/refused access/);
+  ok(!hits.includes(redirectLocation),"cross-origin redirect not requested");
   return checks;
 }
-for(const c of configs)test(c.id+" app-like contract, failure handling and restricted media requests",async()=>{const checks=await verifyRuntime(c,"("+installIptv.toString()+")("+JSON.stringify(c)+");");if(checks!==15)throw Error("Unexpected assertion count: "+checks);});
+for(const c of configs)test(c.id+" app-like contract, failure handling and restricted media requests",async()=>{const checks=await verifyRuntime(c,"("+installIptv.toString()+")("+JSON.stringify(c)+");");if(checks!==18)throw Error("Unexpected assertion count: "+checks);});

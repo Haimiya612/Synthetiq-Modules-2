@@ -16,20 +16,45 @@ export function installIptv(config) {
     const next = waiters.shift();
     if (next) next(); else active--;
   }
+  function redirectTarget(from, location) {
+    const origin=String(from).match(/^https:\/\/[a-z0-9.-]+(?=\/|$)/i);
+    const raw=String(location||"").trim();
+    if(!origin||!raw||/[\s\\#]/.test(raw))throw Error("Invalid redirect reference");
+    const next=raw.startsWith("/")&&!raw.startsWith("//")?origin[0]+raw:raw;
+    if(!next.startsWith(origin[0]+"/")||next.startsWith(origin[0]+"//")) {
+      const e=Error("Cross-origin or unsupported redirect");e.status=451;throw e;
+    }
+    return next;
+  }
   async function getText(url, headers, maxBytes) {
     await acquire();
     try {
       let response;
+      let current=url;
+      const seen=new Set();
+      for(let hop=0;hop<=4;hop++){
+      if(seen.has(current))throw Error("Redirect loop");
+      seen.add(current);
       if (typeof globalThis.fetchv2 === "function") {
-        response = await globalThis.fetchv2(url, headers, "GET", null, {followRedirects:false,maxBytesHint:maxBytes,timeoutMs:config.timeoutMs});
+        response = await globalThis.fetchv2(current, headers, "GET", null, {followRedirects:false,maxBytesHint:maxBytes,timeoutMs:config.timeoutMs});
       } else if (typeof globalThis.fetch === "function") {
-        response = await globalThis.fetch(url, {method:"GET",headers,redirect:"error"});
+        response = await globalThis.fetch(current, {method:"GET",headers,redirect:"manual"});
       } else throw new Error("No supported HTTP runtime");
       if (!response) throw new Error("Empty HTTP response");
+      if(response.url&&response.url!==current)throw Error("Unexpected redirect");
+      if([301,302,303,307,308].includes(Number(response.status))){
+        if(hop===4)throw Error("Redirect limit exceeded");
+        const h=response.headers;
+        const location=h&&typeof h.get==="function"?h.get("location"):h&&(h.location||h.Location);
+        current=redirectTarget(current,location);
+        continue;
+      }
+      break;
+      }
       if (response.ok === false || (response.status != null && (Number(response.status)<200 || Number(response.status)>=300))) {
         const e = new Error("HTTP "+response.status); e.status=Number(response.status); throw e;
       }
-      if (response.url && response.url !== url) throw new Error("Unexpected redirect");
+
       let body;
       if (typeof response.text === "function") {
         try { body = await response.text(); } catch (_) {}
@@ -121,7 +146,7 @@ export function installIptv(config) {
     // Do not try another regional variant when access is explicitly denied.
     for(const url of c.urls){
       try{
-        const text=await getText(url,hlsHeaders,262144);
+        const text=await getText(url,hlsHeaders,config.maxResponseBytes);
         if(!isHls(text))throw new Error("Not a supported clear HLS playlist");
         return {streams:["Live",url],headers:{...hlsHeaders},streamType:"hls"};
       }catch(e){
