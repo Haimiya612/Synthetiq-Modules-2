@@ -11,3 +11,16 @@ On-device import failed at package_inspect: missing required handler searchResul
 ## 0.1.0-alpha.3
 
 Kinetiq could import alpha.2, but the user reported Synthetiq failure, missing covers and playback. Added explicit German manifest fields, official MovieDB-style URL/type/season fields, poster aliases, same-origin relative and lazy image handling, exact-title detail fallback and bounded artwork memory. Public search/movie/series HTML passed artwork checks, including four episode rows. The sample poster endpoint was recognized as image/jpeg by Firecrawl. 18 JavaScript checks passed. Actual app display and Synthetiq import are not yet verified; exact Synthetiq failure unknown. Browser-only playback remains blocked; metadata-only episodes explicitly report no verified playable language. Existing native direct media fixtures still pass. No host bypass or unsigned token extraction.
+
+## Native playback compatibility audit — 2026-12-09
+
+Directly inspected the provider's published documentation, custom movie player and custom episode player. No search engine or protected stream extraction used.
+
+| Interface | Observed result | Native compatibility |
+| --- | --- | --- |
+| Standard player | HTML embedded player with host choices | Not a direct media interface |
+| Custom movie player | HTTP 200; HTML document with iframe; no native media element with a direct HTTPS HLS/MP4 source in retrieved markup | Blocked |
+| Custom episode player | HTTP 200; HTML document with iframe; no native media element with a direct HTTPS HLS/MP4 source in retrieved markup | Blocked |
+| Documented download page | Provider documentation/demo requires human browser verification; movie-only | Not an established native API |
+
+The custom interface can select an episode, but it does not change the transport into native HLS/MP4. The Kinetiq runtime recognizes embedded references separately from native media. Do not label an HTML player as HLS, return unrelated demonstration media, or circumvent verification. For future native integration, obtain a documented authorized media API or direct media URLs for content the integration is permitted to play; validate the media type, exact title/episode identity, availability, expiry, subtitle/audio metadata, and failure behavior before publication. No playback-capable provider route was established in this audit. No package or bundle version change; alpha.3 remains the published catalogue build.
