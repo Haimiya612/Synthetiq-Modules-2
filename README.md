@@ -1,29 +1,7 @@
 # Synthetiq Modules 2
 
-An independent, unsigned community feed for Synthetiq Player. This is not the official publisher's catalog.
+This independent module repository has been reset. No modules or install bundles are currently published in its catalogs.
 
-## Add in Player
+## Start again
 
-Settings → Media & Sources → Add repository:
-
-`https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json`
-
-**Open Animation** is the first beta: three open Blender Studio films. Search for **Spring** to start. The app handles the ZIP downloads through the repository; no manual ZIP import is needed. This release's live stream endpoints passed checks; native import and playback are still being verified. Use **Check** to look for version updates. Retire the separate import diagnostic source if it is still installed.
-
-**TVAtlas · EbS** is a beta with two live channels from the European Commission Audiovisual Service. Search for **EbS** or **EbS+**. The channels offer adaptive HLS and embedded audio. Interpretation varies by programme. [FMHY intake ledger and release evidence](docs/fmhy-ascendancy-v2.md)
-
-## Repository layout
-
-- `sources/`: editable module manifest and handler code.
-- `assets/module-icons/`: publicly hosted module artwork; the same `presentation.iconUrl` is set in the index and ZIP manifest.
-- `catalog/player-feed.json`: the community feed's configuration.
-- `modules/`: immutable versioned app packages.
-- `bundles/`: immutable bootstrap ZIPs containing the module packages.
-- `repository.json`: generated public entry point.
-- `tests/`: contract checks.
-
-With Python 3 and Node.js 22+, run `npm run sync && npm run check && npm test`. Bump the module and bundle versions before changing any published package bytes. Use `npm run check:player` only for comparison with the **official signed** envelope, not to validate this unsigned feed. Its earlier results are retained in [the import notes](docs/player-import-validation.md).
-
-### Film sources
-
-The module accesses Blender Studio’s official PeerTube API. It does not include any film files. See the upstream notices for [Spring](https://studio.blender.org/projects/spring/pages/about/), [Sprite Fright](https://studio.blender.org/projects/sprite-fright/pages/about/), and [Wing It!](https://studio.blender.org/projects/wing-it/pages/licensing/).
+Editable catalog metadata lives in `catalog/local-modules.json`; the empty public index is `repository.json`. The index is disabled until a new community bundle and its modules are ready. The retained local checks are `npm test` and `npm run check` (Node.js 22+). Before re-enabling app import, publish a versioned bootstrap bundle, verify package checksums, and test repository import in the app.
