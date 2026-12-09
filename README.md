@@ -36,3 +36,7 @@ See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualifica
 ### Direct site inspection
 
 [Direct Anime Streaming audit](docs/ANIME-DIRECT-AUDIT.md): 70 primary pages and 17 directly listed alternates returned HTTP 200. Server-model claims, minimal pages, sample-data and membership findings are recorded separately from verified playback. Search engines were not used. No new anime ZIP was qualified by this landing-page audit.
+
+### Ani.pm catalogue qualification
+
+[Partner catalogue integration](docs/ANIPM-CATALOG.md) implements read-only anime discovery and episode metadata. It remains unpublished as a module: the documented player requires an iframe, native HLS/MP4 is not supplied, and content rights and device compatibility have not been established.

@@ -2146,7 +2146,7 @@
         "autoNext": false,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "documented-iframe-only",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
@@ -2193,6 +2193,25 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "catalogQualification": {
+        "status": "implemented-awaiting-ci",
+        "source": "https://ani.nz/developers",
+        "apiVersion": 1,
+        "sourceCode": "src/anime/anipm-catalog.mjs",
+        "scope": "Read-only home/search/series/episode metadata with strict rating filters; no media resolver or playable ZIP.",
+        "observed": {
+          "date": "2026-12-10",
+          "searchHTTP": 200,
+          "seriesHTTP": 200,
+          "homeHTTP": 200,
+          "sampleSeriesId": 154587,
+          "sampleEpisodeCount": 28
+        },
+        "playbackConstraint": "Provider terms require unmodified iframe and prohibit extraction/re-streaming; native media not exposed. The inspected Kinetiq web fallback navigates to the embed URL as a top-level page rather than framing it.",
+        "rights": "Provider permits catalogue calls and unmodified embeds; underlying broadcast/content rights not established.",
+        "appSource": "https://github.com/Haimiya612/Kinetiq-iOS/blob/main/Kinetiq/Features/Modules/ModulePlayerView.swift",
+        "nativePlayback": "not-tested"
       }
     },
     {

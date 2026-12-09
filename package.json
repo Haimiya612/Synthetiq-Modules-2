@@ -15,6 +15,7 @@
     "check:public": "node scripts/check-public.mjs",
     "build:vod": "node scripts/build-vod.mjs",
     "check:vod": "node scripts/build-vod.mjs --check",
-    "probe:vod": "node scripts/probe-vod.mjs"
+    "probe:vod": "node scripts/probe-vod.mjs",
+    "probe:anime-catalogue": "node scripts/probe-anipm-catalog.mjs"
   }
 }

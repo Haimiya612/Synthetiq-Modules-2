@@ -1,0 +1,32 @@
+name: Anime catalogue verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/anime/**'
+      - 'tests/anipm-catalog.test.mjs'
+      - 'scripts/probe-anipm-catalog.mjs'
+      - 'catalog/anime-streaming.json'
+      - 'package.json'
+      - '.github/workflows/anime-catalogue.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm run check
+      - run: npm run probe:anime-catalogue
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anipm-catalog-report
+          path: reports/anipm-catalog.json
+          if-no-files-found: warn
