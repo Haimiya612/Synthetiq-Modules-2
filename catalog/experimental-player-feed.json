@@ -1,7 +1,7 @@
 {
-  "bundleVersion": 5,
+  "bundleVersion": 6,
   "minAppVersion": "9.0.112",
-  "publishedAtMs": 1796814300001,
+  "publishedAtMs": 1796814300002,
   "sources": [
     {
       "folder": "animetvplus",
@@ -77,7 +77,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public search, catalogue, movie details and observed episode lists. Direct HLS/MP4 fixture tests passed; live native playback blocked by browser-only hosts."
+        "Fix package inspection: declare all five runtime handlers as explicit globalThis async functions. Same catalogue and playback behavior; native feature playback remains blocked."
       ]
     }
   ],
