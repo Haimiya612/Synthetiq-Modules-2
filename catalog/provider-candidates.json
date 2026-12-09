@@ -1,0 +1,1641 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "synthetiq-modules-2",
+  "purpose": "Approved research and development inventory only; not an installable module index.",
+  "sourceDirectory": "https://fmhy.net/video",
+  "sourceNote": "Based on the user-approved shortlist, including two supplemental IPTV playlist projects. Names, classifications, URLs, availability and authorization have not been independently reverified for this commit.",
+  "phase": 1,
+  "defaults": {
+    "enabled": false,
+    "contentType": "video",
+    "status": "candidate",
+    "authorization": "unverified",
+    "playback": "not-tested"
+  },
+  "categories": [
+    {
+      "id": "multi-server",
+      "priority": "P0",
+      "delivery": "multi-server",
+      "contentFocus": [
+        "movies",
+        "series"
+      ]
+    },
+    {
+      "id": "iptv-live",
+      "priority": "P0",
+      "delivery": "live-tv",
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ]
+    },
+    {
+      "id": "dedicated-server",
+      "priority": "P1",
+      "delivery": "dedicated-server",
+      "contentFocus": [
+        "movies",
+        "series"
+      ]
+    },
+    {
+      "id": "stream-aggregator",
+      "priority": "P1",
+      "delivery": "stream-aggregator",
+      "contentFocus": [
+        "movies",
+        "series"
+      ]
+    },
+    {
+      "id": "p-stream-fork",
+      "priority": "P2",
+      "delivery": "p-stream-fork",
+      "contentFocus": [
+        "movies",
+        "series"
+      ]
+    }
+  ],
+  "roadmap": {
+    "phase2": {
+      "scope": "dedicated anime providers",
+      "status": "planned",
+      "requirements": [
+        "sub",
+        "dub",
+        "softsub",
+        "episode discovery",
+        "native playback validation"
+      ]
+    }
+  },
+  "providers": [
+    {
+      "id": "1shows-org",
+      "name": "1Shows",
+      "baseUrl": "https://1shows.org",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinemaos-live",
+      "name": "CinemaOS",
+      "baseUrl": "https://cinemaos.live",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "noirx-me",
+      "name": "NoirX",
+      "baseUrl": "https://noirx.me",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "aurorascreen-org",
+      "name": "AuroraScreen",
+      "baseUrl": "https://aurorascreen.org",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "zetmoon-live",
+      "name": "ZetMoon",
+      "baseUrl": "https://zetmoon.live",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "primeshows-org",
+      "name": "Primeshows",
+      "baseUrl": "https://primeshows.org",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "netshows-xyz",
+      "name": "NetShows",
+      "baseUrl": "https://netshows.xyz",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "youshows-org",
+      "name": "Youshows",
+      "baseUrl": "https://youshows.org",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "anixx-fun",
+      "name": "Anixtv",
+      "baseUrl": "https://anixx.fun",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "hydrahd-com",
+      "name": "HydraHD",
+      "baseUrl": "https://hydrahd.com",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "fireflix-pages-dev",
+      "name": "Fireflix",
+      "baseUrl": "https://fireflix.pages.dev",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "vidbox-vc",
+      "name": "Vidbox",
+      "baseUrl": "https://vidbox.vc",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "streamr-pages-dev",
+      "name": "Streamr",
+      "baseUrl": "https://streamr.pages.dev",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "watch-cinewave-qzz-io",
+      "name": "CineWave",
+      "baseUrl": "https://watch.cinewave.qzz.io",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "filmcave-ru",
+      "name": "FilmCave",
+      "baseUrl": "https://filmcave.ru",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "redflix-one",
+      "name": "Redflix",
+      "baseUrl": "https://redflix.one",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinehub-one",
+      "name": "CineHub",
+      "baseUrl": "https://cinehub.one",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "fluxtv-cc",
+      "name": "FluxTV",
+      "baseUrl": "https://fluxtv.cc",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinevibe-to",
+      "name": "CineVibe",
+      "baseUrl": "https://cinevibe.to",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "flixvo-live",
+      "name": "Flixvo",
+      "baseUrl": "https://flixvo.live",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "candlestream-xyz",
+      "name": "CandleStream",
+      "baseUrl": "https://candlestream.xyz",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cine-su",
+      "name": "Cine",
+      "baseUrl": "https://cine.su",
+      "contentType": "video",
+      "categories": [
+        "multi-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "multi-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "github-com-iptv-org-iptv",
+      "name": "IPTV-org",
+      "baseUrl": "https://github.com/iptv-org/iptv",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "m3u-playlists"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "github-com-free-tv-iptv",
+      "name": "Free-TV",
+      "baseUrl": "https://github.com/Free-TV/IPTV",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "m3u-playlists"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "pluto-tv",
+      "name": "Pluto TV",
+      "baseUrl": "https://pluto.tv",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "fast-service"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "distro-tv",
+      "name": "DistroTV",
+      "baseUrl": "https://distro.tv",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-service"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "squidtv-net",
+      "name": "SquidTV",
+      "baseUrl": "https://squidtv.net",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "channel-directory"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "tvatlas-app",
+      "name": "TVAtlas",
+      "baseUrl": "https://tvatlas.app",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "channel-directory"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "globalfreetv-com",
+      "name": "Global Free TV",
+      "baseUrl": "https://globalfreetv.com",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-service"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "zhangboheng-github-io",
+      "name": "EasyWebTV",
+      "baseUrl": "https://zhangboheng.github.io",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "iptv-web-app",
+      "name": "IPTV Web",
+      "baseUrl": "https://iptv-web.app",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "rivestream-app",
+      "name": "Rive",
+      "baseUrl": "https://rivestream.app",
+      "contentType": "video",
+      "categories": [
+        "iptv-live",
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports",
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports",
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "ntv-cx",
+      "name": "NTV",
+      "baseUrl": "https://ntv.cx",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "dlhd-st",
+      "name": "DaddyLive",
+      "baseUrl": "https://dlhd.st",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "tvfreedom-surge-sh",
+      "name": "TV Freedom",
+      "baseUrl": "https://tvfreedom.surge.sh",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "heartivetv-pages-dev",
+      "name": "Heartive",
+      "baseUrl": "https://heartivetv.pages.dev",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-tv-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "streamed-pk",
+      "name": "Streamed",
+      "baseUrl": "https://streamed.pk",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "sportsbite-org",
+      "name": "SportsBite",
+      "baseUrl": "https://sportsbite.org",
+      "contentType": "video",
+      "categories": [
+        "iptv-live"
+      ],
+      "contentFocus": [
+        "live-tv",
+        "sports"
+      ],
+      "deliveryTypes": [
+        "live-sports"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "nepu-to",
+      "name": "NEPU",
+      "baseUrl": "https://nepu.to",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "bingr-one",
+      "name": "Bingr",
+      "baseUrl": "https://bingr.one",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "streamingunity-dog",
+      "name": "Streaming Unity",
+      "baseUrl": "https://streamingunity.dog",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "ernax-pro",
+      "name": "Ernax",
+      "baseUrl": "https://ernax.pro",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "vaultplayer-co-uk",
+      "name": "VaultPlayer",
+      "baseUrl": "https://vaultplayer.co.uk",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "ridomovies-is",
+      "name": "RidoMovies",
+      "baseUrl": "https://ridomovies.is",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "azmovies-to",
+      "name": "AZMovies",
+      "baseUrl": "https://azmovies.to",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "onionplay-st",
+      "name": "OnionPlay",
+      "baseUrl": "https://onionplay.st",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "uniquestream-net",
+      "name": "UniqueStream",
+      "baseUrl": "https://uniquestream.net",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "bflix-sh",
+      "name": "BFLIX",
+      "baseUrl": "https://bflix.sh",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "m4uhd-vip",
+      "name": "M4uHD",
+      "baseUrl": "https://m4uhd.vip",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "levidia-ch",
+      "name": "Levidia",
+      "baseUrl": "https://levidia.ch",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "movieboxonline-net",
+      "name": "MovieBox",
+      "baseUrl": "https://movieboxonline.net",
+      "contentType": "video",
+      "categories": [
+        "dedicated-server"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "dedicated-server"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cineby-at",
+      "name": "Cineby",
+      "baseUrl": "https://cineby.at",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cineplay-to",
+      "name": "Cineplay",
+      "baseUrl": "https://cineplay.to",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "fmovies-gd",
+      "name": "Fmovies+",
+      "baseUrl": "https://fmovies.gd",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinejoy-to",
+      "name": "Cinejoy",
+      "baseUrl": "https://cinejoy.to",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "popcornmovies-io",
+      "name": "PopcornMovies",
+      "baseUrl": "https://popcornmovies.io",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "bingebox-to",
+      "name": "BingeBox",
+      "baseUrl": "https://bingebox.to",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "watch-corsflix-net",
+      "name": "CorsFlix",
+      "baseUrl": "https://watch.corsflix.net",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "goated-cx",
+      "name": "GOATED",
+      "baseUrl": "https://goated.cx",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "flixer-gd",
+      "name": "Flixer",
+      "baseUrl": "https://flixer.gd",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "hexa-su",
+      "name": "Hexa",
+      "baseUrl": "https://hexa.su",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "coreflix-tv",
+      "name": "Coreflix",
+      "baseUrl": "https://coreflix.tv",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "bcine-ru",
+      "name": "bCine",
+      "baseUrl": "https://bcine.ru",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "meowtv-ru",
+      "name": "MeowTV",
+      "baseUrl": "https://meowtv.ru",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "flickystream-dad",
+      "name": "FlickyStream",
+      "baseUrl": "https://flickystream.dad",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinemora-ru",
+      "name": "CineMora",
+      "baseUrl": "https://cinemora.ru",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "shuttletv-su",
+      "name": "ShuttleTV",
+      "baseUrl": "https://shuttletv.su",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "movienig-ht",
+      "name": "Movie Night",
+      "baseUrl": "https://movienig.ht",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinepro-fstream-app",
+      "name": "CinePro",
+      "baseUrl": "https://cinepro.fstream.app",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "anicine-xyz",
+      "name": "AniCine",
+      "baseUrl": "https://anicine.xyz",
+      "contentType": "video",
+      "categories": [
+        "stream-aggregator"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "stream-aggregator"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "aether-bar",
+      "name": "Aether",
+      "baseUrl": "https://aether.bar",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "zstream-mov",
+      "name": "Z-Stream",
+      "baseUrl": "https://zstream.mov",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "basementx-xyz",
+      "name": "Basement",
+      "baseUrl": "https://basementx.xyz",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "streamwatch-online",
+      "name": "StreamWatch",
+      "baseUrl": "https://streamwatch.online",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "afterstream-org",
+      "name": "AfterStream",
+      "baseUrl": "https://afterstream.org",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "cinevaro-app",
+      "name": "Cinevaro",
+      "baseUrl": "https://cinevaro.app",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "icefy-top",
+      "name": "IceFY",
+      "baseUrl": "https://icefy.top",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    },
+    {
+      "id": "peestream-in",
+      "name": "peestream",
+      "baseUrl": "https://peestream.in",
+      "contentType": "video",
+      "categories": [
+        "p-stream-fork"
+      ],
+      "contentFocus": [
+        "movies",
+        "series"
+      ],
+      "deliveryTypes": [
+        "p-stream-fork"
+      ],
+      "status": "candidate",
+      "authorization": "unverified",
+      "playback": "not-tested",
+      "enabled": false
+    }
+  ]
+}
