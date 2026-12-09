@@ -85,3 +85,18 @@ for(const c of configs)test(c.id+" published snapshot runtime",async()=>{
  const checks=await verifySnapshot(c,"("+installIptv.toString()+")("+JSON.stringify(c)+");");
  if(checks!==8)throw Error("Unexpected snapshot assertion count "+checks);
 });
+
+test("TVAtlas documented upstream snapshot: every channel round-trips with exact reviewed URL",async()=>{
+ const c=configs.find(x=>x.candidateId==="tvatlas-app");
+ if(!c||!c.sourceAttribution.notice.includes("MIT License")||c.channels.length!==9)throw Error("source provenance missing");
+ let hits=0;
+ const g={fetchv2:async url=>{hits++;if(!c.channels.some(ch=>ch.urls.includes(url)))throw Error("Unreviewed URL");return {status:200,url,body:"#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts"};}};
+ new Function("globalThis","("+installIptv.toString()+")("+JSON.stringify(c)+");")(g);
+ for(const item of await g.liveHome()){
+  const d=await g.extractDetails(item.href);
+  const episodes=await g.extractEpisodes(d.id);
+  const s=await g.extractStreamUrl(episodes[0].href);
+  if(s.streamType!=="hls"||s.streams[1]!==c.channels.find(ch=>ch.id===item.id).urls[0])throw Error("Channel round-trip failed");
+ }
+ if(hits!==c.channels.length)throw Error("Unexpected request count");
+});

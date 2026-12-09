@@ -26,3 +26,7 @@ The first GitHub-hosted live report (run 48363029488) verified five actual MPEG-
 ## 0.3.0-beta.1 — experimental public index
 
 Two enabled beta entries are published in `experimental.json` and mirrored in `repository.json`. Packages reside in `modules/`; older packages are retained under `testing/`. The versioned snapshot contains only the intersection of previous successful media samples (Actions run 48363892332) and each upstream's current listings. Counts: iptv-org-public-tv-v1 10; free-tv-public-tv-v1 7. This avoids large directory downloads during browsing and playback. The experimental document retains the 78 research candidates separately from its two real packages. Native playback and app installation remain unverified. No bypass of access restrictions is attempted.
+
+## TVAtlas data prototype
+
+An unofficial TVAtlas-upstream adapter uses the MIT-licensed Famelack JSON dataset documented on TVAtlas's methodology page. The versioned snapshot contains nine exact public broadcaster URLs and includes upstream copyright and source blob references inside index.js. Four channels (DW English, Arabic, Spanish and France 24 French) are new to this repository. No third-party player or site is embedded. The package is staged in modules/ for CI, not advertised in either installable index until live media checks pass.

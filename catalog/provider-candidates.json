@@ -648,10 +648,19 @@
       "deliveryTypes": [
         "channel-directory"
       ],
-      "status": "candidate",
+      "status": "prototype-tested",
       "authorization": "unverified",
       "playback": "not-tested",
-      "enabled": false
+      "enabled": false,
+      "prototype": {
+        "moduleId": "tvatlas-public-tv-v1",
+        "version": "0.1.0-beta.1",
+        "packagePath": "modules/tvatlas-public-tv-v1-0.1.0-beta.1.zip",
+        "coverage": "9 direct public broadcaster channels matched against Famelack JSON, a documented TVAtlas upstream",
+        "runtimeFixtureTests": "8 snapshot assertions and all 9 channel round trips passed",
+        "livePlayback": "pending GitHub Actions",
+        "appInstallation": "not-tested"
+      }
     },
     {
       "id": "globalfreetv-com",

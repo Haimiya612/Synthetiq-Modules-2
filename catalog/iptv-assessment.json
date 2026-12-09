@@ -4,9 +4,9 @@
   "entries": [
     {
       "candidateId": "tvatlas-app",
-      "status": "shared-upstream",
+      "status": "upstream-adapter-prototype",
       "evidence": "https://tvatlas.app/methodology",
-      "reason": "Directory uses IPTV-org and famelack-data; avoid duplicating IPTV-org adapters without a distinct authorized feed."
+      "reason": "TVAtlas documents Famelack as a public upstream. Unofficial restricted data adapter built with exact URL intersection, MIT notice, and no frontend/player scraping. Await live probe before catalogue publication."
     },
     {
       "candidateId": "squidtv-net",

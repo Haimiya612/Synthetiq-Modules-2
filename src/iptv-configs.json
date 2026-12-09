@@ -172,5 +172,104 @@
     ],
     "additionalPlaylistUrls": [],
     "snapshot": true
+  },
+  {
+    "candidateId": "tvatlas-app",
+    "id": "tvatlas-public-tv-v1",
+    "name": "TVAtlas Public TV (Famelack data)",
+    "identityNumber": 920103,
+    "baseUrl": "https://tvatlas.app",
+    "playlistUrl": "https://raw.githubusercontent.com/famelack/famelack-data/main/tv/countries/de.json",
+    "version": "0.1.0-beta.1",
+    "homeMaxResults": 50,
+    "maxResponseBytes": 2000000,
+    "timeoutMs": 15000,
+    "maxConcurrentRequests": 2,
+    "channels": [
+      {
+        "id": "tagesschau24",
+        "title": "Tagesschau24",
+        "urls": [
+          "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "ard-alpha",
+        "title": "ARD alpha",
+        "urls": [
+          "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "br-nord",
+        "title": "BR Fernsehen Nord",
+        "urls": [
+          "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "br-sued",
+        "title": "BR Fernsehen Süd",
+        "urls": [
+          "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "france24-ar",
+        "title": "France 24 Arabic",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+        ]
+      },
+      {
+        "id": "dw-en",
+        "title": "DW English",
+        "country": "DE",
+        "urls": [
+          "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+        ]
+      },
+      {
+        "id": "dw-ar",
+        "title": "DW Arabic",
+        "country": "DE",
+        "urls": [
+          "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8"
+        ]
+      },
+      {
+        "id": "dw-es",
+        "title": "DW Español",
+        "country": "DE",
+        "urls": [
+          "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
+        ]
+      },
+      {
+        "id": "france24-fr",
+        "title": "France 24 Français",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8"
+        ]
+      }
+    ],
+    "additionalPlaylistUrls": [],
+    "snapshot": true,
+    "sourceAttribution": {
+      "methodology": "https://tvatlas.app/methodology",
+      "dataset": "https://github.com/famelack/famelack-data",
+      "sourceBlobs": {
+        "tv/countries/de.json": "ea236af1ae042c2209ab924a95fd1d08fbfa4ff9",
+        "tv/countries/fr.json": "74389b23fefa20b3d584914e9e109132f89ae05c"
+      },
+      "notice": "MIT License\n\nCopyright (c) 2026 Famelack LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "scope": "Unofficial adapter to the upstream data documented by TVAtlas; not a TVAtlas API or affiliation. Public broadcaster URLs only; no rights to broadcasts implied."
+    }
   }
 ]
