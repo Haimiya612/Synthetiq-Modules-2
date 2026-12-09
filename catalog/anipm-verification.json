@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "provider": "ani-pm",
+  "scope": "catalogue only",
+  "qualifiedCommit": "f11b649da94bcd6a8bea826a0615e72f529c695e",
+  "runUrl": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48427905220",
+  "nodeTests": {
+    "pass": 33,
+    "fail": 0
+  },
+  "catalogueFixtures": {
+    "pass": 5,
+    "fail": 0
+  },
+  "indexCheck": "PASS",
+  "directInspection": {
+    "home": 200,
+    "search": 200,
+    "series": 200,
+    "observedEpisodeCount": 28
+  },
+  "ciLiveCatalogue": {
+    "status": "BLOCKED",
+    "httpStatus": 403,
+    "endpoint": "/api/partner/v1/top"
+  },
+  "playback": "not-tested",
+  "installable": false
+}

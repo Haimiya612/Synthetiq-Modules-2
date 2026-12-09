@@ -9,7 +9,7 @@ const client=createAniPmCatalog(async(url,{timeoutMs,maxBytes})=>{
   assert.equal(parsed.searchParams.get("adult"),"0");
   const r=await fetch(url,{headers:{Accept:"application/json"},redirect:"error",signal:AbortSignal.timeout(timeoutMs)});
   requests.push({path:parsed.pathname,status:r.status});
-  if(!r.ok){await r.body?.cancel();throw Error("Catalogue HTTP "+r.status);}
+  if(!r.ok){await r.body?.cancel();const e=Error("Catalogue HTTP "+r.status);e.httpStatus=r.status;throw e;}
   if(!r.headers.get("content-type")?.toLowerCase().includes("json")){await r.body?.cancel();throw Error("Expected JSON");}
   const reader=r.body.getReader(),chunks=[];let size=0;
   try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>maxBytes)throw Error("Response cap exceeded");chunks.push(value);}}finally{await reader.cancel().catch(()=>{});}
@@ -28,7 +28,7 @@ try{
  report.status="PASS";report.homeCount=home.length;report.searchCount=search.length;report.seriesId=selected.anilistId;report.episodeCount=series.episodes.length;
  report.reportedSub=series.episodes.filter(e=>e.providerReportedAvailability.sub).length;
  report.reportedDub=series.episodes.filter(e=>e.providerReportedAvailability.dub).length;
-}catch(e){report.reason=String(e.message||e);process.exitCode=1;}
+}catch(e){report.status=[401,403,429,451].includes(e.httpStatus)?"BLOCKED":"FAIL";report.reason=String(e.message||e);process.exitCode=1;}
 await mkdir(new URL("../reports/",import.meta.url),{recursive:true});
 await writeFile(new URL("../reports/anipm-catalog.json",import.meta.url),JSON.stringify(report,null,2)+"\n");
 console.log(JSON.stringify(report));
