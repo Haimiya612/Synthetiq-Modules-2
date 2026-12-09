@@ -8,6 +8,8 @@
   "scripts": {
     "sync": "python3 scripts/build-player-feed.py",
     "check": "python3 scripts/build-player-feed.py --check",
+    "sync:experimental": "python3 scripts/build-player-feed.py --experimental",
+    "check:experimental": "python3 scripts/build-player-feed.py --experimental --check",
     "test": "node --test tests/*.test.mjs && node tests/open-animation.contract.mjs",
     "check:player": "node scripts/player-preflight.mjs"
   }

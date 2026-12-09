@@ -27,3 +27,7 @@ With Python 3 and Node.js 22+, run `npm run sync && npm run check && npm test`. 
 ### Film sources
 
 The module accesses Blender Studio’s official PeerTube API. It does not include any film files. See the upstream notices for [Spring](https://studio.blender.org/projects/spring/pages/about/), [Sprite Fright](https://studio.blender.org/projects/sprite-fright/pages/about/), and [Wing It!](https://studio.blender.org/projects/wing-it/pages/licensing/).
+
+## Experimental feed
+
+[Import the experimental catalogue](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/repository.json) separately in Player. Bundle 1 contains two alpha catalogue adapters. See the [FORGE checkpoint](docs/fmhy-ascendancy-v22.md) for verified functionality, gaps and reproduction commands.

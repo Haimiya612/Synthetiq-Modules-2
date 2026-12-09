@@ -1,21 +1,27 @@
 """Reproduce the additive unsigned community feed, module ZIPs and bundle."""
+import argparse
 import io
 import json
 import re
-import sys
 from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlparse
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = 'https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/'
-CFG = json.loads((ROOT / 'catalog/player-feed.json').read_text())
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--check', action='store_true')
+parser.add_argument('--experimental', action='store_true')
+args = parser.parse_args()
+REF = 'experimental' if args.experimental else 'main'
+PREFIX = 'experimental/' if args.experimental else ''
+BASE = f'https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/{REF}/'
+CATALOG = 'experimental-player-feed.json' if args.experimental else 'player-feed.json'
+CFG = json.loads((ROOT / 'catalog' / CATALOG).read_text())
 MODULE_MAX = 15 * 1024 * 1024
 BUNDLE_MAX = 40 * 1024 * 1024
 STAMP = CFG['publishedAtMs']
-CHECK = sys.argv[1:] == ['--check']
-assert sys.argv[1:] in ([], ['--check'])
+CHECK = args.check
 assert type(STAMP) is int and STAMP > 0
 assert type(CFG['bundleVersion']) is int and CFG['bundleVersion'] > 0
 
@@ -46,6 +52,12 @@ def describe(path, data):
 
 modules, bundle_entries = [], [('modules/', b'')]
 used_ids, used_identities, used_numbers = set(), set(), set()
+if args.experimental:
+    production = json.loads((ROOT / 'repository.json').read_text())
+    for existing in production['modules']:
+        used_ids.add(existing['moduleId'])
+        used_identities.add(existing['moduleIdentity'])
+        used_numbers.add(existing['moduleIdentityNumber'])
 for entry in CFG['sources']:
     folder = entry['folder']
     assert re.fullmatch(r'[a-z0-9][a-z0-9-]*', folder)
@@ -65,6 +77,9 @@ for entry in CFG['sources']:
     used_numbers.add(number)
     assert manifest['contractVersion'] == 3 and manifest['config']['runtime'] == {'entry':'index.js','mode':'local'}
     assert manifest['contentType'] == 'video'
+    if args.experimental:
+        assert manifest['releaseTrack'] == 'nightly'
+        assert entry['maturity'] in {'ALPHA', 'BETA', 'EXPERIMENTAL', 'STABLE'}
     presentation = manifest['presentation']
     icon = presentation.get('iconUrl')
     if icon:
@@ -77,20 +92,23 @@ for entry in CFG['sources']:
     path = f'modules/{folder}-{version}.zip'
     package = zip_bytes(files)
     assert len(package) <= MODULE_MAX
-    emit(path, package, immutable=True)
+    emit(PREFIX + path, package, immutable=True)
     bundle_entries.append((path, package))
     modules.append(dict(moduleId=module_id, name=manifest['name'], moduleFamilyId=manifest['moduleFamilyId'],
                         moduleIdentity=identity, moduleIdentityNumber=number, contentType=manifest['contentType'],
-                        version=version, **describe(path, package), publishedAtMs=STAMP,
+                        version=version, **describe(PREFIX + path, package), publishedAtMs=STAMP,
                         presentation=presentation, changelog=entry['changelog']))
 assert modules, 'Cannot publish an empty community feed'
-bundle_path = f"bundles/Synthetiq-Modules-2-Bundle-{CFG['bundleVersion']}.zip"
+label = 'Synthetiq-Modules-2' + ('-Experimental' if args.experimental else '')
+bundle_path = f"{PREFIX}bundles/{label}-Bundle-{CFG['bundleVersion']}.zip"
 bundle = zip_bytes(bundle_entries)
 assert len(bundle) <= BUNDLE_MAX
 emit(bundle_path, bundle, immutable=True)
-index = dict(schemaVersion=1, repositoryId='synthetiq-modules-2', name='Synthetiq Modules 2',
+index = dict(schemaVersion=1,
+             repositoryId='synthetiq-modules-2-experimental' if args.experimental else 'synthetiq-modules-2',
+             name='Synthetiq Modules 2 Experimental' if args.experimental else 'Synthetiq Modules 2',
              enabled=True, publishedAtMs=STAMP, bundle=dict(version=CFG['bundleVersion'], **describe(bundle_path,bundle)), modules=modules)
 encoded=(json.dumps(index,indent=2)+'\n').encode()
 assert len(encoded) < 512 * 1024
-emit('repository.json', encoded)
-print(f"Community feed OK: bundle {CFG['bundleVersion']}, {len(modules)} module(s)")
+emit(PREFIX + 'repository.json', encoded)
+print(f"{REF} feed OK: bundle {CFG['bundleVersion']}, {len(modules)} module(s)")

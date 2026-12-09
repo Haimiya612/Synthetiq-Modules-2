@@ -1,0 +1,37 @@
+{
+  "id": "sm2-animetvplus-local",
+  "name": "animeTVplus",
+  "contentType": "video",
+  "contractVersion": 3,
+  "moduleVersion": "0.1.0-alpha.1",
+  "config": {
+    "baseUrl": "https://animetvplus.xyz",
+    "runtime": {
+      "mode": "local",
+      "entry": "index.js"
+    },
+    "caps": {
+      "homeMaxResults": 30,
+      "timeoutMs": 12000,
+      "maxConcurrentRequests": 2,
+      "maxResponseBytes": 262144
+    },
+    "presentation": {
+      "category": "Anime",
+      "purpose": "Alpha catalogue and featured anime titles",
+      "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/animetvplus-forge-v1.png"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    }
+  },
+  "moduleFamilyId": "sm2-animetvplus",
+  "moduleIdentity": "SP-VID-991004-SM2-ANIMETVPLUS",
+  "moduleIdentityNumber": 991004,
+  "releaseTrack": "nightly",
+  "presentation": {
+    "category": "Anime",
+    "purpose": "Alpha catalogue and featured anime titles",
+    "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/animetvplus-forge-v1.png"
+  }
+}

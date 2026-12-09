@@ -1,0 +1,21 @@
+{
+  "bundleVersion": 1,
+  "minAppVersion": "9.0.112",
+  "publishedAtMs": 1796809383000,
+  "sources": [
+    {
+      "folder": "animetvplus",
+      "maturity": "ALPHA",
+      "changelog": [
+        "Initial alpha with live catalogue metadata. Episodes and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "movy",
+      "maturity": "ALPHA",
+      "changelog": [
+        "Initial alpha with live catalogue metadata. Episodes and native playback are unavailable."
+      ]
+    }
+  ]
+}
