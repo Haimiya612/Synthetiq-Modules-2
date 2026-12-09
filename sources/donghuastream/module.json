@@ -1,0 +1,37 @@
+{
+  "id": "sm2-donghuastream-local",
+  "name": "DonghuaStream",
+  "contentType": "video",
+  "contractVersion": 3,
+  "moduleVersion": "0.1.0-alpha.1",
+  "config": {
+    "baseUrl": "https://donghuastream.org",
+    "runtime": {
+      "mode": "local",
+      "entry": "index.js"
+    },
+    "caps": {
+      "homeMaxResults": 30,
+      "timeoutMs": 12000,
+      "maxConcurrentRequests": 2,
+      "maxResponseBytes": 1048576
+    },
+    "presentation": {
+      "category": "Anime",
+      "purpose": "Experimental public catalogue and title metadata",
+      "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/donghuastream-forge-v1.png"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    }
+  },
+  "moduleFamilyId": "sm2-donghuastream",
+  "moduleIdentity": "SP-VID-991012-SM2-DONGHUASTREAM",
+  "moduleIdentityNumber": 991012,
+  "releaseTrack": "nightly",
+  "presentation": {
+    "category": "Anime",
+    "purpose": "Experimental public catalogue and title metadata",
+    "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/donghuastream-forge-v1.png"
+  }
+}

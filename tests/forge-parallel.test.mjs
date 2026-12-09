@@ -77,6 +77,34 @@ const candidates = [
       91,
       84
     ]
+  },
+  {
+    "slug": "dramahood",
+    "name": "Dramahood",
+    "origin": "https://dramahood.mom",
+    "category": "Asian Drama",
+    "kind": "drama",
+    "path": "series",
+    "home": "/genres/drama/",
+    "queryPrefix": "/?type=movies&s=",
+    "query": "the story untold",
+    "sample": "/series/the-story-untold/",
+    "number": 991011,
+    "label": "DH"
+  },
+  {
+    "slug": "donghuastream",
+    "name": "DonghuaStream",
+    "origin": "https://donghuastream.org",
+    "category": "Anime",
+    "kind": "wp",
+    "path": "anime",
+    "home": "/anime/?status=&type=&order=update",
+    "queryPrefix": "/?s=",
+    "query": "spirit sword",
+    "sample": "/anime/spirit-sword-sovereign/",
+    "number": 991012,
+    "label": "DS"
   }
 ];
 function assert(cond,msg){if(!cond)throw Error(msg);}

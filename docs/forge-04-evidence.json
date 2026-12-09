@@ -1,0 +1,30 @@
+[
+  {
+    "provider": "Dramahood",
+    "fixtureGroups": 6,
+    "search": 1,
+    "home": 8,
+    "title": "The Story Untold",
+    "artwork": true,
+    "genres": 1,
+    "htmlLengths": [
+      54258,
+      36116,
+      50699
+    ]
+  },
+  {
+    "provider": "DonghuaStream",
+    "fixtureGroups": 6,
+    "search": 1,
+    "home": 8,
+    "title": "Spirit Sword Sovereign",
+    "artwork": true,
+    "genres": 7,
+    "htmlLengths": [
+      87549,
+      50146,
+      135075
+    ]
+  }
+]
