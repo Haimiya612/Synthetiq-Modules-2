@@ -33,3 +33,7 @@ The module accesses Blender Studio’s official PeerTube API. It does not includ
 [Import the experimental catalogue](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/repository.json) separately in Player. Bundle 8 contains nine alpha catalogue adapters, seven with episode metadata. See [parallel FORGE batch 4](docs/fmhy-ascendancy-forge-04.md). See the [FORGE checkpoint](docs/fmhy-ascendancy-v22.md) for verified functionality, gaps and reproduction commands.
 
 KinoGer is retired from the current experimental feed at the owner's request. Historical release packages are retained.
+
+### Playback readiness
+
+Run `npm run report:readiness` and `npm run check:readiness` to review the current experimental modules against the [streaming readiness criteria](docs/streaming-readiness.md). Metadata-only modules are not playback-ready.
