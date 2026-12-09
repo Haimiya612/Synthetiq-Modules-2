@@ -31,7 +31,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://everythingmoe.com/",
+        "httpStatus": 200,
+        "pageKind": "directory",
+        "finding": "Categorized index with a licensed-source filter; not a media provider.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "wotaku",
@@ -52,7 +61,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://wotaku.wiki/websites",
+        "httpStatus": 200,
+        "pageKind": "directory",
+        "finding": "Categorized site index; legal and online categories.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "the-index",
@@ -73,7 +91,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://theindex.moe/library/anime",
+        "httpStatus": 200,
+        "pageKind": "directory",
+        "finding": "Anime link library, not a playback server.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "justindex",
@@ -94,7 +121,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://justindex.cc/",
+        "httpStatus": 200,
+        "pageKind": "directory",
+        "finding": "Anime and manga website directory.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animepahe",
@@ -119,6 +155,15 @@
       "assessment": {
         "evidence": "https://fmhy.net/video#anime-streaming",
         "finding": "Directory flags some adult material. Content policy review required before any adapter."
+      },
+      "directInspection": {
+        "url": "https://animepahe.pw/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime catalogue and updates; FMHY flags some NSFW. No content or media qualification.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
       }
     },
     {
@@ -146,6 +191,24 @@
       "assessment": {
         "evidence": "https://kotoplay.to/",
         "finding": "Frontend says it does not store video files. Media distribution authorization and an authorized native interface have not been established."
+      },
+      "directInspection": {
+        "url": "https://kotoplay.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Browse, schedule, sub/dub and movie filters.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://animesuge.cz/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "AnimeSuge catalogue.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
       }
     },
     {
@@ -169,7 +232,33 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://reanime.cz/",
+        "httpStatus": 200,
+        "pageKind": "landing",
+        "finding": "Search landing and watch entry.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://reanime.wtf/",
+            "httpStatus": 200,
+            "pageKind": "landing",
+            "finding": "Same Re:ANIME landing branding.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          },
+          {
+            "url": "https://anidream.to/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "Separate AniDream branding and anime/manga catalogue.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "miruro",
@@ -196,6 +285,32 @@
       "assessment": {
         "evidence": "https://miruro.org/about/",
         "finding": "A similarly branded site describes third-party embeds. Relationship to the currently listed domain is not verified; no playback API or rights verified."
+      },
+      "directInspection": {
+        "url": "https://miruro.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Current landing shows anime artwork and domain notice.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://miruro.cx/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "Miruro anime landing.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          },
+          {
+            "url": "https://anivault.moe/",
+            "httpStatus": 200,
+            "pageKind": "directory",
+            "finding": "Domain-list landing only; unlisted linked domains not visited.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
       }
     },
     {
@@ -217,7 +332,33 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://gotaku.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured title cards and ratings, sub/dub advertised.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://gotaku.ch/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "Gotaku title cards.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          },
+          {
+            "url": "https://gotaku.li/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "Gotaku title cards.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "mkissa",
@@ -240,7 +381,25 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://mkissa.to/",
+        "httpStatus": 200,
+        "pageKind": "discovery",
+        "finding": "Anime and manga discovery hub; landing does not establish playback.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://allmanga.to/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "Anime/manga catalogue and navigation.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "ani-pm",
@@ -261,7 +420,49 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anipm.pk/",
+        "httpStatus": 200,
+        "pageKind": "minimal",
+        "finding": "HTTP 200, but only a skip-to-content link returned; browser-dependent.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://ani.nz/",
+            "httpStatus": 200,
+            "pageKind": "minimal",
+            "finding": "Only skip-to-content link.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          },
+          {
+            "url": "https://ani.vg/",
+            "httpStatus": 200,
+            "pageKind": "minimal",
+            "finding": "Only skip-to-content link.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          },
+          {
+            "url": "https://anipm.tv/",
+            "httpStatus": 200,
+            "pageKind": "status-page",
+            "finding": "Provider status page, not a playable catalogue.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          },
+          {
+            "url": "https://ani.pm/",
+            "httpStatus": 200,
+            "pageKind": "minimal",
+            "finding": "Only skip-to-content link pointing to anipm.pk.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "animex",
@@ -277,12 +478,21 @@
         "autoNext": true,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "multi-provider-site-claim",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animex.one/",
+        "httpStatus": 200,
+        "pageKind": "multi-provider-claimed",
+        "finding": "Site advertises multiple providers; browser player and catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anilight",
@@ -303,7 +513,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anilight.live/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured titles and episode counts.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "nekowatch",
@@ -324,7 +543,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://nekowatch.xyz/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime/manga discovery with artwork and search.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anidap",
@@ -340,12 +568,21 @@
         "autoNext": true,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "multi-provider-site-claim",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anidap.lol/",
+        "httpStatus": 200,
+        "pageKind": "multi-provider-claimed",
+        "finding": "Landing explicitly advertises 12+ providers; identities and media format not verified.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anixo",
@@ -366,7 +603,25 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anixo.live/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime, metadata and sub/dub advertised.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://anixo.cfd/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "AniXo title cards.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "anistream",
@@ -387,7 +642,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anistream.one/",
+        "httpStatus": 200,
+        "pageKind": "landing",
+        "finding": "Streaming portal, account and catalogue navigation.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "weebtube",
@@ -410,7 +674,25 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://weebtube.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime and manga catalogue, genre and episode filters.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://jjba.lol/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "JJBA anime/manga branding.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "justanime",
@@ -431,7 +713,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://justanime.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Full featured anime listing returned.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "kickassanime",
@@ -452,7 +743,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://kaa.lt/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Sub/dub catalogue and player help shown.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anime-nexus",
@@ -473,7 +773,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anime.nexus/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Large series catalogue and navigation.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "zanix",
@@ -494,7 +803,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://zanix.tr/",
+        "httpStatus": 200,
+        "pageKind": "landing",
+        "finding": "Home, movies, television, airing and popularity navigation.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "kuroko",
@@ -515,7 +833,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://kuroko.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Spotlight and episode metadata.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anv",
@@ -536,7 +863,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anv.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime and artwork.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "meguanimes",
@@ -557,7 +893,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://meguanime.com/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Japanese sub and English dub selector advertised.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animey",
@@ -578,7 +923,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animey.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime library with first-party artwork references.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anizone",
@@ -599,7 +953,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anizone.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime, episode and tags navigation.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "hinatatv",
@@ -620,7 +983,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://hinatatv.site/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime and release tracking; page shows sub/dub badge despite directory listing sub only.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "banime",
@@ -641,7 +1013,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://banime.top/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime catalogue and ad consent interface.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "lunar",
@@ -662,7 +1043,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://lunarx.to/",
+        "httpStatus": 200,
+        "pageKind": "landing",
+        "finding": "Site advertises multiple subtitle providers and dubs; visible links point to another domain not followed.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anisnatch",
@@ -678,12 +1068,30 @@
         "autoNext": false,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "third-party-aggregator-site-claim",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anisnatch.cz/",
+        "httpStatus": 200,
+        "pageKind": "third-party-aggregator-claimed",
+        "finding": "Takedown notice says site aggregates third-party links and does not host media.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://anisnatch.site/",
+            "httpStatus": 200,
+            "pageKind": "landing",
+            "finding": "Landing advertises multiple servers, not media verification.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "animestream",
@@ -704,7 +1112,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anime.uniquestream.net/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime and multilingual audio claims.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anigato",
@@ -725,7 +1142,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anigato.lol/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime and chat UI.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anikage",
@@ -746,7 +1172,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anikage.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured titles and episode references.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "yumezone",
@@ -762,7 +1197,7 @@
         "autoNext": true,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "third-party-aggregator-site-claim",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
@@ -771,6 +1206,15 @@
       "assessment": {
         "evidence": "https://yumezone.live/legal",
         "finding": "Service describes third-party media aggregation; that statement is not evidence of licensed distribution."
+      },
+      "directInspection": {
+        "url": "https://yumezone.live/",
+        "httpStatus": 200,
+        "pageKind": "third-party-aggregator-claimed",
+        "finding": "Landing says it indexes third-party links and does not host media.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
       }
     },
     {
@@ -792,7 +1236,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anichan.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animotvslash",
@@ -813,7 +1266,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animotvslash.org/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime titles, language control and community navigation.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "itasha",
@@ -834,7 +1296,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://itasha.live/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured titles and catalogue; page also uses Kaizoku branding.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "yenime",
@@ -855,7 +1326,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://yenime.net/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Title cards with season and duration metadata.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animetvplus",
@@ -878,7 +1358,25 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animetvplus.xyz/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured title and episode catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://anihosts.xyz/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "AnimeTV+ branding.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "2dhive",
@@ -899,7 +1397,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://2dhive.com/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Sub/dub catalogue with featured titles.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anikura",
@@ -920,7 +1427,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anikura.club/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured title artwork and detail links.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animeparadise",
@@ -941,7 +1457,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://www.animeparadise.moe/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime catalogue and JP/EN navigation.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "anify",
@@ -962,7 +1487,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anify.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Episode updates, sub navigation and schedule.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "tsukuyomi",
@@ -983,7 +1517,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://tsukuyomi.tv/",
+        "httpStatus": 200,
+        "pageKind": "landing",
+        "finding": "Watch landing returned; no media interface established.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "kyren",
@@ -1004,7 +1547,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://kyren.moe/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime and watch catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "watchanimex",
@@ -1020,12 +1572,21 @@
         "autoNext": true,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "multi-provider-site-claim",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://watchanimez.me/",
+        "httpStatus": 200,
+        "pageKind": "multi-provider-claimed",
+        "finding": "Site advertises multiple servers per episode.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "koianime",
@@ -1046,7 +1607,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://koianime.lol/",
+        "httpStatus": 200,
+        "pageKind": "sample-data",
+        "finding": "Site says AniList was unreachable and it is displaying sample data; cannot verify catalogue freshness.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "shonen",
@@ -1067,7 +1637,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://shonen.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Trending anime and episode metadata.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "way2movies-anime",
@@ -1088,7 +1667,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anime.way2movies.vip/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Seasonal anime editorial catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "tatakai",
@@ -1109,7 +1697,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://tatakai.me/browse",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime and manga community browse page.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "aniclover",
@@ -1130,7 +1727,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://aniclover.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime and manga spotlight catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animedex",
@@ -1151,7 +1757,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animedex.fun/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime landing and catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "enma",
@@ -1172,7 +1787,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://www.enma.lol/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Featured anime catalogue returned on direct fetch.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "pahenime",
@@ -1193,7 +1817,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://pahenime.com/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Latest anime, watchlist and domain notice.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animeonsen",
@@ -1214,7 +1847,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animeonsen.xyz/",
+        "httpStatus": 200,
+        "pageKind": "minimal",
+        "finding": "HTTP 200, only All Anime heading returned.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "yomi",
@@ -1232,12 +1874,30 @@
         "autoNext": true,
         "adultContentFlag": false
       },
-      "delivery": "unverified",
+      "delivery": "multi-provider-site-claim",
       "status": "awaiting-source-qualification",
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://yomi.to/",
+        "httpStatus": 200,
+        "pageKind": "multi-provider-claimed",
+        "finding": "Site explicitly advertises multiple selectable servers.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": [
+          {
+            "url": "https://sakusaku.to/",
+            "httpStatus": 200,
+            "pageKind": "catalogue",
+            "finding": "Separate sakusaku catalogue.",
+            "method": "direct-page-fetch",
+            "mediaTest": "not-tested"
+          }
+        ]
+      }
     },
     {
       "id": "anihq",
@@ -1258,7 +1918,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://anihq.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Top anime and title detail links.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "kototv",
@@ -1279,7 +1948,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://kototv.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Spotlight with SUB/DUB badges and episodes.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "zenbu",
@@ -1300,7 +1978,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://zen-bu.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Home, search, list and history interface.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "kawaii-anime",
@@ -1321,7 +2008,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://kawaiianime.cc/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Arabic-language interface and featured anime.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "9anime",
@@ -1342,7 +2038,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://9animstv.to/",
+        "httpStatus": 200,
+        "pageKind": "catalogue",
+        "finding": "Anime catalogue and recent releases.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "kuroiru",
@@ -1365,7 +2070,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://kuroiru.co/",
+        "httpStatus": 200,
+        "pageKind": "directory",
+        "finding": "Cross-site tracking and database, not direct playback. Google CSE alternative deliberately not contacted.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animexin",
@@ -1386,7 +2100,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animexin.dev/",
+        "httpStatus": 200,
+        "pageKind": "donghua-catalogue",
+        "finding": "Chinese animation with Indonesian/English subtitle claims.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "lucifer-donghua",
@@ -1407,7 +2130,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://luciferdonghua.in/",
+        "httpStatus": 200,
+        "pageKind": "donghua-catalogue",
+        "finding": "Chinese animation catalogue, login and premium ad-removal options.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "lmanime",
@@ -1428,7 +2160,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://lmanime.com/",
+        "httpStatus": 200,
+        "pageKind": "donghua-catalogue",
+        "finding": "Chinese animation title and watch listings.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "donghuastream",
@@ -1449,7 +2190,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://donghuastream.org/",
+        "httpStatus": 200,
+        "pageKind": "donghua-catalogue",
+        "finding": "Chinese animation catalogue.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "cksub",
@@ -1470,7 +2220,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://donghua4k.net/",
+        "httpStatus": 200,
+        "pageKind": "donghua-catalogue",
+        "finding": "Current FMHY-listed domain shows Donghua4K branding.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "animekhor",
@@ -1491,7 +2250,16 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://animekhor.org/",
+        "httpStatus": 200,
+        "pageKind": "donghua-catalogue",
+        "finding": "Chinese animation catalogue with domain notice.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     },
     {
       "id": "crimson-subs",
@@ -1512,7 +2280,41 @@
       "enabled": false,
       "adapter": null,
       "authorization": "not-established",
-      "nativePlayback": "not-tested"
+      "nativePlayback": "not-tested",
+      "directInspection": {
+        "url": "https://crimsonfansubs.com/",
+        "httpStatus": 200,
+        "pageKind": "membership",
+        "finding": "Membership landing, sign-up and supporter tiers; no open media access verified.",
+        "method": "direct-page-fetch",
+        "mediaTest": "not-tested",
+        "alternates": []
+      }
     }
-  ]
+  ],
+  "directAudit": {
+    "date": "2026-12-09",
+    "scope": "Fresh direct FMHY Anime Streaming subsection; only primary and directly listed alternate streaming domains. Directory, status and membership pages are not streaming servers.",
+    "source": "https://fmhy.net/video#anime-streaming",
+    "method": "Direct public landing-page requests; no search engine, unrelated research, or media extraction in final audit.",
+    "primaryChecked": 70,
+    "alternateChecked": 17,
+    "http200": 87,
+    "pageKinds": {
+      "directory": 5,
+      "catalogue": 43,
+      "landing": 5,
+      "discovery": 1,
+      "minimal": 2,
+      "multi-provider-claimed": 4,
+      "third-party-aggregator-claimed": 2,
+      "sample-data": 1,
+      "donghua-catalogue": 6,
+      "membership": 1
+    },
+    "searchEngineSkipped": true,
+    "mediaTests": 0,
+    "nativePlaybackTests": 0,
+    "limitations": "HTTP 200 and readable content do not prove working streams, actual CDN type, licence, or module compatibility. Alternate names grouped by FMHY are not asserted to share ownership or servers. Auxiliary mirror/status links beyond the explicitly checked alternates were not followed."
+  }
 }

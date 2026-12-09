@@ -20,3 +20,21 @@ test("anime-only scope preserves original inventory and separates unqualified en
  assert.ok(anime.providers.filter(p=>p.type==="directory"||p.type==="search-index").every(p=>p.status==="discovery-only"));
  assert.equal(anime.providers.find(p=>p.id==="animepahe").status,"content-safety-review");
 });
+
+test("direct anime inspection covers all primary groups and 17 alternate domains without enabling adapters",async()=>{
+ const anime=await read("catalog/anime-streaming.json");
+ assert.equal(anime.directAudit.primaryChecked,70);
+ assert.equal(anime.directAudit.alternateChecked,17);
+ assert.equal(anime.directAudit.http200,87);
+ assert.equal(anime.directAudit.searchEngineSkipped,true);
+ assert.equal(anime.directAudit.mediaTests,0);
+ const checked=anime.providers.flatMap(p=>[p.directInspection,...p.directInspection.alternates]);
+ assert.equal(checked.length,87);
+ assert.equal(new Set(checked.map(p=>p.url)).size,87);
+ assert.ok(checked.every(p=>p.httpStatus===200&&p.method==="direct-page-fetch"&&p.mediaTest==="not-tested"&&new URL(p.url).protocol==="https:"));
+ assert.ok(checked.every(p=>!["google.com","cse.google.com"].includes(new URL(p.url).hostname)));
+ assert.equal(anime.providers.find(p=>p.id==="koianime").directInspection.pageKind,"sample-data");
+ assert.equal(anime.providers.find(p=>p.id==="anidap").delivery,"multi-provider-site-claim");
+ assert.equal(anime.providers.find(p=>p.id==="yumezone").delivery,"third-party-aggregator-site-claim");
+ assert.ok(anime.providers.every(p=>p.authorization==="not-established"&&!p.enabled&&p.adapter===null));
+});

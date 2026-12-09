@@ -32,3 +32,7 @@ See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualifica
 ## Anime Streaming focus
 
 [Anime Streaming inventory](catalog/anime-streaming.json) captures 70 listed groups from the current FMHY subsection: 58 anime, 7 donghua, 4 directories and 1 multi-site search groups. The experimental index exposes these separately as `animeCandidates`, while preserving the original 78 candidates and all five existing installable modules. No unqualified source is advertised as a working module. Site claims about audio/subtitles are not verified and server delivery remains unknown.
+
+### Direct site inspection
+
+[Direct Anime Streaming audit](docs/ANIME-DIRECT-AUDIT.md): 70 primary pages and 17 directly listed alternates returned HTTP 200. Server-model claims, minimal pages, sample-data and membership findings are recorded separately from verified playback. Search engines were not used. No new anime ZIP was qualified by this landing-page audit.
