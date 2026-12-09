@@ -30,4 +30,4 @@ The module accesses Blender Studio’s official PeerTube API. It does not includ
 
 ## Experimental feed
 
-[Import the experimental catalogue](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/repository.json) separately in Player. Bundle 2 contains three alpha catalogue adapters. The latest addition is LMANIME; see [FORGE batch 2](docs/fmhy-ascendancy-forge-02.md). See the [FORGE checkpoint](docs/fmhy-ascendancy-v22.md) for verified functionality, gaps and reproduction commands.
+[Import the experimental catalogue](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/repository.json) separately in Player. Bundle 3 contains seven alpha catalogue adapters. See [parallel FORGE batch 3](docs/fmhy-ascendancy-forge-03.md). See the [FORGE checkpoint](docs/fmhy-ascendancy-v22.md) for verified functionality, gaps and reproduction commands.

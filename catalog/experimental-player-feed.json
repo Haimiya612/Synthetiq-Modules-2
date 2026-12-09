@@ -1,7 +1,7 @@
 {
-  "bundleVersion": 2,
+  "bundleVersion": 3,
   "minAppVersion": "9.0.112",
-  "publishedAtMs": 1796810788000,
+  "publishedAtMs": 1796814000000,
   "sources": [
     {
       "folder": "animetvplus",
@@ -23,6 +23,39 @@
       "changelog": [
         "Initial alpha: public search, catalogue discovery, poster and title metadata. Episode and native playback unavailable."
       ]
+    },
+    {
+      "folder": "animexin",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "animekhor",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "kissasian",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "kissbae",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
     }
-  ]
+  ],
+  "bundleCompression": "stored"
 }

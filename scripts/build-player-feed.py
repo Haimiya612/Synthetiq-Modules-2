@@ -6,7 +6,7 @@ import re
 from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlparse
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
@@ -25,11 +25,11 @@ CHECK = args.check
 assert type(STAMP) is int and STAMP > 0
 assert type(CFG['bundleVersion']) is int and CFG['bundleVersion'] > 0
 
-def zip_bytes(entries):
+def zip_bytes(entries, compression=ZIP_DEFLATED):
     stream = io.BytesIO()
     with ZipFile(stream, 'w') as archive:
         for name, data in entries:
-            archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
+            archive.writestr(ZipInfo(name), data, compress_type=compression)
     data = stream.getvalue()
     with ZipFile(io.BytesIO(data)) as archive:
         assert archive.testzip() is None
@@ -90,7 +90,9 @@ for entry in CFG['sources']:
         assert (ROOT / 'assets/module-icons' / icon_name).read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
         assert manifest['config']['presentation']['iconUrl'] == icon
     path = f'modules/{folder}-{version}.zip'
-    package = zip_bytes(files)
+    method = entry.get('zipCompression', 'deflated')
+    assert method in ('deflated', 'stored') and (args.experimental or method == 'deflated')
+    package = zip_bytes(files, ZIP_STORED if method == 'stored' else ZIP_DEFLATED)
     assert len(package) <= MODULE_MAX
     emit(PREFIX + path, package, immutable=True)
     bundle_entries.append((path, package))
@@ -101,7 +103,9 @@ for entry in CFG['sources']:
 assert modules, 'Cannot publish an empty community feed'
 label = 'Synthetiq-Modules-2' + ('-Experimental' if args.experimental else '')
 bundle_path = f"{PREFIX}bundles/{label}-Bundle-{CFG['bundleVersion']}.zip"
-bundle = zip_bytes(bundle_entries)
+bundle_method = CFG.get('bundleCompression', 'deflated')
+assert bundle_method in ('deflated', 'stored') and (args.experimental or bundle_method == 'deflated')
+bundle = zip_bytes(bundle_entries, ZIP_STORED if bundle_method == 'stored' else ZIP_DEFLATED)
 assert len(bundle) <= BUNDLE_MAX
 emit(bundle_path, bundle, immutable=True)
 index = dict(schemaVersion=1,
