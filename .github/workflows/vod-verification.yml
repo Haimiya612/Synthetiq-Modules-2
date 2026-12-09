@@ -8,7 +8,9 @@ on:
       - 'src/vod-*.json'
       - 'scripts/*vod*.mjs'
       - 'tests/vod*.mjs'
+      - 'modules/open-film-reference*.zip'
       - 'testing/open-film-reference*.zip'
+      - 'modules/morevna-open-anime*.zip'
       - 'testing/morevna-open-anime*.zip'
       - 'catalog/vod-qualification.json'
       - 'package.json'
@@ -27,6 +29,7 @@ jobs:
       - run: npm test
       - run: npm run check
       - run: npm run check:vod
+      - run: npm run check:public
       - run: npm run probe:vod
       - uses: actions/upload-artifact@v4
         if: always()

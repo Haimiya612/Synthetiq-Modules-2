@@ -2,8 +2,8 @@
 
 Public, beta-only video module repository. Use ONE of these URLs in Kinetiq or another compatible schema-version-1 importer:
 
-- [Experimental index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/experimental.json) — three real installable beta ZIPs plus the separate 78-provider research inventory.
-- [Compatibility index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json) — the same three beta ZIPs, without candidate metadata. Existing installations can retain this URL.
+- [Experimental index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/experimental.json) — five real installable beta ZIPs plus the separate 78-provider research inventory.
+- [Compatibility index](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json) — the same five beta ZIPs, without candidate metadata. Existing installations can retain this URL.
 
 Both indices are enabled. All published packages are experimental, unsigned community packages; approval in the application is still required. No stable release or actual native-device playback is claimed.
 
@@ -27,4 +27,4 @@ All 78 unique previously collected providers are retained in [catalog/provider-c
 
 ## On-demand development
 
-See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualification.json). The supplemental open-film reference package is staged for media testing; it is not counted among the original 78 providers.
+See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualification.json). Two supplemental on-demand modules are published: **Open Film Reference** (three films) and **Morevna — Open Anime** (two numbered episodes, original audio, one English dub, four subtitle tracks). They are not counted among the original 78 providers. All six MP4 byte-range probes and four SRT downloads passed the VOD CI run; native device playback remains untested.

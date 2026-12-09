@@ -597,7 +597,7 @@
   "supplemental": [
     {
       "name": "Open Film Reference",
-      "status": "staged-revised-media",
+      "status": "experimental-package",
       "moduleId": "open-film-reference-v1",
       "notPartOfOriginal78": true,
       "licenseEvidence": [
@@ -606,21 +606,31 @@
         "https://mango.blender.org/about/"
       ],
       "version": "0.1.1-beta.1",
-      "note": "Original Google sample bucket returned HTTP 403; replaced by three explicitly CC BY 3.0 archive copies. Await CI."
+      "note": "Licensed archive copies: 3/3 MP4 prefix probes passed. Actual device playback remains untested.",
+      "packagePath": "modules/open-film-reference-v1-0.1.1-beta.1.zip",
+      "sha256": "5403ff82d73fbc39f1f0ce5d557685a74db95081c5e8c6c0bc2642fd64dea254",
+      "verificationRun": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48393432106",
+      "liveMedia": "PASS",
+      "nativePlayback": "not-tested"
     },
     {
       "name": "Morevna",
-      "status": "staged",
+      "status": "experimental-package",
       "type": "independent open-source anime series",
       "evidence": "https://morevnaproject.org/anime/episode-4/",
-      "reason": "Creator licenses episodes CC BY-SA 4.0; direct public media file not yet verified. No package published.",
       "moduleId": "morevna-open-anime-v1",
       "version": "0.1.0-beta.1",
       "episodes": [
         3,
         4
       ],
-      "note": "Creator's Archive.org uploads; separate Russian and English MP4 for episode 3, Russian MP4 for episode 4; creator SRT files pinned by Git commit. Await CI."
+      "note": "Creator archive media: 3/3 MP4 prefix probes; 4/4 SRT downloads parsed. Actual device playback remains untested.",
+      "notPartOfOriginal78": true,
+      "packagePath": "modules/morevna-open-anime-v1-0.1.0-beta.1.zip",
+      "sha256": "340c8ccf159b905dcbf30eb0260ebd765b3df10724d438e9343958d439a4c679",
+      "verificationRun": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48393432106",
+      "liveMedia": "PASS",
+      "nativePlayback": "not-tested"
     }
   ]
 }

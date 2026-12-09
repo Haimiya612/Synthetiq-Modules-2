@@ -77,6 +77,53 @@
       "changelog": [
         "0.1.0-beta.1: Exact broadcaster URL snapshot sourced from Famelack JSON with MIT notice; adds Deutsche Welle and France 24 French."
       ]
+    },
+    {
+      "moduleId": "open-film-reference-v1",
+      "name": "Open Film Reference",
+      "moduleFamilyId": "open_film_reference_v1",
+      "moduleIdentity": "STQ-VID-920201",
+      "moduleIdentityNumber": 920201,
+      "contentType": "video",
+      "version": "0.1.1-beta.1",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/open-film-reference-v1-0.1.1-beta.1.zip",
+      "sha256": "5403ff82d73fbc39f1f0ce5d557685a74db95081c5e8c6c0bc2642fd64dea254",
+      "presentation": {
+        "category": "Experimental Movies",
+        "purpose": "Three Creative Commons Blender films; direct archive MP4 byte-range checks passed. Native device playback not tested.",
+        "languages": [
+          "EN"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.1.1-beta.1: Replace blocked sample bucket with licensed archive copies. All three live MP4 byte-range checks passed."
+      ]
+    },
+    {
+      "moduleId": "morevna-open-anime-v1",
+      "name": "Morevna — Open Anime",
+      "moduleFamilyId": "morevna_open_anime_v1",
+      "moduleIdentity": "STQ-VID-920202",
+      "moduleIdentityNumber": 920202,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/morevna-open-anime-v1-0.1.0-beta.1.zip",
+      "sha256": "340c8ccf159b905dcbf30eb0260ebd765b3df10724d438e9343958d439a4c679",
+      "presentation": {
+        "category": "Experimental Anime",
+        "purpose": "Creator-uploaded, openly licensed episodes 3 and 4; Russian audio, English dub for episode 3, external subtitles. Live media and subtitle checks passed; native playback untested.",
+        "languages": [
+          "RU",
+          "EN",
+          "DE",
+          "ES"
+        ],
+        "recommended": false
+      },
+      "changelog": [
+        "0.1.0-beta.1: First release of two actual episodes, three MP4 media sources, and four creator-published SRT files."
+      ]
     }
   ],
   "candidateCount": 78,

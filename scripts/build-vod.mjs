@@ -26,8 +26,8 @@ function packageBytes(c){return zipStored([{name:c.id+"/"+c.id+".json",content:J
 
 for(const c of configs){
 const bytes=packageBytes(c);
-await mkdir(new URL("../testing/",import.meta.url),{recursive:true});
-const file=new URL("../testing/"+c.id+"-"+c.version+".zip",import.meta.url);
+await mkdir(new URL("../modules/",import.meta.url),{recursive:true});
+const file=new URL("../modules/"+c.id+"-"+c.version+".zip",import.meta.url);
 if(process.argv.includes("--check")){if(!(await readFile(file)).equals(Buffer.from(bytes)))throw Error("Outdated VOD ZIP");}else await writeFile(file,bytes);
 console.log(c.id+" SHA-256 "+createHash("sha256").update(bytes).digest("hex"));
 }
