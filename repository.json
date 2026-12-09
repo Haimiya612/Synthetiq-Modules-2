@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
-  "enabled": true,
+  "enabled": false,
   "modules": []
 }
