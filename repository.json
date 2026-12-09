@@ -2,62 +2,6 @@
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
-  "enabled": true,
-  "publishedAtMs": 1796807876000,
-  "bundle": {
-    "version": 2,
-    "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-2.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-2.zip",
-    "sha256": "e74215050561f13aad74703535d2e6814b3d1e05380eef22a7497a77e9c35f59",
-    "signature": ""
-  },
-  "modules": [
-    {
-      "moduleId": "sm2-open-animation-local",
-      "name": "Open Animation",
-      "moduleFamilyId": "sm2-open-animation",
-      "moduleIdentity": "SP-VID-991002-SM2-OPEN-ANIMATION",
-      "moduleIdentityNumber": 991002,
-      "contentType": "video",
-      "version": "0.1.0-beta.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/open-animation-0.1.0-beta.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/open-animation-0.1.0-beta.1.zip",
-      "sha256": "64609ec3203c2e66d26143551848ecac811d43da2e665619d7f2b9674438c05d",
-      "signature": "",
-      "publishedAtMs": 1796807876000,
-      "presentation": {
-        "category": "Animation",
-        "purpose": "Three open films from Blender Studio",
-        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/assets/module-icons/open-animation-v1.png"
-      },
-      "changelog": [
-        "Initial community beta: Spring, Sprite Fright and Wing It!"
-      ]
-    },
-    {
-      "moduleId": "sm2-tvatlas-ebs-local",
-      "name": "TVAtlas \u00b7 EbS",
-      "moduleFamilyId": "sm2-tvatlas-ebs",
-      "moduleIdentity": "SP-VID-991003-SM2-TVATLAS-EBS",
-      "moduleIdentityNumber": 991003,
-      "contentType": "video",
-      "version": "0.1.0-beta.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/tvatlas-ebs-0.1.0-beta.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/tvatlas-ebs-0.1.0-beta.1.zip",
-      "sha256": "2d068c7198bbab63bc094ff1b0956939fa18c60eda7deafd895bdce71ddd3218",
-      "signature": "",
-      "publishedAtMs": 1796807876000,
-      "presentation": {
-        "category": "Live TV",
-        "purpose": "Two multilingual European Broadcasting Service channels",
-        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/assets/module-icons/tvatlas-ebs-v1.png"
-      },
-      "changelog": [
-        "Initial beta: two TVAtlas-listed European Broadcasting Service channels with adaptive HLS and embedded audio."
-      ]
-    }
-  ]
+  "enabled": false,
+  "modules": []
 }
