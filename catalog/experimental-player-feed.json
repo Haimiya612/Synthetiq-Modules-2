@@ -1,7 +1,7 @@
 {
-  "bundleVersion": 3,
+  "bundleVersion": 4,
   "minAppVersion": "9.0.112",
-  "publishedAtMs": 1796814000000,
+  "publishedAtMs": 1796814300000,
   "sources": [
     {
       "folder": "animetvplus",
@@ -50,6 +50,22 @@
     },
     {
       "folder": "kissbae",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "dramahood",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "donghuastream",
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
