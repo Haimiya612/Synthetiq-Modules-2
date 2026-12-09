@@ -1,0 +1,33 @@
+name: IPTV verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'testing/**'
+      - 'package.json'
+      - '.github/workflows/iptv-verification.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm run check
+      - run: npm run check:iptv
+      - run: npm run probe:iptv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iptv-live-report
+          path: reports/iptv-live.json
+          if-no-files-found: warn
