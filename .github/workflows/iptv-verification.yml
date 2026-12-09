@@ -30,8 +30,9 @@ jobs:
       - run: npm run check:iptv
       - run: npm run check:public
       - run: npm run probe:iptv
+        if: github.event_name == 'workflow_dispatch'
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && github.event_name == 'workflow_dispatch'
         with:
           name: iptv-live-report
           path: reports/iptv-live.json

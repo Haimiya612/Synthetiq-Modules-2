@@ -61,14 +61,23 @@
   ],
   "roadmap": {
     "phase2": {
-      "scope": "dedicated anime providers",
-      "status": "planned",
+      "scope": "movies, series and dedicated anime providers",
+      "status": "active",
       "requirements": [
-        "sub",
-        "dub",
-        "softsub",
-        "episode discovery",
+        "movie and season/episode discovery",
+        "sub/dub/softsub",
+        "direct HLS/MP4",
+        "source authorization",
         "native playback validation"
+      ]
+    },
+    "activeTrack": "on-demand",
+    "liveTV": {
+      "status": "paused",
+      "publishedModulesPreserved": true,
+      "stagedPackages": [
+        "global-free-tv-news-v1",
+        "iptv-web-public-tv-v1"
       ]
     }
   },

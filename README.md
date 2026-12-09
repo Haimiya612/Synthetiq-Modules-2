@@ -19,8 +19,12 @@ The snapshot is restricted to public-broadcaster endpoints that passed the previ
 
 ## Candidate inventory
 
-All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 75 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Dedicated anime providers remain Phase 2.
+All 78 unique previously collected providers are retained in [catalog/provider-candidates.json](catalog/provider-candidates.json) and the experimental index's separate `candidates` field. Only implemented ZIPs belong in `modules`; the remaining 75 are not installable. Source authorization, adult-content exclusion, implementation and playback testing remain required for further candidates. Movie, series and anime development is now the active track; live-TV feature development is paused.
 
 ## Development
 
 `npm run build:iptv` rebuilds versioned ZIPs in modules/. `npm run sync` regenerates both indices with checksums. `npm test`, `npm run check`, `npm run check:iptv`, `npm run check:public`, and `npm run probe:iptv` validate offline behavior, package integrity, public downloadability and media samples. Older beta archives are kept in testing/ for reproducibility. No application repositories are changed.
+
+## On-demand development
+
+See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualification.json). The supplemental open-film reference package is staged for media testing; it is not counted among the original 78 providers.
