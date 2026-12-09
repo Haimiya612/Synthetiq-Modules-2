@@ -24,3 +24,9 @@ test("AnimeXin does not renumber explicit season 7 to season 1",async()=>{
  const href="https://animexin.dev/anime/test-title/",h='<h1>Test Season 7</h1><div class="eplister"><ul><li><div class="epl-num">2</div><div class="epl-title">Episode 2</div></li></ul></div>';
  const x=runtime("animexin",async u=>res(h,u));assert.equal((await x.extractEpisodes(href))[0].season,7);await assert.rejects(x.extractStreamUrl(href));
 });
+
+test("Movy supports current absolute links and legacy relative links, and restricts artwork hosts",async()=>{
+ const html='<a href="https://www.movy.sx/movie/123"><picture><source srcset="https://wsrv.nl/?url=https://image.tmdb.org/t/p/w342/test.jpg&amp;output=webp&amp;q=50"></picture><h3>New Film</h3></a><a href="/movie/124"><img src="/img/w300/test.jpg/q50.webp"><h3>Old Film</h3></a><a href="https://other.invalid/movie/125"><h3>Foreign Film</h3></a>';
+ const m=runtime("movy",async u=>res(html,u));const rows=await m.searchResults("Film");
+ assert.equal(rows.length,2);assert.equal(rows[0].image,"https://wsrv.nl/?url=https://image.tmdb.org/t/p/w342/test.jpg&output=webp&q=50");assert.equal(rows[1].image,"https://www.movy.sx/img/w300/test.jpg/q50.webp");
+});

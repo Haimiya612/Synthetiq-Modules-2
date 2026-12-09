@@ -18,7 +18,11 @@
   }
 
   function poster(value) {
-    return typeof value === "string" && /^\/img\/[a-z\d]+\/[a-z\d._-]+\/(?:q\d+\.webp)$/i.test(value) ? origin + value : "";
+    if(typeof value!=="string")return "";
+    const path=value.startsWith(origin+"/")?value.slice(origin.length):value;
+    if(/^\/img\/[a-z\d]+\/[a-z\d._-]+\/q\d+\.webp$/i.test(path))return origin+path;
+    const proxy=plain(value);
+    return /^https:\/\/wsrv\.nl\/\?url=https:\/\/image\.tmdb\.org\/t\/p\/w\d+\/[a-z\d_-]+\.(?:jpg|jpeg|png|webp)&output=webp&q=\d{1,2}$/i.test(proxy)?proxy:"";
   }
 
   async function read(path) {
@@ -37,7 +41,8 @@
 
   function cardsFrom(html) {
     const result = new Map();
-    for (const [, path, body] of html.matchAll(/<a\b[^>]*\bhref="(\/[^"]{1,170})"[^>]*>([\s\S]*?)<\/a\s*>/gi)) {
+    for (const [, link, body] of html.matchAll(/<a\b[^>]*\bhref="([^"]{1,240})"[^>]*>([\s\S]*?)<\/a\s*>/gi)) {
+      const path=link.startsWith(origin+"/")?link.slice(origin.length):link;
       if (!itemPath.test(path)) continue;
       const title = plain(body.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i)?.[1]);
       if (!title || title.length > 240) continue;
