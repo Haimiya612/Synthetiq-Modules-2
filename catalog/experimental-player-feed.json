@@ -1,7 +1,7 @@
 {
-  "bundleVersion": 7,
+  "bundleVersion": 8,
   "minAppVersion": "9.0.112",
-  "publishedAtMs": 1796816580000,
+  "publishedAtMs": 1796820000000,
   "sources": [
     {
       "folder": "animetvplus",
@@ -21,15 +21,16 @@
       "folder": "lmanime",
       "maturity": "ALPHA",
       "changelog": [
-        "Initial alpha: public search, catalogue discovery, poster and title metadata. Episode and native playback unavailable."
-      ]
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
+      ],
+      "zipCompression": "stored"
     },
     {
       "folder": "animexin",
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -37,7 +38,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -45,7 +46,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -53,7 +54,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -61,7 +62,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -69,15 +70,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
-      ]
-    },
-    {
-      "folder": "kinoger",
-      "maturity": "ALPHA",
-      "zipCompression": "stored",
-      "changelog": [
-        "Improve cover parsing, exact-title artwork fallback, German metadata and cross-player response compatibility. Native playback remains unverified/unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     }
   ],

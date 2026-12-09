@@ -3,13 +3,13 @@
   "repositoryId": "synthetiq-modules-2-experimental",
   "name": "Synthetiq Modules 2 Experimental",
   "enabled": true,
-  "publishedAtMs": 1796816580000,
+  "publishedAtMs": 1796820000000,
   "bundle": {
-    "version": 7,
+    "version": 8,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-7.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-7.zip",
-    "sha256": "cd1fa888b9e42c2dfcdd9232a68cb2c686a7bb1801121585a5009bcc161d839d",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-8.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-8.zip",
+    "sha256": "af6f2de03bbf2be53e60e92127f8f8114251ff827cd00368af0dc05bafab00a6",
     "signature": ""
   },
   "modules": [
@@ -26,7 +26,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animetvplus-0.1.0-alpha.1.zip",
       "sha256": "32c01e905bb4d016db188de2bfaf6f253474774bcb4f422526c500574e0e1473",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Anime",
         "purpose": "Alpha catalogue and featured anime titles",
@@ -49,7 +49,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/movy-0.1.0-alpha.1.zip",
       "sha256": "ab53f840fc94b5aa8abd83732ab1b3d0a050b27f3405892deeadf9054d0e786d",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Alpha catalogue for movies, series and anime",
@@ -66,20 +66,20 @@
       "moduleIdentity": "SP-VID-991006-SM2-LMANIME",
       "moduleIdentityNumber": 991006,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.1.zip",
-      "sha256": "8f64f83563f5444f3e16d23cf2076ed4a2de9ffea5391753a8cd904def49deab",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.2.zip",
+      "sha256": "cae961816a1e0700562234318af6824b74c3905830221273c68e60b1caefd7b4",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental Donghua catalogue and public title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/lmanime-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public search, catalogue discovery, poster and title metadata. Episode and native playback unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -89,20 +89,20 @@
       "moduleIdentity": "SP-VID-991007-SM2-ANIMEXIN",
       "moduleIdentityNumber": 991007,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animexin-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animexin-0.1.0-alpha.1.zip",
-      "sha256": "66f90e10bc50428ac5670f03251b72b6bf7d08569bd8904a49808d265863af73",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animexin-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animexin-0.1.0-alpha.2.zip",
+      "sha256": "0ff717a2d834f94d6b7d730a242210e5140b74083428dd22deafd245b41e0169",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental public catalogue and title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/animexin-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -112,20 +112,20 @@
       "moduleIdentity": "SP-VID-991008-SM2-ANIMEKHOR",
       "moduleIdentityNumber": 991008,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animekhor-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animekhor-0.1.0-alpha.1.zip",
-      "sha256": "0bce20d967fbfd8036c9a8df85a6aae614c785a7f9b488ddd7cc7edffea0e7bc",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animekhor-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animekhor-0.1.0-alpha.2.zip",
+      "sha256": "08c4a7cf529375ce3e5f151d70bf1bb60a50befec1e0e73828c6346c2a340ea4",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental public catalogue and title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/animekhor-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -135,20 +135,20 @@
       "moduleIdentity": "SP-VID-991009-SM2-KISSASIAN",
       "moduleIdentityNumber": 991009,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissasian-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissasian-0.1.0-alpha.1.zip",
-      "sha256": "959502ad5e88f4238101fb3494ac6337b6928bf2a2b6a2982434c7928cfe792a",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissasian-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissasian-0.1.0-alpha.2.zip",
+      "sha256": "5e734ca3d5fafe016ec904e96402df540f27e4248bd34f42ed18525ee7e4e111",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Asian Drama",
         "purpose": "Experimental public catalogue and title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kissasian-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -158,20 +158,20 @@
       "moduleIdentity": "SP-VID-991010-SM2-KISSBAE",
       "moduleIdentityNumber": 991010,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissbae-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissbae-0.1.0-alpha.1.zip",
-      "sha256": "293475ec48103a9c26fb580fa2a3c2e5967d3bc9bfc796ce0c82d674cdc31a4f",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissbae-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissbae-0.1.0-alpha.2.zip",
+      "sha256": "ebdf67fa5aa47795925c5e353b3f4c72e0ee9d11073e94949439647ffd859703",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Asian Drama",
         "purpose": "Experimental public catalogue and title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kissbae-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -181,20 +181,20 @@
       "moduleIdentity": "SP-VID-991011-SM2-DRAMAHOOD",
       "moduleIdentityNumber": 991011,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/dramahood-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/dramahood-0.1.0-alpha.1.zip",
-      "sha256": "e975d439b2d2229e2d5c3b034964d3b1a2edd60d8ab597bf5bdb4dcf124badc4",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/dramahood-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/dramahood-0.1.0-alpha.2.zip",
+      "sha256": "dc7b3b955295145e87f39eadb4a11e42e4ecd103b7adf26654c6ccfa20b66e23",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Asian Drama",
         "purpose": "Experimental public catalogue and title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/dramahood-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     },
     {
@@ -204,44 +204,20 @@
       "moduleIdentity": "SP-VID-991012-SM2-DONGHUASTREAM",
       "moduleIdentityNumber": 991012,
       "contentType": "video",
-      "version": "0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/donghuastream-0.1.0-alpha.1.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/donghuastream-0.1.0-alpha.1.zip",
-      "sha256": "8b74ef9be34f5d0c413a6853411bcf95b0c36557932662346ab0c26d52693036",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/donghuastream-0.1.0-alpha.2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/donghuastream-0.1.0-alpha.2.zip",
+      "sha256": "a7b0dd1178ef4200de1da1ad8810cea105a0b78598f8911e593a6fbb8a518cc9",
       "signature": "",
-      "publishedAtMs": 1796816580000,
+      "publishedAtMs": 1796820000000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental public catalogue and title metadata",
         "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/donghuastream-forge-v1.png"
       },
       "changelog": [
-        "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
-      ]
-    },
-    {
-      "moduleId": "sm2-kinoger-local",
-      "name": "KinoGer",
-      "moduleFamilyId": "sm2-kinoger",
-      "moduleIdentity": "SP-VID-991013-SM2-KINOGER",
-      "moduleIdentityNumber": 991013,
-      "contentType": "video",
-      "version": "0.1.0-alpha.3",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kinoger-0.1.0-alpha.3.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kinoger-0.1.0-alpha.3.zip",
-      "sha256": "30f5b78d17103523e61958dd39c97af4f2a91e27097d5ce0ad295d9becd77372",
-      "signature": "",
-      "publishedAtMs": 1796816580000,
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Experimental German catalogue, episodes and direct-media playback contract",
-        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png",
-        "language": "German catalogue"
-      },
-      "changelog": [
-        "Improve cover parsing, exact-title artwork fallback, German metadata and cross-player response compatibility. Native playback remains unverified/unavailable."
+        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
       ]
     }
   ]
