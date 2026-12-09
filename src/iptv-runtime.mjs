@@ -3,6 +3,7 @@ export function installIptv(config) {
   const allowed = Object.create(null);
   for (const channel of config.channels) for (const url of channel.urls) allowed[url] = channel;
   const playlistURL = config.playlistUrl;
+  const playlistURLs = [playlistURL].concat(config.additionalPlaylistUrls || []);
   const hlsHeaders = {Accept:"application/vnd.apple.mpegurl,application/x-mpegURL,*/*;q=0.1"};
   let cache = null, cacheTime = 0, pending = null;
   let active = 0;
@@ -54,15 +55,18 @@ export function installIptv(config) {
       if (item && Object.prototype.hasOwnProperty.call(allowed,line)) urls.add(line);
       item=false;
     }
-    const result = config.channels.map(c=>({id:c.id,title:c.title,urls:c.urls.filter(url=>urls.has(url))})).filter(c=>c.urls.length);
-    if (!result.length) throw new Error("No reviewed broadcaster channels found in source playlist");
-    return result;
+    return urls;
   }
   async function load(refresh) {
     if (pending) return pending;
     if (!refresh && cache && Date.now()-cacheTime<300000) return cache;
     pending=(async()=>{
-      const rows=parseList(await getText(playlistURL,{Accept:"application/x-mpegURL,text/plain,*/*;q=0.1"},config.maxResponseBytes));
+      // All configured sources are required; never silently replace a failed country list.
+      const lists=await Promise.all(playlistURLs.map(async url=>parseList(await getText(url,{Accept:"application/x-mpegURL,text/plain,*/*;q=0.1"},config.maxResponseBytes))));
+      const urls=new Set();
+      for(const list of lists)for(const url of list)urls.add(url);
+      const rows=config.channels.map(c=>({id:c.id,title:c.title,country:c.country,urls:c.urls.filter(url=>urls.has(url))})).filter(c=>c.urls.length);
+      if(!rows.length)throw new Error("No reviewed broadcaster channels found in source playlist");
       cache=rows;cacheTime=Date.now();return rows;
     })();
     try { return await pending; } finally { pending=null; }
@@ -99,7 +103,7 @@ export function installIptv(config) {
   }
   globalThis.searchResults=async function(query){
     const q=fold(query);
-    return (await load(false)).filter(c=>!q||fold(c.title+" "+c.id).includes(q)).slice(0,config.homeMaxResults).map(card);
+    return (await load(false)).filter(c=>!q||fold(c.title+" "+c.id+" "+(c.country||"")).includes(q)).slice(0,config.homeMaxResults).map(card);
   };
   globalThis.liveHome=async function(){return globalThis.searchResults("");};
   globalThis.extractDetails=async function(value){

@@ -17,6 +17,7 @@ async function verifyRuntime(c,source){
     hits.push(url);
     if(method!=="GET"||options.followRedirects!==false)throw Error("HTTP contract");
     if(url===c.playlistUrl)return {status:200,body:list,url};
+    if((c.additionalPlaylistUrls||[]).includes(url))return {status:200,body:"#EXTM3U\n",url};
     if(url===first)return {status:statusA,text:async()=>streamA,url};
     if(url===second)return {status:statusB,json:async()=>streamB,url};
     if(url===news)return {status:200,body:media,url};

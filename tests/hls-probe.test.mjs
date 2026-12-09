@@ -1,0 +1,14 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {probeHls} from "../src/hls-probe.mjs";
+const u="https://example.invalid/master.m3u8";
+const master="#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\nvariant.m3u8";
+const media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts";
+const ts=new Uint8Array(4096);ts[0]=ts[188]=ts[376]=0x47;
+const fixtures={"master.m3u8":master,"variant.m3u8":media,"segment.ts":ts};
+const run=(overrides={})=>probeHls(u,{fetchImpl:async url=>{const key=url.split("/").pop();const data=Object.hasOwn(overrides,key)?overrides[key]:fixtures[key];return typeof data==="number"?new Response("",{status:data}):new Response(data);}});
+test("master to variant to verified media",async()=>assert.equal((await run()).status,"PASS"));
+test("HTML cannot pass as a segment",async()=>assert.equal((await run({"segment.ts":"<html>"})).status,"FAIL"));
+test("denied requests are blocked",async()=>assert.equal((await run({"variant.m3u8":403})).status,"BLOCKED"));
+test("encryption is blocked",async()=>assert.equal((await run({"variant.m3u8":"#EXTM3U\n#EXT-X-KEY:METHOD=SAMPLE-AES,URI=\"key\"\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts"})).status,"BLOCKED"));
+test("cross-origin requests are never made",async()=>assert.equal((await run({"master.m3u8":"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1\nhttps://other.invalid/stream.m3u8"})).status,"BLOCKED"));

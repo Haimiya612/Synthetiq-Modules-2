@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "scope": "IPTV source assessment; not release approval",
+  "entries": [
+    {
+      "candidateId": "tvatlas-app",
+      "status": "shared-upstream",
+      "evidence": "https://tvatlas.app/methodology",
+      "reason": "Directory uses IPTV-org and famelack-data; avoid duplicating IPTV-org adapters without a distinct authorized feed."
+    },
+    {
+      "candidateId": "squidtv-net",
+      "status": "directory-only",
+      "evidence": "https://www.squidtv.net/copyright.html",
+      "reason": "Editorial directory, not broadcaster or retransmitter."
+    },
+    {
+      "candidateId": "pluto-tv",
+      "status": "partner-review",
+      "evidence": "https://pluto.tv/partners",
+      "reason": "Distribution partnership route; approved integration feed not established."
+    },
+    {
+      "candidateId": "distro-tv",
+      "status": "partner-review",
+      "evidence": "https://docs.distro.tv/",
+      "reason": "Partner documentation exists; player distribution credentials/feed not established."
+    },
+    {
+      "candidateId": "zhangboheng-github-io",
+      "status": "excluded",
+      "evidence": "https://github.com/zhangboheng/Easy-Web-TV-M3u8",
+      "reason": "Mixed-content frontend explicitly includes adult material; not suitable for this module catalogue."
+    }
+  ]
+}

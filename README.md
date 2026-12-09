@@ -23,3 +23,5 @@ These are candidate URLs, not installable modules or verified streams. All candi
 ## IPTV beta implementation
 
 Two restricted public-broadcaster IPTV prototypes are available in [`testing/`](testing/README.md). Offline fixture checks passed; live media and application installation remain unverified. These are not published in the production index. See the testing README for build and release gates.
+
+The IPTV beta series now includes public broadcasters in three countries and a segment-level verification command. See `catalog/iptv-assessment.json` for source-specific integration decisions.

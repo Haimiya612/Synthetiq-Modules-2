@@ -6,7 +6,7 @@
     "identityNumber": 920101,
     "baseUrl": "https://github.com/iptv-org/iptv",
     "playlistUrl": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u",
-    "version": "0.1.0-beta.1",
+    "version": "0.2.0-beta.1",
     "homeMaxResults": 50,
     "maxResponseBytes": 2000000,
     "timeoutMs": 15000,
@@ -18,106 +18,181 @@
         "urls": [
           "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
           "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "tagesschau24",
         "title": "Tagesschau24",
         "urls": [
           "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ard-alpha",
         "title": "ARD alpha",
         "urls": [
           "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "br-nord",
         "title": "BR Fernsehen Nord",
         "urls": [
           "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "br-sued",
         "title": "BR Fernsehen Süd",
         "urls": [
           "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-hamburg",
         "title": "NDR Hamburg",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-mv",
         "title": "NDR Mecklenburg-Vorpommern",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-nds",
         "title": "NDR Niedersachsen",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-sh",
         "title": "NDR Schleswig-Holstein",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "wdr",
         "title": "WDR Fernsehen",
         "urls": [
           "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "zdf",
         "title": "ZDF",
         "urls": [
           "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "zdfinfo",
         "title": "ZDFinfo",
         "urls": [
           "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "zdfneo",
         "title": "ZDFneo",
         "urls": [
           "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "phoenix",
         "title": "Phoenix",
         "urls": [
           "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "3sat",
         "title": "3sat",
         "urls": [
           "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "rtve-la1",
+        "title": "La 1 (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-la2",
+        "title": "La 2 (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-24h",
+        "title": "Canal 24 Horas (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-clan",
+        "title": "Clan (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "france24-en",
+        "title": "France 24 English",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+        ]
+      },
+      {
+        "id": "france24-es",
+        "title": "France 24 Español",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
+        ]
+      },
+      {
+        "id": "france24-ar",
+        "title": "France 24 Arabic",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
         ]
       }
+    ],
+    "additionalPlaylistUrls": [
+      "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u",
+      "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u"
     ]
   },
   {
@@ -127,7 +202,7 @@
     "identityNumber": 920102,
     "baseUrl": "https://github.com/Free-TV/IPTV",
     "playlistUrl": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-    "version": "0.1.0-beta.1",
+    "version": "0.2.0-beta.1",
     "homeMaxResults": 50,
     "maxResponseBytes": 2000000,
     "timeoutMs": 15000,
@@ -139,106 +214,178 @@
         "urls": [
           "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
           "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "tagesschau24",
         "title": "Tagesschau24",
         "urls": [
           "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ard-alpha",
         "title": "ARD alpha",
         "urls": [
           "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "br-nord",
         "title": "BR Fernsehen Nord",
         "urls": [
           "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "br-sued",
         "title": "BR Fernsehen Süd",
         "urls": [
           "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-hamburg",
         "title": "NDR Hamburg",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-mv",
         "title": "NDR Mecklenburg-Vorpommern",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-nds",
         "title": "NDR Niedersachsen",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "ndr-sh",
         "title": "NDR Schleswig-Holstein",
         "urls": [
           "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "wdr",
         "title": "WDR Fernsehen",
         "urls": [
           "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "zdf",
         "title": "ZDF",
         "urls": [
           "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "zdfinfo",
         "title": "ZDFinfo",
         "urls": [
           "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "zdfneo",
         "title": "ZDFneo",
         "urls": [
           "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "phoenix",
         "title": "Phoenix",
         "urls": [
           "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
-        ]
+        ],
+        "country": "DE"
       },
       {
         "id": "3sat",
         "title": "3sat",
         "urls": [
           "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "rtve-la1",
+        "title": "La 1 (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-la2",
+        "title": "La 2 (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-24h",
+        "title": "Canal 24 Horas (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-clan",
+        "title": "Clan (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8"
+        ]
+      },
+      {
+        "id": "france24-en",
+        "title": "France 24 English",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+        ]
+      },
+      {
+        "id": "france24-es",
+        "title": "France 24 Español",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
+        ]
+      },
+      {
+        "id": "france24-ar",
+        "title": "France 24 Arabic",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
         ]
       }
-    ]
+    ],
+    "additionalPlaylistUrls": []
   }
 ]

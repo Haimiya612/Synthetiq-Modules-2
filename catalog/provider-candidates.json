@@ -534,12 +534,13 @@
       "enabled": false,
       "prototype": {
         "moduleId": "iptv-org-public-tv-v1",
-        "version": "0.1.0-beta.1",
-        "packagePath": "testing/iptv-org-public-tv-v1-0.1.0-beta.1.zip",
-        "coverage": "reviewed German public broadcaster endpoints present in upstream list",
+        "version": "0.2.0-beta.1",
+        "packagePath": "testing/iptv-org-public-tv-v1-0.2.0-beta.1.zip",
+        "coverage": "Reviewed German, Spanish and French public broadcaster URLs present in upstream list",
         "runtimeFixtureTests": "passed",
         "livePlayback": "not-tested",
-        "appInstallation": "not-tested"
+        "appInstallation": "not-tested",
+        "upstreamChannelCount": 22
       }
     },
     {
@@ -563,12 +564,13 @@
       "enabled": false,
       "prototype": {
         "moduleId": "free-tv-public-tv-v1",
-        "version": "0.1.0-beta.1",
-        "packagePath": "testing/free-tv-public-tv-v1-0.1.0-beta.1.zip",
-        "coverage": "reviewed German public broadcaster endpoints present in upstream list",
+        "version": "0.2.0-beta.1",
+        "packagePath": "testing/free-tv-public-tv-v1-0.2.0-beta.1.zip",
+        "coverage": "Reviewed German, Spanish and French public broadcaster URLs present in upstream list",
         "runtimeFixtureTests": "passed",
         "livePlayback": "not-tested",
-        "appInstallation": "not-tested"
+        "appInstallation": "not-tested",
+        "upstreamChannelCount": 14
       }
     },
     {
