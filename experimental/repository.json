@@ -3,13 +3,13 @@
   "repositoryId": "synthetiq-modules-2-experimental",
   "name": "Synthetiq Modules 2 Experimental",
   "enabled": true,
-  "publishedAtMs": 1796814300002,
+  "publishedAtMs": 1796816580000,
   "bundle": {
-    "version": 6,
+    "version": 7,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-6.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-6.zip",
-    "sha256": "2d33e4f0fcaca7706385402a8a74af78a680ee32abf19ebc19605c48025ff242",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-7.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/bundles/Synthetiq-Modules-2-Experimental-Bundle-7.zip",
+    "sha256": "cd1fa888b9e42c2dfcdd9232a68cb2c686a7bb1801121585a5009bcc161d839d",
     "signature": ""
   },
   "modules": [
@@ -26,7 +26,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animetvplus-0.1.0-alpha.1.zip",
       "sha256": "32c01e905bb4d016db188de2bfaf6f253474774bcb4f422526c500574e0e1473",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Anime",
         "purpose": "Alpha catalogue and featured anime titles",
@@ -49,7 +49,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/movy-0.1.0-alpha.1.zip",
       "sha256": "ab53f840fc94b5aa8abd83732ab1b3d0a050b27f3405892deeadf9054d0e786d",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Alpha catalogue for movies, series and anime",
@@ -72,7 +72,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/lmanime-0.1.0-alpha.1.zip",
       "sha256": "8f64f83563f5444f3e16d23cf2076ed4a2de9ffea5391753a8cd904def49deab",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental Donghua catalogue and public title metadata",
@@ -95,7 +95,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animexin-0.1.0-alpha.1.zip",
       "sha256": "66f90e10bc50428ac5670f03251b72b6bf7d08569bd8904a49808d265863af73",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental public catalogue and title metadata",
@@ -118,7 +118,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/animekhor-0.1.0-alpha.1.zip",
       "sha256": "0bce20d967fbfd8036c9a8df85a6aae614c785a7f9b488ddd7cc7edffea0e7bc",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental public catalogue and title metadata",
@@ -141,7 +141,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissasian-0.1.0-alpha.1.zip",
       "sha256": "959502ad5e88f4238101fb3494ac6337b6928bf2a2b6a2982434c7928cfe792a",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Asian Drama",
         "purpose": "Experimental public catalogue and title metadata",
@@ -164,7 +164,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kissbae-0.1.0-alpha.1.zip",
       "sha256": "293475ec48103a9c26fb580fa2a3c2e5967d3bc9bfc796ce0c82d674cdc31a4f",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Asian Drama",
         "purpose": "Experimental public catalogue and title metadata",
@@ -187,7 +187,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/dramahood-0.1.0-alpha.1.zip",
       "sha256": "e975d439b2d2229e2d5c3b034964d3b1a2edd60d8ab597bf5bdb4dcf124badc4",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Asian Drama",
         "purpose": "Experimental public catalogue and title metadata",
@@ -210,7 +210,7 @@
       "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/donghuastream-0.1.0-alpha.1.zip",
       "sha256": "8b74ef9be34f5d0c413a6853411bcf95b0c36557932662346ab0c26d52693036",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Anime",
         "purpose": "Experimental public catalogue and title metadata",
@@ -227,20 +227,21 @@
       "moduleIdentity": "SP-VID-991013-SM2-KINOGER",
       "moduleIdentityNumber": 991013,
       "contentType": "video",
-      "version": "0.1.0-alpha.2",
+      "version": "0.1.0-alpha.3",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kinoger-0.1.0-alpha.2.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kinoger-0.1.0-alpha.2.zip",
-      "sha256": "14fdb04e89adeb3ae0fad57da4d1b8ab9a2fffefb75f34414f9b17f9f54e6034",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kinoger-0.1.0-alpha.3.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/experimental/experimental/modules/kinoger-0.1.0-alpha.3.zip",
+      "sha256": "30f5b78d17103523e61958dd39c97af4f2a91e27097d5ce0ad295d9becd77372",
       "signature": "",
-      "publishedAtMs": 1796814300002,
+      "publishedAtMs": 1796816580000,
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Experimental German catalogue, episodes and direct-media playback contract",
-        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png"
+        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/assets/module-icons/kinoger-forge-v1.png",
+        "language": "German catalogue"
       },
       "changelog": [
-        "Fix package inspection: declare all five runtime handlers as explicit globalThis async functions. Same catalogue and playback behavior; native feature playback remains blocked."
+        "Improve cover parsing, exact-title artwork fallback, German metadata and cross-player response compatibility. Native playback remains unverified/unavailable."
       ]
     }
   ]
