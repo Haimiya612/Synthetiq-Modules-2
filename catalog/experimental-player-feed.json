@@ -1,7 +1,7 @@
 {
-  "bundleVersion": 4,
+  "bundleVersion": 5,
   "minAppVersion": "9.0.112",
-  "publishedAtMs": 1796814300000,
+  "publishedAtMs": 1796814300001,
   "sources": [
     {
       "folder": "animetvplus",
@@ -70,6 +70,14 @@
       "zipCompression": "stored",
       "changelog": [
         "Initial alpha: public catalogue search, discovery and title metadata. Episode and native playback are unavailable."
+      ]
+    },
+    {
+      "folder": "kinoger",
+      "maturity": "ALPHA",
+      "zipCompression": "stored",
+      "changelog": [
+        "Initial alpha: public search, catalogue, movie details and observed episode lists. Direct HLS/MP4 fixture tests passed; live native playback blocked by browser-only hosts."
       ]
     }
   ],
