@@ -271,5 +271,162 @@
       "notice": "MIT License\n\nCopyright (c) 2026 Famelack LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "scope": "Unofficial adapter to the upstream data documented by TVAtlas; not a TVAtlas API or affiliation. Public broadcaster URLs only; no rights to broadcasts implied."
     }
+  },
+  {
+    "candidateId": "globalfreetv-com",
+    "id": "global-free-tv-news-v1",
+    "name": "Global Free TV — Public News",
+    "identityNumber": 920104,
+    "baseUrl": "https://www.globalfreetv.com",
+    "guide": "https://www.globalfreetv.com/free-news-channels",
+    "channels": [
+      {
+        "id": "nhk-world",
+        "title": "NHK World-Japan",
+        "country": "JP",
+        "urls": [
+          "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8"
+        ]
+      },
+      {
+        "id": "aljazeera-en",
+        "title": "Al Jazeera English",
+        "country": "QA",
+        "urls": [
+          "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8"
+        ]
+      },
+      {
+        "id": "arirang-tv",
+        "title": "Arirang TV",
+        "country": "KR",
+        "urls": [
+          "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+        ]
+      },
+      {
+        "id": "dw-en",
+        "title": "DW English",
+        "country": "DE",
+        "urls": [
+          "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+        ]
+      },
+      {
+        "id": "france24-en",
+        "title": "France 24 English",
+        "country": "FR",
+        "urls": [
+          "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+        ]
+      },
+      {
+        "id": "rtve-24h",
+        "title": "Canal 24 Horas (RTVE)",
+        "country": "ES",
+        "urls": [
+          "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+        ]
+      }
+    ],
+    "version": "0.1.0-beta.1",
+    "homeMaxResults": 50,
+    "maxResponseBytes": 2000000,
+    "timeoutMs": 15000,
+    "maxConcurrentRequests": 2,
+    "playlistUrl": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u",
+    "additionalPlaylistUrls": [],
+    "snapshot": true,
+    "sourceAttribution": {
+      "scope": "Independent, restricted upstream-data selection; not a private API, full frontend catalogue, or official affiliation.",
+      "guide": "https://www.globalfreetv.com/free-news-channels",
+      "upstream": "https://github.com/iptv-org/iptv",
+      "upstreamEvidence": "The guide explicitly identifies IPTV-org as its source.",
+      "sourceBlobs": {
+        "streams/jp.m3u": "7e4704589e1616fc972579e52f2623dd108cfc6d",
+        "streams/qa.m3u": "311bf1d8b32f5f61a269d3eccffa2f209cff501e",
+        "streams/kr.m3u": "3057302fbdbed0e326f10aeefbf3e63e5be77166",
+        "streams/de.m3u": "681cdfb85cbfd9d70b0cfb86a51d30601581c1ca",
+        "streams/fr.m3u": "29bdb1488b2a31024a12dcff60403ca7dbda6516",
+        "streams/es.m3u": "fa2e2435300f3186aecc10774c84c94d42745ef4"
+      }
+    }
+  },
+  {
+    "candidateId": "iptv-web-app",
+    "id": "iptv-web-public-tv-v1",
+    "name": "IPTV Web — Public TV",
+    "identityNumber": 920105,
+    "baseUrl": "https://iptv-web.app",
+    "guide": "https://iptv-web.app/KR/",
+    "channels": [
+      {
+        "id": "arirang-un",
+        "title": "Arirang UN",
+        "country": "KR",
+        "urls": [
+          "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"
+        ]
+      },
+      {
+        "id": "arirang-tv",
+        "title": "Arirang TV",
+        "country": "KR",
+        "urls": [
+          "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+        ]
+      },
+      {
+        "id": "aljazeera-en",
+        "title": "Al Jazeera English",
+        "country": "QA",
+        "urls": [
+          "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8"
+        ]
+      },
+      {
+        "id": "ard-alpha",
+        "title": "ARD alpha",
+        "urls": [
+          "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "tagesschau24",
+        "title": "Tagesschau24",
+        "urls": [
+          "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+        ],
+        "country": "DE"
+      },
+      {
+        "id": "wdr",
+        "title": "WDR Fernsehen",
+        "urls": [
+          "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8"
+        ],
+        "country": "DE"
+      }
+    ],
+    "version": "0.1.0-beta.1",
+    "homeMaxResults": 50,
+    "maxResponseBytes": 2000000,
+    "timeoutMs": 15000,
+    "maxConcurrentRequests": 2,
+    "playlistUrl": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u",
+    "additionalPlaylistUrls": [],
+    "snapshot": true,
+    "sourceAttribution": {
+      "scope": "Independent, restricted upstream-data selection; not a private API, full frontend catalogue, or official affiliation.",
+      "guide": "https://iptv-web.app/KR/",
+      "upstream": "https://github.com/iptv-org/iptv",
+      "upstreamEvidence": "The country guide links Contribute to IPTV-org/iptv CONTRIBUTING.md.",
+      "sourceBlobs": {
+        "streams/kr.m3u": "3057302fbdbed0e326f10aeefbf3e63e5be77166",
+        "streams/qa.m3u": "311bf1d8b32f5f61a269d3eccffa2f209cff501e",
+        "streams/de.m3u": "681cdfb85cbfd9d70b0cfb86a51d30601581c1ca"
+      }
+    }
   }
 ]

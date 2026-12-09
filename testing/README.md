@@ -34,3 +34,7 @@ An unofficial TVAtlas-upstream adapter uses the MIT-licensed Famelack JSON datas
 ### TVAtlas upstream live qualification
 
 GitHub Actions run 48387514633 passed all 18 Node tests, reproducible ZIP checks, and 15/15 distinct HLS endpoint probes (including the nine TVAtlas-data endpoints). The beta package is now published in both public indices using the CI-generated SHA-256. Native device testing remains required. The adapter is unofficial and uses the public Famelack data source documented by TVAtlas, not a private TVAtlas API.
+
+## Global Free TV / IPTV Web upstream beta candidates
+
+Two independently configured public-broadcaster snapshot adapters were staged. Global Free TV explicitly documents IPTV-org as its news upstream; IPTV Web links its country-page contribution workflow to IPTV-org. Both use exact upstream-listed direct HTTPS broadcaster endpoints only. These are restricted unofficial selections, not copies of either site's full catalogue. The existing published packages remain byte-identical. New endpoints must pass the live HLS probe before index publication.

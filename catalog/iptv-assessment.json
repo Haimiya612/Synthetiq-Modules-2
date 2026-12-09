@@ -31,6 +31,18 @@
       "status": "excluded",
       "evidence": "https://github.com/zhangboheng/Easy-Web-TV-M3u8",
       "reason": "Mixed-content frontend explicitly includes adult material; not suitable for this module catalogue."
+    },
+    {
+      "candidateId": "globalfreetv-com",
+      "status": "upstream-adapter-prototype",
+      "evidence": "https://www.globalfreetv.com/free-news-channels",
+      "reason": "The guide explicitly identifies IPTV-org as its source. Restricted public-broadcaster adapter staged for HLS qualification; not a full frontend scraper."
+    },
+    {
+      "candidateId": "iptv-web-app",
+      "status": "upstream-adapter-prototype",
+      "evidence": "https://iptv-web.app/KR/",
+      "reason": "The country guide links Contribute to IPTV-org/iptv CONTRIBUTING.md. Restricted public-broadcaster adapter staged for HLS qualification; not a full frontend scraper."
     }
   ]
 }

@@ -686,10 +686,19 @@
       "deliveryTypes": [
         "live-tv-service"
       ],
-      "status": "candidate",
+      "status": "prototype-tested",
       "authorization": "unverified",
       "playback": "not-tested",
-      "enabled": false
+      "enabled": false,
+      "prototype": {
+        "moduleId": "global-free-tv-news-v1",
+        "version": "0.1.0-beta.1",
+        "packagePath": "modules/global-free-tv-news-v1-0.1.0-beta.1.zip",
+        "coverage": "Restricted public broadcaster selection from documented or linked IPTV-org upstream",
+        "runtimeFixtureTests": "8 snapshot assertions and 6 channel round trips passed",
+        "livePlayback": "pending GitHub Actions",
+        "appInstallation": "not-tested"
+      }
     },
     {
       "id": "zhangboheng-github-io",
@@ -726,10 +735,19 @@
       "deliveryTypes": [
         "live-tv-sports"
       ],
-      "status": "candidate",
+      "status": "prototype-tested",
       "authorization": "unverified",
       "playback": "not-tested",
-      "enabled": false
+      "enabled": false,
+      "prototype": {
+        "moduleId": "iptv-web-public-tv-v1",
+        "version": "0.1.0-beta.1",
+        "packagePath": "modules/iptv-web-public-tv-v1-0.1.0-beta.1.zip",
+        "coverage": "Restricted public broadcaster selection from documented or linked IPTV-org upstream",
+        "runtimeFixtureTests": "8 snapshot assertions and 6 channel round trips passed",
+        "livePlayback": "pending GitHub Actions",
+        "appInstallation": "not-tested"
+      }
     },
     {
       "id": "rivestream-app",

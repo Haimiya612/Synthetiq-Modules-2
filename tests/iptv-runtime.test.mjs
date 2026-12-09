@@ -100,3 +100,13 @@ test("TVAtlas documented upstream snapshot: every channel round-trips with exact
  }
  if(hits!==c.channels.length)throw Error("Unexpected request count");
 });
+
+for(const c of configs.filter(x=>["globalfreetv-com","iptv-web-app"].includes(x.candidateId)))test(c.id+" all channel round trips",async()=>{
+ const requests=[];
+ const g={fetchv2:async url=>{requests.push(url);if(!c.channels.some(ch=>ch.urls.includes(url)))throw Error("Unexpected URL");return{status:200,url,body:"#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts"}}};
+ new Function("globalThis","("+installIptv.toString()+")("+JSON.stringify(c)+");")(g);
+ const cards=await g.liveHome();
+ if(cards.length!==c.channels.length||requests.length)throw Error("Unexpected home catalogue");
+ for(const card of cards){const d=await g.extractDetails(card.href),e=await g.extractEpisodes(d.id),s=await g.extractStreamUrl(e[0].href);if(s.streamType!=="hls"||s.streams[1]!==c.channels.find(ch=>ch.id===card.id).urls[0])throw Error("Round-trip failed");}
+ if(requests.length!==cards.length)throw Error("Unexpected network count");
+});
