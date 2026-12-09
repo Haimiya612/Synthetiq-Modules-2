@@ -10,6 +10,8 @@ Settings → Media & Sources → Add repository:
 
 **Open Animation** is the first beta: three open Blender Studio films. Search for **Spring** to start. The app handles the ZIP downloads through the repository; no manual ZIP import is needed. This release's live stream endpoints passed checks; native import and playback are still being verified. Use **Check** to look for version updates. Retire the separate import diagnostic source if it is still installed.
 
+**TVAtlas · EbS** is a beta with two live channels from the European Commission Audiovisual Service. Search for **EbS** or **EbS+**. The channels offer adaptive HLS and embedded audio. Interpretation varies by programme. [FMHY intake ledger and release evidence](docs/fmhy-ascendancy-v2.md)
+
 ## Repository layout
 
 - `sources/`: editable module manifest and handler code.
