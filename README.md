@@ -30,9 +30,13 @@ The module accesses Blender Studio’s official PeerTube API. It does not includ
 
 ## Experimental feed
 
-[Import the experimental catalogue](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/repository.json) separately in Player. Bundle 8 contains nine alpha catalogue adapters, seven with episode metadata. See [parallel FORGE batch 4](docs/fmhy-ascendancy-forge-04.md). See the [FORGE checkpoint](docs/fmhy-ascendancy-v22.md) for verified functionality, gaps and reproduction commands.
+[Import the experimental catalogue](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/experimental/experimental/repository.json) separately in Player. Bundle 9 contains nine alpha catalogue adapters, eight with episode metadata. See [parallel FORGE batch 4](docs/fmhy-ascendancy-forge-04.md). See the [FORGE checkpoint](docs/fmhy-ascendancy-v22.md) for verified functionality, gaps and reproduction commands.
 
 KinoGer is retired from the current experimental feed at the owner's request. Historical release packages are retained.
+
+### Provider repairs
+
+[REPAIR 02](docs/ascendancy-repair-02.md) restores animeTVplus after its verified domain migration, adapts Movy to current markup, and corrects explicit AnimeXin season numbering. These remain nonplayable alphas.
 
 ### Playback readiness
 

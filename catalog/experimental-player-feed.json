@@ -1,21 +1,23 @@
 {
-  "bundleVersion": 8,
+  "bundleVersion": 9,
   "minAppVersion": "9.0.112",
-  "publishedAtMs": 1796820000000,
+  "publishedAtMs": 1796825160000,
   "sources": [
     {
       "folder": "animetvplus",
       "maturity": "ALPHA",
       "changelog": [
-        "Initial alpha with live catalogue metadata. Episodes and native playback are unavailable."
-      ]
+        "Restore public catalogue and query search on verified migrated domain, title artwork and declared episode count. Native playback remains unavailable."
+      ],
+      "zipCompression": "stored"
     },
     {
       "folder": "movy",
       "maturity": "ALPHA",
       "changelog": [
-        "Initial alpha with live catalogue metadata. Episodes and native playback are unavailable."
-      ]
+        "Repair catalogue links and poster markup, increase bounded response cap, add discovery and displayed season episode metadata. Native playback remains unavailable."
+      ],
+      "zipCompression": "stored"
     },
     {
       "folder": "lmanime",
@@ -30,7 +32,7 @@
       "maturity": "ALPHA",
       "zipCompression": "stored",
       "changelog": [
-        "Parse public episode numbers, names and available grouped ranges as metadata-only records. No episode-page or native media resolver added; playback remains unavailable."
+        "Preserve explicit season numbers in public episode metadata. Native playback remains unavailable."
       ]
     },
     {
