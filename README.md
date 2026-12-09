@@ -1,23 +1,27 @@
 # Synthetiq Modules 2
 
-An unofficial, independent workspace for developing new module contributions for Synthetiq. It starts with zero modules. It is not a fork or a mirror of the official catalog.
+An independent, unsigned community feed for Synthetiq Player. This is not the official publisher's catalog.
 
-This starter mirrors the Kinetiq Modules video ZIP plus schema-version-1 catalog pattern. It does not import automatic upstream feeds or copy any existing modules, secrets, signing material, or repository histories.
+## Add in Player
 
-## Add your first module
+Settings → Media & Sources → Add repository:
 
-1. Package an approved video module as a versioned ZIP in `modules/`. Use the intended runtime's accepted ZIP layout and test the ZIP before registration (for example, `unzip -t modules/Your-Module-0.1.0.zip`).
-2. Add an entry to `catalog/local-modules.json` using [the example](examples/catalog-entry.json). Choose new stable IDs; coordinate with upstream before using an official identity. The example is not an installable module.
-3. With Node.js 22+, run `npm test && npm run sync && npm run check`. The generator reads local ZIPs, derives the in-repo download URL and SHA-256 from the exact stored bytes, and writes `repository.json`. It does not fetch or execute packages.
-4. Commit the ZIP, local entry, and generated `repository.json` together. For an update, keep the same identities, bump the version, and add a new versioned ZIP; do not silently replace an already published ZIP.
-5. For Synthetiq, test installation and updates with the target app and confirm its contributor/signing process with the maintainer. A passing catalog check does not imply runtime compatibility.
+`https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json`
 
-## Access and publishing
+**Open Animation** is the first beta: three open Blender Studio films. Search for **Spring** to start. The app handles the ZIP downloads through the repository; no manual ZIP import is needed. This release's live stream endpoints passed checks; native import and playback are still being verified. Use **Check** to look for version updates. Retire the separate import diagnostic source if it is still installed.
 
-The public **development index (not yet a Player import)** is at [repository.json](https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json). It starts empty. Before adding a module, review package rights, test it in the target app, and coordinate any official signing with the maintainer. Never commit tokens, private keys or credentials.
+## Repository layout
 
-The official Synthetiq catalog uses signatures. This starter is deliberately unsigned and does not use or imitate that publisher's signing identity. No compatibility claim is made for Synthetiq's official update channel.
+- `sources/`: editable module manifest and handler code.
+- `assets/module-icons/`: publicly hosted module artwork; the same `presentation.iconUrl` is set in the index and ZIP manifest.
+- `catalog/player-feed.json`: the community feed's configuration.
+- `modules/`: immutable versioned app packages.
+- `bundles/`: immutable bootstrap ZIPs containing the module packages.
+- `repository.json`: generated public entry point.
+- `tests/`: contract checks.
 
-## Player repository import status
+With Python 3 and Node.js 22+, run `npm run sync && npm run check && npm test`. Bump the module and bundle versions before changing any published package bytes. Use `npm run check:player` only for comparison with the **official signed** envelope, not to validate this unsigned feed. Its earlier results are retained in [the import notes](docs/player-import-validation.md).
 
-**BLOCKED** for the signed Player publishing route. The existing `npm run check` only checks the development index. Use `npm run check:player` for a separate, deliberately conservative shape comparison to the official signed release envelope. It is not a native parser or cryptographic validator; even SHAPE_ONLY does not establish importability. See [Player import diagnosis](docs/player-import-validation.md). Local standalone ZIPs are a separate route; do not retry an unchanged development index as a production repository.
+### Film sources
+
+The module accesses Blender Studio’s official PeerTube API. It does not include any film files. See the upstream notices for [Spring](https://studio.blender.org/projects/spring/pages/about/), [Sprite Fright](https://studio.blender.org/projects/sprite-fright/pages/about/), and [Wing It!](https://studio.blender.org/projects/wing-it/pages/licensing/).

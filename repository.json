@@ -3,5 +3,38 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "modules": []
+  "publishedAtMs": 1796801760000,
+  "bundle": {
+    "version": 1,
+    "minAppVersion": "9.0.112",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-1.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-1.zip",
+    "sha256": "c2fe7aae83351c4160ea7fc285ab6599ed4a2a1484450666dbd1e26d7ad030cb",
+    "signature": ""
+  },
+  "modules": [
+    {
+      "moduleId": "sm2-open-animation-local",
+      "name": "Open Animation",
+      "moduleFamilyId": "sm2-open-animation",
+      "moduleIdentity": "SP-VID-991002-SM2-OPEN-ANIMATION",
+      "moduleIdentityNumber": 991002,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/open-animation-0.1.0-beta.1.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/open-animation-0.1.0-beta.1.zip",
+      "sha256": "64609ec3203c2e66d26143551848ecac811d43da2e665619d7f2b9674438c05d",
+      "signature": "",
+      "publishedAtMs": 1796801760000,
+      "presentation": {
+        "category": "Animation",
+        "purpose": "Three open films from Blender Studio",
+        "iconUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/assets/module-icons/open-animation-v1.png"
+      },
+      "changelog": [
+        "Initial community beta: Spring, Sprite Fright and Wing It!"
+      ]
+    }
+  ]
 }

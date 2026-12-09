@@ -1,0 +1,11 @@
+{
+  "bundleVersion": 1,
+  "minAppVersion": "9.0.112",
+  "publishedAtMs": 1796801760000,
+  "sources": [
+    {
+      "folder": "open-animation",
+      "changelog": ["Initial community beta: Spring, Sprite Fright and Wing It!"]
+    }
+  ]
+}
