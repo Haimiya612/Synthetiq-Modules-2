@@ -477,7 +477,7 @@
           "sampleSeriesId": 154587,
           "sampleEpisodeCount": 28
         },
-        "playbackConstraint": "Public partner API requires an unmodified iframe and does not expose native media. Separate upstream Synthetiq package reports native playback using multiple engines; its underlying provider authorization and independent compatibility remain unverified. No extraction or access-control workaround attempted.",
+        "playbackConstraint": "An existing upstream V4 native-capable module was located. Upstream notes report fallback playback, separate audio problems and persistent primary-provider denial. The public partner API itself remains iframe-only; native-media authorization has not been established.",
         "rights": "Provider permits catalogue calls and unmodified embeds; underlying broadcast/content rights not established.",
         "appSource": "https://github.com/Haimiya612/Kinetiq-iOS/blob/main/Kinetiq/Features/Modules/ModulePlayerView.swift",
         "nativePlayback": "not-tested",
@@ -520,6 +520,24 @@
             "redistributionPermission": "not-established"
           }
         }
+      },
+      "upstreamModuleEvidence": {
+        "repository": "kas021/Synthetiq-Modules",
+        "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "moduleId": "anipm-v1",
+        "identity": "SP-VID-084-ANIPM",
+        "identityNumber": 84,
+        "version": "0.1.0-beta.10",
+        "contractVersion": 4,
+        "releaseTrack": "beta",
+        "discovery_v1": true,
+        "reportedMinimumAppVersion": "9.0.112",
+        "zipBytes": 78655,
+        "reportedSHA256": "757e4f5e5afcb23cdf1ad30717d92471f249ae552db8c2c095a3b455c231f66e",
+        "gitBlob": "37f2ca8b4472cbb6ada5eed58adf8b91bc4163e5",
+        "catalogueEvidence": "Haimiya612/Kinetiq-Modules/catalog/snapshots/synthetiq-player.json",
+        "inspection": "catalog/anipm-upstream-review.json",
+        "status": "upstream-module-located-native-route-authorization-unverified"
       }
     },
     {
