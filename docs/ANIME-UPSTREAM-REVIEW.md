@@ -51,3 +51,9 @@ Name matches are not proof that the upstream module still connects to the curren
 
 
 The full machine-readable review is in `catalog/anime-upstream-review.json` and every provider has its own `upstreamReview` in the inventory and experimental JSON. Package references are segregated from installable modules; do not mirror binaries, copy upstream signatures, reuse identities, or advertise independent playback from this data. The optional CI checks the public archive bytes and static contract only, without executing module code or contacting media providers. A successful static result does not establish source authorization or native playback.
+
+## Independent archive inspection
+
+[CI run 48516744108](https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48516744108) passed 35/35 repository tests, index consistency, and all 10 unique archive SHA-256 and official static contract checks. All inspected archives declared V4 and exposed the four required video handlers. No module runtime was executed; no provider media was requested. All native playback remains UNVERIFIED. The evidence is stored per exact digest in the review and the experimental index.
+
+AniKoto 5.0.6-beta.3 has distinct public and testing SHA-256 values. Both archives passed static inspection individually; the same version string does not make them interchangeable. Do not copy, merge or replace either archive.

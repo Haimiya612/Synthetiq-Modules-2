@@ -71,3 +71,13 @@ test("all anime groups have pinned upstream review decisions without publishing 
  assert.deepEqual(experimental.animeCandidates,anime.providers);assert.ok(pub.modules.every(m=>!mapped.has(m.moduleIdentityNumber)));
  assert.equal(review.uniquePackageReferences,review.packages.length);assert.equal(new Set(review.packages.map(p=>p.moduleId+":"+p.sha256)).size,review.packages.length);
 });
+
+
+test("static upstream evidence is exact-digest scoped and retains version conflicts",async()=>{
+ const [anime,review]=await Promise.all(["catalog/anime-streaming.json","catalog/anime-upstream-review.json"].map(read));
+ assert.equal(review.verification.officialStaticContract,"PASS");
+ assert.equal(review.verification.archiveResults.length,10);
+ assert.ok(review.verification.archiveResults.every(r=>r.status==="PASS"&&r.digest==="PASS"&&r.contract===4&&r.playback==="UNVERIFIED"&&review.packages.some(p=>p.moduleId===r.moduleId&&p.version===r.version&&p.sha256===r.sha256)));
+ for(const row of anime.providers.filter(p=>p.upstreamReview.staticEvidence)){assert.ok(row.upstreamReview.staticEvidence.results.every(r=>review.verification.archiveResults.some(v=>v.moduleId===r.moduleId&&v.sha256===r.sha256)));assert.equal(row.upstreamReview.independentNativePlayback,"UNVERIFIED");}
+ assert.equal(review.versionDigestConflicts.length,1);const conflict=review.versionDigestConflicts[0];assert.equal(conflict.moduleId,"anikoto-v4");assert.equal(new Set(conflict.variants.map(x=>x.sha256)).size,2);
+});

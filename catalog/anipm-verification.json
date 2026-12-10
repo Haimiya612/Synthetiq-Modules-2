@@ -55,11 +55,12 @@
     },
     "independent": {
       "releaseMetadata": "PASS",
-      "releaseAssetDigest": "Matches index declaration; bytes not downloaded",
-      "packageInspection": "UNVERIFIED — local DNS failure",
+      "releaseAssetDigest": "PASS — exact ZIP bytes matched declared SHA-256 in CI",
+      "packageInspection": "PASS — official static inspector and exact SHA-256 in CI; editable source not independently reviewed",
       "nativePlayback": "UNVERIFIED",
       "providerAuthorization": "not-established",
-      "redistributionPermission": "not-established"
+      "redistributionPermission": "not-established",
+      "staticEvidenceRun": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48516744108"
     }
   }
 }
