@@ -56,3 +56,5 @@ Morevna 0.1.1-beta.1 is published with direct MP4 resolution and documented subt
 ### Active scope: new anime providers only
 
 [New-provider development plan](docs/ANIME-NEW-PROVIDERS.md) supersedes the five-provider focus. The existing upstream matches are excluded from new development; 59 unmatched streaming candidates remain, including six initial qualification priorities. All existing released packages are unchanged.
+
+[Authorized partner V4 runtime](docs/ANIME-PARTNER-V4.md) adds reusable native resolver, discovery and failure handling with synthetic tests. It is not a provider package; all six first-batch candidates remain blocked on approved media access.

@@ -451,6 +451,15 @@
           "scope": "public landing only",
           "finding": "Public catalogue responded HTTP 200; About section exists, but no supported native integration interface identified on inspected page.",
           "nativePlayback": "UNVERIFIED"
+        },
+        "interfaceQualification": {
+          "date": "2026-12-10",
+          "status": "BLOCKED",
+          "reason": "Publicly indexed Re:ANIME terms describe links to third-party hosted media; no native integration grant for the exact FMHY domain established.",
+          "source": "https://reanime.to/terms",
+          "qualification": "alternate-domain terms; current domain equivalence not assumed",
+          "mediaTest": "NOT TESTED",
+          "nativePlayback": "UNVERIFIED"
         }
       }
     },
@@ -673,6 +682,15 @@
           "httpStatus": 200,
           "scope": "public landing only",
           "finding": "Public catalogue responded HTTP 200; no documented native interface or rights statement identified on inspected page.",
+          "nativePlayback": "UNVERIFIED"
+        },
+        "interfaceQualification": {
+          "date": "2026-12-10",
+          "status": "BLOCKED",
+          "reason": "Third-party implementations exist but are not provider authorization. No supported native interface or rights statement identified.",
+          "source": "https://gotaku.to/",
+          "qualification": "public catalogue only",
+          "mediaTest": "NOT TESTED",
           "nativePlayback": "UNVERIFIED"
         }
       }
@@ -1071,6 +1089,15 @@
           "scope": "public landing only",
           "finding": "Public discovery page responded HTTP 200; no documented native interface or rights statement identified on inspected page.",
           "nativePlayback": "UNVERIFIED"
+        },
+        "interfaceQualification": {
+          "date": "2026-12-10",
+          "status": "BLOCKED",
+          "reason": "Public title pages disclaim hosting and attribute content to non-affiliated third parties. No permission for independent native playback identified.",
+          "source": "https://anilight.live/anime/dandadan-3rd-season-qghz",
+          "qualification": "public indexed disclosure",
+          "mediaTest": "NOT TESTED",
+          "nativePlayback": "UNVERIFIED"
         }
       }
     },
@@ -1124,6 +1151,15 @@
           "httpStatus": 200,
           "scope": "public landing only",
           "finding": "Public catalogue responded HTTP 200; artwork and title metadata visible; native interface and rights not established.",
+          "nativePlayback": "UNVERIFIED"
+        },
+        "interfaceQualification": {
+          "date": "2026-12-10",
+          "status": "BLOCKED",
+          "reason": "Catalogue and artwork visible. No verified developer contract for the FMHY domain; similarly named projects cannot establish identity or rights.",
+          "source": "https://nekowatch.xyz/",
+          "qualification": "public catalogue only",
+          "mediaTest": "NOT TESTED",
           "nativePlayback": "UNVERIFIED"
         }
       }
@@ -1918,6 +1954,15 @@
           "httpStatus": 200,
           "scope": "public landing only",
           "finding": "Public page responded HTTP 200; no supported native integration or rights statement identified on inspected page.",
+          "nativePlayback": "UNVERIFIED"
+        },
+        "interfaceQualification": {
+          "date": "2026-12-10",
+          "status": "BLOCKED",
+          "reason": "Public episode metadata advertises audio and soft subtitles; that is not native playback permission. No sanctioned interface identified.",
+          "source": "https://anizone.to/anime/1bmfha26/2",
+          "qualification": "public indexed episode metadata only",
+          "mediaTest": "NOT TESTED",
           "nativePlayback": "UNVERIFIED"
         }
       }
@@ -2822,6 +2867,15 @@
           "httpStatus": 200,
           "scope": "public landing only",
           "finding": "Public episode catalogue responded HTTP 200; similarly named open-source projects are not evidence of this site's identity, media rights or API permission.",
+          "nativePlayback": "UNVERIFIED"
+        },
+        "interfaceQualification": {
+          "date": "2026-12-10",
+          "status": "BLOCKED",
+          "reason": "Public episode catalogue visible. No verified native interface or source permission for this particular domain.",
+          "source": "https://anify.to/",
+          "qualification": "public catalogue only",
+          "mediaTest": "NOT TESTED",
           "nativePlayback": "UNVERIFIED"
         }
       }

@@ -437,5 +437,56 @@
     "Official contract and package digest checks",
     "Live authorized media and app/device evidence reported separately"
   ],
-  "publication": "No new package qualified by this scope change."
+  "publication": "No new package qualified by this scope change.",
+  "firstBatchQualification": {
+    "date": "2026-12-10",
+    "qualified": 0,
+    "blocked": 6,
+    "findings": [
+      {
+        "candidateId": "re-anime",
+        "status": "BLOCKED",
+        "reason": "Publicly indexed Re:ANIME terms describe links to third-party hosted media; no native integration grant for the exact FMHY domain established.",
+        "source": "https://reanime.to/terms",
+        "qualification": "alternate-domain terms; current domain equivalence not assumed"
+      },
+      {
+        "candidateId": "gotaku",
+        "status": "BLOCKED",
+        "reason": "Third-party implementations exist but are not provider authorization. No supported native interface or rights statement identified.",
+        "source": "https://gotaku.to/",
+        "qualification": "public catalogue only"
+      },
+      {
+        "candidateId": "anilight",
+        "status": "BLOCKED",
+        "reason": "Public title pages disclaim hosting and attribute content to non-affiliated third parties. No permission for independent native playback identified.",
+        "source": "https://anilight.live/anime/dandadan-3rd-season-qghz",
+        "qualification": "public indexed disclosure"
+      },
+      {
+        "candidateId": "nekowatch",
+        "status": "BLOCKED",
+        "reason": "Catalogue and artwork visible. No verified developer contract for the FMHY domain; similarly named projects cannot establish identity or rights.",
+        "source": "https://nekowatch.xyz/",
+        "qualification": "public catalogue only"
+      },
+      {
+        "candidateId": "anizone",
+        "status": "BLOCKED",
+        "reason": "Public episode metadata advertises audio and soft subtitles; that is not native playback permission. No sanctioned interface identified.",
+        "source": "https://anizone.to/anime/1bmfha26/2",
+        "qualification": "public indexed episode metadata only"
+      },
+      {
+        "candidateId": "anify",
+        "status": "BLOCKED",
+        "reason": "Public episode catalogue visible. No verified native interface or source permission for this particular domain.",
+        "source": "https://anify.to/",
+        "qualification": "public catalogue only"
+      }
+    ],
+    "sharedRuntime": "src/anime/partner-v4-runtime.mjs",
+    "runtimeScope": "Source-neutral proposed authorized JSON contract; synthetic fixtures only. Not a provider adapter or installable ZIP."
+  }
 }
