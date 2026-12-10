@@ -38,3 +38,20 @@ test("direct anime inspection covers all primary groups and 17 alternate domains
  assert.equal(anime.providers.find(p=>p.id==="yumezone").delivery,"third-party-aggregator-site-claim");
  assert.ok(anime.providers.every(p=>p.authorization==="not-established"&&!p.enabled&&p.adapter===null));
 });
+
+
+test("upstream AniPM evidence is not an independent playable package or duplicate identity",async()=>{
+ const [anime,experimental,pub,evidence]=await Promise.all(["catalog/anime-streaming.json","experimental.json","repository.json","catalog/anipm-verification.json"].map(read));
+ const record=anime.providers.find(p=>p.id==="ani-pm");
+ const upstream=record.catalogQualification.upstreamReference;
+ assert.deepEqual(upstream,evidence.upstreamReference);
+ assert.equal(upstream.moduleId,"anipm-v1");
+ assert.equal(upstream.moduleIdentityNumber,84);
+ assert.match(upstream.sha256,/^[a-f0-9]{64}$/);
+ assert.equal(upstream.independent.nativePlayback,"UNVERIFIED");
+ assert.equal(record.nativePlayback,"not-tested");
+ assert.equal(record.enabled,false);
+ assert.equal(record.adapter,null);
+ assert.equal(evidence.installable,false);
+ assert.ok([...pub.modules,...experimental.modules].every(p=>p.moduleId!==upstream.moduleId&&p.moduleIdentityNumber!==upstream.moduleIdentityNumber));
+});

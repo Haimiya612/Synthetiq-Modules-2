@@ -477,13 +477,49 @@
           "sampleSeriesId": 154587,
           "sampleEpisodeCount": 28
         },
-        "playbackConstraint": "Provider terms require unmodified iframe and prohibit extraction/re-streaming; native media not exposed. The inspected Kinetiq web fallback navigates to the embed URL as a top-level page rather than framing it.",
+        "playbackConstraint": "Public partner API requires an unmodified iframe and does not expose native media. Separate upstream Synthetiq package reports native playback using multiple engines; its underlying provider authorization and independent compatibility remain unverified. No extraction or access-control workaround attempted.",
         "rights": "Provider permits catalogue calls and unmodified embeds; underlying broadcast/content rights not established.",
         "appSource": "https://github.com/Haimiya612/Kinetiq-iOS/blob/main/Kinetiq/Features/Modules/ModulePlayerView.swift",
         "nativePlayback": "not-tested",
         "fixtureTests": "5/5 PASS; repository 33/33 PASS",
         "ciRun": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48427905220",
-        "ciLiveCatalogue": "BLOCKED — HTTP 403 on documented top endpoint; no fallback or bypass attempted"
+        "ciLiveCatalogue": "BLOCKED — HTTP 403 on documented top endpoint; no fallback or bypass attempted",
+        "upstreamReference": {
+          "repository": "kas021/Synthetiq-Modules",
+          "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+          "moduleId": "anipm-v1",
+          "moduleFamilyId": "anipm-v1",
+          "moduleIdentity": "SP-VID-084-ANIPM",
+          "moduleIdentityNumber": 84,
+          "version": "0.1.0-beta.10",
+          "minAppVersion": "9.0.112",
+          "sha256": "757e4f5e5afcb23cdf1ad30717d92471f249ae552db8c2c095a3b455c231f66e",
+          "releaseTag": "module-anipm-v1-v0.1.0-beta.10",
+          "releaseNotes": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/releases/2026-12-03-anipm-beta10-adult-filter.md",
+          "evidenceScope": "Upstream release metadata and maintainer-reported tests, not independent runtime verification.",
+          "reported": {
+            "iosSimulator": {
+              "build": "9.0.112+292",
+              "title": "Frieren",
+              "episode": 1,
+              "resolution": "1080p",
+              "status": "PASS"
+            },
+            "flutterRuntime": "PASS",
+            "episodeIntegrity": "PASS",
+            "primaryProviderDenial": "Unresolved as of beta.9; beta.10 retains playback code",
+            "knownFailure": "Naruto no streams from ani.pm; episode-1 frame capture and simulator summary failed as in beta.9",
+            "physicalDevice": "UNVERIFIED"
+          },
+          "independent": {
+            "releaseMetadata": "PASS",
+            "releaseAssetDigest": "Matches index declaration; bytes not downloaded",
+            "packageInspection": "UNVERIFIED — local DNS failure",
+            "nativePlayback": "UNVERIFIED",
+            "providerAuthorization": "not-established",
+            "redistributionPermission": "not-established"
+          }
+        }
       }
     },
     {
