@@ -40,6 +40,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "discovery-only",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Retain as discovery metadata only."
       }
     },
     {
@@ -70,6 +82,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "discovery-only",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Retain as discovery metadata only."
       }
     },
     {
@@ -100,6 +124,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "discovery-only",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Retain as discovery metadata only."
       }
     },
     {
@@ -130,6 +166,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "discovery-only",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Retain as discovery metadata only."
       }
     },
     {
@@ -164,6 +212,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -209,6 +269,63 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "related-reference-only",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": "Historical AniKoto relationship is a research lead; no KotoPlay/Anisuge equivalence asserted.",
+        "references": [
+          {
+            "track": "public",
+            "repository": "kas021/Synthetiq-Modules",
+            "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+            "moduleId": "anikoto-v4",
+            "moduleFamilyId": "anikoto-v3",
+            "moduleIdentity": "SP-VID-036-ANIKOTO",
+            "moduleIdentityNumber": 36,
+            "version": "5.0.6-beta.3",
+            "sha256": "58c85822abc9bb59430ff8c9f8e6d2580973f43628a2828b50822fcc0ce72d4e",
+            "minAppVersion": "9.0.112",
+            "catalogueURL": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/repository.json"
+          },
+          {
+            "track": "testing",
+            "repository": "kas021/Module-Testing-PL",
+            "revision": "47bd370e930b8c87dc47f7399195c1ecb432787e",
+            "moduleId": "anikoto-v4",
+            "moduleFamilyId": "anikoto-v3",
+            "moduleIdentity": "SP-VID-036-ANIKOTO",
+            "moduleIdentityNumber": 36,
+            "version": "5.0.6-beta.3",
+            "sha256": "9b8806589bf7c0f3e408088b16be218d548b2cadaed6534ec91de105dcea9a27",
+            "minAppVersion": "9.0.0",
+            "catalogueURL": "https://github.com/kas021/Module-Testing-PL/blob/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json"
+          },
+          {
+            "track": "kinetiq",
+            "repository": "Haimiya612/Kinetiq-Modules",
+            "revision": "9584775f164a6090a0c169a81f56dfb068933631",
+            "moduleId": "anikoto-v4",
+            "moduleFamilyId": "anikoto-v3",
+            "moduleIdentity": "SP-VID-036-ANIKOTO",
+            "moduleIdentityNumber": 36,
+            "version": "5.0.6-beta.3",
+            "sha256": "58c85822abc9bb59430ff8c9f8e6d2580973f43628a2828b50822fcc0ce72d4e",
+            "minAppVersion": null,
+            "catalogueURL": "https://github.com/Haimiya612/Kinetiq-Modules/blob/9584775f164a6090a0c169a81f56dfb068933631/repository.json"
+          }
+        ],
+        "maintainerReported": {
+          "public": "AniKoto is a related historical provider reference only. Maintainer reports sampled media/runtime pass but formal S2 quick FAIL and native phone acceptance pending.",
+          "testing": "Same reported version as public; relationship to KotoPlay/Anisuge not established.",
+          "releaseEvidence": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/ANIKOTO_5_0_6_BETA3_RELEASE.md",
+          "olderEvidence": false
+        },
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Review a provider-approved native interface and editable source handoff; preserve upstream identity."
       }
     },
     {
@@ -258,6 +375,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -311,6 +440,63 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "upstream-name-match",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": "Normalized provider name and explicit upstream module identity; current provider host equivalence not independently verified.",
+        "references": [
+          {
+            "track": "public",
+            "repository": "kas021/Synthetiq-Modules",
+            "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+            "moduleId": "miruro-v3",
+            "moduleFamilyId": "miruro",
+            "moduleIdentity": "SP-VID-010-MIRURO",
+            "moduleIdentityNumber": 10,
+            "version": "4.1.3-beta.7",
+            "sha256": "22a8b23b18e8279069c52ea3e455a834b50aca0c7840420eea688c6777d83209",
+            "minAppVersion": "9.0.112",
+            "catalogueURL": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/repository.json"
+          },
+          {
+            "track": "testing",
+            "repository": "kas021/Module-Testing-PL",
+            "revision": "47bd370e930b8c87dc47f7399195c1ecb432787e",
+            "moduleId": "miruro-v3",
+            "moduleFamilyId": "miruro",
+            "moduleIdentity": "SP-VID-010-MIRURO",
+            "moduleIdentityNumber": 10,
+            "version": "4.1.3-beta.11",
+            "sha256": "e561ae9ddbddea68a0988b5708808f3c90d04f13f813a0b120e2cd3d1715b194",
+            "minAppVersion": "8.0.0",
+            "catalogueURL": "https://github.com/kas021/Module-Testing-PL/blob/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json"
+          },
+          {
+            "track": "kinetiq",
+            "repository": "Haimiya612/Kinetiq-Modules",
+            "revision": "9584775f164a6090a0c169a81f56dfb068933631",
+            "moduleId": "miruro-v3",
+            "moduleFamilyId": "miruro",
+            "moduleIdentity": "SP-VID-010-MIRURO",
+            "moduleIdentityNumber": 10,
+            "version": "4.1.3-beta.11",
+            "sha256": "e561ae9ddbddea68a0988b5708808f3c90d04f13f813a0b120e2cd3d1715b194",
+            "minAppVersion": null,
+            "catalogueURL": "https://github.com/Haimiya612/Kinetiq-Modules/blob/9584775f164a6090a0c169a81f56dfb068933631/repository.json"
+          }
+        ],
+        "maintainerReported": {
+          "public": "Public beta.7 reports sampled runtime/media checks; native phone, captions and full-episode acceptance remain unverified.",
+          "testing": "Testing beta.11 reports standard S2 pass and sampled One Piece Sub checks; earlier cold-start failure retained, no universal or physical-device certification.",
+          "releaseEvidence": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/MIRURO_4.1.0_QA.md",
+          "olderEvidence": true
+        },
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Review a provider-approved native interface and editable source handoff; preserve upstream identity."
       }
     },
     {
@@ -358,6 +544,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -399,6 +597,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -538,6 +748,63 @@
         "catalogueEvidence": "Haimiya612/Kinetiq-Modules/catalog/snapshots/synthetiq-player.json",
         "inspection": "catalog/anipm-upstream-review.json",
         "status": "upstream-module-located-native-route-authorization-unverified"
+      },
+      "upstreamReview": {
+        "classification": "upstream-name-match",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": "Normalized provider name and explicit upstream module identity; current provider host equivalence not independently verified.",
+        "references": [
+          {
+            "track": "public",
+            "repository": "kas021/Synthetiq-Modules",
+            "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+            "moduleId": "anipm-v1",
+            "moduleFamilyId": "anipm-v1",
+            "moduleIdentity": "SP-VID-084-ANIPM",
+            "moduleIdentityNumber": 84,
+            "version": "0.1.0-beta.10",
+            "sha256": "757e4f5e5afcb23cdf1ad30717d92471f249ae552db8c2c095a3b455c231f66e",
+            "minAppVersion": "9.0.112",
+            "catalogueURL": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/repository.json"
+          },
+          {
+            "track": "testing",
+            "repository": "kas021/Module-Testing-PL",
+            "revision": "47bd370e930b8c87dc47f7399195c1ecb432787e",
+            "moduleId": "anipm-v1",
+            "moduleFamilyId": "anipm-v1",
+            "moduleIdentity": "SP-VID-084-ANIPM",
+            "moduleIdentityNumber": 84,
+            "version": "0.1.0-beta.9",
+            "sha256": "696c060e7528f0a278ea618dc4d7afc79e607aa9b161580597bdf8a3e3b14ee7",
+            "minAppVersion": "9.0.0",
+            "catalogueURL": "https://github.com/kas021/Module-Testing-PL/blob/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json"
+          },
+          {
+            "track": "kinetiq",
+            "repository": "Haimiya612/Kinetiq-Modules",
+            "revision": "9584775f164a6090a0c169a81f56dfb068933631",
+            "moduleId": "anipm-v1",
+            "moduleFamilyId": "anipm-v1",
+            "moduleIdentity": "SP-VID-084-ANIPM",
+            "moduleIdentityNumber": 84,
+            "version": "0.1.0-beta.10",
+            "sha256": "757e4f5e5afcb23cdf1ad30717d92471f249ae552db8c2c095a3b455c231f66e",
+            "minAppVersion": null,
+            "catalogueURL": "https://github.com/Haimiya612/Kinetiq-Modules/blob/9584775f164a6090a0c169a81f56dfb068933631/repository.json"
+          }
+        ],
+        "maintainerReported": {
+          "public": "Maintainer reports iOS simulator playback on build 9.0.112+292, but primary-provider denial persists; the successful playback engine was not specified. Native partner interface not established.",
+          "testing": "Earlier beta.9; alternative playback route added, limited testing and unresolved primary denial.",
+          "releaseEvidence": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/releases/2026-12-03-anipm-beta10-adult-filter.md",
+          "olderEvidence": false
+        },
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Review a provider-approved native interface and editable source handoff; preserve upstream identity."
       }
     },
     {
@@ -568,6 +835,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -598,6 +877,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -628,6 +919,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -658,6 +961,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -697,6 +1012,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -727,6 +1054,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -768,6 +1107,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -798,6 +1149,63 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "upstream-name-match",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": "Normalized provider name and explicit upstream module identity; current provider host equivalence not independently verified.",
+        "references": [
+          {
+            "track": "public",
+            "repository": "kas021/Synthetiq-Modules",
+            "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+            "moduleId": "justanime-v1",
+            "moduleFamilyId": "justanime_v1",
+            "moduleIdentity": "SP-VID-064-JUSTANIME",
+            "moduleIdentityNumber": 64,
+            "version": "1.0.2",
+            "sha256": "89e60683ea360e9fa4f3df8430f59d88eb008d5ad25e8529e20a04163745505c",
+            "minAppVersion": "9.0.112",
+            "catalogueURL": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/repository.json"
+          },
+          {
+            "track": "testing",
+            "repository": "kas021/Module-Testing-PL",
+            "revision": "47bd370e930b8c87dc47f7399195c1ecb432787e",
+            "moduleId": "justanime-v1",
+            "moduleFamilyId": "justanime_v1",
+            "moduleIdentity": "SP-VID-064-JUSTANIME",
+            "moduleIdentityNumber": 64,
+            "version": "1.0.1",
+            "sha256": "4b47437fd7fa51f1a2f329ed2e6d6396c09cddd855ef0cd083b74b9ab30f890c",
+            "minAppVersion": "8.0.0",
+            "catalogueURL": "https://github.com/kas021/Module-Testing-PL/blob/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json"
+          },
+          {
+            "track": "kinetiq",
+            "repository": "Haimiya612/Kinetiq-Modules",
+            "revision": "9584775f164a6090a0c169a81f56dfb068933631",
+            "moduleId": "justanime-v1",
+            "moduleFamilyId": "justanime_v1",
+            "moduleIdentity": "SP-VID-064-JUSTANIME",
+            "moduleIdentityNumber": 64,
+            "version": "1.0.2",
+            "sha256": "89e60683ea360e9fa4f3df8430f59d88eb008d5ad25e8529e20a04163745505c",
+            "minAppVersion": null,
+            "catalogueURL": "https://github.com/Haimiya612/Kinetiq-Modules/blob/9584775f164a6090a0c169a81f56dfb068933631/repository.json"
+          }
+        ],
+        "maintainerReported": {
+          "public": "1.0.2 release reports improved search and altered playback selection; upstream notes a former server certificate failure. No independent full-playback test.",
+          "testing": "1.0.1 predates public search/playback changes; not interchangeable with 1.0.2.",
+          "releaseEvidence": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/releases/2026-12-04-onepace-aniworld-justanime.md",
+          "olderEvidence": false
+        },
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Review a provider-approved native interface and editable source handoff; preserve upstream identity."
       }
     },
     {
@@ -828,6 +1236,63 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "upstream-name-match",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": "Normalized provider name and explicit upstream module identity; current provider host equivalence not independently verified.",
+        "references": [
+          {
+            "track": "public",
+            "repository": "kas021/Synthetiq-Modules",
+            "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+            "moduleId": "kickassanime-v3",
+            "moduleFamilyId": "kickassanime-v3",
+            "moduleIdentity": "SP-VID-038-KICKASSANIME",
+            "moduleIdentityNumber": 38,
+            "version": "4.2.0",
+            "sha256": "4f31c3cd519a37ecf552e838f6d4e3b41fa72e8ab91f5489ff8c326b4bc8748f",
+            "minAppVersion": "9.0.112",
+            "catalogueURL": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/repository.json"
+          },
+          {
+            "track": "testing",
+            "repository": "kas021/Module-Testing-PL",
+            "revision": "47bd370e930b8c87dc47f7399195c1ecb432787e",
+            "moduleId": "kickassanime-v3",
+            "moduleFamilyId": "kickassanime-v3",
+            "moduleIdentity": "SP-VID-038-KICKASSANIME",
+            "moduleIdentityNumber": 38,
+            "version": "4.2.0",
+            "sha256": "4f31c3cd519a37ecf552e838f6d4e3b41fa72e8ab91f5489ff8c326b4bc8748f",
+            "minAppVersion": "8.0.0",
+            "catalogueURL": "https://github.com/kas021/Module-Testing-PL/blob/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json"
+          },
+          {
+            "track": "kinetiq",
+            "repository": "Haimiya612/Kinetiq-Modules",
+            "revision": "9584775f164a6090a0c169a81f56dfb068933631",
+            "moduleId": "kickassanime-v3",
+            "moduleFamilyId": "kickassanime-v3",
+            "moduleIdentity": "SP-VID-038-KICKASSANIME",
+            "moduleIdentityNumber": 38,
+            "version": "4.2.0",
+            "sha256": "4f31c3cd519a37ecf552e838f6d4e3b41fa72e8ab91f5489ff8c326b4bc8748f",
+            "minAppVersion": null,
+            "catalogueURL": "https://github.com/Haimiya612/Kinetiq-Modules/blob/9584775f164a6090a0c169a81f56dfb068933631/repository.json"
+          }
+        ],
+        "maintainerReported": {
+          "public": "4.2.0 maintainer reports house tester 32/32, natural-query 24/24, season-qualified 8/8, S2 quick and sampled Flutter/media pass; unavailable titles remain.",
+          "testing": "Same version as public; compare declared digest.",
+          "releaseEvidence": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/KICKASSANIME_4_2_0_RELEASE.md",
+          "olderEvidence": false
+        },
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Review a provider-approved native interface and editable source handoff; preserve upstream identity."
       }
     },
     {
@@ -858,6 +1323,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -888,6 +1365,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -918,6 +1407,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -948,6 +1449,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -978,6 +1491,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1008,6 +1533,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1038,6 +1575,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1068,6 +1617,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1098,6 +1659,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1128,6 +1701,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1167,6 +1752,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1197,6 +1794,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1227,6 +1836,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1257,6 +1878,63 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "upstream-name-match",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": "Normalized provider name and explicit upstream module identity; current provider host equivalence not independently verified.",
+        "references": [
+          {
+            "track": "public",
+            "repository": "kas021/Synthetiq-Modules",
+            "revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+            "moduleId": "anikage-v1",
+            "moduleFamilyId": "anikage_v1",
+            "moduleIdentity": "SP-VID-063-ANIKAGE",
+            "moduleIdentityNumber": 63,
+            "version": "1.1.3",
+            "sha256": "70002c6570c46129d00e71c9cf623f7b44bc2ddea2cb559933b10ede1554fff4",
+            "minAppVersion": "9.0.112",
+            "catalogueURL": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/repository.json"
+          },
+          {
+            "track": "testing",
+            "repository": "kas021/Module-Testing-PL",
+            "revision": "47bd370e930b8c87dc47f7399195c1ecb432787e",
+            "moduleId": "anikage-v1",
+            "moduleFamilyId": "anikage_v1",
+            "moduleIdentity": "SP-VID-063-ANIKAGE",
+            "moduleIdentityNumber": 63,
+            "version": "1.1.3",
+            "sha256": "70002c6570c46129d00e71c9cf623f7b44bc2ddea2cb559933b10ede1554fff4",
+            "minAppVersion": "8.0.0",
+            "catalogueURL": "https://github.com/kas021/Module-Testing-PL/blob/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json"
+          },
+          {
+            "track": "kinetiq",
+            "repository": "Haimiya612/Kinetiq-Modules",
+            "revision": "9584775f164a6090a0c169a81f56dfb068933631",
+            "moduleId": "anikage-v1",
+            "moduleFamilyId": "anikage_v1",
+            "moduleIdentity": "SP-VID-063-ANIKAGE",
+            "moduleIdentityNumber": 63,
+            "version": "1.1.3",
+            "sha256": "70002c6570c46129d00e71c9cf623f7b44bc2ddea2cb559933b10ede1554fff4",
+            "minAppVersion": null,
+            "catalogueURL": "https://github.com/Haimiya612/Kinetiq-Modules/blob/9584775f164a6090a0c169a81f56dfb068933631/repository.json"
+          }
+        ],
+        "maintainerReported": {
+          "public": "Current 1.1.3 changelog reports release gate passed. Earlier 1.1.1 QA was partial and cannot certify 1.1.3. Physical-device acceptance not independently established.",
+          "testing": "Same version as public; compare declared digest, not a separate runtime certification.",
+          "releaseEvidence": "https://github.com/kas021/Synthetiq-Modules/blob/e9f53c72cf3a9365a6402c10a3964883c1f4467e/docs/ANIKAGE_1_1_1_QA.md",
+          "olderEvidence": true
+        },
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Review a provider-approved native interface and editable source handoff; preserve upstream identity."
       }
     },
     {
@@ -1291,6 +1969,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1321,6 +2011,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1351,6 +2053,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1381,6 +2095,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1411,6 +2137,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1452,6 +2190,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1482,6 +2232,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1512,6 +2274,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1542,6 +2316,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1572,6 +2358,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1602,6 +2400,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1632,6 +2442,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1662,6 +2484,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1692,6 +2526,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1722,6 +2568,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1752,6 +2610,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1782,6 +2652,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1812,6 +2694,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1842,6 +2736,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1872,6 +2778,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1902,6 +2820,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1932,6 +2862,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -1973,6 +2915,18 @@
             "mediaTest": "not-tested"
           }
         ]
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2003,6 +2957,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2033,6 +2999,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2063,6 +3041,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2093,6 +3083,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2123,6 +3125,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2155,6 +3169,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "discovery-only",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "Retain as discovery metadata only."
       }
     },
     {
@@ -2185,6 +3211,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2215,6 +3253,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2245,6 +3295,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2275,6 +3337,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2305,6 +3379,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2335,6 +3421,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     },
     {
@@ -2365,6 +3463,18 @@
         "method": "direct-page-fetch",
         "mediaTest": "not-tested",
         "alternates": []
+      },
+      "upstreamReview": {
+        "classification": "no-match-in-reviewed-indexes",
+        "comparisonDate": "2026-12-10",
+        "identityMatchBasis": null,
+        "references": [],
+        "maintainerReported": null,
+        "independentPackage": "UNVERIFIED",
+        "independentNativePlayback": "UNVERIFIED",
+        "authorization": "not-established",
+        "publicationDecision": "research-only",
+        "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
       }
     }
   ],

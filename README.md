@@ -44,3 +44,7 @@ See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualifica
 ## Official Synthetiq specification
 
 The [official module guide](https://synthetiq.uk/modules/) is the contract reference. See [official contract verification](docs/OFFICIAL-CONTRACT.md) for the pinned upstream ZIP inspector and evidence gates. Static success is not device playback verification.
+
+### Upstream anime cross-reference
+
+[Full upstream review](docs/ANIME-UPSTREAM-REVIEW.md) covers all 70 groups against four pinned repositories. Five name-matched implementations and one related reference are recorded separately from 59 unmatched streaming groups and five discovery-only groups. Static archive checks do not certify playback or authorize publication. Existing installable packages are unchanged.

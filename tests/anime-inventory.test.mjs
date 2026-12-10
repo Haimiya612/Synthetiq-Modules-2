@@ -55,3 +55,19 @@ test("upstream AniPM evidence is not an independent playable package or duplicat
  assert.equal(evidence.installable,false);
  assert.ok([...pub.modules,...experimental.modules].every(p=>p.moduleId!==upstream.moduleId&&p.moduleIdentityNumber!==upstream.moduleIdentityNumber));
 });
+
+
+test("all anime groups have pinned upstream review decisions without publishing unqualified identities",async()=>{
+ const [anime,review,pub,experimental]=await Promise.all(["catalog/anime-streaming.json","catalog/anime-upstream-review.json","repository.json","experimental.json"].map(read));
+ assert.equal(review.providerCount,70);
+ assert.equal(review.reviewedCatalogues.length,4);
+ const counts={};const mapped=new Set();
+ for(const row of anime.providers){
+  const r=row.upstreamReview;assert.ok(r);counts[r.classification]=(counts[r.classification]||0)+1;
+  assert.equal(r.publicationDecision,"research-only");assert.equal(r.independentNativePlayback,"UNVERIFIED");assert.equal(r.authorization,"not-established");
+  for(const entry of r.references){assert.match(entry.revision,/^[a-f0-9]{40}$/);assert.match(entry.sha256,/^[a-f0-9]{64}$/);assert.ok(review.reviewedCatalogues.some(s=>s.repository===entry.repository&&s.revision===entry.revision));mapped.add(entry.moduleIdentityNumber);}
+ }
+ assert.deepEqual(counts,review.counts);assert.equal(counts["upstream-name-match"],5);assert.equal(counts["related-reference-only"],1);assert.equal(counts["discovery-only"],5);assert.equal(counts["no-match-in-reviewed-indexes"],59);
+ assert.deepEqual(experimental.animeCandidates,anime.providers);assert.ok(pub.modules.every(m=>!mapped.has(m.moduleIdentityNumber)));
+ assert.equal(review.uniquePackageReferences,review.packages.length);assert.equal(new Set(review.packages.map(p=>p.moduleId+":"+p.sha256)).size,review.packages.length);
+});
