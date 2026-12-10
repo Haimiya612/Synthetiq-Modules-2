@@ -61,7 +61,7 @@
   ],
   "roadmap": {
     "phase2": {
-      "scope": "FMHY Anime Streaming section only",
+      "scope": "New standalone providers from FMHY Anime Streaming only; exclude Modules 1 duplicates",
       "status": "active",
       "requirements": [
         "Provider-authorized catalogue and media",
@@ -95,7 +95,11 @@
         "donghua": 7,
         "directory": 4,
         "search-index": 1
-      }
+      },
+      "developmentPolicy": "new-providers-only",
+      "newProviderPlan": "catalog/anime-new-providers.json",
+      "modules1Revision": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+      "unmatchedCandidates": 59
     }
   },
   "providers": [

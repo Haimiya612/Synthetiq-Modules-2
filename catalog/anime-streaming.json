@@ -52,6 +52,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "Retain as discovery metadata only."
+      },
+      "developmentTrack": {
+        "state": "excluded-discovery-only",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Not a streaming provider."
       }
     },
     {
@@ -94,6 +99,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "Retain as discovery metadata only."
+      },
+      "developmentTrack": {
+        "state": "excluded-discovery-only",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Not a streaming provider."
       }
     },
     {
@@ -136,6 +146,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "Retain as discovery metadata only."
+      },
+      "developmentTrack": {
+        "state": "excluded-discovery-only",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Not a streaming provider."
       }
     },
     {
@@ -178,6 +193,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "Retain as discovery metadata only."
+      },
+      "developmentTrack": {
+        "state": "excluded-discovery-only",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Not a streaming provider."
       }
     },
     {
@@ -224,6 +244,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "hold-source-qualification",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "explicit content flag requires SFW qualification"
       }
     },
     {
@@ -349,6 +374,11 @@
           ]
         },
         "releaseWarning": "Same upstream version has different public and testing digests. Retain the distinct archive identities."
+      },
+      "developmentTrack": {
+        "state": "hold-possible-upstream-overlap",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Related AniKoto reference; verify identity and source independence before any new module."
       }
     },
     {
@@ -410,6 +440,18 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "priority-new-provider",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified.",
+        "initialQualification": {
+          "date": "2026-12-10",
+          "httpStatus": 200,
+          "scope": "public landing only",
+          "finding": "Public catalogue responded HTTP 200; About section exists, but no supported native integration interface identified on inspected page.",
+          "nativePlayback": "UNVERIFIED"
+        }
       }
     },
     {
@@ -554,9 +596,14 @@
           "Sub captions"
         ],
         "sample": "One Piece, one exact provider-confirmed episode",
-        "status": "focused-qualification",
+        "status": "retired-duplicate-scope",
         "nativePlayback": "UNVERIFIED",
-        "publication": "blocked-pending-authorized-interface"
+        "publication": "excluded-existing-modules-1"
+      },
+      "developmentTrack": {
+        "state": "excluded-existing-modules-1",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Already present in Modules 1; upstream evidence retained, no duplicate ZIP."
       }
     },
     {
@@ -616,6 +663,18 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "priority-new-provider",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified.",
+        "initialQualification": {
+          "date": "2026-12-10",
+          "httpStatus": 200,
+          "scope": "public landing only",
+          "finding": "Public catalogue responded HTTP 200; no documented native interface or rights statement identified on inspected page.",
+          "nativePlayback": "UNVERIFIED"
+        }
       }
     },
     {
@@ -669,6 +728,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -899,9 +963,14 @@
           "Session renewal through approved interface"
         ],
         "sample": "Frieren episode 1, sub and dub",
-        "status": "focused-qualification",
+        "status": "retired-duplicate-scope",
         "nativePlayback": "UNVERIFIED",
-        "publication": "blocked-pending-authorized-interface"
+        "publication": "excluded-existing-modules-1"
+      },
+      "developmentTrack": {
+        "state": "excluded-existing-modules-1",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Already present in Modules 1; upstream evidence retained, no duplicate ZIP."
       }
     },
     {
@@ -944,6 +1013,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -986,6 +1060,18 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "priority-new-provider",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified.",
+        "initialQualification": {
+          "date": "2026-12-10",
+          "httpStatus": 200,
+          "scope": "public landing only",
+          "finding": "Public discovery page responded HTTP 200; no documented native interface or rights statement identified on inspected page.",
+          "nativePlayback": "UNVERIFIED"
+        }
       }
     },
     {
@@ -1028,6 +1114,18 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "priority-new-provider",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified.",
+        "initialQualification": {
+          "date": "2026-12-10",
+          "httpStatus": 200,
+          "scope": "public landing only",
+          "finding": "Public catalogue responded HTTP 200; artwork and title metadata visible; native interface and rights not established.",
+          "nativePlayback": "UNVERIFIED"
+        }
       }
     },
     {
@@ -1070,6 +1168,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1121,6 +1224,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1163,6 +1271,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1216,6 +1329,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1337,9 +1455,14 @@
           "Subtitle track identity"
         ],
         "sample": "One provider-approved long-running series episode",
-        "status": "focused-qualification",
+        "status": "retired-duplicate-scope",
         "nativePlayback": "UNVERIFIED",
-        "publication": "blocked-pending-authorized-interface"
+        "publication": "excluded-existing-modules-1"
+      },
+      "developmentTrack": {
+        "state": "excluded-existing-modules-1",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Already present in Modules 1; upstream evidence retained, no duplicate ZIP."
       }
     },
     {
@@ -1453,9 +1576,14 @@
           "Unavailable episode errors"
         ],
         "sample": "One provider-approved season-qualified title",
-        "status": "focused-qualification",
+        "status": "retired-duplicate-scope",
         "nativePlayback": "UNVERIFIED",
-        "publication": "blocked-pending-authorized-interface"
+        "publication": "excluded-existing-modules-1"
+      },
+      "developmentTrack": {
+        "state": "excluded-existing-modules-1",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Already present in Modules 1; upstream evidence retained, no duplicate ZIP."
       }
     },
     {
@@ -1498,6 +1626,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1540,6 +1673,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1582,6 +1720,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1624,6 +1767,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1666,6 +1814,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1708,6 +1861,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1750,6 +1908,18 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "priority-new-provider",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified.",
+        "initialQualification": {
+          "date": "2026-12-10",
+          "httpStatus": 200,
+          "scope": "public landing only",
+          "finding": "Public page responded HTTP 200; no supported native integration or rights statement identified on inspected page.",
+          "nativePlayback": "UNVERIFIED"
+        }
       }
     },
     {
@@ -1792,6 +1962,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1834,6 +2009,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1876,6 +2056,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1927,6 +2112,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -1969,6 +2159,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2011,6 +2206,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2124,9 +2324,14 @@
           "Source denial stops"
         ],
         "sample": "One provider-approved episode with sub and dub",
-        "status": "focused-qualification",
+        "status": "retired-duplicate-scope",
         "nativePlayback": "UNVERIFIED",
-        "publication": "blocked-pending-authorized-interface"
+        "publication": "excluded-existing-modules-1"
+      },
+      "developmentTrack": {
+        "state": "excluded-existing-modules-1",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Already present in Modules 1; upstream evidence retained, no duplicate ZIP."
       }
     },
     {
@@ -2173,6 +2378,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2215,6 +2425,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2257,6 +2472,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2299,6 +2519,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2341,6 +2566,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2394,6 +2624,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2436,6 +2671,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2478,6 +2718,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2520,6 +2765,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2562,6 +2812,18 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "priority-new-provider",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified.",
+        "initialQualification": {
+          "date": "2026-12-10",
+          "httpStatus": 200,
+          "scope": "public landing only",
+          "finding": "Public episode catalogue responded HTTP 200; similarly named open-source projects are not evidence of this site's identity, media rights or API permission.",
+          "nativePlayback": "UNVERIFIED"
+        }
       }
     },
     {
@@ -2604,6 +2866,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2646,6 +2913,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2688,6 +2960,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2730,6 +3007,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "hold-source-qualification",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "previous inspection showed sample data; establish actual catalogue"
       }
     },
     {
@@ -2772,6 +3054,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2814,6 +3101,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2856,6 +3148,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2898,6 +3195,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2940,6 +3242,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -2982,6 +3289,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3024,6 +3336,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3066,6 +3383,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3119,6 +3441,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3161,6 +3488,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3203,6 +3535,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3245,6 +3582,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3287,6 +3629,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3329,6 +3676,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3373,6 +3725,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "Retain as discovery metadata only."
+      },
+      "developmentTrack": {
+        "state": "excluded-discovery-only",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "Not a streaming provider."
       }
     },
     {
@@ -3415,6 +3772,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3457,6 +3819,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3499,6 +3866,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3541,6 +3913,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3583,6 +3960,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3625,6 +4007,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "new-provider-backlog",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "No matching standalone upstream module found; underlying source independence and authorization unverified."
       }
     },
     {
@@ -3667,6 +4054,11 @@
         "authorization": "not-established",
         "publicationDecision": "research-only",
         "next": "No matching module in four pinned catalogues; qualify a documented authorized source interface before implementing."
+      },
+      "developmentTrack": {
+        "state": "hold-source-qualification",
+        "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
+        "reason": "membership access; establish permitted guest or partner interface"
       }
     }
   ],

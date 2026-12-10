@@ -248,5 +248,7 @@
     "fresh reopen",
     "denial without bypass"
   ],
-  "scopeNote": "No media requests, app changes, upstream package redistribution or source execution. Provider observations are limited to public documentation."
+  "scopeNote": "No media requests, app changes, upstream package redistribution or source execution. Provider observations are limited to public documentation. Historical QA reference only; active development now excludes these Modules 1 identities.",
+  "status": "retired-existing-upstream-modules",
+  "supersededBy": "catalog/anime-new-providers.json"
 }

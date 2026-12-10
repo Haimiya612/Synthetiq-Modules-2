@@ -52,3 +52,7 @@ The [official module guide](https://synthetiq.uk/modules/) is the contract refer
 ### Morevna playback contract update
 
 Morevna 0.1.1-beta.1 is published with direct MP4 resolution and documented subtitle metadata. See [exact release evidence](catalog/morevna-native-verification.json). The original licensed catalogue is unchanged; independent sample decodes passed, native device testing is outstanding.
+
+### Active scope: new anime providers only
+
+[New-provider development plan](docs/ANIME-NEW-PROVIDERS.md) supersedes the five-provider focus. The existing upstream matches are excluded from new development; 59 unmatched streaming candidates remain, including six initial qualification priorities. All existing released packages are unchanged.
