@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - 'catalog/anime-upstream-review.json'
+      - 'catalog/anime-focus.json'
+      - 'src/anime/focus-manifest.mjs'
+      - 'tests/anime-focus-manifest.test.mjs'
       - 'scripts/check-anime-upstream.mjs'
       - '.github/workflows/anime-upstream-review.yml'
 permissions:
@@ -31,9 +34,12 @@ jobs:
       - run: npm test
       - run: npm run check
       - run: node scripts/check-anime-upstream.mjs
+      - run: node scripts/check-anime-upstream.mjs --focus
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: anime-upstream-static-report
-          path: reports/anime-upstream-static.json
+          path: |
+            reports/anime-upstream-static.json
+            reports/anime-focus-static.json
           if-no-files-found: warn

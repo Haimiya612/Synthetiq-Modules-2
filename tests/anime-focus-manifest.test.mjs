@@ -1,0 +1,10 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {checkFocusedManifest} from "../src/anime/focus-manifest.mjs";
+const expected={moduleId:"fixture",moduleFamilyId:"fixture-family",moduleIdentity:"FIXTURE-001",moduleIdentityNumber:1,version:"1.0.0"};
+const manifest={id:expected.moduleId,moduleFamilyId:expected.moduleFamilyId,moduleIdentity:expected.moduleIdentity,moduleIdentityNumber:expected.moduleIdentityNumber,moduleVersion:expected.version,contentType:"video",contractVersion:4,releaseTrack:"beta",config:{runtime:{mode:"local",entry:"index.js"},caps:{homeMaxResults:120,maxResponseBytes:5242880,timeoutMs:30000,maxConcurrentRequests:8},capabilities:{discovery_v1:true}}};
+const source="globalThis.discoveryHome=async()=>({sections:[]});globalThis.discoveryFeed=async()=>({items:[],page:1,hasMore:false});";
+const files=["fixture/module.json","fixture/index.js"];
+test("focused manifest matches exact identity and documented caps",()=>{const r=checkFocusedManifest(manifest,expected,files,source);assert.deepEqual(r.errors,[]);assert.equal(r.discovery,true);});
+test("focused manifest rejects changed identity, oversized limits, missing negotiated handlers",()=>{const m=structuredClone(manifest);m.moduleVersion="1.0.1";m.config.caps.maxConcurrentRequests=9;const r=checkFocusedManifest(m,expected,files,"");assert.ok(r.errors.includes("IDENTITY_moduleVersion"));assert.ok(r.errors.includes("CAP_maxConcurrentRequests"));assert.ok(r.errors.includes("DISCOVERY_EXPORTS"));});
+test("focused manifest preserves distinction between legacy layout and unsafe paths",()=>{assert.ok(checkFocusedManifest(manifest,expected,["module.json","index.js"],source).warnings.includes("LEGACY_FLAT_LAYOUT"));assert.ok(checkFocusedManifest(manifest,expected,["../module.json","index.js"],source).errors.includes("ARCHIVE_PATHS"));});

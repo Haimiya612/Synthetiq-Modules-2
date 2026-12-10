@@ -542,6 +542,21 @@
             }
           ]
         }
+      },
+      "focusDevelopment": {
+        "source": "https://miruro.to/",
+        "contact": null,
+        "finding": "Public landing inspected; no documented native resolver or licensing grant located. Testing beta.11 is distinct from public beta.7.",
+        "priority": [
+          "Cold open and retry",
+          "False-empty episode lists",
+          "Exact season and part identity",
+          "Sub captions"
+        ],
+        "sample": "One Piece, one exact provider-confirmed episode",
+        "status": "focused-qualification",
+        "nativePlayback": "UNVERIFIED",
+        "publication": "blocked-pending-authorized-interface"
       }
     },
     {
@@ -873,6 +888,20 @@
             }
           ]
         }
+      },
+      "focusDevelopment": {
+        "source": "https://ani.nz/developers",
+        "contact": "https://ani.nz/developers/apps",
+        "finding": "Documented read-only catalogue and unmodified iframe. Private episode sessions; no native media URL exposed.",
+        "priority": [
+          "Exact episode and language identity",
+          "Primary-engine denial",
+          "Session renewal through approved interface"
+        ],
+        "sample": "Frieren episode 1, sub and dub",
+        "status": "focused-qualification",
+        "nativePlayback": "UNVERIFIED",
+        "publication": "blocked-pending-authorized-interface"
       }
     },
     {
@@ -1296,6 +1325,21 @@
             }
           ]
         }
+      },
+      "focusDevelopment": {
+        "source": "https://justanime.to/about",
+        "contact": "https://justanime.to/about#contact",
+        "finding": "Provider describes third-party episode delivery and AniList metadata; no sanctioned native media interface located.",
+        "priority": [
+          "Full search versus suggestions",
+          "Exact episode language",
+          "Source TLS failure without bypass",
+          "Subtitle track identity"
+        ],
+        "sample": "One provider-approved long-running series episode",
+        "status": "focused-qualification",
+        "nativePlayback": "UNVERIFIED",
+        "publication": "blocked-pending-authorized-interface"
       }
     },
     {
@@ -1397,6 +1441,21 @@
             }
           ]
         }
+      },
+      "focusDevelopment": {
+        "source": "https://kaa.lt/terms",
+        "contact": "https://kaa.lt/contact",
+        "finding": "Public terms limit use to personal transitory viewing and prohibit reverse engineering. No native integration permission identified.",
+        "priority": [
+          "Season-qualified queries",
+          "Exact episode IDs",
+          "Audio and caption labels",
+          "Unavailable episode errors"
+        ],
+        "sample": "One provider-approved season-qualified title",
+        "status": "focused-qualification",
+        "nativePlayback": "UNVERIFIED",
+        "publication": "blocked-pending-authorized-interface"
       }
     },
     {
@@ -2053,6 +2112,21 @@
             }
           ]
         }
+      },
+      "focusDevelopment": {
+        "source": "https://anikage.cc/",
+        "contact": "https://anikage.cc/contact",
+        "finding": "Site declares that media comes from third-party providers. Native access needs each relevant provider's approved interface.",
+        "priority": [
+          "Exact episode and language",
+          "Media format and actual audio",
+          "Caption and seek behavior",
+          "Source denial stops"
+        ],
+        "sample": "One provider-approved episode with sub and dub",
+        "status": "focused-qualification",
+        "nativePlayback": "UNVERIFIED",
+        "publication": "blocked-pending-authorized-interface"
       }
     },
     {
