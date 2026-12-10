@@ -40,3 +40,7 @@ See [VOD track](docs/VOD.md) and [candidate qualification](catalog/vod-qualifica
 ### Ani.pm catalogue qualification
 
 [Partner catalogue integration](docs/ANIPM-CATALOG.md) implements read-only anime discovery and episode metadata. It remains unpublished as a module: the documented player requires an iframe, native HLS/MP4 is not supplied, and content rights and device compatibility have not been established.
+
+## Official Synthetiq specification
+
+The [official module guide](https://synthetiq.uk/modules/) is the contract reference. See [official contract verification](docs/OFFICIAL-CONTRACT.md) for the pinned upstream ZIP inspector and evidence gates. Static success is not device playback verification.
