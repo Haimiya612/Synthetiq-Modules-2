@@ -1,0 +1,47 @@
+name: Morevna native contract candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/anime/morevna-*'
+      - 'scripts/build-morevna.mjs'
+      - 'scripts/probe-morevna.mjs'
+      - 'scripts/lib/vod-package.mjs'
+      - 'testing/morevna-open-anime-v1-0.1.1-beta.1.zip'
+      - 'tests/morevna-native-contract.test.mjs'
+      - '.github/workflows/morevna-native-contract.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/checkout@v4
+        with:
+          repository: kas021/synthetiq-module-tester
+          ref: b4686e8c592a1e73eb0c940f4cc7730bf745dac3
+          path: .official-tester
+          persist-credentials: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: .official-tester
+      - run: npm test
+      - run: npm run check
+      - run: npm run check:vod
+      - run: node scripts/build-morevna.mjs --check
+      - run: node .official-tester/bin/synthetiq-module-tester.js testing/morevna-open-anime-v1-0.1.1-beta.1.zip --json
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+      - run: node scripts/probe-morevna.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: morevna-native-contract-report
+          path: reports/morevna-native-contract.json
+          if-no-files-found: warn
