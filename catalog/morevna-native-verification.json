@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "morevna-open-anime-v1",
+  "version": "0.1.1-beta.1",
+  "sha256": "b33d25fa898e7361e7949dbacdf3f978aeeacdaafcc1a18e055a4f1771c50f47",
+  "qualifiedCommit": "5b1f7948fc80914600e5718652c7e6cc8fac9e7e",
+  "ciRun": "https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs/48521241961",
+  "archiveBlob": "2c47b4f16dfd55c47f9335d13369902681771e72",
+  "tests": {
+    "pass": 38,
+    "fail": 0
+  },
+  "officialStatic": "PASS",
+  "reproducibleZip": "PASS",
+  "independentDecode": {
+    "status": "PASS",
+    "sources": 3,
+    "sampleOffsetsSeconds": [
+      0,
+      60
+    ],
+    "sampleDurationSeconds": 5,
+    "video": true,
+    "audio": true
+  },
+  "nativePlayback": "UNVERIFIED",
+  "appImport": "UNVERIFIED",
+  "fullEOF": "UNVERIFIED",
+  "rights": "Creator-uploaded CC BY-SA source configuration unchanged."
+}

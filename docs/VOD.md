@@ -21,3 +21,8 @@ Run [48393432106](https://github.com/Haimiya612/Synthetiq-Modules-2/actions/runs
 ## Scope change — 2026-12-09
 
 FMHY's Anime Streaming subsection is now the only active research/implementation track. General film, series and live TV are paused. No packages have been removed or changed. See catalog/anime-streaming.json for candidate classifications and eligibility; directory/search tools are not video adapters. An authorized media interface and native playback testing remain necessary before publishing any newly collected provider.
+
+
+## Morevna 0.1.1-beta.1 — native playback contract repair
+
+The published anime package now returns the exact reviewed direct MP4 URL, `streamType: "mp4"`, separate empty playback headers, `isLive: false` and documented subtitle descriptors (`lang`, `kind`, `headers`). The text-only fetchv2 bridge is not used to retrieve binary media. Prior title IDs and episode references are deliberately preserved for history compatibility. The movie runtime and old archives are unchanged. The new package was promoted from the exact tested staging blob; see [verification](../catalog/morevna-native-verification.json). Three media variants each passed independent FFmpeg audio/video decoding at 0 and 60 seconds, and all 38 tests, reproducible archive and official static checks passed. This is not an app import, full EOF, native seek/pause/resume or physical-device certification.

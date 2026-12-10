@@ -48,3 +48,7 @@ The [official module guide](https://synthetiq.uk/modules/) is the contract refer
 ### Upstream anime cross-reference
 
 [Full upstream review](docs/ANIME-UPSTREAM-REVIEW.md) covers all 70 groups against four pinned repositories. Five name-matched implementations and one related reference are recorded separately from 59 unmatched streaming groups and five discovery-only groups. Static archive checks do not certify playback or authorize publication. Existing installable packages are unchanged.
+
+### Morevna playback contract update
+
+Morevna 0.1.1-beta.1 is published with direct MP4 resolution and documented subtitle metadata. See [exact release evidence](catalog/morevna-native-verification.json). The original licensed catalogue is unchanged; independent sample decodes passed, native device testing is outstanding.
