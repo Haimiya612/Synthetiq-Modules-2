@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "provider": "AnimeOnsen",
+  "date": "2026-12-11",
+  "source": "https://www.animeonsen.xyz/",
+  "scope": "Public rendered title and cover metadata only",
+  "responseStatus": 200,
+  "renderedCatalogueCards": 240,
+  "catalogueExtraction": "PASS — rendered HTML; not verified with native fetchv2",
+  "catalogueIdentity": "BLOCKED — positional DOM keys; no stable title href in inspected tiles",
+  "episodes": "BLOCKED — no verified public title navigation reference in inspected markup",
+  "playback": "NOT TESTED — no permitted playable sample or verified native format",
+  "publication": "NOT PUBLISHED",
+  "fixtureChecks": [
+    {
+      "name": "entity decoding",
+      "pass": true
+    },
+    {
+      "name": "no guessed href",
+      "pass": true
+    },
+    {
+      "name": "duplicate elimination",
+      "pass": true
+    },
+    {
+      "name": "unapproved cover rejected",
+      "pass": true
+    },
+    {
+      "name": "no catalogue rejected",
+      "pass": true
+    },
+    {
+      "name": "empty catalogue rejected",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "No browser runtime or remote player code execution by the module.",
+    "No media requests, guessed title/episode references or credential extraction.",
+    "MPEG-DASH support not established by Player guide; no format substitution.",
+    "No content rights claim or native runtime certification."
+  ]
+}
