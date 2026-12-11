@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1797022390407,
+  "publishedAtMs": 1797024913822,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 2,
+    "version": 3,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-2.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-2.zip",
-    "sha256": "bfa9b70ec6861d37aa47efd57195b746b828288f011efcb53d45cb5e581f864b",
-    "signature": "/VEHXm0rOkelBXDtU2e8GUY19kX8+03Fmd1F9O/geyie+mNg8isDXrFRmaJNrK0lNWEpM4I1Rj2FTRiz3z+L/g=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-3.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-3.zip",
+    "sha256": "d7b7a355c62eb28faa5afcfe4b03b5e660cbda6bbfb6bef74dbd80ecbef25deb",
+    "signature": "0WibKWaZlkOS/8z9rONHhuaDrR57VyYpysBUsc74CfzZQd3kfbROf3y7JOBXFN6RjBZ+1J5dIqqJfQPSiilNWg=="
   },
   "modules": [
     {
@@ -40,8 +40,32 @@
       "changelog": [
         "Initial device playback diagnostic beta. DASH support deliberately unverified."
       ],
-      "signature": "38WxK/CFWNXAL+JprWfX3Lz/PMFN5rNmI44Hc2h32NjSPWZSyYxPvXyK6QABzu1XMFPBVnjEMGeoRV1cfoTlEQ=="
+      "signature": "f6uZijFKpMSsDT9aXSvc/cCGCJomoy6OYJz/pfTDJEQITddQdYPw7Fm3Cj50foaeecvLEFOFwjFxjR2ERnTDbg=="
+    },
+    {
+      "moduleId": "reanime-v1",
+      "name": "Re:ANIME · Metadata Beta",
+      "moduleFamilyId": "reanime-v1",
+      "moduleIdentity": "REANIME-VID-985732",
+      "moduleIdentityNumber": 985732,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.1.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.1.zip",
+      "sha256": "803fb7694eb47753121a4a897b65298fdf08cfe749e162c37e2df76c87468158",
+      "publishedAtMs": 1797024913822,
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Metadata QA only: public site search, discovery, title and listed episodes. Native playback unavailable.",
+        "language": "English",
+        "recommended": false
+      },
+      "changelog": [
+        "Initial metadata-only device testing beta. Playback not implemented; no playable media is advertised."
+      ],
+      "signature": "Cfi9793TchB1PFkRhJSYPV1Pm8YuNI9YUcYBcKKrjeLUvgnZ2Af16XPbiIsugeqbBF5y3ODNxShdvZNgJyl6iQ=="
     }
   ],
-  "signature": "BWYQCOkR/ErmI5qAv5+XbCtPyK6oxiKIkqcj+HKI3KixPMA4E8wt0YlWi2+cFYpkOymcVKivtqJZEYLu3yE7lA=="
+  "signature": "fsrD7A9/rjgRFKTVOFt0O7l39ASyFMNtX+ZGRqDxHl/70mf/QhAMp4yTz9Zf9DsGhTyGZnlKFkFxSRFqoIbPIw=="
 }

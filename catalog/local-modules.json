@@ -23,7 +23,28 @@
       ],
       "minAppVersion": "9.0.112",
       "publishedAtMs": 1797022390407
+    },
+    {
+      "moduleId": "reanime-v1",
+      "name": "Re:ANIME · Metadata Beta",
+      "moduleFamilyId": "reanime-v1",
+      "moduleIdentity": "REANIME-VID-985732",
+      "moduleIdentityNumber": 985732,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "packageFile": "reanime-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Metadata QA only: public site search, discovery, title and listed episodes. Native playback unavailable.",
+        "language": "English",
+        "recommended": false
+      },
+      "changelog": [
+        "Initial metadata-only device testing beta. Playback not implemented; no playable media is advertised."
+      ],
+      "minAppVersion": "9.0.112",
+      "publishedAtMs": 1797024913822
     }
   ],
-  "publishedAtMs": 1797022390407
+  "publishedAtMs": 1797024913822
 }

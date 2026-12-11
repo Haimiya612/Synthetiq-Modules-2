@@ -1,0 +1,29 @@
+{
+  "baseline": "07d90151465cbb75339eac6d5b027adc5d1f927a",
+  "moduleId": "reanime-v1",
+  "version": "0.1.0-beta.1",
+  "bundleVersion": 3,
+  "scope": "Owner-requested metadata-only installable beta; not a streaming implementation",
+  "local": {
+    "baselineGitBlobMatches": 20,
+    "npmTest": "52/52 PASS",
+    "npmCheck": "PASS",
+    "zipCRC": "PASS",
+    "signedBundle": "PASS",
+    "vmHandlerTests": "PASS",
+    "workflowRunsInitiated": 0
+  },
+  "liveMetadata": {
+    "search": "Observed public q query",
+    "detailToEpisodeList": "Exact visible Watch Now link fetched HTTP 200; 10 metadata rows"
+  },
+  "nativePlayer": "NOT TESTED",
+  "nativePlayback": "NOT IMPLEMENTED",
+  "limitations": [
+    "All episode playback availability flags intentionally false. UI may hide unavailable episodes.",
+    "First search results page only; other pages unverified.",
+    "Only explicit same-title Watch Now links accepted. Some titles may not expose this structure.",
+    "No provider streams or credentials collected. No official static tester run."
+  ],
+  "diagnosticPackage": "Unchanged"
+}
