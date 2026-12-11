@@ -5,3 +5,16 @@
 - Keep existing module IDs stable on updates and give changed package bytes a new version. Beta is a release track, not a separate feed.
 - Update the canonical catalog and its source together, verify package hashes and the Player import format, and leave the feed empty and disabled until the next approved module is ready.
 - Do not republish packages removed by the reset without a new user request.
+
+## All video modules — discovery and acceptance
+
+- Every new on-demand video module must use the V4 discovery contract with `config.capabilities.discovery_v1: true`, `discoveryHome()` and `discoveryFeed(feedId, page)`. Return real, current provider-backed content, stable references, cover artwork, and truthful sections and pagination. Never manufacture availability, trending ranks or categories.
+- Implement the full search, details, episodes and native stream handler chain. Use authorized media and supported formats; verify exact episode, audio and subtitles. Reserve `live_discovery_v1` and `liveHome()` for genuine live channels or events, not on-demand catalogues.
+- Preserve confirmed upstream duplicate exclusions. Unconfirmed overlap is informational only.
+
+## Local-only verification — no CI budget
+
+- Do not dispatch, rerun, enable, or add GitHub Actions workflows or use paid remote CI. Inspect the current branch for automatic workflow triggers before any remote write; stop if a write would trigger a workflow. This restriction applies until the owner explicitly lifts it.
+- Reconcile the current main revision before editing. Run local syntax checks, `npm test`, `npm run check`, ZIP integrity and checksum checks, and module-specific contract/runtime tests before committing. For video modules, independently decode representative permitted media with FFmpeg (startup, seek, later playback or EOF as applicable), validate discovery and pagination, and test negative/error cases. Check package and index consistency against the exact release bytes.
+- Run the pinned official module tester locally when available. Clearly separate static/fixture verification, real-provider decode, actual Player import, native playback, and physical-device verification. Unavailable stages are NOT TESTED or BLOCKED, never PASS. Do not publish a module as fully working when required functionality remains unverified.
+- If direct git access is unavailable, fetch the exact revision through the repository connector and verify local test inputs against their Git blob hashes. If a necessary local test cannot run, report the blocker rather than silently using CI or committing unvalidated code.
