@@ -1,6 +1,6 @@
 # Synthetiq Modules 2
 
-The public catalog is empty and disabled until a new module is ready. This is the only supported import URL:
+The main catalogue currently contains Player Format Diagnostic, a beta for device testing with public demonstration media. It is not AnimeOnsen. Native playback acceptance is pending. This is the only supported import URL:
 
 https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json
 
