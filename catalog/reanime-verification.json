@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "provider": "Re:ANIME",
+  "baseline": "40654b338fb901b0f27f889338726c170a4957ff",
+  "scope": "Public title metadata adapter only; not a publishable video module",
+  "priorLiveProbe": {
+    "homeSections": {
+      "New on Site": 12,
+      "Top Trending": 10
+    },
+    "uniqueTitles": 18,
+    "detailReferenceArtworkSynopsis": "PASS (connector HTML, not native runtime)"
+  },
+  "currentLiveProbe": {
+    "homepageStatus": 200,
+    "conventionalSearchNavigation": "Not observed"
+  },
+  "localVerification": {
+    "node": "22.16.0",
+    "baselineGitBlobMatches": "15/15",
+    "syntax": "PASS",
+    "npmTest": "40/40 PASS (24 existing + 16 Re:ANIME)",
+    "npmCheck": "PASS (disabled empty catalogue)",
+    "fixtureBundleAndSignatures": "PASS",
+    "previousDiagnosticRetirement": "Preserved",
+    "remoteWorkflowsUsed": 0
+  },
+  "limitations": [
+    "Search and pagination cover the current parsed homepage sections only, not the full site catalogue.",
+    "Provider episode extraction, audio availability and authorized native HLS/MP4 interface not established.",
+    "Native fetchv2 and Player device acceptance not tested for this provider.",
+    "Direct GitHub DNS and raw archive access unavailable; local baseline files reconstructed and compared against exact Git blob hashes."
+  ],
+  "published": false
+}
