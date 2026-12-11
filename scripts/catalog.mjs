@@ -49,13 +49,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const input = JSON.parse(await readFile(join(root,'catalog/local-modules.json'),'utf8'));
   const next = JSON.stringify(await buildCatalog(input, join(root,'modules')), null, 2) + '\n';
   const destination = join(root,'repository.json');
-  const inventory=JSON.parse(await readFile(join(root,'catalog/provider-candidates.json'),'utf8'));
-  const anime=JSON.parse(await readFile(join(root,'catalog/anime-streaming.json'),'utf8'));
-  const experimental=JSON.stringify({...JSON.parse(next),candidateCount:inventory.providers.length,candidates:inventory.providers,animeCandidateCount:anime.providers.length,animeCandidates:anime.providers},null,2)+'\n';
-  const experimentalDestination=join(root,'experimental.json');
-  if (process.argv[2] === 'sync') { await writeFile(destination, next); await writeFile(experimentalDestination,experimental); }
+  if (process.argv[2] === 'sync') await writeFile(destination, next);
   else if (process.argv[2] === 'check') {
-    if (await readFile(destination,'utf8') !== next || await readFile(experimentalDestination,'utf8') !== experimental) throw new Error('Catalog out of date. Run npm run sync.');
+    if (await readFile(destination,'utf8') !== next) throw new Error('Catalog out of date. Run npm run sync.');
   } else throw new Error('Use npm run sync or npm run check.');
   console.log('Catalog OK: ' + input.modules.length + ' module(s).');
 }

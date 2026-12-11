@@ -2,21 +2,10 @@
   "name": "synthetiq-modules-2",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": ">=22"
-  },
+  "engines": { "node": ">=22" },
   "scripts": {
     "sync": "node scripts/catalog.mjs sync",
     "check": "node scripts/catalog.mjs check",
-    "test": "node --test tests/*.test.mjs",
-    "build:iptv": "node scripts/build-iptv.mjs",
-    "check:iptv": "node scripts/build-iptv.mjs --check",
-    "probe:iptv": "node scripts/probe-iptv.mjs",
-    "check:public": "node scripts/check-public.mjs",
-    "build:vod": "node scripts/build-vod.mjs",
-    "check:vod": "node scripts/build-vod.mjs --check",
-    "probe:vod": "node scripts/probe-vod.mjs",
-    "probe:anime-catalogue": "node scripts/probe-anipm-catalog.mjs",
-    "check:official": "node scripts/check-official.mjs"
+    "test": "node --test tests/*.test.mjs"
   }
 }
