@@ -1,0 +1,34 @@
+{
+  "baseline": "4cd22729e2e5ab402d04deb1edef4e5ef72d63df",
+  "date": "2026-12-11",
+  "scope": "Public search and episode metadata only",
+  "search": {
+    "qRecognized": true,
+    "keywordRecognized": false,
+    "queryRecognized": false,
+    "matchingTitleCards": 1,
+    "liveParser": "PASS"
+  },
+  "episodeProbe": {
+    "httpStatus": 200,
+    "listedEpisodeCount": 10,
+    "subListed": 0,
+    "dubListed": 0,
+    "observedPlayerError": true,
+    "liveMetadataParser": "PASS"
+  },
+  "local": {
+    "node": "22.16.0",
+    "baselineFilesMatchingGit": 17,
+    "syntax": "PASS",
+    "npmTest": "49/49 PASS",
+    "npmCheck": "PASS",
+    "workflowRunsInitiated": 0
+  },
+  "limitations": [
+    "Public metadata flags do not independently establish media availability.",
+    "No actual stream resolved or decoded; no native Player test.",
+    "Search uses the site's search page; additional page pagination remains unverified.",
+    "No Re:ANIME package published; diagnostic and signed bundle 2 unchanged."
+  ]
+}
