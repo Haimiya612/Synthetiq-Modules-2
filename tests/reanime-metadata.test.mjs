@@ -43,7 +43,7 @@ test('returned cards cannot mutate the metadata cache',async()=>{
 });
 test('saved exact title references survive homepage rotation; foreign URLs are rejected',async()=>{
   const {adapter:a,requests}=fixture();await assert.rejects(a.extractDetails('https://other.invalid/details/original'),/Unknown/);assert.equal(requests.length,0);
-  const saved=origin+'/details/saved-title';const result=await a.extractDetails(saved);assert.equal(result.id,saved);assert.equal(result.description,'Original story.');assert.equal(requests[0][0],saved);assert.deepEqual(requests[0][4],{followRedirects:false,maxBytesHint:2_000_000});
+  const saved=origin+'/details/saved-title';const result=await a.extractDetails(saved);assert.equal(result.id,saved);assert.equal(result.description,'Original story.');assert.equal(requests[0][0],saved);assert.deepEqual(requests[0][4],{followRedirects:true,maxBytesHint:2_000_000});
 });
 test('HTTP denial and redirects never trigger alternate requests',async()=>{
   for(const status of [0,401,403,429,302]){const f=fixture({ok:false,status});await assert.rejects(f.adapter.discoveryHome(),/Metadata HTTP/);assert.equal(f.requests.length,1);}
@@ -75,7 +75,7 @@ test('search requests the observed public query and returns titles outside homep
   const requests=[];const a=createMetadataAdapter({fetcher:async(...args)=>{requests.push(args);return {ok:true,status:200,text:async()=>searchPage(1,card('/details/outside-home',poster,'Outside Home'))};}});
   assert.deepEqual(await a.searchResults(' '),[]);assert.equal(requests.length,0);
   const [result]=await a.searchResults('Ｏｕｔｓｉｄｅ & Home');assert.equal(result.id,origin+'/details/outside-home');
-  assert.equal(requests[0][0],origin+'/search?q=outside%20%26%20home');assert.equal(requests[0][4].followRedirects,false);
+  assert.equal(requests[0][0],origin+'/search?q=outside%20%26%20home');assert.equal(requests[0][4].followRedirects,true);
 });
 test('search failures do not silently fall back to homepage',async()=>{
   let count=0;const a=createMetadataAdapter({fetcher:async()=>{count++;return {ok:false,status:403};}});

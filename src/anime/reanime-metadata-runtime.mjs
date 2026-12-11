@@ -25,6 +25,7 @@ function qaClass(error,report){
   if(report&&report.dropped)return 'BODY_DROPPED';
   if(report&&report.bytes>2000000)return 'BODY_LIMIT';
   const message=error&&typeof error.message==='string'?error.message:'';
+  if(message==='Provider access interstitial')return 'ACCESS_INTERSTITIAL';
   if(message==='Unexpected metadata redirect')return 'REDIRECT_MISMATCH';
   if(message==='Missing public page body')return 'MISSING_MAIN';
   if(message==='No recognized title sections')return 'NO_HOME_SECTIONS';
@@ -54,11 +55,11 @@ async function qaRun(stage,work){
 }
 function qaDescription(){
   const describe=(stage)=>{const r=qaReports[stage];return stage+': '+(r?r.outcome+' | HTTP '+(r.status===null?'unknown':r.status)+' | bytes '+(r.bytes===null?'unknown':r.bytes)+' | dropped '+(r.dropped?'yes':'no')+' | MIME '+r.mime:'NOT RUN');};
-  return ['Metadata beta 0.1.0-beta.2 — no native playback.',describe('home'),describe('search'),'JS capabilities: fetchv2 '+typeof fetchv2+'; matchAll '+typeof String.prototype.matchAll+'; normalize '+typeof String.prototype.normalize+'; hasOwn '+typeof Object.hasOwn,'Search for an anime to test search independently; then search for runtime qa and reopen this report.'].join('\n');
+  return ['Metadata beta 0.1.0-beta.3 — no native playback.',describe('home'),describe('search'),'JS capabilities: fetchv2 '+typeof fetchv2+'; matchAll '+typeof String.prototype.matchAll+'; normalize '+typeof String.prototype.normalize+'; hasOwn '+typeof Object.hasOwn,'Search runtime qa search to run one independent search and open its report. No challenge recovery is attempted.'].join('\n');
 }
 const metadataRuntime=createMetadataAdapter({fetcher:qaFetch});
 async function readMetadataPage(href){
-  const r=await fetchv2(href,{Accept:'text/html'},'GET',null,{followRedirects:false,maxBytesHint:2000000});
+  const r=await fetchv2(href,{Accept:'text/html'},'GET',null,{followRedirects:true,maxBytesHint:2000000});
   if(!r||!r.ok||r.status<200||r.status>=300)throw Error('Metadata HTTP '+(r?.status??0));
   if(r.finalUrlKnown&&r.finalUrl!==href)throw Error('Unexpected metadata redirect');
   if(r.bodyDropped||r.bodyBytes>2000000)throw Error('Metadata response too large');
@@ -67,6 +68,11 @@ async function readMetadataPage(href){
   return html;
 }
 globalThis.searchResults=async function(query){
+  if(typeof query==='string'&&query.trim().toLowerCase()==='runtime qa search'){
+    if(qaReports.home?.outcome==='ACCESS_INTERSTITIAL'||qaReports.search?.outcome==='ACCESS_INTERSTITIAL'||[401,403,429].includes(qaReports.home?.status)||[401,403,429].includes(qaReports.search?.status))return [qaCard()];
+    try{await qaRun('search',()=>metadataRuntime.searchResults('the cold sato'));}catch(e){}
+    return [qaCard()];
+  }
   if(typeof query==='string'&&query.trim().toLowerCase()==='runtime qa')return [qaCard()];
   if(typeof query==='string'&&!query.trim())return [];
   return qaRun('search',()=>metadataRuntime.searchResults(query));

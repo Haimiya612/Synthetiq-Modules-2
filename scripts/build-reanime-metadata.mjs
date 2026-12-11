@@ -6,7 +6,7 @@ import {execFileSync} from 'node:child_process';
 
 export const manifest = {
   id:'reanime-v1',name:'Re:ANIME · Metadata Beta',contentType:'video',contractVersion:4,
-  moduleVersion:'0.1.0-beta.2',moduleFamilyId:'reanime-v1',moduleIdentity:'REANIME-VID-985732',moduleIdentityNumber:985732,releaseTrack:'beta',
+  moduleVersion:'0.1.0-beta.3',moduleFamilyId:'reanime-v1',moduleIdentity:'REANIME-VID-985732',moduleIdentityNumber:985732,releaseTrack:'beta',
   config:{baseUrl:'https://www.re-anime.live',runtime:{mode:'local',entry:'index.js'},caps:{homeMaxResults:60,maxResponseBytes:2000000,timeoutMs:15000,maxConcurrentRequests:2},capabilities:{discovery_v1:true}}
 };
 export async function buildReanimeMetadata(output){

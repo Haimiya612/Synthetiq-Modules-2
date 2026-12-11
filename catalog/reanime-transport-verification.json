@@ -1,0 +1,35 @@
+{
+  "baseline": "129ba9b836aad6ed49e6cad97e26555130cade5e",
+  "moduleId": "reanime-v1",
+  "version": "0.1.0-beta.3",
+  "bundleVersion": 5,
+  "previousDeviceAcceptance": {
+    "runtimeQA": "PASS",
+    "homepage": "MISSING_MAIN",
+    "httpStatus": 200,
+    "bodyBytes": 6592,
+    "bodyDropped": false,
+    "mime": "text/html",
+    "jsCapabilities": "fetchv2, matchAll, normalize, hasOwn available",
+    "search": "NOT RUN"
+  },
+  "scope": "Transport compatibility candidate, not confirmed root cause or playable module",
+  "local": {
+    "npmTest": "57/57 PASS",
+    "npmCheck": "PASS",
+    "zipCRC": "PASS",
+    "signedBundle": "PASS",
+    "workflowRunsInitiated": 0
+  },
+  "changes": [
+    "Use documented normal redirect mode; reject unexpected final URL.",
+    "Report recognized access interstitial and stop QA retry.",
+    "Explicit runtime qa search action returns report independently."
+  ],
+  "nativeAcceptance": "NOT TESTED",
+  "limitations": [
+    "Actual device HTML not collected; response type unknown.",
+    "No playback or access-control recovery implemented.",
+    "Report state may reset when JS context changes."
+  ]
+}

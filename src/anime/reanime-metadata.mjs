@@ -24,8 +24,13 @@ function detailRef(value) {
 function cover(value) {
   return /^(?:https:\/\/www\.re-anime\.live)?\/public\/uploads\/animes\/posters\/[A-Za-z0-9_-]+\.(?:webp|png|jpe?g)$/i.test(value)?(value.startsWith('/')?origin+value:value):'';
 }
+function metadataRestriction(html) {
+  // Recognize explicit denial/interstitial markers; never solve or retry them.
+  return /<title\b[^>]*>\s*(?:just a moment(?:\.\.\.)?|access denied|attention required[^<]*|verify you are human)\s*<\/title\s*>|\bcf-chl-[a-z-]+\b|\bchallenges\.cloudflare\.com\//i.test(html);
+}
 function main(html) {
   if(typeof html!=='string'||html.length>2_000_000) throw Error('Invalid metadata document');
+  if(metadataRestriction(html)) throw Error('Provider access interstitial');
   const m=/<main\b[^>]*>([\s\S]*?)<\/main\s*>/i.exec(html);
   if(!m) throw Error('Missing public page body');
   return m[1].replace(/<!--[\s\S]*?-->|<(script|style|template)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'');
@@ -105,7 +110,7 @@ export function createMetadataAdapter({fetcher, now=Date.now, ttlMs=60_000, page
   let cache, pending;
   async function getHtml(href) {
     if(href!==origin+'/'&&detailRef(href)!==href&&!href.startsWith(origin+'/search?q='))throw Error('Unexpected metadata reference');
-    const r=await fetcher(href,{Accept:'text/html'},'GET',null,{followRedirects:false,maxBytesHint:2_000_000});
+    const r=await fetcher(href,{Accept:'text/html'},'GET',null,{followRedirects:true,maxBytesHint:2_000_000});
     if(!r||!r.ok||r.status<200||r.status>=300)throw Error('Metadata HTTP '+(r?.status??0));
     if(r.finalUrlKnown&&r.finalUrl!==href)throw Error('Unexpected metadata redirect');
     if(r.bodyDropped||r.bodyBytes>2_000_000)throw Error('Metadata response too large');

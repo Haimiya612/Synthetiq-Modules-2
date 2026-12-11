@@ -53,3 +53,14 @@ test('classifies invalid HTML and independent search parser failure',async t=>{
  await c.discoveryHome();await assert.rejects(c.searchResults('original'),/NO_SEARCH_COUNT/);
  const [q]=await c.searchResults('runtime qa');const report=(await c.extractDetails(q.href)).description;assert.match(report,/MISSING_MAIN/);assert.match(report,/NO_SEARCH_COUNT/);
 });
+
+test('recognized access interstitial is classified and independent QA probe stops',async t=>{
+ const {c,requests}=await runtime(t,{[origin+'/']:'<html><title>Just a moment...</title></html>'});
+ await c.discoveryHome();const [q]=await c.searchResults('runtime qa search');
+ assert.match((await c.extractDetails(q.href)).description,/ACCESS_INTERSTITIAL/);assert.deepEqual(requests,[origin+'/']);
+});
+test('explicit independent QA search returns a report even when no main is present',async t=>{
+ const {c,requests}=await runtime(t,{[origin+'/search?q=the%20cold%20sato']:'<html>loading</html>'});
+ const [q]=await c.searchResults('runtime qa search');assert.match((await c.extractDetails(q.href)).description,/search: MISSING_MAIN/);
+ assert.deepEqual(requests,[origin+'/search?q=the%20cold%20sato']);
+});

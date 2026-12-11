@@ -31,8 +31,8 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.2",
-      "packageFile": "reanime-0.1.0-beta.2.zip",
+      "version": "0.1.0-beta.3",
+      "packageFile": "reanime-0.1.0-beta.3.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Metadata QA only: public site search, discovery, title and listed episodes. Native playback unavailable.",
@@ -40,11 +40,11 @@
         "recommended": false
       },
       "changelog": [
-        "Add explicit runtime QA report for failed homepage and independent search; metadata only, native playback unavailable."
+        "Use documented complete-body redirect mode for metadata reads; classify access interstitials and add explicit independent search QA. Playback unavailable."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797025827217
+      "publishedAtMs": 1797027235442
     }
   ],
-  "publishedAtMs": 1797025827217
+  "publishedAtMs": 1797027235442
 }
