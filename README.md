@@ -1,6 +1,6 @@
 # Synthetiq Modules 2
 
-The main catalogue is empty and disabled until the next approved module is ready. This is the only supported import URL:
+The main catalogue contains the restored, device-tested Player Format Diagnostic beta. Re:ANAME is not published. This is the only supported import URL:
 
 https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json
 
@@ -12,4 +12,4 @@ Do not publish to `experimental.json` or to an experimental branch or feed. A be
 
 ## Independent publisher signing
 
-When enabled, the main index includes a signed bundle of the exact published module ZIPs. The next published bundle must use a new version (at least 2); bundle 1 was retired. Keep the private P-256 JWK offline and outside the repository; `catalog/signing.json` contains the public half only. Do not rotate or replace the key casually. Build a new versioned bundle from the exact module ZIPs, update the local catalogue and signing configuration, then set `MODULE_REPOSITORY_SIGNING_KEY_FILE` to the private JWK path for `npm run sync`. Run `npm test` and `npm run check` locally. Verification does not require the private key. Requires Node.js 22+, zip and unzip. The owner successfully imported the independently signed index and bundle on the tested iOS build. This confirms import compatibility for that release, not official Synthetiq trust.
+When enabled, the main index includes a signed bundle of the exact published module ZIPs. Bundle 2 restores the original diagnostic ZIP with a new signed index; bundle 1 remains retired. Future publications must increment the bundle version. Keep the private P-256 JWK offline and outside the repository; `catalog/signing.json` contains the public half only. Do not rotate or replace the key casually. Build a new versioned bundle from the exact module ZIPs, update the local catalogue and signing configuration, then set `MODULE_REPOSITORY_SIGNING_KEY_FILE` to the private JWK path for `npm run sync`. Run `npm test` and `npm run check` locally. Verification does not require the private key. Requires Node.js 22+, zip and unzip. The owner successfully imported the independently signed index and bundle on the tested iOS build. This confirms import compatibility for that release, not official Synthetiq trust.

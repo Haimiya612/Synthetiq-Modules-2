@@ -2,7 +2,28 @@
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
-  "enabled": false,
-  "modules": [],
-  "publishedAtMs": 1797005482742
+  "enabled": true,
+  "modules": [
+    {
+      "moduleId": "local-player-format-diagnostic-v1",
+      "name": "Player Format Diagnostic",
+      "moduleFamilyId": "local-player-format-diagnostic",
+      "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
+      "moduleIdentityNumber": 985731,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "packageFile": "player-format-diagnostic-0.1.0-beta.1.zip",
+      "presentation": {
+        "category": "Diagnostics",
+        "purpose": "Public HLS control and unsupported-format DASH probe. Not an anime provider.",
+        "recommended": false
+      },
+      "changelog": [
+        "Initial device playback diagnostic beta. DASH support deliberately unverified."
+      ],
+      "minAppVersion": "9.0.112",
+      "publishedAtMs": 1797022390407
+    }
+  ],
+  "publishedAtMs": 1797022390407
 }

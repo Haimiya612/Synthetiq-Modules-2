@@ -1,0 +1,23 @@
+{
+  "baseline": "f60798fe261180dc6e5fac5b64499e6a7b3aee0f",
+  "scope": "Owner-authorized diagnostic restoration only",
+  "bundleVersion": 2,
+  "localVerification": {
+    "node": "22.16.0",
+    "baselineGitBlobMatches": "16/16",
+    "npmTest": "40/40 PASS",
+    "npmCheck": "PASS",
+    "zipCRC": "PASS (module and bundle)",
+    "publisherKey": "unchanged; signing and verification passed",
+    "originalModuleBytes": "unchanged",
+    "remoteWorkflowsUsed": 0
+  },
+  "deviceImportBundle2": "NOT TESTED",
+  "reanime": {
+    "published": false,
+    "search": "Public search page found; form exposes no named query parameter or action. No complete public request interface confirmed.",
+    "episodeExtraction": "NOT IMPLEMENTED",
+    "nativePlayback": "NOT VERIFIED",
+    "reason": "Provider links to third-party media; no permitted compatible media interface established."
+  }
+}
