@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFile, realpath, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, join } from 'node:path';
+import { signIndex, verifyIndex } from './signed-index.mjs';
 
 const rawBase = 'https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/';
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -52,11 +53,18 @@ export async function buildCatalog(input, modulesDir) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const input = JSON.parse(await readFile(join(root,'catalog/local-modules.json'),'utf8'));
-  const next = JSON.stringify(await buildCatalog(input, join(root,'modules')), null, 2) + '\n';
+  const unsigned = await buildCatalog(input, join(root,'modules'));
+  const config = JSON.parse(await readFile(join(root,'catalog/signing.json'),'utf8'));
   const destination = join(root,'repository.json');
-  if (process.argv[2] === 'sync') await writeFile(destination, next);
-  else if (process.argv[2] === 'check') {
-    if (await readFile(destination,'utf8') !== next) throw new Error('Catalog out of date. Run npm run sync.');
+  const bundles = join(root,'bundles');
+  if (process.argv[2] === 'sync') {
+    if (!process.env.MODULE_REPOSITORY_SIGNING_KEY_FILE) throw Error('Set MODULE_REPOSITORY_SIGNING_KEY_FILE to the private JWK kept outside the repository.');
+    const privateJwk = JSON.parse(await readFile(process.env.MODULE_REPOSITORY_SIGNING_KEY_FILE,'utf8'));
+    const next = await signIndex(unsigned,config,bundles,privateJwk);
+    await verifyIndex(next,unsigned,config,bundles);
+    await writeFile(destination,JSON.stringify(next,null,2)+'\n');
+  } else if (process.argv[2] === 'check') {
+    await verifyIndex(JSON.parse(await readFile(destination,'utf8')),unsigned,config,bundles);
   } else throw new Error('Use npm run sync or npm run check.');
-  console.log('Catalog OK: ' + input.modules.length + ' module(s).');
+  console.log('Signed catalogue OK: ' + input.modules.length + ' module(s).');
 }

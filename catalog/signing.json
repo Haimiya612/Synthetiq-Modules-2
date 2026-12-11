@@ -1,0 +1,11 @@
+{
+  "bundleVersion": 1,
+  "bundleFile": "Synthetiq-Modules-2-Bundle-1.zip",
+  "minAppVersion": "9.0.112",
+  "publicKeyJwk": {
+    "kty": "EC",
+    "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
+    "y": "VpRpw2H0z9Gbe0XrKAxoKwwvzEGSK0n1dv_YLWl_rPI",
+    "crv": "P-256"
+  }
+}

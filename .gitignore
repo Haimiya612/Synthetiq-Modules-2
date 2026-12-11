@@ -4,3 +4,7 @@ node_modules/
 .env.*
 *.pem
 *.key
+
+# Never publish local publisher credentials
+*private-signing-key*
+*.private.jwk.json
