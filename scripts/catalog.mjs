@@ -54,17 +54,27 @@ export async function buildCatalog(input, modulesDir) {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const input = JSON.parse(await readFile(join(root,'catalog/local-modules.json'),'utf8'));
   const unsigned = await buildCatalog(input, join(root,'modules'));
-  const config = JSON.parse(await readFile(join(root,'catalog/signing.json'),'utf8'));
   const destination = join(root,'repository.json');
-  const bundles = join(root,'bundles');
-  if (process.argv[2] === 'sync') {
-    if (!process.env.MODULE_REPOSITORY_SIGNING_KEY_FILE) throw Error('Set MODULE_REPOSITORY_SIGNING_KEY_FILE to the private JWK kept outside the repository.');
-    const privateJwk = JSON.parse(await readFile(process.env.MODULE_REPOSITORY_SIGNING_KEY_FILE,'utf8'));
-    const next = await signIndex(unsigned,config,bundles,privateJwk);
-    await verifyIndex(next,unsigned,config,bundles);
-    await writeFile(destination,JSON.stringify(next,null,2)+'\n');
-  } else if (process.argv[2] === 'check') {
-    await verifyIndex(JSON.parse(await readFile(destination,'utf8')),unsigned,config,bundles);
-  } else throw new Error('Use npm run sync or npm run check.');
-  console.log('Signed catalogue OK: ' + input.modules.length + ' module(s).');
+  if (unsigned.modules.length === 0) {
+    if (unsigned.enabled) throw Error('An empty catalog must remain disabled.');
+    const next = JSON.stringify(unsigned,null,2)+'\n';
+    if (process.argv[2] === 'sync') await writeFile(destination,next);
+    else if (process.argv[2] === 'check') {
+      if (await readFile(destination,'utf8') !== next) throw Error('Disabled catalog does not match its source.');
+    } else throw Error('Use npm run sync or npm run check.');
+    console.log('Disabled catalog OK: 0 modules.');
+  } else {
+    const config = JSON.parse(await readFile(join(root,'catalog/signing.json'),'utf8'));
+    const bundles = join(root,'bundles');
+    if (process.argv[2] === 'sync') {
+      if (!process.env.MODULE_REPOSITORY_SIGNING_KEY_FILE) throw Error('Set MODULE_REPOSITORY_SIGNING_KEY_FILE to the private JWK kept outside the repository.');
+      const privateJwk = JSON.parse(await readFile(process.env.MODULE_REPOSITORY_SIGNING_KEY_FILE,'utf8'));
+      const next = await signIndex(unsigned,config,bundles,privateJwk);
+      await verifyIndex(next,unsigned,config,bundles);
+      await writeFile(destination,JSON.stringify(next,null,2)+'\n');
+    } else if (process.argv[2] === 'check') {
+      await verifyIndex(JSON.parse(await readFile(destination,'utf8')),unsigned,config,bundles);
+    } else throw new Error('Use npm run sync or npm run check.');
+    console.log('Signed catalogue OK: ' + input.modules.length + ' module(s).');
+  }
 }

@@ -21,5 +21,5 @@
 
 ## Verified iOS playback baseline
 
-- Preserve the accepted independent publisher key, signed catalogue and versioned bundle format. The owner confirmed successful import of bundle 1 on Player 9.0.112+292 / iOS 27.0.
+- Preserve the accepted independent publisher key, signed catalogue and versioned bundle format for future releases. The empty feed is disabled; resume publishing with a new bundle version, not the retired bundle 1. The owner confirmed successful import of bundle 1 on Player 9.0.112+292 / iOS 27.0.
 - The diagnostic HLS route passed device acceptance; the direct DASH route failed native initialization with OSStatus -12847. Prefer verified HLS for iOS, test direct MP4 separately, and do not claim native DASH support without new evidence. For DASH-only providers, use only permitted compatible media delivery or supported app integration. Keep diagnostic results separate from provider playback verification.
