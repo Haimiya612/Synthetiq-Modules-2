@@ -36,3 +36,16 @@ test('rejects corrupt/missing packages', async (t) => {
   await writeFile(join(dir,example.packageFile), 'not a ZIP');
   await assert.rejects(() => buildCatalog({...base,modules:[example]},dir), /Not a nonempty ZIP/);
 });
+
+test('index includes release compatibility metadata and exact URL pathname', async () => {
+  const published = await read('../repository.json');
+  assert.equal(published.publishedAtMs, base.publishedAtMs);
+  for (const entry of published.modules) {
+    assert.match(entry.minAppVersion, /^\d+\.\d+\.\d+$/);
+    assert.equal(entry.packagePath, new URL(entry.packageUrl).pathname);
+    assert.ok(entry.publishedAtMs > 0 && entry.publishedAtMs <= published.publishedAtMs);
+  }
+  await assert.rejects(() => buildCatalog({...base, publishedAtMs: 0}, 'modules'), /publication timestamp/);
+  await assert.rejects(() => buildCatalog({...base, modules: [{...example, minAppVersion: undefined}]}, 'modules'), /compatibility/);
+  await assert.rejects(() => buildCatalog({...base, modules: [{...example, packagePath: '/wrong'}]}, 'modules'), /generated/);
+});

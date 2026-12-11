@@ -3,6 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
+  "publishedAtMs": 1797003941000,
   "modules": [
     {
       "moduleId": "local-player-format-diagnostic-v1",
@@ -12,8 +13,11 @@
       "moduleIdentityNumber": 985731,
       "contentType": "video",
       "version": "0.1.0-beta.1",
+      "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.1.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.1.zip",
       "sha256": "4e7d4188d917f5a1f0d36f2a883be800b00bca1ee2b4adfecd84d6bc1e54335f",
+      "publishedAtMs": 1797003941000,
       "presentation": {
         "category": "Diagnostics",
         "purpose": "Public HLS control and unsupported-format DASH probe. Not an anime provider.",

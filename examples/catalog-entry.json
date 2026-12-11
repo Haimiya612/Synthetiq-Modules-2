@@ -13,5 +13,9 @@
     "language": "English",
     "recommended": false
   },
-  "changelog": ["Initial contribution."]
+  "changelog": [
+    "Initial contribution."
+  ],
+  "minAppVersion": "9.0.112",
+  "publishedAtMs": 1797003941000
 }

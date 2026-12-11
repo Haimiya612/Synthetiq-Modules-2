@@ -7,22 +7,26 @@ const rawBase = 'https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-
 const root = fileURLToPath(new URL('../', import.meta.url));
 
 export async function buildCatalog(input, modulesDir) {
-  const { schemaVersion, repositoryId, name, enabled, modules } = input;
+  const { schemaVersion, repositoryId, name, enabled, publishedAtMs, modules } = input;
   if (schemaVersion !== 1 || repositoryId !== 'synthetiq-modules-2' ||
       typeof name !== 'string' || !name.trim() || typeof enabled !== 'boolean' || !Array.isArray(modules)) {
     throw new Error('Invalid schemaVersion 1 catalog header.');
   }
+  if (!Number.isSafeInteger(publishedAtMs) || publishedAtMs <= 0) throw new Error('Invalid catalogue publication timestamp.');
   const seen = new Set();
   const output = [];
   for (const entry of modules) {
-    const { packageFile, packageUrl, sha256, moduleId, moduleIdentity, moduleIdentityNumber, moduleFamilyId, version, name: moduleName, contentType, ...extra } = entry;
-    if (packageUrl !== undefined || sha256 !== undefined || extra.signature !== undefined) {
+    const { packageFile, packageUrl, packagePath, sha256, minAppVersion, publishedAtMs: modulePublishedAtMs, moduleId, moduleIdentity, moduleIdentityNumber, moduleFamilyId, version, name: moduleName, contentType, ...extra } = entry;
+    if (packageUrl !== undefined || packagePath !== undefined || sha256 !== undefined || extra.signature !== undefined) {
       throw new Error('Use packageFile; URLs and checksums are generated. Do not copy upstream signatures.');
     }
     if ([moduleId, moduleIdentity, moduleFamilyId, moduleName].some(value => typeof value !== 'string' || !value.trim()) ||
         !Number.isSafeInteger(moduleIdentityNumber) || moduleIdentityNumber <= 0 ||
         contentType !== 'video' || typeof version !== 'string' || !/^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/.test(version)) {
       throw new Error('Invalid module identity, version, name, or content type: ' + moduleId);
+    }
+    if (typeof minAppVersion !== 'string' || !/^\d+\.\d+\.\d+$/.test(minAppVersion) || !Number.isSafeInteger(modulePublishedAtMs) || modulePublishedAtMs <= 0 || modulePublishedAtMs > publishedAtMs) {
+      throw new Error('Invalid module compatibility or publication metadata: ' + moduleId);
     }
     for (const key of ['id:' + moduleId, 'identity:' + moduleIdentity, 'number:' + moduleIdentityNumber]) {
       if (seen.has(key)) throw new Error('Duplicate module identity: ' + key);
@@ -39,10 +43,11 @@ export async function buildCatalog(input, modulesDir) {
       throw new Error('Not a nonempty ZIP package: ' + packageFile);
     }
     output.push({ moduleId, name: moduleName, moduleFamilyId, moduleIdentity, moduleIdentityNumber, contentType, version,
-      packageUrl: rawBase + encodeURIComponent(packageFile),
-      sha256: createHash('sha256').update(bytes).digest('hex'), ...extra });
+      minAppVersion, packageUrl: rawBase + encodeURIComponent(packageFile),
+      packagePath: new URL(rawBase + encodeURIComponent(packageFile)).pathname,
+      sha256: createHash('sha256').update(bytes).digest('hex'), publishedAtMs: modulePublishedAtMs, ...extra });
   }
-  return { schemaVersion, repositoryId, name, enabled, modules: output };
+  return { schemaVersion, repositoryId, name, enabled, publishedAtMs, modules: output };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
