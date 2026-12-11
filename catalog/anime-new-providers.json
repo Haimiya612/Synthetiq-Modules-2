@@ -59,8 +59,7 @@
   "counts": {
     "excluded-discovery-only": 5,
     "hold-source-qualification": 3,
-    "hold-possible-upstream-overlap": 1,
-    "priority-new-provider": 6,
+    "priority-new-provider": 7,
     "excluded-existing-modules-1": 5,
     "new-provider-backlog": 50
   },
@@ -75,7 +74,8 @@
     "anilight",
     "nekowatch",
     "anizone",
-    "anify"
+    "anify",
+    "kotoplay"
   ],
   "decisions": [
     {
@@ -105,8 +105,8 @@
     },
     {
       "candidateId": "kotoplay",
-      "state": "hold-possible-upstream-overlap",
-      "reason": "Related AniKoto reference; verify identity and source independence before any new module."
+      "state": "priority-new-provider",
+      "reason": "Possible AniKoto relationship is informational only; eligible for independent development without a duplicate hold. Confirmed identity collisions remain prohibited."
     },
     {
       "candidateId": "re-anime",
@@ -488,5 +488,6 @@
     ],
     "sharedRuntime": "src/anime/partner-v4-runtime.mjs",
     "runtimeScope": "Source-neutral proposed authorized JSON contract; synthetic fixtures only. Not a provider adapter or installable ZIP."
-  }
+  },
+  "duplicatePolicy": "Confirmed duplicates excluded; possible relationships informational and nonblocking. Historical unmatchedCount excludes related-reference-only cases."
 }

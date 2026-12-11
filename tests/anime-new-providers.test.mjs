@@ -7,9 +7,9 @@ test("new anime scope excludes Modules 1 identities and preserves historical foc
  assert.equal(plan.status,"active");assert.equal(old.status,"retired-existing-upstream-modules");
  assert.equal(plan.unmatchedCount,59);assert.deepEqual(plan.unmatchedByType,{anime:52,donghua:7});
  assert.equal(plan.decisions.length,70);assert.equal(plan.counts["excluded-existing-modules-1"],5);
- assert.equal(plan.counts["hold-possible-upstream-overlap"],1);assert.equal(plan.counts["excluded-discovery-only"],5);
- assert.equal(plan.firstBatch.length,6);
- for(const id of plan.firstBatch){const row=anime.providers.find(p=>p.id===id);assert.equal(row.upstreamReview.classification,"no-match-in-reviewed-indexes");assert.equal(row.developmentTrack.state,"priority-new-provider");assert.equal(row.enabled,false);}
+ assert.equal(plan.counts["hold-possible-upstream-overlap"]??0,0);assert.equal(plan.counts["excluded-discovery-only"],5);
+ assert.equal(plan.firstBatch.length,7);
+ for(const id of plan.firstBatch){const row=anime.providers.find(p=>p.id===id);assert.ok(["no-match-in-reviewed-indexes","related-reference-only"].includes(row.upstreamReview.classification));assert.equal(row.developmentTrack.state,"priority-new-provider");assert.equal(row.enabled,false);}
  for(const row of anime.providers.filter(p=>p.upstreamReview.classification==="upstream-name-match"))assert.equal(row.developmentTrack.state,"excluded-existing-modules-1");
  for(const m of pub.modules)assert.ok(!plan.modules1.allModuleIds.includes(m.moduleId));
  assert.deepEqual(experimental.animeCandidates,anime.providers);assert.deepEqual(experimental.modules,pub.modules);

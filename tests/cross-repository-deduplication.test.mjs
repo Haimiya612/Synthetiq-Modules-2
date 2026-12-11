@@ -14,8 +14,6 @@ function validateProviderSeparation(entries, registry, published) {
   function reserve(name,reason){for(const part of name.split(/\s*\/\s*/)){const key=normalized(part);if(key)reserved.set(key,reason);}}
   for(const m of upstream)reserve(m.name,"upstream "+m.moduleId);
   for(const m of registry.excludedProviderMatches)reserve(m.provider,"excluded "+m.upstreamModuleId);
-  for(const m of registry.possibleOverlapHold)reserve(m.provider,"hold "+m.upstreamModuleId);
-  for(const m of registry.groupedListingReview)reserve(m.provider,"hold grouped with "+m.relatedExcludedProvider);
   const localFields=new Map(),localNames=new Map();
   for(const m of entries){
     const owner=m.moduleId;
@@ -53,8 +51,8 @@ function cases(registry,local,published){
     ["unrelated reviewed provider accepted",validateProviderSeparation([...local,candidate],registry,published).length===0],
     ["upstream identity collision rejected",validateProviderSeparation([...local,{...candidate,moduleIdentity:registry.upstream.modules[0].moduleIdentity}],registry,published).some(s=>s.includes("upstream moduleIdentity collision"))],
     ["confirmed provider alias rejected",validateProviderSeparation([...local,{...candidate,presentation:{provider:{...candidate.presentation.provider,aliases:["Streaming Unity"]}}}],registry,published).some(s=>s.includes("provider overlap"))],
-    ["ambiguous alias held",validateProviderSeparation([...local,fresh("test-koto","Independent Brand","Anisuge")],registry,published).some(s=>s.includes("provider overlap (hold"))],
-    ["grouped listing held",validateProviderSeparation([...local,fresh("test-racz","Independent Brand","Racz")],registry,published).some(s=>s.includes("provider overlap (hold grouped"))],
+    ["ambiguous alias remains eligible",validateProviderSeparation([...local,fresh("test-koto","Independent Brand","Anisuge")],registry,published).length===0],
+    ["grouped listing remains eligible",validateProviderSeparation([...local,fresh("test-racz","Independent Brand","Racz")],registry,published).length===0],
     ["missing provider review rejected",validateProviderSeparation([...local,{...candidate,presentation:{}}],registry,published).some(s=>s.includes("requires canonical name"))],
     ["local duplicate provider rejected",validateProviderSeparation([...local,{...candidate,name:local[0].name}],registry,published).some(s=>s.includes("local provider-name overlap"))],
     ["out-of-scope category rejected",validateProviderSeparation([...local,{...candidate,presentation:{provider:{...candidate.presentation.provider,category:"Cartoon Streaming"}}}],registry,published).some(s=>s.includes("requires canonical name"))],

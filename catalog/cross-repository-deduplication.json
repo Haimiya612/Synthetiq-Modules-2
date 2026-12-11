@@ -563,44 +563,49 @@
       "basis": "Provider name match in current upstream index; host equivalence and playback not independently verified"
     }
   ],
-  "possibleOverlapHold": [
-    {
-      "provider": "KotoPlay / Anisuge",
-      "upstreamModuleId": "anikoto-v4",
-      "reason": "Existing repository review classifies as related only; verify identity before independent integration."
-    },
-    {
-      "provider": "StreameX",
-      "upstreamModuleId": "xstream-v1",
-      "reason": "Similar name only; no verified common source."
-    },
-    {
-      "provider": "FluxTV",
-      "upstreamModuleId": "synthetiq-anime-direct",
-      "reason": "Similar branding in stored candidate inventory only; no verified common source."
-    }
-  ],
   "groupedListingReview": [
     {
       "provider": "AniVault",
       "relatedExcludedProvider": "Miruro",
-      "reason": "FMHY groups them; verify provider equivalence before separate integration."
+      "reason": "FMHY groups them; verify provider equivalence before separate integration.",
+      "decision": "informational-nonblocking"
     },
     {
       "provider": "Racz",
       "relatedExcludedProvider": "Movy",
-      "reason": "FMHY groups them; verify provider equivalence before separate integration."
+      "reason": "FMHY groups them; verify provider equivalence before separate integration.",
+      "decision": "informational-nonblocking"
     }
   ],
   "policy": {
-    "preflight": "Refresh upstream and local indexes before each new module. Compare stable identities, digest, normalized provider labels and evidenced canonical origins or aliases, including upstream fallback providers. Exclude confirmed provider duplicates; hold ambiguous cases. Existing upstream module failure does not authorize duplication. Existing out-of-scope packages remain untouched.",
+    "preflight": "Refresh upstream and local indexes before each new module. Compare stable identities, digest, normalized provider labels and evidenced canonical origins or aliases, including upstream fallback providers. Exclude confirmed provider duplicates; keep ambiguous cases informational and nonblocking. Existing upstream module failure does not authorize duplication. Existing out-of-scope packages remain untouched.",
     "newProviderMeaning": "No match found is provisional, not proof of distinct ownership or successful playback.",
     "releaseGate": "Require actual search/details/episode/stream resolution, permitted media interface and separate playback acceptance; do not infer playback from index presence."
   },
   "limitations": [
-    "This is an advisory audit snapshot, not an automatically enforced CI guard.",
+    "Pinned regression gate rejects confirmed matches; ambiguous matches are advisory. Refresh upstream data before each release.",
     "Published indexes only; upstream private code and unlisted source aliases not exhaustively inspected.",
     "FMHY current listing and stored inventory differ; no complete live inventory reconciliation performed.",
     "No package execution, publication, deletion, or playback testing performed."
+  ],
+  "possibleOverlapAdvisories": [
+    {
+      "provider": "KotoPlay / Anisuge",
+      "upstreamModuleId": "anikoto-v4",
+      "reason": "Existing repository review classifies as related only; verify identity before independent integration.",
+      "decision": "informational-nonblocking"
+    },
+    {
+      "provider": "StreameX",
+      "upstreamModuleId": "xstream-v1",
+      "reason": "Similar name only; no verified common source.",
+      "decision": "informational-nonblocking"
+    },
+    {
+      "provider": "FluxTV",
+      "upstreamModuleId": "synthetiq-anime-direct",
+      "reason": "Similar branding in stored candidate inventory only; no verified common source.",
+      "decision": "informational-nonblocking"
+    }
   ]
 }

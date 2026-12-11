@@ -376,9 +376,9 @@
         "releaseWarning": "Same upstream version has different public and testing digests. Retain the distinct archive identities."
       },
       "developmentTrack": {
-        "state": "hold-possible-upstream-overlap",
+        "state": "priority-new-provider",
         "baseline": "e9f53c72cf3a9365a6402c10a3964883c1f4467e",
-        "reason": "Related AniKoto reference; verify identity and source independence before any new module."
+        "reason": "Possible AniKoto relationship is informational only; eligible for independent development without a duplicate hold. Confirmed identity collisions remain prohibited."
       }
     },
     {
