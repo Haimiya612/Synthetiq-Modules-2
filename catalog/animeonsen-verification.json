@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "provider": "AnimeOnsen",
+  "baseline": "76ca872b780b100167a249b17aab5c378ba28255",
+  "recoveredFrom": "e4a6b7886769ef393fd70355aae7ad10fe15fbf0",
+  "historicalCatalogue": {
+    "renderedCards": 240,
+    "notReverifiedInNativeRuntime": true
+  },
+  "localVerification": {
+    "node": "22.16.0",
+    "baselineBlobHashes": "6/6 PASS",
+    "recoveredBlobHashes": "2/2 PASS",
+    "syntax": "PASS",
+    "npmTest": "10/10 PASS",
+    "npmCheck": "PASS",
+    "remoteCIRunsInitiated": 0
+  },
+  "providerVerification": {
+    "publicCatalogueAPI": "HTTP 401 Unauthorized on ordinary unauthenticated request",
+    "episodeExtraction": "BLOCKED",
+    "nativePlayback": "NOT TESTED; reported DASH not documented in Player HLS/MP4 contract",
+    "discovery": "NOT IMPLEMENTED",
+    "package": "NOT BUILT",
+    "publication": "NOT PUBLISHED"
+  },
+  "limitations": [
+    "Direct local network DNS unavailable; exact inputs reconstructed and Git blob hashes verified.",
+    "Metadata parser restored only. No authorization workaround or guessed media reference. Main index remains disabled and empty."
+  ]
+}
