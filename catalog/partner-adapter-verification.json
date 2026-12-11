@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "baseline": "d00c3713f550443270fa11f688e78439a03cf012",
+  "scope": "Reusable authorized JSON catalogue adapter and local V4 package builder; not a provider module",
+  "candidate": {
+    "name": "Re:ANIME",
+    "inventory": "https://fmhy.net/video",
+    "observedPublicHomepage": "https://www.re-anime.live/",
+    "upstreamComparison": "45 upstream module entries inspected; no exact Re:ANIME or AniDream display-name match",
+    "catalogueObservation": "Public title catalogue visible; third-party hosted media per homepage",
+    "nativePlaybackInterface": "NOT VERIFIED",
+    "publication": "NOT PUBLISHED"
+  },
+  "verification": {
+    "baselineGitBlobs": "13/13 PASS",
+    "baselineTests": "14/14 PASS",
+    "newAdapterTests": "10/10 PASS",
+    "fullRepositoryTests": "24/24 PASS",
+    "signedCatalogueCheck": "PASS",
+    "standaloneV4ZipAndVmHandlers": "PASS",
+    "generatedHlsDecodeAndSeek": "PASS",
+    "generatedMp4DecodeAndSeek": "PASS",
+    "actualProviderPlayback": "NOT TESTED",
+    "officialStaticTester": "NOT TESTED",
+    "iosAcceptance": "NOT TESTED",
+    "remoteCiRunsInitiated": 0
+  },
+  "limitations": [
+    "Direct local network DNS unavailable; original repository inputs reconstructed and Git blob hashes checked.",
+    "Schema is an integration proposal, not an observed third-party API.",
+    "Existing signed catalogue, bundle and module ZIP remain unchanged."
+  ]
+}

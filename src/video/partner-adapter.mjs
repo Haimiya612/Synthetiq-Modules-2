@@ -1,0 +1,82 @@
+// Adapter for an explicitly authorized, provider-operated JSON catalogue.
+// This is an integration library, not a published provider or a resolver for arbitrary sites.
+export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins, fetcher, now = Date.now}) {
+  const limit = 1048576;
+  const ttl = 60_000;
+  // Deliberately use a strict HTTPS subset, without a browser URL dependency.
+  function parse(value) {
+    if(typeof value !== 'string' || value.length > 4096 || /[\s\\#\x00-\x1f\x7f]/.test(value)) throw Error('Invalid URL');
+    const m=/^https:\/\/([a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+)(\/[^?]*|)(\?[^#]*|)$/.exec(value);
+    if(!m || !/[a-z]/.test(m[1].split('.').pop())) throw Error('Unexpected URL origin or credentials');
+    return {origin:'https://'+m[1],path:m[2],search:m[3]};
+  }
+  function url(value, origins) {
+    if(!origins.includes(parse(value).origin)) throw Error('Unexpected URL origin or credentials');
+    return value;
+  }
+  const base = parse(catalogueUrl);
+  const origin = base.origin;
+  const endpoint = url(catalogueUrl, [origin]);
+  if(base.search || !Array.isArray(mediaOrigins) || !mediaOrigins.length || !Array.isArray(artworkOrigins) || typeof fetcher !== 'function') throw Error('Invalid adapter configuration');
+  const origins = values => values.map(value => {
+    const u = parse(value);
+    if(u.search || (u.path && u.path!=='/')) throw Error('Expected HTTPS origin');
+    return u.origin;
+  });
+  const media = origins(mediaOrigins), art = origins(artworkOrigins);
+  const str = (v, max=400) => {if(typeof v !== 'string' || !v.trim() || v.length > max) throw Error('Invalid text'); return v.trim();};
+  const key = v => {if(typeof v !== 'string' || !/^[A-Za-z0-9_-]{1,100}$/.test(v)) throw Error('Invalid stable ID'); return v;};
+  const ref = (id, ep) => origin + '/#partner-title=' + key(id) + (ep === undefined ? '' : '&episode=' + key(ep));
+  const pageSize = 20;
+  let cache, pending;
+  async function getCatalogue(fresh = false) {
+    if(!fresh && cache && now() - cache.at < ttl) return cache.rows;
+    if(pending) return pending;
+    const task = (async()=>{
+      const r = await fetcher(endpoint, {Accept:'application/json'}, 'GET', null, {followRedirects:false,maxBytesHint:limit});
+      if(!r.ok || r.status < 200 || r.status >= 300) throw Error('Provider HTTP '+r.status);
+      if(r.bodyDropped || r.bodyBytes > limit) throw Error('Catalogue too large');
+      const raw = await r.text();
+      if(typeof raw !== 'string' || raw.length > limit) throw Error('Catalogue too large');
+      const data = JSON.parse(raw);
+      if(data.schemaVersion !== 1 || !Array.isArray(data.titles) || data.titles.length > 500) throw Error('Invalid provider catalogue schema');
+      const ids = new Set();
+      const rows = data.titles.map(t=>{
+        const id=key(t.id); if(ids.has(id)) throw Error('Duplicate title ID'); ids.add(id);
+        if(!Array.isArray(t.episodes) || t.episodes.length > 500) throw Error('Invalid episode list');
+        const epIds=new Set(), numbers=new Set();
+        const episodes=t.episodes.map(e=>{
+          const eid=key(e.id); if(epIds.has(eid))throw Error('Duplicate episode ID'); epIds.add(eid);
+          if(!Number.isSafeInteger(e.number)||e.number<1||numbers.has(e.number))throw Error('Invalid episode number'); numbers.add(e.number);
+          if(!e.audio || typeof e.audio!=='object' || Array.isArray(e.audio) || Object.keys(e.audio).some(k=>k!=='sub'&&k!=='dub'))throw Error('Invalid audio declaration');
+          const audio={};
+          for(const [lang,s] of Object.entries(e.audio)){
+            if(!s || !['hls','mp4'].includes(s.streamType)) throw Error('Unsupported native media format');
+            const source=url(s.url,media);
+            if(parse(source).search) throw Error('Expiring or tokenized URLs require a dedicated authorized resolver');
+            if(!Array.isArray(s.subtitles)||s.subtitles.length>30)throw Error('Invalid subtitle list');
+            const subtitles=s.subtitles.map(c=>({url:url(c.url,media),label:str(c.label,80),lang:str(c.lang,32),kind:'subtitles',headers:{}}));
+            audio[lang]={url:source,streamType:s.streamType,headers:{},subtitles,isLive:false};
+          }
+          if(!Object.keys(audio).length)throw Error('No supported audio route');
+          return {id:eid,number:e.number,title:str(e.title),audio};
+        }).sort((a,b)=>a.number-b.number);
+        if(!episodes.length)throw Error('No episodes');
+        return {id,title:str(t.title),description:str(t.description,4000),image:t.image?url(t.image,art):'',episodes};
+      });
+      cache={at:now(),rows};return rows;
+    })();
+    pending=task;
+    try{return await task;}finally{if(pending===task)pending=undefined;}
+  }
+  const card = t => ({id:ref(t.id),href:ref(t.id),title:t.title,image:t.image});
+  const findTitle = (rows,r) => {const t=rows.find(x=>ref(x.id)===r);if(!t)throw Error('Unknown title reference');return t;};
+  return {
+    async searchResults(q){q=String(q??'').trim().toLowerCase();return q?(await getCatalogue()).filter(t=>t.title.toLowerCase().includes(q)).slice(0,120).map(card):[];},
+    async extractDetails(r){const t=findTitle(await getCatalogue(),r);return {...card(t),description:t.description};},
+    async extractEpisodes(r){const t=findTitle(await getCatalogue(),r);return t.episodes.map(e=>({number:e.number,href:ref(t.id,e.id),title:e.title,subAvailable:!!e.audio.sub,dubAvailable:!!e.audio.dub}));},
+    async extractStreamUrl(r,lang='sub',fresh=false){if(!['sub','dub'].includes(lang))throw Error('Unsupported audio selection');for(const t of await getCatalogue(fresh===true)){const e=t.episodes.find(x=>ref(t.id,x.id)===r);if(e){if(!e.audio[lang])throw Error('Requested audio unavailable');return JSON.parse(JSON.stringify(e.audio[lang]));}}throw Error('Unknown episode reference');},
+    async discoveryHome(){const rows=await getCatalogue();return {sections:rows.length?[{id:'catalogue',title:'Catalogue',style:'row',items:rows.slice(0,pageSize).map(card)}]:[]};},
+    async discoveryFeed(feed,page){if(feed!=='catalogue'||!Number.isSafeInteger(page)||page<1||page>1_000_000)throw Error('Invalid feed request');const rows=await getCatalogue();return {items:rows.slice((page-1)*pageSize,page*pageSize).map(card),page,hasMore:page*pageSize<rows.length};}
+  };
+}
