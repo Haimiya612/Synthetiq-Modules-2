@@ -1,0 +1,38 @@
+{
+  "baseline": "95d90a433d64fbbc4cd477df15486e041125625c",
+  "scope": "Public search metadata only",
+  "hypotheses": {
+    "q": "recognized",
+    "keyword": "ignored",
+    "query": "ignored"
+  },
+  "publicPageParserChecks": [
+    {
+      "type": "matching",
+      "status": 200,
+      "total": 2,
+      "items": 2
+    },
+    {
+      "type": "nonmatching",
+      "status": 200,
+      "total": 0,
+      "items": 0
+    }
+  ],
+  "localVerification": {
+    "baselineBlobMatches": "19/19",
+    "node": "22.16.0",
+    "npmTest": "45/45 PASS",
+    "npmCheck": "PASS",
+    "syntax": "PASS",
+    "originalModuleAndBundleCRC": "PASS",
+    "remoteWorkflowsUsed": 0
+  },
+  "limitations": [
+    "Search returns the observed first result page, capped at 120 titles; broader result pagination not verified.",
+    "Fetched connector HTML is not native Player fetchv2 verification. Direct local DNS unavailable.",
+    "No authorized episode/media integration established; no Re:ANIME package published."
+  ],
+  "releaseUnchanged": true
+}

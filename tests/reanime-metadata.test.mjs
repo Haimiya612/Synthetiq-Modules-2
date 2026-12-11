@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parseHome,parseDetails} from '../src/anime/reanime-metadata.mjs';
+import {parseHome,parseDetails,parseSearch} from '../src/anime/reanime-metadata.mjs';
 const origin='https://www.re-anime.live';
 const poster='/public/uploads/animes/posters/original-poster.webp';
 const ref=origin+'/details/original';
@@ -26,8 +26,8 @@ function fixture(options={}) {
   return {adapter,requests,advance:n=>time+=n};
 }
 test('homepage search deduplicates titles, handles Unicode, and ranks exact matches first',async()=>{
-  const {adapter,requests}=fixture();assert.deepEqual(await adapter.searchResults(' '),[]);assert.equal(requests.length,0);
-  const [result]=await adapter.searchResults('Ｏｒｉｇｉｎａｌ & Friends');assert.equal(result.id,ref);assert.equal((await adapter.searchResults('original')).length,1);assert.deepEqual(await adapter.searchResults('not-in-home'),[]);
+  const {adapter,requests}=fixture();assert.deepEqual(await adapter.searchHomepage(' '),[]);assert.equal(requests.length,0);
+  const [result]=await adapter.searchHomepage('Ｏｒｉｇｉｎａｌ & Friends');assert.equal(result.id,ref);assert.equal((await adapter.searchHomepage('original')).length,1);assert.deepEqual(await adapter.searchHomepage('not-in-home'),[]);
 });
 test('discovery pagination is one-based and bounded to observed section cards',async()=>{
   const {adapter}=fixture();const p1=await adapter.discoveryFeed('new',1),p2=await adapter.discoveryFeed('new',2),p3=await adapter.discoveryFeed('new',3);
@@ -35,7 +35,7 @@ test('discovery pagination is one-based and bounded to observed section cards',a
   await assert.rejects(adapter.discoveryFeed('new',0),/Invalid/);await assert.rejects(adapter.discoveryFeed('fake',1),/Invalid/);
 });
 test('overlapping reads coalesce and refresh after TTL, including rollback of clock',async()=>{
-  const f=fixture(),a=f.adapter;await Promise.all([a.discoveryHome(),a.searchResults('original'),a.discoveryFeed('new',1)]);assert.equal(f.requests.length,1);
+  const f=fixture(),a=f.adapter;await Promise.all([a.discoveryHome(),a.searchHomepage('original'),a.discoveryFeed('new',1)]);assert.equal(f.requests.length,1);
   f.advance(1001);await a.discoveryHome();assert.equal(f.requests.length,2);f.advance(-2000);await a.discoveryHome();assert.equal(f.requests.length,3);
 });
 test('returned cards cannot mutate the metadata cache',async()=>{
@@ -57,4 +57,31 @@ test('dropped, oversized and invalid bodies fail without reading dropped text',a
 test('failed pending read clears and permits explicit retry',async()=>{
   let count=0;const a=createMetadataAdapter({fetcher:async()=>{if(++count===1)return {ok:false,status:503};return {ok:true,status:200,text:async()=>home(card(),'')};}});
   await assert.rejects(a.discoveryHome(),/503/);assert.equal((await a.discoveryHome()).sections[0].items.length,1);assert.equal(count,2);
+});
+
+const searchPage=(total,contents,extra='')=>`<main><h1>Search anime</h1><span id="results-count">${total}</span> results found<div id="results-area"><div>${contents}</div></div>${extra}</main>`;
+test('public search parses result region only and preserves provider ranking',()=>{
+  const result=parseSearch(searchPage(3,card('/details/second',poster,'Second')+card()+card(),card('/details/unrelated',poster,'Other')));
+  assert.deepEqual(result.items.map(x=>x.title),['Second','Original & Friends']);assert.equal(result.total,3);
+});
+test('confirmed zero results differ from missing or inconsistent markup',()=>{
+  assert.deepEqual(parseSearch(searchPage(0,'No anime found.')),{items:[],total:0});
+  assert.throws(()=>parseSearch(searchPage(3,'')),/count does not match/);
+  assert.throws(()=>parseSearch(searchPage(0,card())),/count does not match/);
+  assert.throws(()=>parseSearch('<main>Loading...</main>'),/result count/);
+  assert.throws(()=>parseSearch('<main><span id="results-count">1</span></main>'),/result area/);
+});
+test('search requests the observed public query and returns titles outside homepage',async()=>{
+  const requests=[];const a=createMetadataAdapter({fetcher:async(...args)=>{requests.push(args);return {ok:true,status:200,text:async()=>searchPage(1,card('/details/outside-home',poster,'Outside Home'))};}});
+  assert.deepEqual(await a.searchResults(' '),[]);assert.equal(requests.length,0);
+  const [result]=await a.searchResults('Ｏｕｔｓｉｄｅ & Home');assert.equal(result.id,origin+'/details/outside-home');
+  assert.equal(requests[0][0],origin+'/search?q=outside%20%26%20home');assert.equal(requests[0][4].followRedirects,false);
+});
+test('search failures do not silently fall back to homepage',async()=>{
+  let count=0;const a=createMetadataAdapter({fetcher:async()=>{count++;return {ok:false,status:403};}});
+  await assert.rejects(a.searchResults('Original'),/HTTP 403/);assert.equal(count,1);
+});
+test('search rejects malformed or ambiguous result areas',()=>{
+  assert.throws(()=>parseSearch('<main><span id="results-count">1</span><div id="results-area">'+card()+'</main>'),/Incomplete/);
+  assert.throws(()=>parseSearch(searchPage(1,card(),'<div id="results-area"></div>')),/ambiguous/);
 });

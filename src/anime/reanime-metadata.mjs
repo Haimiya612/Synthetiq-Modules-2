@@ -77,13 +77,34 @@ export function parseDetails(html,ref) {
   return {id:href,href,title,image,description:text(description[2]).slice(0,4000)};
 }
 
-// Metadata only: search is explicitly limited to the public homepage snapshot.
+// Parse the observed public search result region, not navigation or player links.
+export function parseSearch(html) {
+  const body=main(html);
+  const counts=[...body.matchAll(/<span\b([^>]*)>\s*(\d+)\s*<\/span\s*>/gi)].filter(m=>attr(m[1],'id')==='results-count');
+  if(counts.length!==1)throw Error('Missing or ambiguous search result count');
+  const total=Number(counts[0][2]);
+  if(!Number.isSafeInteger(total))throw Error('Invalid search result count');
+  const starts=[...body.matchAll(/<div\b([^>]*)>/gi)].filter(m=>attr(m[1],'id')==='results-area');
+  if(starts.length!==1)throw Error('Missing or ambiguous search result area');
+  const tail=body.slice(starts[0].index+starts[0][0].length);
+  let depth=1,end=-1;
+  for(const tag of tail.matchAll(/<\/?div\b[^>]*>/gi)){
+    depth+=tag[0].startsWith('</')?-1:1;
+    if(depth===0){end=tag.index;break;}
+  }
+  if(end<0)throw Error('Incomplete search result area');
+  const items=cards(tail.slice(0,end));
+  if((total>0&&items.length===0)||items.length>total)throw Error('Search result count does not match parsed cards');
+  return {items:items.slice(0,120),total};
+}
+
+// Metadata only: searchResults queries the public site; searchHomepage filters the snapshot.
 // This adapter is not a complete Player video module and is not published.
 export function createMetadataAdapter({fetcher, now=Date.now, ttlMs=60_000, pageSize=20}={}) {
   if(typeof fetcher!=='function'||typeof now!=='function'||!Number.isSafeInteger(ttlMs)||ttlMs<0||ttlMs>300_000||!Number.isSafeInteger(pageSize)||pageSize<1||pageSize>30)throw Error('Invalid metadata adapter configuration');
   let cache, pending;
   async function getHtml(href) {
-    if(href!==origin+'/'&&detailRef(href)!==href)throw Error('Unexpected metadata reference');
+    if(href!==origin+'/'&&detailRef(href)!==href&&!href.startsWith(origin+'/search?q='))throw Error('Unexpected metadata reference');
     const r=await fetcher(href,{Accept:'text/html'},'GET',null,{followRedirects:false,maxBytesHint:2_000_000});
     if(!r||!r.ok||r.status<200||r.status>=300)throw Error('Metadata HTTP '+(r?.status??0));
     if(r.finalUrlKnown&&r.finalUrl!==href)throw Error('Unexpected metadata redirect');
@@ -110,6 +131,12 @@ export function createMetadataAdapter({fetcher, now=Date.now, ttlMs=60_000, page
       return clone({items:s.items.slice((page-1)*pageSize,page*pageSize),page,hasMore:page*pageSize<s.items.length});
     },
     async searchResults(query){
+      if(typeof query!=='string'||query.length>400)throw Error('Invalid search query');
+      const q=normalized(query);if(!q)return [];
+      const url=origin+'/search?q='+encodeURIComponent(q);
+      return parseSearch(await getHtml(url)).items;
+    },
+    async searchHomepage(query){
       if(typeof query!=='string'||query.length>400)throw Error('Invalid search query');
       const q=normalized(query);if(!q)return [];
       const unique=new Map();
