@@ -18,7 +18,7 @@ async function runtime(t, overrides={}){
  const entries=execFileSync('unzip',['-Z1',archive],{encoding:'utf8'}).trim().split('\n');assert.deepEqual(entries,[manifest.id+'/module.json',manifest.id+'/index.js']);
  const m=JSON.parse(execFileSync('unzip',['-p',archive,entries[0]],{encoding:'utf8'}));assert.deepEqual(m,manifest);
  const requests=[];const docs={[origin+'/']:home,[origin+'/search?q=original']:search,[ref]:details(),[watch]:listing,...overrides};
- const c=createContext({fetchv2:async(url)=>{requests.push(url);return {ok:typeof docs[url]==='string',status:typeof docs[url]==='string'?200:404,text:async()=>docs[url]};}});
+ const c=createContext({fetchv2:async(url)=>{requests.push(url);if(docs[url]&&typeof docs[url]==='object')return docs[url];return {ok:typeof docs[url]==='string',status:typeof docs[url]==='string'?200:404,text:async()=>docs[url]};}});
  assert.equal(runInContext('typeof URL',c),'undefined');runInContext(execFileSync('unzip',['-p',archive,entries[1]],{encoding:'utf8'}),c);
  return {c,requests};
 }
@@ -32,4 +32,24 @@ test('episode handler rejects unrelated links and performs no guessed request',a
 });
 test('unavailable listing fails explicitly',async t=>{
  const {c}=await runtime(t,{[watch]:null});await assert.rejects(c.extractEpisodes(ref),/Metadata HTTP 404/);
+});
+
+test('home failure exposes diagnostic card, not fake catalogue; search remains independent',async t=>{
+ const {c}=await runtime(t,{[origin+'/']:{ok:false,status:403,bodyBytes:42,contentType:'text/html',text:async()=>{throw Error('must not read');}}});
+ const h=await c.discoveryHome();assert.equal(h.sections[0].id,'runtime-qa');assert.match(h.sections[0].title,/unavailable/);
+ const q=h.sections[0].items[0];assert.match((await c.extractDetails(q.href)).description,/home: HTTP_403/);
+ assert.equal((await c.searchResults('original'))[0].id,ref);
+ assert.match((await c.extractDetails(q.href)).description,/search: PASS/);
+ assert.equal((await c.extractEpisodes(q.href)).length,0);
+});
+test('explicit runtime qa works without transport and exposes only safe metadata',async t=>{
+ const {c,requests}=await runtime(t,{[origin+'/']:{ok:true,status:200,bodyDropped:true,bodyBytes:2000001,contentType:'text/html',headers:{secret:'never-show'},text:async()=>{throw Error('secret');}}});
+ const [q]=await c.searchResults('runtime qa');assert.equal(requests.length,0);assert.match((await c.extractDetails(q.href)).description,/home: NOT RUN/);
+ await c.discoveryHome();const report=(await c.extractDetails(q.href)).description;assert.match(report,/BODY_DROPPED/);assert.doesNotMatch(report,/never-show|secret/);
+ assert.equal((await c.discoveryFeed('runtime-qa',1)).items.length,1);assert.equal((await c.discoveryFeed('runtime-qa',2)).items.length,0);
+});
+test('classifies invalid HTML and independent search parser failure',async t=>{
+ const {c}=await runtime(t,{[origin+'/']:'<html>shell</html>',[origin+'/search?q=original']:'<main></main>'});
+ await c.discoveryHome();await assert.rejects(c.searchResults('original'),/NO_SEARCH_COUNT/);
+ const [q]=await c.searchResults('runtime qa');const report=(await c.extractDetails(q.href)).description;assert.match(report,/MISSING_MAIN/);assert.match(report,/NO_SEARCH_COUNT/);
 });

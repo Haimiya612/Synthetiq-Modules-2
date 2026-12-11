@@ -1,0 +1,42 @@
+{
+  "baseline": "337a3f95703498469868b9fdc1e92c0fd4d8d4dc",
+  "moduleId": "reanime-v1",
+  "version": "0.1.0-beta.2",
+  "bundleVersion": 4,
+  "previousDeviceAcceptance": {
+    "repositoryImport": "PASS",
+    "moduleInstallation": "PASS",
+    "homepage": "FAIL",
+    "search": "FAIL (owner report)",
+    "coverArtwork": "BLOCKED",
+    "titleDetails": "BLOCKED",
+    "episodeListing": "BLOCKED"
+  },
+  "scope": "Runtime QA for metadata beta; not a playback implementation or confirmed fix",
+  "local": {
+    "npmTest": "55/55 PASS",
+    "npmCheck": "PASS",
+    "zipCRC": "PASS",
+    "signedBundle": "PASS",
+    "workflowRunsInitiated": 0
+  },
+  "diagnostic": {
+    "query": "runtime qa",
+    "networkIndependentCard": true,
+    "reportFields": [
+      "outcome",
+      "HTTP status",
+      "response bytes",
+      "bodyDropped",
+      "MIME",
+      "JavaScript capability types"
+    ],
+    "rawResponseData": false
+  },
+  "nativeAcceptance": "NOT TESTED",
+  "limitations": [
+    "Direct provider DNS unavailable in local environment.",
+    "Runtime report state may reset when Player creates a new JS context.",
+    "No playback implemented. Failed homepage returns a clearly labelled diagnostic section only; no fabricated titles."
+  ]
+}
