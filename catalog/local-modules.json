@@ -11,18 +11,18 @@
       "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
       "moduleIdentityNumber": 985731,
       "contentType": "video",
-      "version": "0.1.0-beta.1",
-      "packageFile": "player-format-diagnostic-0.1.0-beta.1.zip",
+      "version": "0.1.0-beta.2",
+      "packageFile": "player-format-diagnostic-0.1.0-beta.2.zip",
       "presentation": {
         "category": "Diagnostics",
-        "purpose": "Public HLS control and unsupported-format DASH probe. Not an anime provider.",
+        "purpose": "Public HLS/DASH baseline and independent original bridge fMP4 HLS and MP4 controls. Device playback acceptance pending; not an anime provider.",
         "recommended": false
       },
       "changelog": [
-        "Initial device playback diagnostic beta. DASH support deliberately unverified."
+        "Preserve the original HLS and DASH tests; add original MKV-derived bridge HLS and direct MP4 tests using the existing V4 resolver, pinned manifest and exact HLS text. Native public binary playback remains unverified."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797022390407
+      "publishedAtMs": 1797116401525
     },
     {
       "moduleId": "reanime-v1",
@@ -46,5 +46,5 @@
       "publishedAtMs": 1797107155044
     }
   ],
-  "publishedAtMs": 1797107155044
+  "publishedAtMs": 1797116401525
 }

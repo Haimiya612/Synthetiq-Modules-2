@@ -1,0 +1,24 @@
+{
+  "baseline": "74bf9379052749628250abcfca1a5097d1c93303",
+  "scope": "Diagnostic-only release; existing Re:ANIME package retained byte-for-byte; no actual FlixCloud input",
+  "checks": {
+    "localNodeTests": "PASS 4/4",
+    "syntax": "PASS",
+    "localDiagnosticZip": "PASS",
+    "exactLocalDiagnosticSHA256": "PASS",
+    "originalReanimePackageSHA256": "PASS",
+    "publicFixtureManifestAndHLS": "PASS HTTP 200 (prior verification)",
+    "publisherSignatures": "PASS local Node ECDSA P-256 signing and verification against existing public key",
+    "nativeDevice": "NOT TESTED",
+    "publicBinaryDelivery": "NOT VERIFIED",
+    "liveFlixCloud": "BLOCKED",
+    "fullNpm": "BLOCKED direct GitHub DNS"
+  },
+  "fixtureRevision": "74bf9379052749628250abcfca1a5097d1c93303",
+  "bundleVersion": 18,
+  "deviceCases": [
+    "03 - Bridge fMP4 HLS",
+    "04 - Bridge direct MP4"
+  ],
+  "workflowDispatches": 0
+}
