@@ -26,25 +26,25 @@
     },
     {
       "moduleId": "reanime-v1",
-      "name": "Re:ANIME · Metadata Beta",
+      "name": "Re:ANIME · Discovery Beta",
       "moduleFamilyId": "reanime-v1",
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.4",
-      "packageFile": "reanime-0.1.0-beta.4.zip",
+      "version": "0.1.0-beta.5",
+      "packageFile": "reanime-0.1.0-beta.5.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Temporary recovery: provider paused; no live catalogue or playback.",
+        "purpose": "Discovery-only beta; native catalogue not verified, episodes and playback unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Temporary recovery: pause all provider requests after device-reported infinite loading. Search, catalogue, episodes and playback unavailable."
+        "Restore guarded public metadata discovery with bounded requests and diagnostics. Native runtime unverified; episodes and playback unavailable."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797059906818
+      "publishedAtMs": 1797084045290
     }
   ],
-  "publishedAtMs": 1797059906818
+  "publishedAtMs": 1797084045290
 }

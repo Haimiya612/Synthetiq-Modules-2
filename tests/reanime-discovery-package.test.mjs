@@ -1,0 +1,25 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile,mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import vm from 'node:vm';
+import {build,manifest} from '../scripts/build-reanime-discovery.mjs';
+const base='https://www.re-anime.live';
+const ref=base+'/details/fixture';
+const card='<a href="/details/fixture"><img src="/public/uploads/animes/posters/fixture.webp" alt="Fixture title"><h3>Fixture title</h3></a>';
+const home='<main><h2>New on Site</h2>'+card+'<h2>Top Trending</h2>'+card+'</main>';
+const search='<main><span id="results-count">1</span><div id="results-area">'+card+'</div></main>';
+const details='<main><h1>Fixture title</h1><img src="/public/uploads/animes/posters/fixture.webp" alt="Fixture title"><p class="leading-6">Original fixture metadata.</p></main>';
+const response=(body)=>({ok:true,status:200,bodyBytes:body.length,text:async()=>body});
+const read=async()=>{const p=await mkdtemp(join(tmpdir(),'reanime-test-'));try{const file=join(p,'test.zip');await build(file);const list=execFileSync('unzip',['-Z1',file],{encoding:'utf8'}).trim().split('\n');assert.deepEqual(list,['reanime-v1/module.json','reanime-v1/index.js']);assert.deepEqual(JSON.parse(execFileSync('unzip',['-p',file,list[0]],{encoding:'utf8'})),manifest);return execFileSync('unzip',['-p',file,list[1]],{encoding:'utf8'});}finally{await rm(p,{recursive:true,force:true});}};
+const script=await read();
+function context(fetchv2,timers=true,quick=false){const env={fetchv2};if(timers){env.setTimeout=quick?((cb,ms)=>setTimeout(cb,Math.min(ms,25))):setTimeout;env.clearTimeout=clearTimeout;}const ctx=vm.createContext(env);vm.runInContext(script,ctx,{timeout:1000});return ctx;}
+const plain=x=>JSON.parse(JSON.stringify(x));
+test('actual ZIP exposes required handlers and preserves module identity',()=>{const ctx=context(()=>{throw Error('Unexpected request');});for(const name of ['searchResults','extractDetails','extractEpisodes','extractStreamUrl','discoveryHome','discoveryFeed'])assert.equal(typeof ctx[name],'function');assert.equal(manifest.moduleIdentityNumber,985732);assert.equal(manifest.config.capabilities.discovery_v1,true);assert.equal(manifest.moduleVersion,'0.1.0-beta.5');});
+test('actual package parses home, feed, search and details through one guarded fetcher',async()=>{const seen=[];const ctx=context(async(url)=>{seen.push(url);return response(url===base+'/'?home:url===ref?details:search);});const h=plain(await ctx.discoveryHome());assert.equal(h.sections[0].items[0].href,ref);assert.equal(h.sections[0].items[0].image,base+'/public/uploads/animes/posters/fixture.webp');assert.equal(h.sections[1].title,'Top Trending');assert.equal((await ctx.discoveryFeed('new',1)).items.length,1);assert.equal((await ctx.discoveryFeed('new',2)).items.length,0);assert.equal((await ctx.searchResults('fixture'))[0].id,ref);assert.equal((await ctx.searchResults('unrelated')).length,0);assert.match((await ctx.extractDetails(ref)).description,/Original fixture/);assert.deepEqual(seen,[base+'/',base+'/search?q=fixture',base+'/search?q=unrelated',ref]);});
+test('missing timers makes no network requests and shows status',async()=>{let calls=0;const ctx=context(()=>{calls++;},false);const h=await ctx.discoveryHome();assert.equal(h.sections[0].id,'runtime-qa');assert.match((await ctx.extractDetails(h.sections[0].items[0].href)).description,/DEADLINE_UNAVAILABLE/);assert.equal(calls,0);});
+test('HTTP 200 without main produces diagnostic and stops requests',async()=>{let calls=0;const ctx=context(async()=>{calls++;return response('<html>shell</html>');});const h=await ctx.discoveryHome();assert.equal(h.sections[0].id,'runtime-qa');assert.match((await ctx.extractDetails(h.sections[0].items[0].href)).description,/MISSING_MAIN/);await ctx.discoveryHome();assert.equal(calls,1);});
+test('concurrent home calls share one request and simulated timeout settles',async()=>{let calls=0;const ctx=context(()=>{calls++;return new Promise(()=>{});},true,true);const results=await Promise.all(Array.from({length:50},()=>ctx.discoveryHome()));assert.equal(calls,1);assert.ok(results.every(h=>h.sections[0].id==='runtime-qa'));assert.match((await ctx.extractDetails(results[0].sections[0].items[0].href)).description,/METADATA_DEADLINE/);});
+test('no fabricated playable episodes and no media network access',async()=>{let calls=0;const ctx=context(()=>{calls++;});assert.equal((await ctx.extractEpisodes(ref)).length,0);await assert.rejects(ctx.extractStreamUrl(ref,'sub'),/authorized playback/);assert.equal(calls,0);});

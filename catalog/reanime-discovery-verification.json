@@ -1,0 +1,28 @@
+{
+  "moduleVersion": "0.1.0-beta.5",
+  "bundleVersion": 7,
+  "baseline": "6d692dd211b74acf13af3ec65d90391ecad6d2c6",
+  "releaseDecision": "Owner explicitly requested public discovery-only beta after disclosure of unverified native runtime and blocked full regression. Not a working streaming release.",
+  "checks": {
+    "focusedLocalTests": "17 PASS",
+    "syntax": "PASS",
+    "zipIntegrity": "PASS",
+    "signedCatalogue": "PASS",
+    "packageHashes": "PASS",
+    "externalHomepageParser": "PASS (22 cards, 18 unique titles)",
+    "nativeDiscovery": "NOT TESTED",
+    "nativeTimerExecution": "NOT TESTED",
+    "fullRepositoryRegression": "BLOCKED (direct checkout DNS unavailable)",
+    "fullSiteSearch": "NOT VERIFIED; filters first search page only",
+    "episodePlayback": "NOT IMPLEMENTED",
+    "workflowFiles": 0,
+    "workflowsDispatched": 0
+  },
+  "limitations": [
+    "JS deadline cannot cancel a native operation; non-yielding native bridge can still stall.",
+    "Discovery only; no playable episodes or media requests.",
+    "Provider-supported playback interface not established."
+  ],
+  "moduleSha256": "b3d2d323f657dc68413d2d0637b50cf16e3583081c3bb2d9993af3f4c5b91f34",
+  "bundleSha256": "11573715790d697b1f232654cf405715de5986bf2893f7850b4d2853b35795dd"
+}
