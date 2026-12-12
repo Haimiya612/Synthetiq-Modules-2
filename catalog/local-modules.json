@@ -31,20 +31,20 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.12",
-      "packageFile": "reanime-0.1.0-beta.12.zip",
+      "version": "0.1.0-beta.13",
+      "packageFile": "reanime-0.1.0-beta.13.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Live catalogue, expanded discovery and search scheduling; native playback unavailable.",
+        "purpose": "Expanded live metadata discovery, genre rows and Explore feed; native playback unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Fill observed discovery rows; paginate captured catalogue without extra requests; remove the artificial search result limit; serialize concurrent requests."
+        "Add provider-backed Romance, Action, Comedy and Fantasy discovery when enough titles are available; add paginated, deduplicated Explore; preserve prior search and stability changes."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797099178844
+      "publishedAtMs": 1797104049660
     }
   ],
-  "publishedAtMs": 1797099178844
+  "publishedAtMs": 1797104049660
 }

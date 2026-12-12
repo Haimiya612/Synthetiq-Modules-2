@@ -1,9 +1,9 @@
 {
   "candidate": "0.1.0-beta.13",
   "baseline": "ebdebd6db5e14416632ba10fbbafb7a9666195c3",
-  "release": "SOURCE CANDIDATE ONLY; public feed remains beta.12",
+  "release": "Published discovery-only beta in signed Bundle 15",
   "checks": {
-    "focusedFixtureChecks": 20,
+    "focusedFixtureChecks": 28,
     "newChecks": [
       "real explicit genres generate useful rows without extra requests",
       "Explore is canonical, deduplicated and paginated",
@@ -74,12 +74,18 @@
     "nativeDevice": "NOT TESTED",
     "fullNpm": "BLOCKED: checkout DNS unavailable",
     "officialTester": "NOT RUN",
-    "playback": "BLOCKED: no authorized route verified"
+    "playback": "BLOCKED: no authorized route verified",
+    "artworkRegression": 8,
+    "zipAndRemoteIntegrity": "PASS: stored ZIP directory and local header checks, CRC, exact package membership, SHA-256 readback, runtime source equality",
+    "signatures": "PASS: original publisher key matched and all four messages signed and verified with local Node crypto"
   },
   "limitations": [
     "Explore and genre feeds are a deduplicated snapshot of public Home metadata, not full-site search or verified live remote pagination.",
     "Use known row/hero/top10 styles only; exact grid/viewAll schema has not been verified.",
     "No claims of ranking, playback availability or unsupported genre fields.",
     "No extra Home requests; no changes to native player."
-  ]
+  ],
+  "bundleVersion": 15,
+  "moduleSha256": "6c6a316c00cf740b727797807baa1f2c2c0ca12cf9dab01dbc0021e1b12b4cd7",
+  "bundleSha256": "1fe854df140b9a39632c99b5932e78a5adc8fa7736ddf58e89eae64d0b160792"
 }

@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1797099178844,
+  "publishedAtMs": 1797104049660,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 14,
+    "version": 15,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-14.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-14.zip",
-    "sha256": "e66cdc0a744aa07f7729f9fad4adf9aab17020220eb5e3e67e5b62924b97cc57",
-    "signature": "HrUS1sV4WDJrQpmgcWQITkPmIKmglZTOe+1Vs0bxIzpEnHeK1mwTO7sZ0JDj9FzLSWb3Aov8sp/3TkGF+I38sg=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-15.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-15.zip",
+    "sha256": "1fe854df140b9a39632c99b5932e78a5adc8fa7736ddf58e89eae64d0b160792",
+    "signature": "SjvPYX1zL3dhhOJ62RE2LKOK26N/Rbs8is3XxYzHeyJ57hJ7SZeucDjR5gYJFVl2Rj6CHzGMk8rAVpBhAxz2Mg=="
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
       "changelog": [
         "Initial device playback diagnostic beta. DASH support deliberately unverified."
       ],
-      "signature": "nqMr38Q9GUN6s4FT/Tx7R9jh80qAIxsoPfCneZtDN5T71WX7pZvvB7aMxUoE/e4nyy0gatHRro9FhhAmQihKJA=="
+      "signature": "kIyH8cCsqIal88YfZAWXs+N6QLDm3EhY46VWD4AUOZc2iM/ePlfOfZCaxa1MBQ8/zOwPIlWKBXvUcPGSq+jAbQ=="
     },
     {
       "moduleId": "reanime-v1",
@@ -49,23 +49,23 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.12",
+      "version": "0.1.0-beta.13",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.12.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.12.zip",
-      "sha256": "c368766f7853f2521fe4a66beca095990c47c54ca6371a10258dbe6cc4d8a8b4",
-      "publishedAtMs": 1797099178844,
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.13.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.13.zip",
+      "sha256": "6c6a316c00cf740b727797807baa1f2c2c0ca12cf9dab01dbc0021e1b12b4cd7",
+      "publishedAtMs": 1797104049660,
       "presentation": {
         "category": "Anime",
-        "purpose": "Live catalogue, expanded discovery and search scheduling; native playback unavailable.",
+        "purpose": "Expanded live metadata discovery, genre rows and Explore feed; native playback unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Fill observed discovery rows; paginate captured catalogue without extra requests; remove the artificial search result limit; serialize concurrent requests."
+        "Add provider-backed Romance, Action, Comedy and Fantasy discovery when enough titles are available; add paginated, deduplicated Explore; preserve prior search and stability changes."
       ],
-      "signature": "k89QKu3H5zIWqbYZBTdWcRFXK0YskOgHRPuq19bn9Di5T787+kkcUuPdN4a1dBzAdfz1YiPmSsmN2QKdU6Ovdg=="
+      "signature": "PZt1V38TQH81u29rQ+Qyq+CLSvzXYB1UuQgBThuVnYvaSXd6nfxKQF+WudvY22bUEEfTKxRWc4DdZyhesv3xjw=="
     }
   ],
-  "signature": "Jj8CgeOT7L54Jvoo2CxBrZw6Pt3kesHGeSg8JzG8lBXhSkGxV3tt+2I7xmSGd4HzNuxR7aSkh4helephbfDYoA=="
+  "signature": "6IITSw39suMyIAClPr4rRHVmQXnoVX93pR0AzDGdBkdscus9T6hQAVWwX8P3x9IDAjeVhFLZVobDD+eyTUpxsA=="
 }
