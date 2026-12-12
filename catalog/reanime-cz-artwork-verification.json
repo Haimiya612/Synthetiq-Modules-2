@@ -1,0 +1,37 @@
+{
+  "moduleVersion": "0.1.0-beta.11",
+  "bundleVersion": 13,
+  "baseline": "d65ba39573989b22a14e1646122c0b37362b2133",
+  "previousDeviceResult": {
+    "version": "0.1.0-beta.10",
+    "home": "PASS",
+    "search": "PASS",
+    "details": "PASS for displayed title",
+    "hero": "PASS for displayed slide",
+    "artwork": "FAIL: four cropped logos in Browse",
+    "trending": "Missing in supplied screenshots"
+  },
+  "checks": {
+    "newTests": "8 PASS",
+    "availablePreviousTests": "64 PASS",
+    "availableTests": "72 PASS",
+    "syntax": "PASS",
+    "zipIntegrity": "PASS",
+    "signedCatalogue": "PASS",
+    "remotePackageGitHashes": "PASS",
+    "externalHome": "54/54 artwork references and canonical IDs; 8 featured, 12 latest, 12 new, 12 upcoming, 10 trending, based on live public page before additional canonical-ID guard",
+    "nativeBeta11": "NOT TESTED",
+    "fullRepositoryRegression": "BLOCKED (direct checkout DNS unavailable)",
+    "nativePlayback": "NOT IMPLEMENTED",
+    "workflowDispatches": 0
+  },
+  "limitations": [
+    "Public catalogue metadata is read using a restricted parser, never executed. If absent or changed, existing visible markup fallback is used; logos are excluded.",
+    "Ranked section uses top10 when visible rankings exist, otherwise unranked provider trending data. Player rendering is unverified.",
+    "Canonical references replace earlier deferred title identities in new cards; old deferred references remain resolvable on exact unique match. Native favorite deduplication not verified.",
+    "No episode list or playback is claimed; no pagination change.",
+    "No additional Home network requests; actual native artwork rendering remains unverified."
+  ],
+  "moduleSha256": "1c8b236fae9f13b096eb2a774e2d98d2e2c60d5293227df31331d3e4f22cd922",
+  "bundleSha256": "c0460934e5b5dfc9b76ee3a60d2388187f8ba5440fd737ec688ebd6203fd6483"
+}

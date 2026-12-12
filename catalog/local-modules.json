@@ -31,20 +31,20 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.10",
-      "packageFile": "reanime-0.1.0-beta.10.zip",
+      "version": "0.1.0-beta.11",
+      "packageFile": "reanime-0.1.0-beta.11.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Live reanime.cz catalogue, artwork recovery and verified title facts; playback unavailable.",
+        "purpose": "Live reanime.cz catalogue and verified poster metadata; playback unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Recover missing exact-title artwork, improve canonical references and details, preserve provider search relevance."
+        "Use provider public catalogue cover metadata and canonical identities; remove logo fallback and restore trending discovery."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797093592324
+      "publishedAtMs": 1797094821950
     }
   ],
-  "publishedAtMs": 1797093592324
+  "publishedAtMs": 1797094821950
 }

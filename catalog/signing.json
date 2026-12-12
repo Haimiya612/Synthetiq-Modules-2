@@ -1,6 +1,6 @@
 {
-  "bundleVersion": 12,
-  "bundleFile": "Synthetiq-Modules-2-Bundle-12.zip",
+  "bundleVersion": 13,
+  "bundleFile": "Synthetiq-Modules-2-Bundle-13.zip",
   "minAppVersion": "9.0.112",
   "publicKeyJwk": {
     "kty": "EC",
