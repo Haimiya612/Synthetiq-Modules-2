@@ -1,0 +1,44 @@
+{
+  "moduleVersion": "0.1.0-beta.8",
+  "bundleVersion": 10,
+  "baseline": "6d61c5327598c0f18be5688167ae210c39bd1b95",
+  "releaseDecision": "Owner requests public beta updates only; metadata release, not a fully functional streaming module.",
+  "previousDeviceResult": {
+    "version": "0.1.0-beta.7",
+    "automaticHome": "PASS",
+    "hero": "PASS",
+    "newOnSite": "PASS",
+    "topTrending": "PASS",
+    "covers": "PASS",
+    "onePieceDescription": "PASS",
+    "search": "NOT CONFIRMED",
+    "detailsArtwork": "Not shown in supplied screenshots"
+  },
+  "checks": {
+    "focusedLocalTests": "12 PASS",
+    "previousPackageAndTransportTests": "35 PASS",
+    "totalAvailableTests": "47 PASS",
+    "syntax": "PASS",
+    "zipIntegrity": "PASS",
+    "signedCatalogue": "PASS",
+    "packageHashes": "PASS",
+    "deterministicZipReproduction": "PASS",
+    "externalDetails": "PASS for ONE PIECE; conflicting listed totals omitted",
+    "externalEpisodeMetadata": "PASS: 15 observed non-contiguous rows (first 1, last 1180); no positive SUB/DUB flags",
+    "nativeBeta8Home": "NOT TESTED",
+    "nativeEpisodeRows": "NOT TESTED",
+    "nativePlayback": "NOT IMPLEMENTED",
+    "fullRepositoryRegression": "BLOCKED (direct checkout DNS unavailable)",
+    "workflowFiles": 0,
+    "workflowsDispatched": 0
+  },
+  "limitations": [
+    "Episode references are metadata-only, with both availability flags false. The native UI may hide them.",
+    "Provider counts conflict; do not infer missing episodes or complete catalogue coverage.",
+    "No verified native media interface; no playable route.",
+    "Separate artwork fields not established by reviewed contract; banner rendering remains unchanged.",
+    "JS deadline unavailable in native runtime; stalled native calls cannot be cancelled by module."
+  ],
+  "moduleSha256": "7b5e5a3dbba06d5ebf0ac52bb34812e6ecf9198026164be263edbdc22a994ca6",
+  "bundleSha256": "1057d198ee04d518602d121d37bb4707701a3b74a0be836b78acb60dc8e4df83"
+}

@@ -31,20 +31,20 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.7",
-      "packageFile": "reanime-0.1.0-beta.7.zip",
+      "version": "0.1.0-beta.8",
+      "packageFile": "reanime-0.1.0-beta.8.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Live metadata discovery beta; native automatic Home, search and details pending device acceptance; no playback.",
+        "purpose": "Live catalogue and episode metadata beta; episode playback remains unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Restore automatic discovery, fresh title search and details with timer-free native transport; preserve diagnostics across runtime contexts. Episodes and playback remain unavailable."
+        "Preserve accepted live Home; restore observed episode metadata with non-playable references; improve title ranking and synopsis presentation."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797087557313
+      "publishedAtMs": 1797089344158
     }
   ],
-  "publishedAtMs": 1797087557313
+  "publishedAtMs": 1797089344158
 }
