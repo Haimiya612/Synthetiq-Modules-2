@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1797105370209,
+  "publishedAtMs": 1797107155044,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 16,
+    "version": 17,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-16.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-16.zip",
-    "sha256": "d65cc941ba763e77727cc09d4e52a319298aa596f835a39eaf157434370d8133",
-    "signature": "sOZwoHtRJ9KceiNkPsll+a6MNr6UbuaHdyAQA0Xf8zOOimScixHUBq2ruWeqAE36b4dU0nRcPucFm0XS7XjFig=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-17.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-17.zip",
+    "sha256": "3f8b19e1a0103db99e605b52c90f603989b68b4ccb9798d8af0bb8ae479158c5",
+    "signature": "QFiTS23kW02zbI5klgSbB/KLn5RuY8WdLgxVgMBv/u5hI7EMq8pC5QaVC623d4icfoEOPBj1c6jiyFJB7yjydQ=="
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
       "changelog": [
         "Initial device playback diagnostic beta. DASH support deliberately unverified."
       ],
-      "signature": "IJrWaPZThutuWZXQ7Yom8uAdkEsSll03tzoT6wVYsEzGxYUjXxN8bgr51GDXO44BOK0GzqwMBufL3XjjBM1/BQ=="
+      "signature": "59Vt3hkO7xHaPM1VDQ3iDPntRX+B4uXMggb9RlECRXeNxOTf6w909bXEY1ZZPOtgCoMbj+L4z/G2fSv87PxW2g=="
     },
     {
       "moduleId": "reanime-v1",
@@ -49,23 +49,23 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.14",
+      "version": "0.1.0-beta.15",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.14.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.14.zip",
-      "sha256": "1cef9acbe8e9372d02741d8a8a17c80f490bc7b23d7999816fa3c128e6de2e00",
-      "publishedAtMs": 1797105370209,
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.15.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.15.zip",
+      "sha256": "31a7ca03890baad39617894896b3de858946336e16c02fe4cf7db46809723b2c",
+      "publishedAtMs": 1797107155044,
       "presentation": {
         "category": "Anime",
-        "purpose": "Provider-backed anime catalogue pagination, native poster grid, expandable genre discovery; native playback unavailable.",
+        "purpose": "Provider-backed anime catalogue, expandable genre discovery, and episode metadata; native playback unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Add native poster layout and View All; final All Anime grid uses verified public offset pagination, 24 titles per page; Romance and other genre feeds use verified genre metadata filtering; preserve Latest Episodes with fair preview allocation."
+        "Read explicit public episode listings with stable metadata-only identities. Preserve native playback fail-closed behavior and do not claim SUB/DUB streams. Add short-lived Home snapshot and wider unique-artwork previews, preserve the native poster grid."
       ],
-      "signature": "dwgUq1fQokcvLocAdflBRXv+k6BoL3sKeVnxbfnA41wfuIoE5tdg43SOmbmQSUDrORZ6JhyrDYUyp8IlEPg7Eg=="
+      "signature": "GLBMuC3DL7zmfnifK9UXLMW7raDVfHLMkpiW5mWtnM7lq9c4IEgTMBVHqmvI7wHKxalozpOmyzLG6sEXydDvaQ=="
     }
   ],
-  "signature": "9Tc409/sc+n3NoU2+B6mX6VUMsRn31PqqXgMyjmj8hQ4VPChT777oII+dQnMjPCtn79Ql8te6E0C2xwqpyXegQ=="
+  "signature": "oXPGCVWuLvTlcXaIqHwf8e2HB/zCOUSlyFysnuWggnUdF09QkHH/KC+eNLs7oAjvdjo69RYEpCjB4KJIzncDWQ=="
 }

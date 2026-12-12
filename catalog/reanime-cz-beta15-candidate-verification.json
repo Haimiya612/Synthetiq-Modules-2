@@ -1,7 +1,7 @@
 {
   "candidate": "0.1.0-beta.15",
   "baseline": "f3b7d13bb2cd3ca5fb40324bba9a82d59c98039a",
-  "release": "SOURCE CANDIDATE ONLY; beta.14 remains public",
+  "release": "Published metadata-only beta in signed Bundle 17",
   "checks": {
     "fixtures": [
       "exact listed episode identities sorted, no native flags claimed",
@@ -78,12 +78,18 @@
         "n": 24,
         "style": "poster"
       }
-    ]
+    ],
+    "focusedFixtureChecks": 17,
+    "zipAndRemoteIntegrity": "PASS: stored ZIP directory and local header checks, CRC, exact package membership, runtime source equality, expected Git blob IDs",
+    "signatures": "PASS: original publisher key matched and all four messages signed and verified with local Node crypto"
   },
   "limitations": [
     "Episode listing includes observed episode numbers and titles, with metadata-only stable references. Native language availability remains false; source-advertised flags are not promoted to playable streams.",
     "Official Player guide documents title fields but no horizontal poster title-label switch. Module already provides titles; renderer controls placement. No image overlay hacks or guessed fields.",
     "No changes to native grid or provider pagination. Artwork reappearance issue is observed on device, not yet attributed to module or native image cache.",
     "30-second successful Home snapshot avoids unnecessary reload on reentry; native image decoding remains unverified. Preview budget 84, up to 8 per existing row if distinct provider-backed art is available."
-  ]
+  ],
+  "bundleVersion": 17,
+  "moduleSha256": "31a7ca03890baad39617894896b3de858946336e16c02fe4cf7db46809723b2c",
+  "bundleSha256": "3f8b19e1a0103db99e605b52c90f603989b68b4ccb9798d8af0bb8ae479158c5"
 }
