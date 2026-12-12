@@ -1,7 +1,7 @@
 {
   "candidate": "0.1.0-beta.14",
   "baseline": "4dab085655c6910085a5d6b57ee5cdf25ee32272",
-  "release": "SOURCE CANDIDATE ONLY",
+  "release": "Published discovery-only beta in signed Bundle 16",
   "checks": {
     "newFixtures": [
       "native last poster grid, exact viewAll and bounded Home",
@@ -132,7 +132,10 @@
         "style": "poster"
       }
     ],
-    "previewTotal": 60
+    "previewTotal": 60,
+    "focusedFixtureChecks": 14,
+    "zipAndRemoteIntegrity": "PASS: stored ZIP directory and local header checks, CRC, exact package membership, SHA-256 readback, runtime source equality",
+    "signatures": "PASS: original publisher key matched and all four messages signed and verified with local Node crypto"
   },
   "contractEvidence": "Official AniPM-0.1.0-beta.10.zip discoveryHome uses poster, viewAll:{mode:'feed',feedId}, final poster section with feed is native grid. Public search page declares genre, limit, offset; external pages distinct.",
   "limitations": [
@@ -140,5 +143,8 @@
     "Remote page order may change as catalogue updates. Bounded repeated-page detection; no fake pages.",
     "Existing home previews allocated distinct titles; full category feeds not truncated to preview. Home fallback is finite snapshot when public catalogue unavailable.",
     "Preview slots use fair matching across rows before expansion. Sparse rows may be omitted rather than show a duplicate-only row."
-  ]
+  ],
+  "bundleVersion": 16,
+  "moduleSha256": "1cef9acbe8e9372d02741d8a8a17c80f490bc7b23d7999816fa3c128e6de2e00",
+  "bundleSha256": "d65cc941ba763e77727cc09d4e52a319298aa596f835a39eaf157434370d8133"
 }

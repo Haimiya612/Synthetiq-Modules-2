@@ -31,20 +31,20 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.13",
-      "packageFile": "reanime-0.1.0-beta.13.zip",
+      "version": "0.1.0-beta.14",
+      "packageFile": "reanime-0.1.0-beta.14.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Expanded live metadata discovery, genre rows and Explore feed; native playback unavailable.",
+        "purpose": "Provider-backed anime catalogue pagination, native poster grid, expandable genre discovery; native playback unavailable.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Add provider-backed Romance, Action, Comedy and Fantasy discovery when enough titles are available; add paginated, deduplicated Explore; preserve prior search and stability changes."
+        "Add native poster layout and View All; final All Anime grid uses verified public offset pagination, 24 titles per page; Romance and other genre feeds use verified genre metadata filtering; preserve Latest Episodes with fair preview allocation."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797104049660
+      "publishedAtMs": 1797105370209
     }
   ],
-  "publishedAtMs": 1797104049660
+  "publishedAtMs": 1797105370209
 }
