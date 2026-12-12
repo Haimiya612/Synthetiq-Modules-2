@@ -1,0 +1,5 @@
+# Re:ANIME playback acceptance — format controls
+
+Catalogue and published beta.15 remain unchanged. The script `python3 scripts/playback-smoke.py` generates original video/audio and VTT, serves them only on loopback, and checks EOF decoding and seeking via FFmpeg. It requires Python 3 and FFmpeg/ffprobe with libx264 and AAC. No provider media is requested. The controls passed on FFmpeg 7.1.5; they are not proof of AVPlayer/device playback.
+
+The existing V4 partner adapter is the reusable implementation target for an approved provider interface. Keep exact title, episode and language identity; use the approved direct HLS or MP4 route with only documented headers and captions. Do not equate public episode availability flags with a playable native route. Existing device evidence supports HLS and records a direct DASH initialization failure. MP4 still needs physical-device testing. Re:ANIME's authorized native route remains unverified. Do not release a new version claiming playback until a representative permitted stream passes the chain.

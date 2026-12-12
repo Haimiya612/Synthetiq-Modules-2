@@ -1,0 +1,35 @@
+{
+  "baseline": "e8d7e6b341bddfbd452c77a2ad4429b691ef968d",
+  "release": "QA-only source commit; beta.15 Bundle 17 unchanged",
+  "scope": "Offline-generated original test media, loopback HTTP, no provider media requests",
+  "tools": {
+    "ffmpeg": "7.1.5",
+    "python": "3.13.5"
+  },
+  "scriptGitBlob": "b424bf73f59b7f8af1a50f6b6b29c92b14110b62",
+  "checks": {
+    "hlsMpegTs": {
+      "video": "H.264",
+      "audio": "AAC",
+      "decodeToEOF": "PASS",
+      "seek5sDecode2s": "PASS"
+    },
+    "hlsFmp4": {
+      "video": "H.264",
+      "audio": "AAC",
+      "decodeToEOF": "PASS",
+      "seek5sDecode2s": "PASS"
+    },
+    "mp4": {
+      "video": "H.264",
+      "audio": "AAC",
+      "decodeToEOF": "PASS",
+      "seek5sDecode2s": "PASS"
+    },
+    "webvttCueDecode": "PASS",
+    "physicalDevice": "NOT TESTED for this fixture",
+    "providerPlayback": "BLOCKED: no authorized compatible media resolver verified",
+    "fullNpm": "BLOCKED: direct GitHub DNS failure"
+  },
+  "workflowDispatches": 0
+}
