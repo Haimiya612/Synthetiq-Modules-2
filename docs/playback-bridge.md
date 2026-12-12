@@ -1,0 +1,9 @@
+# Primary-first playback bridge
+
+This standalone V4-compatible candidate accepts two explicitly approved resolver callbacks and a media verification callback. It is not connected to Re:ANIME or FlixCloud; it contains no provider URLs or extraction logic. Existing discovery and the signed beta.15 feed remain untouched.
+
+Each resolver must echo the exact title ID, episode ID, number and language and return an explicit status (available, unavailable, unsupported or denied). Available responses carry declared renditions and captions. Within a route, the bridge tries known compatible resolutions in descending order, preferring HLS on equal resolution. It does not claim support for MKV or DASH. It only falls back on an explicit unavailable/unsupported status or a failed compatibility verification. Denial, mismatched identities, unsafe URLs and transport exceptions stop resolution. This prevents accidental cross-language or cross-title playback and access-control recovery. No browser APIs, credentials or automatic network requests.
+
+A live integration requires an approved resolver interface, media origin list and real stream verifier. A browser playback/download button is not proof of authorization or a compatible native media URL. The verification callback must reject denied access rather than translate it to a failed compatibility check. HLS child playlists, segments and captions must be checked as part of approved media verification. The existing original-media FFmpeg controls remain separate evidence.
+
+Run: node --test tests/playback-bridge.test.mjs. Current verification: 10 isolated JS fixtures passed; full npm regression, real provider playback, native device verification and module publication were not performed.
