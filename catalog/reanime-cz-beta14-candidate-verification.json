@@ -79,12 +79,66 @@
     },
     "nativeDevice": "NOT TESTED",
     "fullNpm": "BLOCKED direct Git DNS",
-    "playback": "Not implemented"
+    "playback": "Not implemented",
+    "fairAllocationLive": [
+      {
+        "id": "featured",
+        "n": 8,
+        "style": "hero"
+      },
+      {
+        "id": "latest",
+        "n": 3,
+        "style": "poster"
+      },
+      {
+        "id": "new",
+        "n": 3,
+        "style": "poster"
+      },
+      {
+        "id": "upcoming",
+        "n": 3,
+        "style": "poster"
+      },
+      {
+        "id": "trending",
+        "n": 3,
+        "style": "poster"
+      },
+      {
+        "id": "genre-romance",
+        "n": 4,
+        "style": "poster"
+      },
+      {
+        "id": "genre-action",
+        "n": 4,
+        "style": "poster"
+      },
+      {
+        "id": "genre-comedy",
+        "n": 4,
+        "style": "poster"
+      },
+      {
+        "id": "genre-fantasy",
+        "n": 4,
+        "style": "poster"
+      },
+      {
+        "id": "all-anime",
+        "n": 24,
+        "style": "poster"
+      }
+    ],
+    "previewTotal": 60
   },
   "contractEvidence": "Official AniPM-0.1.0-beta.10.zip discoveryHome uses poster, viewAll:{mode:'feed',feedId}, final poster section with feed is native grid. Public search page declares genre, limit, offset; external pages distinct.",
   "limitations": [
     "Native title label rendering is not independently verified.",
     "Remote page order may change as catalogue updates. Bounded repeated-page detection; no fake pages.",
-    "Existing home previews allocated distinct titles; full category feeds not truncated to preview. Home fallback is finite snapshot when public catalogue unavailable."
+    "Existing home previews allocated distinct titles; full category feeds not truncated to preview. Home fallback is finite snapshot when public catalogue unavailable.",
+    "Preview slots use fair matching across rows before expansion. Sparse rows may be omitted rather than show a duplicate-only row."
   ]
 }

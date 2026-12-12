@@ -61,14 +61,43 @@ globalThis.discoveryHome=async()=>{
   const hero=full.find(s=>s.id==='featured');
   let heroRow=null;
   if(hero){const items=hero.items.slice(0,8);for(const c of items)seen.add(c.id);if(items.length)heroRow={...hero,items};}
+  const candidates=full.filter(s=>s.id!=='featured'&&s.id!=='explore');
+  const latest=candidates.find(s=>s.id==='latest');
+  const order=[...(latest?[latest]:[]),...candidates.filter(s=>s!==latest&&remoteGenres.has(s.id)),...candidates.filter(s=>s!==latest&&!remoteGenres.has(s.id))];
+  const assigned=new Map(),owner=new Map();
+  const freeCards=new Map(order.map(s=>[s.id,s.items.filter(c=>!seen.has(c.id))]));
+  // Each row gets up to two preview slots before any row gets extras.
+  // Augmenting paths move earlier allocations to alternative real cards, avoiding
+  // a genre consuming the only distinct Latest or Trending title.
+  function assign(slot,visited){
+    const cards=freeCards.get(slot.id)||[];
+    for(const card of cards){
+      if(visited.has(card.id))continue;visited.add(card.id);
+      const old=owner.get(card.id);
+      if(!old||assign(old,visited)){
+        owner.set(card.id,slot);assigned.set(slot,card);return true;
+      }
+    }
+    return false;
+  }
+  const slots=new Map(order.map(s=>[s.id,[]]));
+  for(let round=0;round<2;round++)for(const s of order){
+    const slot={id:s.id,round};
+    if(assign(slot,new Set()))slots.get(s.id).push(slot);
+  }
   const picked=new Map();
-  const pick=(s,cap)=>{
-    const items=[];
-    for(const c of s.items){if(items.length===cap)break;if(seen.has(c.id))continue;items.push(c);}
-    if(items.length>=2){for(const c of items)seen.add(c.id);picked.set(s.id,{id:s.id,title:s.title,style:'poster',items,viewAll:feedView(s.id)});}
-  };
-  for(const s of full)if(remoteGenres.has(s.id))pick(s,4);
-  for(const s of full)if(s.id!=='featured'&&s.id!=='explore'&&!remoteGenres.has(s.id))pick(s,3);
+  for(const s of order){
+    const items=slots.get(s.id).map(slot=>assigned.get(slot));
+    if(items.length<2){for(const c of items)owner.delete(c.id);continue;}
+    picked.set(s.id,{id:s.id,title:s.title,style:'poster',items,viewAll:feedView(s.id)});
+  }
+  for(const s of order){
+    const row=picked.get(s.id);if(!row)continue;
+    const cap=remoteGenres.has(s.id)?4:3;
+    for(const card of freeCards.get(s.id)){if(row.items.length===cap)break;if(owner.has(card.id))continue;owner.set(card.id,{id:s.id});row.items.push(card);}
+    const position=new Map(s.items.map((c,i)=>[c.id,i]));
+    row.items.sort((a,b)=>position.get(a.id)-position.get(b.id));
+  }
   const rows=full.map(s=>picked.get(s.id)).filter(Boolean);
   if(!grid){
     const snapshot=full.find(s=>s.id==='explore');
