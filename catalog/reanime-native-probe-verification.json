@@ -1,0 +1,34 @@
+{
+  "moduleVersion": "0.1.0-beta.6",
+  "bundleVersion": 8,
+  "baseline": "a4ba4daa6b960857da7a3ce51878ffb701bf404f",
+  "releaseDecision": "Owner requests public beta updates only. Transport acceptance beta, not a functional streaming module.",
+  "previousDeviceResult": {
+    "version": "0.1.0-beta.5",
+    "result": "FAIL",
+    "evidence": "Screenshot: Runtime timers unavailable, DEADLINE_UNAVAILABLE, no HTTP result recorded."
+  },
+  "checks": {
+    "focusedLocalTests": "8 PASS",
+    "beta5Regression": "17 PASS",
+    "syntax": "PASS",
+    "zipIntegrity": "PASS",
+    "signedCatalogue": "PASS",
+    "packageHashes": "PASS",
+    "nativeControl": "NOT TESTED",
+    "nativeHomepage": "NOT TESTED",
+    "fullRepositoryRegression": "BLOCKED (direct checkout DNS unavailable)",
+    "fullSiteSearch": "NOT IMPLEMENTED",
+    "episodePlayback": "NOT IMPLEMENTED",
+    "workflowFiles": 0,
+    "workflowsDispatched": 0
+  },
+  "limitations": [
+    "No automatic provider network on home. Search reanime control and reanime probe explicitly.",
+    "A stalled native call can still block the app runtime; no JS cancellation. Mock concurrency does not prove native responsiveness.",
+    "Successful homepage cache is in-memory for 60 seconds; new contexts may lose results and diagnostics.",
+    "Provider-supported playback interface not established."
+  ],
+  "moduleSha256": "5250ca298f85d0f8d2de8a9093f26a0f2e6f22ae86f2edf4978b5eac55c147df",
+  "bundleSha256": "c9d42c49131737241cb289064022415d4aa0a711b5d0619b2e362ec14502b593"
+}

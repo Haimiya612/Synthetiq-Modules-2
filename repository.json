@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1797084045290,
+  "publishedAtMs": 1797086143732,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 7,
+    "version": 8,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-7.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-7.zip",
-    "sha256": "11573715790d697b1f232654cf405715de5986bf2893f7850b4d2853b35795dd",
-    "signature": "MIgx7ldnwdgHpmR0/9tNhhgKOXgAMbxbEMN4vJYToLiKm9vnZe8PcGjmBH/NBeUJO7BWmf7wRFM1jWlcP0NsvA=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-8.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-8.zip",
+    "sha256": "c9d42c49131737241cb289064022415d4aa0a711b5d0619b2e362ec14502b593",
+    "signature": "am4CZP9es3IogQpnFzLq/WId+VqQJgPjQHZy5yKkHQtY1geSCV6tLXwP9Fd5th7rHoRK7ibfP18/neOMWYElCg=="
   },
   "modules": [
     {
@@ -40,32 +40,32 @@
       "changelog": [
         "Initial device playback diagnostic beta. DASH support deliberately unverified."
       ],
-      "signature": "GFDvuibMOQEkcsdyOQgDN4NJbdllDbd3PtCQoMJkeK47/on0aN09IzZWwQxFnpLtxf7JQ86O2S7e4SZ1ZJ9UzA=="
+      "signature": "l0EyIPSzQLiAiEYN7m4MW3/jaATseaqUG9C27tnFNRBe3CSKvcJd8+s6P97EwkkcA82Fruffcd2ImXhRCN3sow=="
     },
     {
       "moduleId": "reanime-v1",
-      "name": "Re:ANIME · Discovery Beta",
+      "name": "Re:ANIME · Transport QA",
       "moduleFamilyId": "reanime-v1",
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.5",
+      "version": "0.1.0-beta.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.5.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.5.zip",
-      "sha256": "b3d2d323f657dc68413d2d0637b50cf16e3583081c3bb2d9993af3f4c5b91f34",
-      "publishedAtMs": 1797084045290,
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.6.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.6.zip",
+      "sha256": "5250ca298f85d0f8d2de8a9093f26a0f2e6f22ae86f2edf4978b5eac55c147df",
+      "publishedAtMs": 1797086143732,
       "presentation": {
         "category": "Anime",
-        "purpose": "Discovery-only beta; native catalogue not verified, episodes and playback unavailable.",
+        "purpose": "Manual timer-free native transport QA. Live catalogue not yet verified; no playback.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Restore guarded public metadata discovery with bounded requests and diagnostics. Native runtime unverified; episodes and playback unavailable."
+        "Remove unsupported JS timer dependency; isolate native networking behind explicit control and homepage probes. No automatic provider calls."
       ],
-      "signature": "Hy3TeJc3Y1n+tKA+Fa4N2O7cl+UMpwxfSAVAPp4cS0dvV6IErwJ79tzUD+KeoqMBxA8Tb4cIQgdFRj0rc+7H4A=="
+      "signature": "1dzvd3OlZ2Z+d6he+A3qqb1qC6kNtZY4Jw2Zxt76Vc0uFxXOwDdhnNM8vRnG/f5VphIyZyxI7M8rtxbd5hj+WQ=="
     }
   ],
-  "signature": "FG9jESTKQo49li4faCED3E0o6gUPnDPaW+n0hVSf7TJhapvonwzDwC7yDJFIAdxO96X7rLOizFitnbnQf2ZDEQ=="
+  "signature": "BuHPXn/nGxCPXeWbf1NGd3NfCX8/cyUSZTYLTnXUuuzOANnE+9U9sHNwGk6ucrsUQeuj8SVPa0r3/F/hlAfN+w=="
 }
