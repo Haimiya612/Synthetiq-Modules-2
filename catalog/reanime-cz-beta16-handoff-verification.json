@@ -1,0 +1,56 @@
+{
+  "candidate": "0.1.0-beta.16",
+  "baseline": "7b35d832afef0e0774452b2041a8a4663497622a",
+  "release": "SOURCE CANDIDATE ONLY; beta.15 remains public",
+  "scope": "Exact episode-to-public-host handoff; not a media resolver",
+  "checks": {
+    "fixtures": [
+      "exact mapped title and episode connect to public server list",
+      "cold stream request obtains exact mapping without prior details",
+      "provider language mismatch stops before server lookup",
+      "unknown episode stops before server lookup",
+      "conflicting external IDs never guessed; episode listing preserved",
+      "only exact requested language and allowed ordinary host handoffs retained",
+      "fresh selection revalidates the public episode listing",
+      "no matching handoff, invalid selection and malformed server schema fail closed"
+    ],
+    "liveServerList": [
+      {
+        "title": "The Apothecary Diaries Season 3",
+        "episode": 11,
+        "language": "sub",
+        "http": 200,
+        "servers": 3,
+        "hostHttp": [
+          404,
+          404,
+          404
+        ]
+      },
+      {
+        "title": "Black Clover",
+        "episode": 1,
+        "language": "sub",
+        "http": 200,
+        "servers": 3,
+        "primaryHostHttp": 404
+      },
+      {
+        "title": "A Silent Voice",
+        "episode": 1,
+        "language": "sub",
+        "http": 200,
+        "servers": 3,
+        "primaryHostHttp": 404
+      }
+    ],
+    "nativeDevice": "NOT TESTED",
+    "fullNpm": "NOT RUN",
+    "nativePlayback": "BLOCKED: ordinary host pages returned 404 in testing environment; no compatible direct rendition verified"
+  },
+  "limitations": [
+    "No inferred FlixCloud download route, no credentials or protected-media processing.",
+    "Host links are never returned as extractStreamUrl results. Existing native availability flags remain false.",
+    "The generic primary/fallback media bridge still needs a compatible provider response and actual media verifier."
+  ]
+}
