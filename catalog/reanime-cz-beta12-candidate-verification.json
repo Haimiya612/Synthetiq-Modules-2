@@ -1,7 +1,7 @@
 {
   "candidate": "0.1.0-beta.12",
   "baseline": "d299008cfc268dfccc84e8a507452369ad705613",
-  "release": "SOURCE ONLY; existing signed beta.11 remains unchanged",
+  "release": "Published discovery-only beta in signed Bundle 14",
   "tests": {
     "newFixtures": [
       "fill partially populated sections and keep home budget",
@@ -20,16 +20,23 @@
       "invalid count and empty result semantics retained",
       "native playback remains fail closed without provider media route"
     ],
-    "runner": "isolated JavaScript fixture execution against fetched runtime plus candidate; not Node npm test",
-    "fullRepository": "BLOCKED: direct checkout DNS unavailable",
-    "native": "NOT TESTED",
+    "runner": "Isolated JavaScript fixtures executed against exact package index.js fetched back from staged GitHub commit; not Node npm test",
+    "fullRepository": "BLOCKED: direct checkout DNS unavailable; full npm test and npm run check not executed",
+    "native": "NOT TESTED: beta.12 on iOS",
     "pagination": "Observed snapshot pages only; no verified provider search pagination",
-    "playback": "BLOCKED: no authorized compatible media route verified"
+    "playback": "BLOCKED: no authorized compatible media route verified",
+    "artworkRegression": "8 PASS",
+    "totalFixtureChecks": "21 PASS",
+    "remoteZipIntegrity": "PASS: stored local and central headers, CRC32, exact package membership, SHA-256, source equality",
+    "pinnedSigningIdentity": "PASS: original publisher key matched and signatures verified locally with Node crypto"
   },
   "limitations": [
     "Native UI may not request additional feed pages.",
     "No extra remote pages or fabricated ranks.",
     "Existing home snapshot replaced on successful home reload. No search endpoint changes.",
-    "Private publisher signing key unavailable in this session. No key rotation or unsigned feed."
-  ]
+    "Existing offline signing key recovered and used locally; no key rotation. Full npm regression remains blocked."
+  ],
+  "bundleVersion": 14,
+  "moduleSha256": "c368766f7853f2521fe4a66beca095990c47c54ca6371a10258dbe6cc4d8a8b4",
+  "bundleSha256": "e66cdc0a744aa07f7729f9fad4adf9aab17020220eb5e3e67e5b62924b97cc57"
 }
