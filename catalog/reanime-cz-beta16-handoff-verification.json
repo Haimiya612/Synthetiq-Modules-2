@@ -47,7 +47,7 @@
     ],
     "nativeDevice": "NOT TESTED",
     "fullNpm": "NOT RUN",
-    "nativePlayback": "BLOCKED: ordinary host pages returned 404 in testing environment; no compatible direct rendition verified",
+    "nativePlayback": "BLOCKED: embedded browser playback reported, but actual delivery format and authorized direct native-compatible rendition remain unverified",
     "exactCandidateLive": {
       "outcome": "Re:ANIME returned 3 matching host handoff(s); native media rendition unavailable.",
       "requests": [
@@ -56,12 +56,38 @@
         "https://reanime.cz/api/flix/[title]/[episode]"
       ],
       "pass": true
+    },
+    "browserReport": {
+      "evidenceType": "User-forwarded Dot browser observations; not independently reproduced",
+      "candidateReviewed": "7465760ca2247cc378aa19f515d193b9b89a8ebc",
+      "title": "Momotaro, Sacred Sailors",
+      "episode": 1,
+      "requestedLanguage": "sub",
+      "siteSelectedServer": "HD-2",
+      "siteSelectedLanguageLabel": "dub",
+      "embeddedPlayback": "REPORTED PASS: advancing playhead, 1920x1080",
+      "videoElementSourceScheme": "blob:",
+      "directSourceElement": "Not observed",
+      "hostFileLabelExtension": ".mkv",
+      "actualDeliveryFormat": "NOT VERIFIED",
+      "maximumRendition": "NOT VERIFIED",
+      "actualAudioLanguage": "NOT VERIFIED",
+      "subtitles": "NOT VERIFIED; metadata track observed only",
+      "standalonePlayOnline": "NOT VERIFIED",
+      "download": "Control observed; no direct resource verified",
+      "rightsNote": "Observed copy identified as a modern restoration; not treated as a cleared test fixture or downloaded",
+      "additionalReportedBrowserPlayback": [
+        "A Silent Voice episode 1 SUB",
+        "The Apothecary Diaries season 3 episode 11 SUB"
+      ],
+      "comparison": "No matched network response trace; 404 cause unknown"
     }
   },
   "limitations": [
     "No inferred FlixCloud download route, no credentials or protected-media processing.",
     "Host links are never returned as extractStreamUrl results. Existing native availability flags remain false.",
     "The generic primary/fallback media bridge still needs a compatible provider response and actual media verifier.",
-    "Language selection is applied after the shared raw server-list parse; simultaneous SUB and DUB cannot reuse each other's filtered result."
+    "Language selection is applied after the shared raw server-list parse; simultaneous SUB and DUB cannot reuse each other's filtered result.",
+    "Do not treat blob URLs or MKV filenames as evidence of actual transport format. Do not silently substitute DUB for SUB. Use a provider-approved or self-owned test clip for further media compatibility verification."
   ]
 }
