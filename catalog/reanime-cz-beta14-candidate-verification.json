@@ -1,0 +1,90 @@
+{
+  "candidate": "0.1.0-beta.14",
+  "baseline": "4dab085655c6910085a5d6b57ee5cdf25ee32272",
+  "release": "SOURCE CANDIDATE ONLY",
+  "checks": {
+    "newFixtures": [
+      "native last poster grid, exact viewAll and bounded Home",
+      "remote offset pagination distinct through final partial page",
+      "genre route is explicit and validates actual tags",
+      "provider repeat page stops rather than loops",
+      "incorrect count or short page rejects",
+      "Home survives remote catalogue failure without invented all titles",
+      "canonical IDs and real display titles retained"
+    ],
+    "externalPublicMetadata": {
+      "all": [
+        24,
+        24
+      ],
+      "allDistinct": 48,
+      "romance": [
+        24,
+        24
+      ],
+      "romanceDistinct": 48,
+      "more": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "home": [
+        {
+          "id": "featured",
+          "n": 8,
+          "style": "hero"
+        },
+        {
+          "id": "new",
+          "n": 3,
+          "style": "poster"
+        },
+        {
+          "id": "upcoming",
+          "n": 3,
+          "style": "poster"
+        },
+        {
+          "id": "trending",
+          "n": 3,
+          "style": "poster"
+        },
+        {
+          "id": "genre-romance",
+          "n": 4,
+          "style": "poster"
+        },
+        {
+          "id": "genre-action",
+          "n": 4,
+          "style": "poster"
+        },
+        {
+          "id": "genre-comedy",
+          "n": 4,
+          "style": "poster"
+        },
+        {
+          "id": "genre-fantasy",
+          "n": 4,
+          "style": "poster"
+        },
+        {
+          "id": "all-anime",
+          "n": 24,
+          "style": "poster"
+        }
+      ]
+    },
+    "nativeDevice": "NOT TESTED",
+    "fullNpm": "BLOCKED direct Git DNS",
+    "playback": "Not implemented"
+  },
+  "contractEvidence": "Official AniPM-0.1.0-beta.10.zip discoveryHome uses poster, viewAll:{mode:'feed',feedId}, final poster section with feed is native grid. Public search page declares genre, limit, offset; external pages distinct.",
+  "limitations": [
+    "Native title label rendering is not independently verified.",
+    "Remote page order may change as catalogue updates. Bounded repeated-page detection; no fake pages.",
+    "Existing home previews allocated distinct titles; full category feeds not truncated to preview. Home fallback is finite snapshot when public catalogue unavailable."
+  ]
+}
