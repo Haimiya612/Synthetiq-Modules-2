@@ -1,0 +1,85 @@
+{
+  "candidate": "0.1.0-beta.13",
+  "baseline": "ebdebd6db5e14416632ba10fbbafb7a9666195c3",
+  "release": "SOURCE CANDIDATE ONLY; public feed remains beta.12",
+  "checks": {
+    "focusedFixtureChecks": 20,
+    "newChecks": [
+      "real explicit genres generate useful rows without extra requests",
+      "Explore is canonical, deduplicated and paginated",
+      "conflicting genre labels on one ID do not classify",
+      "nested genre lookalikes and duplicate fields ignored",
+      "no unsupported ranking, genre empty rows or metadata-only fake availability",
+      "home cap and section limit under dense catalogue",
+      "failed Home does not become an invented catalogue"
+    ],
+    "externalPublicMetadata": {
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Featured",
+          "initial": 8
+        },
+        {
+          "id": "latest",
+          "title": "Latest Episodes",
+          "initial": 12
+        },
+        {
+          "id": "new",
+          "title": "New on Site",
+          "initial": 12
+        },
+        {
+          "id": "upcoming",
+          "title": "Upcoming",
+          "initial": 12
+        },
+        {
+          "id": "trending",
+          "title": "Trending",
+          "initial": 12
+        },
+        {
+          "id": "genre-romance",
+          "title": "Romance",
+          "initial": 12
+        },
+        {
+          "id": "genre-action",
+          "title": "Action",
+          "initial": 12
+        },
+        {
+          "id": "genre-comedy",
+          "title": "Comedy",
+          "initial": 12
+        },
+        {
+          "id": "genre-fantasy",
+          "title": "Fantasy",
+          "initial": 12
+        },
+        {
+          "id": "explore",
+          "title": "Explore Anime",
+          "initial": 12
+        }
+      ],
+      "uniqueExplore": 47,
+      "requests": 1,
+      "initialCount": 116,
+      "status": "PASS"
+    },
+    "nativeDevice": "NOT TESTED",
+    "fullNpm": "BLOCKED: checkout DNS unavailable",
+    "officialTester": "NOT RUN",
+    "playback": "BLOCKED: no authorized route verified"
+  },
+  "limitations": [
+    "Explore and genre feeds are a deduplicated snapshot of public Home metadata, not full-site search or verified live remote pagination.",
+    "Use known row/hero/top10 styles only; exact grid/viewAll schema has not been verified.",
+    "No claims of ranking, playback availability or unsupported genre fields.",
+    "No extra Home requests; no changes to native player."
+  ]
+}
