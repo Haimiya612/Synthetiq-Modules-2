@@ -1,0 +1,35 @@
+{
+  "candidate": "0.1.0-beta.12",
+  "baseline": "d299008cfc268dfccc84e8a507452369ad705613",
+  "release": "SOURCE ONLY; existing signed beta.11 remains unchanged",
+  "tests": {
+    "newFixtures": [
+      "fill partially populated sections and keep home budget",
+      "same-snapshot pages complete unique observed row",
+      "a genuinely complete ranked row stays ranked",
+      "missing snapshot does not manufacture later page",
+      "fresh home replaces old snapshot",
+      "empty query remains empty; exact search alias and provider order retained"
+    ],
+    "priorSchedulingFixtures": [
+      "all 140 unique results from a single response",
+      "partial provider response does not fabricate results or pages",
+      "same URL coalesces, distinct URL serializes",
+      "failed request does not poison subsequent search",
+      "bounded overflow and recovery",
+      "invalid count and empty result semantics retained",
+      "native playback remains fail closed without provider media route"
+    ],
+    "runner": "isolated JavaScript fixture execution against fetched runtime plus candidate; not Node npm test",
+    "fullRepository": "BLOCKED: direct checkout DNS unavailable",
+    "native": "NOT TESTED",
+    "pagination": "Observed snapshot pages only; no verified provider search pagination",
+    "playback": "BLOCKED: no authorized compatible media route verified"
+  },
+  "limitations": [
+    "Native UI may not request additional feed pages.",
+    "No extra remote pages or fabricated ranks.",
+    "Existing home snapshot replaced on successful home reload. No search endpoint changes.",
+    "Private publisher signing key unavailable in this session. No key rotation or unsigned feed."
+  ]
+}
