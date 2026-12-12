@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "titleId": "bridge-control",
+  "episodeId": "ep-1",
+  "number": 1,
+  "language": "sub",
+  "audioLanguage": "jpn",
+  "height": 96,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "renditions": [
+    {
+      "path": "index.m3u8",
+      "streamType": "hls"
+    },
+    {
+      "path": "video.mp4",
+      "streamType": "mp4"
+    }
+  ],
+  "subtitles": [
+    {
+      "path": "captions.vtt",
+      "lang": "eng",
+      "kind": "subtitles"
+    }
+  ],
+  "encodedStreamsSHA256": [
+    "0,v,SHA256=78cb8b6e4300deb3a4e0754ef6b4761c3d006588de83a2a29337e6750f5ca272",
+    "1,a,SHA256=e73473d587cdc1321f53e02eb5acf7ff0a41f28231db58c85c0c15df314fe11d"
+  ],
+  "decodeToEOF": "PASS",
+  "sha256": {
+    "captions.vtt": "55fe958af38ffa976652f330c2fa862063f360a05a96d00be0b35d9ee33cd4b2",
+    "index.m3u8": "d69f43d058d06d5796d6cd1fab9b0d267e08bd0e16533afb2424d402d2ded586",
+    "init.mp4": "aca0243397f54ec6fc481b6ff3265998e86d27266b1a533965a80278759d6d7c",
+    "segment-00000.m4s": "d707ec9caf2ecc1501ea91e9d92865779db29e6d68869a78fa32e9bbfc3a15c4",
+    "segment-00001.m4s": "ca27790d2c74566eafdd33462528c7b5b3855d934d31ca83e11227339b7d8d2b",
+    "video.mp4": "14fff927ff7f8e86105c446f9ffe95783e435af7408886753ebb98c9300b6a90"
+  }
+}
