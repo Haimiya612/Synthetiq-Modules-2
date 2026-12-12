@@ -29,6 +29,14 @@ async function run(init){
  await check('only exact requested language and allowed ordinary host handoffs retained',async()=>{const {h}=build([row('dub'),row('sub'),row('sub'),row('sub','https://outside.example/e/x'),row('sub','https://flixcloud.cc/e/x?token=abc'),row('sub','https://flixcloud.cc/d/x')]);await rejects(()=>h.extractStreamUrl(ep,'sub'),/1 matching host/);});
  await check('fresh selection revalidates the public episode listing',async()=>{const {h,calls}=build();await h.extractEpisodes(canonical);await rejects(()=>h.extractStreamUrl(ep,'sub',true),/1 matching host/);eq(calls.filter(x=>x===watch).length,2);});
  await check('no matching handoff, invalid selection and malformed server schema fail closed',async()=>{const {h}=build([row('dub')]);await rejects(()=>h.extractStreamUrl(ep,'sub'),/No matching/);await rejects(()=>h.extractStreamUrl('https://outside.example/ep','sub'),/Invalid episode/);const bad=init(async url=>ok(url===canonical?detail:url===watch?listing():'not-json'));await rejects(()=>bad.extractStreamUrl(ep,'sub'),/HANDOFF_SCHEMA/);});
+ await check('same URL concurrent SUB and DUB share raw list, then filter independently',async()=>{
+   let calls=0;let release;
+   const gate=new Promise(r=>release=r);
+   const h=init(async url=>{if(url===canonical)return ok(detail);if(url===watch)return ok(listing('anilist_id:1234',true,true));if(url===api){calls++;await gate;return ok(payload([row('sub'),row('dub'),row('dub','https://flixcloud.cc/e/example456?v=1')]));}throw Error('Unexpected request');});
+   await h.extractEpisodes(canonical);
+   const a=rejects(()=>h.extractStreamUrl(ep,'sub'),/1 matching host/),b=rejects(()=>h.extractStreamUrl(ep,'dub'),/2 matching host/);
+   await Promise.resolve();release();await Promise.all([a,b]);eq(calls,1);
+ });
  return tests;
 }
 test('exact Re:ANIME hosting handoff and native fail-closed boundary',async()=>{await run(init);});

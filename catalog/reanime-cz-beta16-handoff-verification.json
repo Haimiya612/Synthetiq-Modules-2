@@ -12,7 +12,8 @@
       "conflicting external IDs never guessed; episode listing preserved",
       "only exact requested language and allowed ordinary host handoffs retained",
       "fresh selection revalidates the public episode listing",
-      "no matching handoff, invalid selection and malformed server schema fail closed"
+      "no matching handoff, invalid selection and malformed server schema fail closed",
+      "same URL concurrent SUB and DUB share raw list, then filter independently"
     ],
     "liveServerList": [
       {
@@ -46,11 +47,21 @@
     ],
     "nativeDevice": "NOT TESTED",
     "fullNpm": "NOT RUN",
-    "nativePlayback": "BLOCKED: ordinary host pages returned 404 in testing environment; no compatible direct rendition verified"
+    "nativePlayback": "BLOCKED: ordinary host pages returned 404 in testing environment; no compatible direct rendition verified",
+    "exactCandidateLive": {
+      "outcome": "Re:ANIME returned 3 matching host handoff(s); native media rendition unavailable.",
+      "requests": [
+        "https://reanime.cz/anime/the-apothecary-diaries-season-3-nkpfux",
+        "https://reanime.cz/watch/the-apothecary-diaries-season-3-nkpfux",
+        "https://reanime.cz/api/flix/[title]/[episode]"
+      ],
+      "pass": true
+    }
   },
   "limitations": [
     "No inferred FlixCloud download route, no credentials or protected-media processing.",
     "Host links are never returned as extractStreamUrl results. Existing native availability flags remain false.",
-    "The generic primary/fallback media bridge still needs a compatible provider response and actual media verifier."
+    "The generic primary/fallback media bridge still needs a compatible provider response and actual media verifier.",
+    "Language selection is applied after the shared raw server-list parse; simultaneous SUB and DUB cannot reuse each other's filtered result."
   ]
 }

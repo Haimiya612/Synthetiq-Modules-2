@@ -51,20 +51,20 @@ listedEpisodeData=function(html,canonical){
   while(contexts16.size>8)contexts16.delete(contexts16.keys().next().value);
   return episodes;
 };
-function parseHandoffs16(raw,language){
+function parseHandoffs16(raw){
   if(typeof raw!=='string'||raw.length>65536)throw Error('HANDOFF_SCHEMA');
   let data;try{data=JSON.parse(raw);}catch{throw Error('HANDOFF_SCHEMA');}
   if(!data||data.success!==true||!Array.isArray(data.servers)||data.servers.length>30)throw Error('HANDOFF_SCHEMA');
   const seen=new Set(),out=[];
   for(const row of data.servers){
     if(!row||!['sub','dub'].includes(row.dataType))continue;
-    if(row.dataType!==language)continue;
     if(typeof row.serverName!=='string'||!row.serverName.trim()||row.serverName.length>80||typeof row.dataLink!=='string')throw Error('HANDOFF_SCHEMA');
     // Keep only the observed ordinary FlixCloud player handoff shape.
     // Unknown origins, credentials, query fields and arbitrary redirects are excluded.
     if(!/^https:\/\/flixcloud\.cc\/e\/[A-Za-z0-9_-]{1,100}(?:\?v=\d{1,6})?$/.test(row.dataLink))continue;
-    if(seen.has(row.dataLink))continue;seen.add(row.dataLink);
-    out.push({name:row.serverName,href:row.dataLink,language,softsub:row.softsub===true,hardsub:row.hardsub===true});
+    const identity=row.dataType+'|'+row.dataLink;
+    if(seen.has(identity))continue;seen.add(identity);
+    out.push({name:row.serverName,href:row.dataLink,language:row.dataType,softsub:row.softsub===true,hardsub:row.hardsub===true});
   }
   return out;
 }
@@ -86,7 +86,7 @@ async function resolveEpisodeHandoff16(episodeHref,language,fresh=false){
   if(!episode)throw Error('Unknown episode reference');
   if(!episode.playable||!episode[language])throw Error('Requested language unavailable on provider');
   const url=base+'/api/flix/'+saved.context.anilist+'/'+episode.number;
-  const servers=await read(url,h=>parseHandoffs16(h,language));
+  const servers=(await read(url,parseHandoffs16)).filter(row=>row.language===language);
   if(!servers.length)throw Error('No matching provider handoff');
   return {canonical,number:episode.number,language,servers};
 }
