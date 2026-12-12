@@ -1,0 +1,42 @@
+{
+  "baseline": "a3088dff17a17883cce6e717ef816c6c3c089ffa",
+  "scope": "original generated assets, certificate-verified loopback TLS; no external provider media",
+  "tools": {
+    "python": "3.13.5",
+    "node": "22.16.0",
+    "ffmpeg": "7.1.5"
+  },
+  "checks": {
+    "manifestAndAllAssetHashes": "PASS both languages",
+    "rangeAndHead": "PASS",
+    "decodeToEOF": "PASS four outputs over TLS",
+    "seek5sDecode2s": "PASS four outputs over TLS",
+    "captionsAndMissingRoutes": "PASS",
+    "concurrentRanges": "PASS eight requests",
+    "v4RouteOverTLS": "PASS both languages, real bytes and checksums, logical origin mapped to loopback only",
+    "corruptionAndExternalPlaylistRejected": "PASS",
+    "publicHTTPS": "NOT TESTED",
+    "nativePlayer": "NOT TESTED",
+    "liveFlixCloud": "BLOCKED",
+    "fullNpm": "BLOCKED direct GitHub DNS"
+  },
+  "testedBlobs": [
+    {
+      "path": "scripts/serve-packaged.py",
+      "sha": "fc9db7bf1fce09726199a44da412732c54b5e440"
+    },
+    {
+      "path": "scripts/test-serve-packaged.py",
+      "sha": "0eb95093f7f859d145159fc36d5d480623a77a37"
+    },
+    {
+      "path": "scripts/test-delivery-route.mjs",
+      "sha": "84b7cbf67a05622747052985cc14d30e68356de6"
+    }
+  ],
+  "unchangedDependencies": {
+    "packagedRoute": "75bc48a975563338854c6a1bdff43db03a584888",
+    "playbackBridge": "0d524e2a795d3c327e2c77f828073c5dbc31d378"
+  },
+  "workflowDispatches": 0
+}
