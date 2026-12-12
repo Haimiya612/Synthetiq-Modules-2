@@ -1,0 +1,28 @@
+{
+  "baseline": "4fed3b26c5149c9a89ca7869f9a56071c45767bf",
+  "release": "development source only",
+  "scope": "original generated local test media; no provider media",
+  "tools": {
+    "python": "3.13.5",
+    "ffmpeg": "7.1.5"
+  },
+  "checks": {
+    "resolution": 1080,
+    "encodedAVHashMatch": "PASS",
+    "selectedAudioIsolation": "PASS",
+    "captionExport": "PASS",
+    "decodeToEOF": "PASS (4 outputs)",
+    "seek5sDecode2s": "PASS (4 outputs)",
+    "negativeCases": "PASS (3 cases)",
+    "packagedRouteFixtures": "PASS (6 isolated JS checks)",
+    "fullNpm": "BLOCKED (direct GitHub checkout DNS)",
+    "hostedHTTPS": "NOT TESTED",
+    "device": "NOT TESTED",
+    "providerIntegration": "BLOCKED: no compatible provider-supplied media input"
+  },
+  "scriptBlobs": {
+    "packager": "4b335199d0f0f67eb5fc646a88c62410429b08b7",
+    "test": "ff0f7f5ee3079575a82a805a985c55d5c3e6f533"
+  },
+  "workflowDispatches": 0
+}
