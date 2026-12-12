@@ -1,0 +1,35 @@
+{
+  "baseline": "2b629734a48faf34a9ab63dd4024b0b6426fc560",
+  "scope": "original two-language 1080p packages staged to Nginx, certificate-verified loopback only",
+  "nginx": "1.26.3",
+  "checks": {
+    "pythonSyntax": "PASS",
+    "nginxConfig": "PASS",
+    "assetHashes": "PASS (13 files)",
+    "remoteLockVerifier": "PASS (13 files and altered-lock rejection)",
+    "rangeHead": "PASS",
+    "decodeAndSeek": "PASS (4 outputs)",
+    "routeAndMethodRejection": "PASS",
+    "v4Route": "PASS (both languages)",
+    "corruptAndExistingOutputRejected": "PASS",
+    "publicHTTPS": "BLOCKED (no connected deploy target)",
+    "providerInput": "BLOCKED (no compatible authorized source verified)",
+    "nativeDevice": "NOT TESTED",
+    "fullNpm": "BLOCKED (direct GitHub DNS)"
+  },
+  "testedBlobs": [
+    {
+      "path": "scripts/stage-media-origin.py",
+      "sha": "92e9c12f91116a62f3864ff63757991c1713f911"
+    },
+    {
+      "path": "scripts/test-staged-origin.py",
+      "sha": "cb1681d820a6396a015ad10a95be843eb9dca8f5"
+    },
+    {
+      "path": "scripts/verify-media-origin.py",
+      "sha": "2d2fe224acc1056b06814370f495d3035342800f"
+    }
+  ],
+  "workflowDispatches": 0
+}
