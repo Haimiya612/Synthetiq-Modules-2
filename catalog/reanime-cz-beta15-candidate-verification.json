@@ -1,0 +1,30 @@
+{
+  "candidate": "0.1.0-beta.15",
+  "baseline": "f3b7d13bb2cd3ca5fb40324bba9a82d59c98039a",
+  "release": "SOURCE CANDIDATE ONLY; beta.14 remains public",
+  "checks": {
+    "fixtures": [
+      "exact listed episode identities sorted, no native flags claimed",
+      "concurrent details and episodes coalesce safely",
+      "no navigation and mismatched navigation never guessed",
+      "reject mismatched title, duplicate numbers, conflicting aliases",
+      "missing listing or access interstitial fails closed",
+      "empty provider list remains empty"
+    ],
+    "externalPublicEpisodeList": {
+      "title": "Black Clover",
+      "count": 170,
+      "first": 1,
+      "last": 170,
+      "scope": "public metadata only"
+    },
+    "nativeDevice": "NOT TESTED",
+    "fullNpm": "BLOCKED direct Git DNS",
+    "nativePlayback": "BLOCKED; no authorized native media interface verified"
+  },
+  "limitations": [
+    "Episode listing includes observed episode numbers and titles, with metadata-only stable references. Native language availability remains false; source-advertised flags are not promoted to playable streams.",
+    "Official Player guide documents title fields but no horizontal poster title-label switch. Module already provides titles; renderer controls placement. No image overlay hacks or guessed fields.",
+    "No changes to native grid or provider pagination. Artwork reappearance issue is observed on device, not yet attributed to module or native image cache."
+  ]
+}
