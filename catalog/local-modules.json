@@ -26,25 +26,25 @@
     },
     {
       "moduleId": "reanime-v1",
-      "name": "Re:ANIME · Transport QA",
+      "name": "Re:ANIME · Discovery Beta",
       "moduleFamilyId": "reanime-v1",
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.6",
-      "packageFile": "reanime-0.1.0-beta.6.zip",
+      "version": "0.1.0-beta.7",
+      "packageFile": "reanime-0.1.0-beta.7.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Manual timer-free native transport QA. Live catalogue not yet verified; no playback.",
+        "purpose": "Live metadata discovery beta; native automatic Home, search and details pending device acceptance; no playback.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Remove unsupported JS timer dependency; isolate native networking behind explicit control and homepage probes. No automatic provider calls."
+        "Restore automatic discovery, fresh title search and details with timer-free native transport; preserve diagnostics across runtime contexts. Episodes and playback remain unavailable."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797086143732
+      "publishedAtMs": 1797087557313
     }
   ],
-  "publishedAtMs": 1797086143732
+  "publishedAtMs": 1797087557313
 }

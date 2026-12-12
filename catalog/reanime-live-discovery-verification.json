@@ -1,0 +1,37 @@
+{
+  "moduleVersion": "0.1.0-beta.7",
+  "bundleVersion": 9,
+  "baseline": "4abe31dd6588f24f477b77f7882d116d2d56ac39",
+  "releaseDecision": "Owner requests public beta updates only. Metadata discovery beta, not a functional streaming module.",
+  "previousDeviceResult": {
+    "version": "0.1.0-beta.6",
+    "result": "Manual homepage retrieval PASS; control outcome unconfirmed",
+    "evidence": "Screenshot showed real catalogue cards and artwork; five visible titles matched ordinary external public metadata retrieval."
+  },
+  "checks": {
+    "focusedLocalTests": "10 PASS",
+    "beta5Regression": "17 PASS",
+    "syntax": "PASS",
+    "zipIntegrity": "PASS",
+    "signedCatalogue": "PASS",
+    "packageHashes": "PASS",
+    "externalSearch": "PASS for one piece (2 matches); a silent voice returned 0",
+    "externalDetails": "PASS for ONE PIECE metadata",
+    "nativeAutomaticHome": "NOT TESTED",
+    "nativeSearch": "NOT TESTED",
+    "nativeDetails": "NOT TESTED",
+    "fullRepositoryRegression": "BLOCKED (direct checkout DNS unavailable)",
+    "fullSiteSearch": "NOT VERIFIED; first page only",
+    "episodePlayback": "NOT IMPLEMENTED",
+    "workflowFiles": 0,
+    "workflowsDispatched": 0
+  },
+  "limitations": [
+    "No JS deadline; native stalled calls cannot be cancelled by module.",
+    "Concurrency and failure latch are per JavaScript context, not persistent across handlers.",
+    "Details document had no episode listing; no episode or playback route enabled.",
+    "Provider-supported playback interface not established."
+  ],
+  "moduleSha256": "e431353c25f1f00e50cbdfd120da46b965af1197d18f97e2133ae0b5eeb891d2",
+  "bundleSha256": "2ad44425018ce584a37e031790945f5756d3226c8583993cb06300c72d24dd2b"
+}
