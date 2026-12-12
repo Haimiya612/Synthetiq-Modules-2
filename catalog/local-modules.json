@@ -31,20 +31,20 @@
       "moduleIdentity": "REANIME-VID-985732",
       "moduleIdentityNumber": 985732,
       "contentType": "video",
-      "version": "0.1.0-beta.3",
-      "packageFile": "reanime-0.1.0-beta.3.zip",
+      "version": "0.1.0-beta.4",
+      "packageFile": "reanime-0.1.0-beta.4.zip",
       "presentation": {
         "category": "Anime",
-        "purpose": "Metadata QA only: public site search, discovery, title and listed episodes. Native playback unavailable.",
+        "purpose": "Temporary recovery: provider paused; no live catalogue or playback.",
         "language": "English",
         "recommended": false
       },
       "changelog": [
-        "Use documented complete-body redirect mode for metadata reads; classify access interstitials and add explicit independent search QA. Playback unavailable."
+        "Temporary recovery: pause all provider requests after device-reported infinite loading. Search, catalogue, episodes and playback unavailable."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797027235442
+      "publishedAtMs": 1797059906818
     }
   ],
-  "publishedAtMs": 1797027235442
+  "publishedAtMs": 1797059906818
 }

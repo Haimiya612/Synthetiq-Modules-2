@@ -1,0 +1,20 @@
+{
+  "baseline": "007ad40510c5a3775eac38eef85e6c52fd274fcb",
+  "moduleId": "reanime-v1",
+  "version": "0.1.0-beta.4",
+  "bundleVersion": 6,
+  "scope": "Owner explicitly requested publication after being advised of full-suite blocker. Temporary containment only.",
+  "deviceBeta3": "FAIL: reported infinite loading",
+  "local": {
+    "recoveryTests": "4/4 PASS",
+    "exactBaselineReleaseInputs": "PASS",
+    "signedCatalogueCheck": "PASS",
+    "signatureTamperAndKeyMismatch": "PASS",
+    "zipCRCAndMemberHashes": "PASS",
+    "fullHistoricalRegression": "BLOCKED — checkout DNS unavailable",
+    "workflowRunsInitiated": 0
+  },
+  "nativeAcceptance": "NOT TESTED",
+  "availability": "Paused: no provider network requests, live catalogue, normal search, episodes or playback",
+  "diagnosticPackage": "Unchanged"
+}
