@@ -1,0 +1,39 @@
+{
+  "moduleVersion": "0.1.0-beta.10",
+  "bundleVersion": 12,
+  "baseline": "8cad413ae2edd1275ddc0d18624cbcf53b1e3414",
+  "releaseDecision": "Continue accepted beta.9 discovery with artwork and metadata improvements; no native playback claim.",
+  "previousDeviceResult": {
+    "version": "0.1.0-beta.9",
+    "automaticHome": "PASS",
+    "hero": "PASS rendering",
+    "search": "PASS including Waguri and A Silent Voice",
+    "artwork": "PARTIAL; missing featured artwork in Browse"
+  },
+  "checks": {
+    "newTests": "8 PASS",
+    "previousTests": "56 PASS",
+    "availableTests": "64 PASS",
+    "syntax": "PASS",
+    "zipIntegrity": "PASS",
+    "signedCatalogue": "PASS",
+    "remotePackageGitHashes": "PASS",
+    "liveExternalHome": "PASS: Featured 8, Latest 12, New 12, Upcoming 12, Trending 10; artwork references on all 54 cards",
+    "liveExternalSearch": "Waguri 1 correct title; A Silent Voice 36; Horimiya 5",
+    "externalDetails": "Horimiya: 13 listed episodes, 24 min, Finished, Winter 2021",
+    "nativeBeta10": "NOT TESTED",
+    "fullRepositoryRegression": "BLOCKED (direct checkout DNS unavailable)",
+    "nativePlayback": "NOT IMPLEMENTED",
+    "workflowDispatches": 0
+  },
+  "limitations": [
+    "Artwork references not equivalent to native image rendering; final fallback may be a provider title logo rather than poster.",
+    "Home still uses deferred title identities where canonical links are absent; no invented mappings.",
+    "Public search page 1 and 2 returned identical 36 Naruto results; no verified pagination protocol. Preserve first page rather than fabricate pages.",
+    "Inspected Horimiya details has no individual episode rows. Only display verified counts; no episode list or playback is fabricated.",
+    "No additional Home networking; artwork recovery limited to exact-title images already in response.",
+    "Old-domain saved items may still need reselection."
+  ],
+  "moduleSha256": "d654bfa5107c8f225f98944081d38eb0253979a0b530cbf222edabee25c7b36c",
+  "bundleSha256": "28ca6bac8b26a11979a9f3f8481611bd2cf56656baa4cea3011be5f97f41fae5"
+}
