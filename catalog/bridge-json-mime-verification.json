@@ -1,0 +1,38 @@
+{
+  "baseline": "30f4346b52f852a834438f852f33249fcdbe6cc5",
+  "scope": "Owner-reported beta.4 response body failure and comparative original-fixture diagnostic; not provider media",
+  "deviceEvidence": {
+    "app": "9.0.112+292",
+    "os": "iOS 27.0 (24A5380h)",
+    "moduleVersion": "0.1.0-beta.4",
+    "json": "FAIL BRIDGE_QA_NATIVE_JSON_FAILED",
+    "text": "FAIL BRIDGE_QA_TEXT_EMPTY",
+    "httpStatus": 200,
+    "bodyBytes": 1240,
+    "contentType": "text/plain; charset=utf-8",
+    "startupAttempts": 0
+  },
+  "comparison": {
+    "raw": "HTTP 200 text/plain; charset=utf-8",
+    "cdn": "HTTP 200 application/json; charset=utf-8",
+    "sameOriginalManifest": true,
+    "interpretation": "MIME and origin change together; not proof of MIME causality."
+  },
+  "checks": {
+    "localNodeTests": "PASS 9/9 exact runtime and test Git blobs plus exact manifest, simulated fetchv2 and local minimal assemble shim",
+    "syntax": "PASS",
+    "isolatedRuntime": "PASS 9 checks",
+    "signatures": "PASS 4/4 local Node verify against pinned key",
+    "reanimePackageSHA256": "PASS unchanged",
+    "fullNpm": "BLOCKED container DNS",
+    "fullBuild": "NOT RUN complete checkout",
+    "nativeDynamic": "NOT TESTED beta.5",
+    "liveFlixCloud": "BLOCKED"
+  },
+  "deviceCases": [
+    "07 - JSON MIME (response.json)",
+    "08 - JSON MIME (response.text)"
+  ],
+  "bundleVersion": 21,
+  "workflowDispatches": 0
+}

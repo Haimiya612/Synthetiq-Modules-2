@@ -3,7 +3,7 @@
   "name": "Player Format Diagnostic",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "0.1.0-beta.4",
+  "moduleVersion": "0.1.0-beta.5",
   "moduleFamilyId": "local-player-format-diagnostic",
   "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
   "moduleIdentityNumber": 985731,
