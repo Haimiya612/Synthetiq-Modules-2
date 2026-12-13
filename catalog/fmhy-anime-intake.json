@@ -477,6 +477,14 @@
           "status": "partner-contract-needed",
           "nativePlayback": "NOT TESTED",
           "publishable": false
+        },
+        "nativeContractFollowup": {
+          "batch": "B03",
+          "date": "2026-12-13",
+          "source": "https://anistream.one/changelog",
+          "finding": "HTTP 200: changelog distinguishes built-in and third-party players, captions, casting, and availability filter. Indexed Home shows failed sections and third-party content notice. Casting is not native integration evidence.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
         }
       }
     },
@@ -721,6 +729,14 @@
           "status": "partner-contract-needed",
           "nativePlayback": "NOT TESTED",
           "publishable": false
+        },
+        "nativeContractFollowup": {
+          "batch": "B03",
+          "date": "2026-12-13",
+          "source": "https://animey.to/dmca",
+          "finding": "HTTP 200: copyright policy dated October 11, 2026 explicitly covers media delivered through service infrastructure; catalogue appearance does not grant copy or redistribution permission. Help describes per-server SUB/DUB and quality availability. No external native interface documented in reviewed pages.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
         }
       }
     },
@@ -927,6 +943,14 @@
           "source": "https://anime.uniquestream.net/terms/",
           "finding": "August 11, 2026 terms identify service-managed and third-party media. About page distinguishes discovery and actual availability. Indexed Home and episode pages show failed sections; native transport not established. Official distributor labels do not establish native integration rights.",
           "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        },
+        "nativeContractFollowup": {
+          "batch": "B03",
+          "date": "2026-12-13",
+          "source": "https://anime.uniquestream.net/about",
+          "finding": "HTTP 200: about page describes discovery, metadata and source-dependent playback. August 11, 2026 terms distinguish managed and third-party media and prohibit unauthorized API misuse. No native external-player contract established.",
           "nativePlayback": "NOT TESTED",
           "publishable": false
         }
@@ -1346,6 +1370,14 @@
           "status": "partner-contract-needed",
           "nativePlayback": "NOT TESTED",
           "publishable": false
+        },
+        "nativeContractFollowup": {
+          "batch": "B03",
+          "date": "2026-12-13",
+          "source": "https://www.animeparadise.moe/",
+          "finding": "Public Home HTTP 200: featured title, schedules, recent releases, genre navigation and artwork visible. API host root HTTP 404 with JSON route-not-found response. Independent developer reports describe HLS, multiple quality levels and external subtitles, but do not establish an operator-supported external-player contract. No protected episode request or media retrieval.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
         }
       }
     },
@@ -1466,6 +1498,14 @@
           "source": "https://status.watchanimez.me/",
           "finding": "Public status page distinguishes catalogue, playback gateway and live presence services; no external native contract established.",
           "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        },
+        "nativeContractFollowup": {
+          "batch": "B03",
+          "date": "2026-12-13",
+          "source": "https://status.watchanimez.me/",
+          "finding": "HTTP 200: status page displayed all systems operational, including separate catalogue API and playback gateway, last checked Dec 13, 2026. No API schema, native test asset or external entitlement supplied.",
           "nativePlayback": "NOT TESTED",
           "publishable": false
         }
@@ -2334,7 +2374,7 @@
     }
   },
   "categoryB": {
-    "id": "B02",
+    "id": "B03",
     "baseline": "b310215d05b9379af5798dda6053924c579e92bc",
     "date": "2026-12-13",
     "ownerDecision": "Pause Category A without deleting its source; continue Category B. Do not classify untested providers as permanently incompatible.",
@@ -2342,11 +2382,11 @@
     "reviewedThisBatch": 15,
     "nativeQualified": 0,
     "priority": [
-      "AnimeStream",
-      "animeY",
       "AnimeParadise",
-      "Anistream",
-      "WatchAnimeX"
+      "animeY",
+      "WatchAnimeX",
+      "AnimeStream",
+      "Anistream"
     ],
     "scope": "Additional public documentation screening completed for all 26 B candidates. No native media testing, access-control bypass, or extraction. Tool limitations are not evidence of provider outage or permanent incompatibility.",
     "previous": {
@@ -2367,6 +2407,13 @@
       "scope": "Targeted documentation recheck only; no media requests, new code, guessed endpoints or module release."
     },
     "reviewedTotal": 26,
-    "remaining": 0
+    "remaining": 0,
+    "followup": {
+      "baseline": "35fbbe94fc724b5ccce157c13f4fc1ae4971463a",
+      "reviewed": 5,
+      "nativeQualified": 0,
+      "localVerification": "PASS one Node suite with ten internal checks; exact Git blob hashes verified; fixture-only.",
+      "next": "Obtain one operator-supported native response and matching cleared test asset; no further generic framework changes or repeat screening."
+    }
   }
 }
