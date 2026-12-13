@@ -11,18 +11,18 @@
       "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
       "moduleIdentityNumber": 985731,
       "contentType": "video",
-      "version": "0.1.0-beta.2",
-      "packageFile": "player-format-diagnostic-0.1.0-beta.2.zip",
+      "version": "0.1.0-beta.3",
+      "packageFile": "player-format-diagnostic-0.1.0-beta.3.zip",
       "presentation": {
         "category": "Diagnostics",
-        "purpose": "Public HLS/DASH baseline and independent original bridge fMP4 HLS and MP4 controls. Device playback acceptance pending; not an anime provider.",
+        "purpose": "Public HLS/DASH baseline and independent original bridge fMP4 HLS and MP4 controls; direct pinned media resolution. Device playback acceptance pending.",
         "recommended": false
       },
       "changelog": [
-        "Preserve the original HLS and DASH tests; add original MKV-derived bridge HLS and direct MP4 tests using the existing V4 resolver, pinned manifest and exact HLS text. Native public binary playback remains unverified."
+        "Fix the beta.2 pre-play JSON Unexpected EOF failure by resolving only the fixed, commit-pinned original HLS and MP4 URLs directly. No runtime manifest fetch, JSON parsing, or format fallback. Build checks all seven pinned fixture Git identities. Preserve existing controls and identity."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797116401525
+      "publishedAtMs": 1797145320000
     },
     {
       "moduleId": "reanime-v1",
@@ -46,5 +46,5 @@
       "publishedAtMs": 1797107155044
     }
   ],
-  "publishedAtMs": 1797116401525
+  "publishedAtMs": 1797145320000
 }

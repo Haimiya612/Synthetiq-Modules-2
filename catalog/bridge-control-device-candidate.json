@@ -1,24 +1,38 @@
 {
-  "baseline": "74bf9379052749628250abcfca1a5097d1c93303",
-  "scope": "Diagnostic-only release; existing Re:ANIME package retained byte-for-byte; no actual FlixCloud input",
+  "baseline": "60895bfebe032ff210317d19175a6c7666fee7c8",
+  "scope": "Diagnostic-only regression fix for fixed original test assets; no provider media changes",
+  "deviceEvidence": {
+    "version": "0.1.0-beta.2",
+    "app": "Synthetiq Player 9.0.112+292",
+    "os": "iOS 27.0 (24A5380h)",
+    "cases": [
+      "03 - Bridge fMP4 HLS",
+      "04 - Bridge direct MP4"
+    ],
+    "result": "FAIL before native startup; extractStreamUrl JSON Parse error: Unexpected EOF",
+    "startupAttempts": 0,
+    "httpStatus": 200,
+    "reportedBytes": 1240,
+    "contentType": "text/plain; charset=utf-8",
+    "interpretation": "Shared manifest parsing stage implicated; actual response text and native bridge cause unverified."
+  },
+  "changes": "Remove runtime manifest fetch/JSON parsing for fixed original fixture only. Retain strict exact diagnostic identity, independent HLS/MP4 output, subtitles and original HLS/DASH controls. General provider bridge unchanged.",
   "checks": {
-    "localNodeTests": "PASS 4/4",
+    "localNodeTests": "PASS 4/4 (simulated empty fetch body and failing JSON.parse)",
     "syntax": "PASS",
+    "exactSourceBlobs": "PASS 4/4",
     "localDiagnosticZip": "PASS",
-    "exactLocalDiagnosticSHA256": "PASS",
-    "originalReanimePackageSHA256": "PASS",
-    "publicFixtureManifestAndHLS": "PASS HTTP 200 (prior verification)",
-    "publisherSignatures": "PASS local Node ECDSA P-256 signing and verification against existing public key",
-    "nativeDevice": "NOT TESTED",
+    "localDiagnosticSHA256": "PASS matches connector built package",
+    "fixtureAssets": "PASS 7 pinned Git blob identities and 6 actual media SHA256 checks against manifest",
+    "localSigning": "PASS 4/4 ECDSA P-256 signatures including unchanged Re:ANIME",
+    "previousBundle18Signatures": "PASS 4/4 independently verified locally",
+    "fullNpm": "BLOCKED direct GitHub DNS",
+    "localFullBuildWithAllAssets": "NOT RUN; exact local assemble + ZIP tested, asset bytes separately verified via connector",
+    "nativeDevice": "NOT TESTED beta.3",
     "publicBinaryDelivery": "NOT VERIFIED",
-    "liveFlixCloud": "BLOCKED",
-    "fullNpm": "BLOCKED direct GitHub DNS"
+    "liveFlixCloud": "BLOCKED"
   },
   "fixtureRevision": "74bf9379052749628250abcfca1a5097d1c93303",
-  "bundleVersion": 18,
-  "deviceCases": [
-    "03 - Bridge fMP4 HLS",
-    "04 - Bridge direct MP4"
-  ],
+  "bundleVersion": 19,
   "workflowDispatches": 0
 }

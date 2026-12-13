@@ -5,7 +5,6 @@ const BASE = 'https://demo.unified-streaming.com/k8s/features/stable/video/tears
 const ASSET_ORIGIN = 'https://raw.githubusercontent.com';
 const ASSET_DIR = '/Haimiya612/Synthetiq-Modules-2/74bf9379052749628250abcfca1a5097d1c93303/examples/bridge-control-v1/sub';
 const ASSET_BASE = ASSET_ORIGIN + ASSET_DIR + '/';
-const ID = {titleId:'bridge-control',episodeId:'ep-1',number:1,language:'sub'};
 const ITEMS = Object.freeze([
   { key: 'hls', title: '01 - HLS control', url: BASE + '.m3u8', description: 'Public Tears of Steel demonstration. Known documented Player format. Check audio, video and seeking.' },
   { key: 'dash', title: '02 - MPEG-DASH probe', url: BASE + '.mpd', description: 'Same demonstration film as the control, delivered as MPEG-DASH. This format is not documented by Player; failure is a valid test result.' },
@@ -29,7 +28,8 @@ globalThis.extractEpisodes=async function(itemRef){const r=exact(itemRef,false);
 globalThis.extractStreamUrl=async function(episodeRef,language){
   const r=exact(episodeRef,true);
   if(String(language??'sub').toLowerCase()!=='sub') throw new Error('No separate dub stream');
-  if(r.key.startsWith('bridge-')) return resolveControl(r.key === 'bridge-hls' ? 'hls' : 'mp4');
+  // Pinned original fixture: no fetchv2, JSON parsing, redirects or format fallback.
+  if(r.key.startsWith('bridge-')) return {url:r.url,streamType:r.key==='bridge-hls'?'hls':'mp4',headers:{},subtitles:[{url:ASSET_BASE+'captions.vtt',label:'English',lang:'eng',kind:'subtitles',headers:{}}],isLive:false};
   // DASH deliberately returned as a direct URL, not mislabeled as HLS/MP4.
   return r.key==='dash'?r.url:{url:r.url,streamType:'hls',headers:{},subtitles:[],isLive:false};
 };
@@ -38,32 +38,3 @@ globalThis.discoveryFeed=async function(feedId,page){
   if(feedId!=='format-tests'||!Number.isInteger(page)||page<1)throw new Error('Invalid diagnostic feed request');
   return {items:page===1?ITEMS.map(card):[],page,hasMore:false};
 };
-
-// The only media accepted here is the pinned original control. This verifier
-// checks the manifest and HLS text; it cannot establish native binary playback.
-const LOCK = {"captions.vtt":"55fe958af38ffa976652f330c2fa862063f360a05a96d00be0b35d9ee33cd4b2","index.m3u8":"d69f43d058d06d5796d6cd1fab9b0d267e08bd0e16533afb2424d402d2ded586","init.mp4":"aca0243397f54ec6fc481b6ff3265998e86d27266b1a533965a80278759d6d7c","segment-00000.m4s":"d707ec9caf2ecc1501ea91e9d92865779db29e6d68869a78fa32e9bbfc3a15c4","segment-00001.m4s":"ca27790d2c74566eafdd33462528c7b5b3855d934d31ca83e11227339b7d8d2b","video.mp4":"14fff927ff7f8e86105c446f9ffe95783e435af7408886753ebb98c9300b6a90"};
-const PLAYLIST = "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-TARGETDURATION:4\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MAP:URI=\"init.mp4\"\n#EXTINF:4.000000,\nsegment-00000.m4s\n#EXTINF:2.000000,\nsegment-00001.m4s\n#EXT-X-ENDLIST\n";
-async function resolveControl(format){
-  const route=createPackagedRoute({assetOrigin:ASSET_ORIGIN,assets:[{...ID,audioLanguage:'jpn',directory:ASSET_DIR}],fetcher:async(url,headers,method,body,options)=>{
-    if(url!==ASSET_BASE+'manifest.json') throw Error('Unexpected control manifest');
-    const r=await fetchv2(url,headers,method,body,options);
-    if(!r?.ok)return r;
-    if(r.bodyDropped||r.bodyBytes>65536)throw Error('Control manifest too large');
-    const raw=await r.text();
-    const m=JSON.parse(raw);
-    if(!m.sha256||Object.keys(m.sha256).length!==Object.keys(LOCK).length||Object.keys(LOCK).some(k=>m.sha256[k]!==LOCK[k]))throw Error('Control manifest lock mismatch');
-    return {...r,text:async()=>raw};
-  }});
-  const selected={mediaOrigins:route.mediaOrigins,resolve:async q=>{const r=await route.resolve(q);return r.status==='available'?{...r,renditions:r.renditions.filter(x=>x.streamType===format)}:r;}};
-  const resolve=createPlaybackBridge({primary:selected,fallback:{mediaOrigins:[ASSET_ORIGIN],resolve:async q=>({...q,status:'unavailable'})},verify:async stream=>{
-    if(stream.url!==ASSET_BASE+(format==='hls'?'index.m3u8':'video.mp4')||stream.streamType!==format)return false;
-    if(format==='hls'){const r=await fetchv2(stream.url,{Accept:'application/vnd.apple.mpegurl, text/plain'},'GET',null,{followRedirects:false,maxBytesHint:65536});
-      if(!r?.ok||r.status!==200||r.bodyDropped||r.bodyBytes>65536||(r.finalUrlKnown&&r.finalUrl!==stream.url))throw Error('Control playlist unavailable');
-      if(await r.text()!==PLAYLIST)throw Error('Control playlist mismatch');
-    }
-    // MP4 is a deliberately unverified device-format test, not a claim that
-    // public binary transport works. No fallback to a different format.
-    return true;
-  }});
-  return resolve(ID);
-}
