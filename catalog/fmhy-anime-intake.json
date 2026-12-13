@@ -117,7 +117,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://animepahe.pw/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable. Prior Dot report describes releases and title references; no supported native contract independently verified.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -328,7 +337,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://anilight.live/",
+          "status": "third-party-delivery",
+          "finding": "Indexed Home shows trending, seasonal, recently added and upcoming section labels; operator states media comes from non-affiliated third parties. Terms retrieval unavailable. No native contract established.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -351,7 +369,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://nekowatch.xyz/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable; targeted documentation search yielded no attributable operator contract.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -374,7 +401,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://anidap.lol/about",
+          "status": "third-party-delivery",
+          "finding": "Operator confirms aggregation of independent metadata and streaming services, not hosting. Home advertises 360p–1080p and multiple languages; terms prohibit bypass. No native interface established.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -477,7 +513,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://weebtube.cc/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable. Dot previously observed seasonal and genre browsing; supported contract remains unverified.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -699,7 +744,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://anizone.to/",
+          "status": "unverified",
+          "finding": "Indexed catalogue, episode listings and tags readable. Community integration reports do not establish an operator-supported native interface or authorized fixture.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -757,7 +811,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://banime.top/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable. Dot previously reported spotlight, trending and consent banner. Native contract unverified.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -824,7 +887,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://anisnatch.cz/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable. Prior Dot report describes third-party aggregation and advertised soft/hard subtitles; no native contract.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -891,7 +963,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://anigato.lol/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable. Prior browser report describes featured, new episodes and seasonal sections.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1016,7 +1097,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://itasha.live/",
+          "status": "tool-limited",
+          "finding": "Direct public retrieval unavailable. Prior browser report describes search UI and SUB/DUB labels, not a supported native contract.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1065,7 +1155,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://animetvplus.xyz/",
+          "status": "unverified",
+          "finding": "Indexed Home shows New, Popular, Simulcast and an Android app link. App page could not be retrieved. Third-party integration claims are not operator documentation or native verification.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1089,7 +1188,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://2dhive.com/",
+          "status": "unverified",
+          "finding": "Indexed Home shows a six-item featured carousel and genre discovery. No attributable operator native playback API verified.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1294,7 +1402,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://tsukuyomi.tv/home",
+          "status": "unverified",
+          "finding": "Indexed Home exposes trending, airing, rated, popular and upcoming labels; indexed browse returned no matching titles for top-rated filter. Terms retrieval returned generic landing text. Live data and native interface unverified.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1654,7 +1771,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://anihq.cc/",
+          "status": "unverified",
+          "finding": "Indexed Home and episode pages show genre navigation, numbered episodes, language labels and independent server/download options. No operator-supported external native interface established.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1688,7 +1814,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B02",
+          "date": "2026-12-13",
+          "source": "https://www.kototv.to/",
+          "status": "third-party-delivery",
+          "finding": "Indexed www Home and separate public catalogue/search pages readable, with featured, latest, trending and upcoming sections. Operator footer states non-affiliated third-party delivery. No supported native interface established.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -2199,12 +2334,12 @@
     }
   },
   "categoryB": {
-    "id": "B01",
-    "baseline": "cb4a1ebe7e07cf0774e3743eb4df42650bea796a",
+    "id": "B02",
+    "baseline": "b310215d05b9379af5798dda6053924c579e92bc",
     "date": "2026-12-13",
     "ownerDecision": "Pause Category A without deleting its source; continue Category B. Do not classify untested providers as permanently incompatible.",
     "candidateCount": 26,
-    "reviewedThisBatch": 11,
+    "reviewedThisBatch": 15,
     "nativeQualified": 0,
     "priority": [
       "AnimeStream",
@@ -2213,6 +2348,25 @@
       "Anistream",
       "WatchAnimeX"
     ],
-    "scope": "Targeted documentation recheck only; no media requests, new code, guessed endpoints or module release."
+    "scope": "Additional public documentation screening completed for all 26 B candidates. No native media testing, access-control bypass, or extraction. Tool limitations are not evidence of provider outage or permanent incompatibility.",
+    "previous": {
+      "id": "B01",
+      "baseline": "cb4a1ebe7e07cf0774e3743eb4df42650bea796a",
+      "date": "2026-12-13",
+      "ownerDecision": "Pause Category A without deleting its source; continue Category B. Do not classify untested providers as permanently incompatible.",
+      "candidateCount": 26,
+      "reviewedThisBatch": 11,
+      "nativeQualified": 0,
+      "priority": [
+        "AnimeStream",
+        "animeY",
+        "AnimeParadise",
+        "Anistream",
+        "WatchAnimeX"
+      ],
+      "scope": "Targeted documentation recheck only; no media requests, new code, guessed endpoints or module release."
+    },
+    "reviewedTotal": 26,
+    "remaining": 0
   }
 }
