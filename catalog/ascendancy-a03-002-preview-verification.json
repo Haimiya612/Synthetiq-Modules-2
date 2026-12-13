@@ -1,0 +1,39 @@
+{
+  "id": "A03-002-PREVIEW",
+  "baseline": "cfb778f603abd47745daaccc86749d9b2419e50a",
+  "scope": "Read-only public catalogue preview parsing for the three category A candidates; no module installation, provider media retrieval or native Player handlers. Reconciled concurrent shared Home implementation, removed duplicate composition.",
+  "sourceBlobs": {
+    "source": "c2d1b23e5e3fdb872c4c74a55250aae97e690b07",
+    "tests": "0b1063aec6cfd48f4c3e3573fe028491ed3a73af",
+    "sharedController": "4955cf3b85b04391f5bea19e7bda011c1401f1f9"
+  },
+  "checks": {
+    "localNode": "PASS 8/8 Node 22.16.0 and syntax check; exact source, tests and shared controller match Git IDs",
+    "connectorMetadata": "PASS limited rendered HTML parsing for three providers; 9anime query-page distinct check passed, path-page rejected",
+    "nativeRuntime": "NOT TESTED; connector can return browser-rendered markup, not equivalent to fetchv2",
+    "liveDiscovery": "PARTIAL metadata preview only; not complete V4 discovery contract",
+    "actualNativeProviderPlayback": "BLOCKED 0/3",
+    "fullNpm": "BLOCKED direct GitHub DNS, confirmed this session",
+    "officialTester": "NOT RUN — no new importable packages",
+    "device": "NOT TESTED — existing diagnostic remains prior evidence"
+  },
+  "evidence": {
+    "Anikura": {
+      "home": "Connector-rendered public metadata parsed: featured 1, new releases 2, most popular 12, simulcasts 4. Library 40 distinct title records. No claim that all shelf members were present in initial HTML.",
+      "episodes": "Existing metadata lookup verified 64 episodes, provider ID 69.",
+      "limitation": "Only one current hero observed; no native full discovery/search/paging interface established. Native module transport not tested."
+    },
+    "Gotaku": {
+      "home": "Connector-rendered public metadata parsed: 8 featured, 14 latest, 23 seasonal, 24 trending. Exact title match to visible hero thumbnail label; no invented artwork.",
+      "episodes": "Prior browser observations only.",
+      "limitation": "Another ordinary connector fetch returned only a JavaScript application shell. Native GET rendering not established. Full catalogue, search and pagination contracts remain unverified."
+    },
+    "9anime": {
+      "home": "Public series archive metadata parsed, five title cards per observed page. Episode posts deliberately excluded. No provider-backed hero established.",
+      "paging": "Two ordinary archive page forms compared: query-parameter page 2 returned five distinct title cards (0 overlap); path-based page 2 repeated first page and was rejected. Fourth artwork shard accepted after local regression test.",
+      "limitation": "Only first two distinct catalogue snapshots tested, end-of-feed and provider-family identity unverified. Full Home and native episode mapping not established."
+    }
+  },
+  "release": "Bundle 22 unchanged",
+  "workflowDispatches": 0
+}

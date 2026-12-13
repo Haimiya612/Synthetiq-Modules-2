@@ -197,6 +197,18 @@
           "providerHome": "NOT IMPLEMENTED",
           "nativePlayback": "BLOCKED — no supported provider media input established",
           "publicationEligible": false
+        },
+        "previewDevelopment": {
+          "id": "A03-002-PREVIEW",
+          "source": "src/anime/ascendancy-home-preview.mjs",
+          "controller": "src/anime/shared-home.mjs",
+          "tests": "tests/ascendancy-home-preview.test.mjs",
+          "localNode": "PASS 8/8",
+          "home": "Connector-rendered public metadata parsed: 8 featured, 14 latest, 23 seasonal, 24 trending. Exact title match to visible hero thumbnail label; no invented artwork.",
+          "episodes": "Prior browser observations only.",
+          "limitation": "Another ordinary connector fetch returned only a JavaScript application shell. Native GET rendering not established. Full catalogue, search and pagination contracts remain unverified.",
+          "nativePlayback": "BLOCKED — no supported exact-asset HLS/MP4 or authorized original-file contract verified",
+          "publishable": false
         }
       }
     },
@@ -1097,6 +1109,18 @@
           "providerHome": "NOT IMPLEMENTED",
           "nativePlayback": "BLOCKED — no supported provider media input established",
           "publicationEligible": false
+        },
+        "previewDevelopment": {
+          "id": "A03-002-PREVIEW",
+          "source": "src/anime/ascendancy-home-preview.mjs",
+          "controller": "src/anime/shared-home.mjs",
+          "tests": "tests/ascendancy-home-preview.test.mjs",
+          "localNode": "PASS 8/8",
+          "home": "Connector-rendered public metadata parsed: featured 1, new releases 2, most popular 12, simulcasts 4. Library 40 distinct title records. No claim that all shelf members were present in initial HTML.",
+          "episodes": "Existing metadata lookup verified 64 episodes, provider ID 69.",
+          "limitation": "Only one current hero observed; no native full discovery/search/paging interface established. Native module transport not tested.",
+          "nativePlayback": "BLOCKED — no supported exact-asset HLS/MP4 or authorized original-file contract verified",
+          "publishable": false
         }
       }
     },
@@ -1636,6 +1660,18 @@
           "providerHome": "NOT IMPLEMENTED",
           "nativePlayback": "BLOCKED — no supported provider media input established",
           "publicationEligible": false
+        },
+        "previewDevelopment": {
+          "id": "A03-002-PREVIEW",
+          "source": "src/anime/ascendancy-home-preview.mjs",
+          "controller": "src/anime/shared-home.mjs",
+          "tests": "tests/ascendancy-home-preview.test.mjs",
+          "localNode": "PASS 8/8",
+          "home": "Public series archive metadata parsed, five title cards per observed page. Episode posts deliberately excluded. No provider-backed hero established.",
+          "paging": "Two ordinary archive page forms compared: query-parameter page 2 returned five distinct title cards (0 overlap); path-based page 2 repeated first page and was rejected. Fourth artwork shard accepted after local regression test.",
+          "limitation": "Only first two distinct catalogue snapshots tested, end-of-feed and provider-family identity unverified. Full Home and native episode mapping not established.",
+          "nativePlayback": "BLOCKED — no supported exact-asset HLS/MP4 or authorized original-file contract verified",
+          "publishable": false
         }
       }
     },
