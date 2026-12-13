@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "baseline": "0eb6d9e20d3654bc7a1cf984c68270af3a5b37fa",
+  "source": "https://fmhy.net/video#anime-streaming",
+  "snapshotDate": "2026-12-13",
+  "scope": "Directory intake only. Entries group multiple names and mirrors; counts are not independently verified providers. No provider was visited or qualified in this pass. Listing does not establish integration permission.",
+  "counts": {
+    "index": 4,
+    "apps": 1,
+    "anime": 58,
+    "search": 1,
+    "donghua": 7
+  },
+  "dispositions": {
+    "not-provider": 6,
+    "pending-qualification": 57,
+    "duplicate-review": 1,
+    "paused-existing": 1,
+    "upstream-name-overlap": 5,
+    "previously-blocked": 1
+  },
+  "upstream": {
+    "repository": "kas021/Synthetiq-Modules",
+    "catalogueBlob": "03e336e32af51d3de56fce78db7660e73c098dfc",
+    "animePackages": [
+      "modules/Synthetiq-Anime-1.0.5-beta.10.zip",
+      "modules/Synthetiq-Flux-1.0.3-beta.14.zip",
+      "modules/AniPM-0.1.0-beta.10.zip",
+      "modules/AniKoto-5.0.6-beta.3.zip",
+      "modules/Anikage-1.1.3.zip",
+      "modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "modules/Miruro-4.1.3-beta.7.zip",
+      "modules/Anime-Sama-1.1.2.zip",
+      "modules/An1me-1.1.1.zip",
+      "modules/AnimeAV1-1.3.0-beta.9.zip",
+      "modules/Aniworld-1.3.3.zip",
+      "modules/AnimeUnity-1.1.0-beta.3.zip",
+      "modules/KickAssAnime-4.2.0.zip",
+      "modules/Shahiid-2.1.3-beta.4.zip",
+      "modules/Mugiwara-1.1.0-beta.5.zip",
+      "modules/JustAnime-1.0.2.zip",
+      "modules/Anime4up-1.0.0-beta.10.zip",
+      "modules/FRAnime-1.1.0-beta.1.zip",
+      "modules/AnimeWorld-1.0.0-beta.1.zip"
+    ],
+    "limitations": "Name-overlap screen against this catalogue only; no exhaustive cross-repository or domain-level deduplication."
+  },
+  "rows": [
+    {
+      "ordinal": 1,
+      "name": "EverythingMoe",
+      "kind": "index",
+      "disposition": "not-provider",
+      "reason": "Discovery resource or application, not a standalone video provider entry.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 2,
+      "name": "Wotaku",
+      "kind": "index",
+      "disposition": "not-provider",
+      "reason": "Discovery resource or application, not a standalone video provider entry.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 3,
+      "name": "The Index",
+      "kind": "index",
+      "disposition": "not-provider",
+      "reason": "Discovery resource or application, not a standalone video provider entry.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 4,
+      "name": "JustIndex",
+      "kind": "index",
+      "disposition": "not-provider",
+      "reason": "Discovery resource or application, not a standalone video provider entry.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 5,
+      "name": "Anime Streaming Apps",
+      "kind": "apps",
+      "disposition": "not-provider",
+      "reason": "Discovery resource or application, not a standalone video provider entry.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 6,
+      "name": "animepahe",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 7,
+      "name": "KotoPlay",
+      "kind": "anime",
+      "disposition": "duplicate-review",
+      "reason": "Possible upstream AniKoto overlap; verify actual provider family rather than assuming equivalence.",
+      "otherListedNames": [
+        "Anisuge"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "name": "Re:ANIME",
+      "kind": "anime",
+      "disposition": "paused-existing",
+      "reason": "Owner paused native playback due to unresolved FlixCloud input; preserve published metadata beta and development source.",
+      "otherListedNames": [
+        "AniDream"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "name": "Miruro",
+      "kind": "anime",
+      "disposition": "upstream-name-overlap",
+      "reason": "Matching upstream module name; exclude from new module work pending confirmation of provider identity.",
+      "upstreamPackage": "modules/Miruro-4.1.3-beta.7.zip",
+      "otherListedNames": [
+        "AniVault"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "name": "Gotaku",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 11,
+      "name": "MKissa",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": [
+        "All Manga"
+      ]
+    },
+    {
+      "ordinal": 12,
+      "name": "Ani.pm",
+      "kind": "anime",
+      "disposition": "upstream-name-overlap",
+      "reason": "Matching upstream module name; exclude from new module work pending confirmation of provider identity.",
+      "upstreamPackage": "modules/AniPM-0.1.0-beta.10.zip",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 13,
+      "name": "AnimeX",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 14,
+      "name": "AniLight",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 15,
+      "name": "NekoWatch",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 16,
+      "name": "Anidap",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 17,
+      "name": "AniXo",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 18,
+      "name": "Anistream",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 19,
+      "name": "WeebTube",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": [
+        "JJBA.lol"
+      ]
+    },
+    {
+      "ordinal": 20,
+      "name": "JustAnime",
+      "kind": "anime",
+      "disposition": "upstream-name-overlap",
+      "reason": "Matching upstream module name; exclude from new module work pending confirmation of provider identity.",
+      "upstreamPackage": "modules/JustAnime-1.0.2.zip",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 21,
+      "name": "KickAssAnime",
+      "kind": "anime",
+      "disposition": "upstream-name-overlap",
+      "reason": "Matching upstream module name; exclude from new module work pending confirmation of provider identity.",
+      "upstreamPackage": "modules/KickAssAnime-4.2.0.zip",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 22,
+      "name": "Anime Nexus",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 23,
+      "name": "Zanix",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 24,
+      "name": "Kuroko",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 25,
+      "name": "anv",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 26,
+      "name": "MeguAnimes",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 27,
+      "name": "animeY",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 28,
+      "name": "AniZone",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 29,
+      "name": "HinataTV",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 30,
+      "name": "bAnime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 31,
+      "name": "Lunar",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 32,
+      "name": "AniSnatch",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 33,
+      "name": "AnimeStream",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 34,
+      "name": "AniGato",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 35,
+      "name": "Anikage",
+      "kind": "anime",
+      "disposition": "upstream-name-overlap",
+      "reason": "Matching upstream module name; exclude from new module work pending confirmation of provider identity.",
+      "upstreamPackage": "modules/Anikage-1.1.3.zip",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 36,
+      "name": "YumeZone",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 37,
+      "name": "AniChan",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 38,
+      "name": "AnimoTVSlash",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 39,
+      "name": "Itasha",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 40,
+      "name": "Yenime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 41,
+      "name": "animeTVplus",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": [
+        "AniHost"
+      ]
+    },
+    {
+      "ordinal": 42,
+      "name": "2Dhive",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 43,
+      "name": "Anikura",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 44,
+      "name": "AnimeParadise",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 45,
+      "name": "Anify",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 46,
+      "name": "Tsukuyomi",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 47,
+      "name": "Kyren",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 48,
+      "name": "WatchAnimeX",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 49,
+      "name": "KOIanime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 50,
+      "name": "Shonen",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 51,
+      "name": "Way2Movies Anime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 52,
+      "name": "Tatakai",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 53,
+      "name": "Aniclover",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 54,
+      "name": "AnimeDex",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 55,
+      "name": "Enma",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 56,
+      "name": "Pahenime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 57,
+      "name": "AnimeOnsen",
+      "kind": "anime",
+      "disposition": "previously-blocked",
+      "reason": "Historical HTTP 401 on unauthenticated catalogue; reported DASH compatibility unverified. Revisit only with supported access.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 58,
+      "name": "Yomi",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": [
+        "sakusaku"
+      ]
+    },
+    {
+      "ordinal": 59,
+      "name": "AniHQ",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 60,
+      "name": "KoToTV",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 61,
+      "name": "Zenbu",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 62,
+      "name": "Kawaii Anime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 63,
+      "name": "9anime",
+      "kind": "anime",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 64,
+      "name": "Kuroiru",
+      "kind": "search",
+      "disposition": "not-provider",
+      "reason": "Discovery resource or application, not a standalone video provider entry.",
+      "otherListedNames": [
+        "Anime Streaming CSE"
+      ]
+    },
+    {
+      "ordinal": 65,
+      "name": "AnimeXin",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 66,
+      "name": "Lucifer Donghua",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 67,
+      "name": "LMANIME",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 68,
+      "name": "DonghuaStream",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 69,
+      "name": "CKSub",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 70,
+      "name": "AnimeKhor",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    },
+    {
+      "ordinal": 71,
+      "name": "Crimson Subs",
+      "kind": "donghua",
+      "disposition": "pending-qualification",
+      "reason": "No provider delivery interface or integration permission assessed in this intake.",
+      "otherListedNames": []
+    }
+  ]
+}
