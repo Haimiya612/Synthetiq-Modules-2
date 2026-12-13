@@ -219,6 +219,25 @@
           "nativePlayback": "BLOCKED — no supported input established",
           "localNode": "PASS 10/10 targeted fixture tests total across three provider identities",
           "publishable": false
+        },
+        "hostQualification": {
+          "id": "A03-004",
+          "date": "2026-12-13",
+          "scope": "Supported operator interface documentation; no media requests.",
+          "status": "NATIVE CONTRACT UNRESOLVED",
+          "evidence": [
+            {
+              "source": "https://gotaku.to/app",
+              "finding": "Operator advertises installable web/PWA application, not a native external-player API."
+            },
+            {
+              "source": "https://gotaku.to/about",
+              "finding": "First-party page returned HTTP 200 via connector and refers to operator contact form."
+            }
+          ],
+          "next": "Obtain operator-supported discovery and exact episode/language native delivery contract; browser PWA does not establish a native route.",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
         }
       }
     },
@@ -1701,6 +1720,41 @@
           "metadata": "Operator details and episode callbacks required",
           "nativePlayback": "BLOCKED — no supported input established",
           "localNode": "PASS 10/10 targeted fixture tests total across three provider identities",
+          "publishable": false
+        },
+        "hostQualification": {
+          "id": "A03-004",
+          "date": "2026-12-13",
+          "scope": "Operator-advertised host labels and official host documentation only; no episode-to-host mapping, credentials or media requested.",
+          "status": "CONDITIONAL SUPPORTED EXTERNAL-PLAYER LEAD",
+          "evidence": [
+            {
+              "source": "https://uqload.vc/api.html",
+              "finding": "Connector HTTP 200. Official account-authenticated direct-link API documents MP4 versions and optional HLS master output. Requires premium account and remaining premium bandwidth; otherwise can substitute promotional clip. Example uses HTTP, not verified HTTPS. Output does not independently establish anime episode identity."
+            },
+            {
+              "source": "https://uqload.vc/?op=premium",
+              "finding": "Premium offering expressly advertises direct HLS/MP4 for own player."
+            },
+            {
+              "source": "https://www.mp4upload.com/pages/api/",
+              "finding": "Owner's file download interface only; public FAQ forbids hotlinking."
+            },
+            {
+              "source": "https://www.mp4upload.com/pages/faq",
+              "finding": "Use supported embed or file page; not an established native streaming license."
+            },
+            {
+              "source": "https://vikingfile.com/api",
+              "finding": "Connector HTTP 200; file-management API, not established native streaming."
+            },
+            {
+              "source": "https://www.cinedom.pro/api-docs",
+              "finding": "Indexed Byse developer API includes HLS-related interface; direct documentation retrieval failed DNS. Entitlement and exact contract not verified."
+            }
+          ],
+          "next": "For a provider-authorized asset, obtain server-side account entitlement, exact operator-approved title/episode/language-to-asset binding, real HTTPS HLS or MP4 response and independently verify expected media identity, codecs, startup, seek and captions. Do not copy browser session URLs, publicize account keys, treat promotional output as success or assume all 9anime titles use a supported host.",
+          "nativePlayback": "NOT TESTED",
           "publishable": false
         }
       }
