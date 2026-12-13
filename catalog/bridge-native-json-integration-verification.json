@@ -1,0 +1,38 @@
+{
+  "baseline": "3ccbaec761248dc321e57e24e6e4b08b4b18d1de",
+  "scope": "Development-source-only native JSON reader integration; no new module release or provider media input",
+  "deviceBaseline": {
+    "app": "Synthetiq Player 9.0.112+292",
+    "os": "iOS 27.0 (24A5380h)",
+    "module": "Player Format Diagnostic 0.1.0-beta.6",
+    "case09": "PASS owner-reported; response.json(), followRedirects:true",
+    "case10": "FAIL owner-reported; BRIDGE_QA_TEXT_EMPTY"
+  },
+  "changes": {
+    "preparedRoute": "Native JSON reader and followRedirects:true; preserve exact identity checks",
+    "partnerAdapter": "Native JSON reader and followRedirects:true; reject known final URL mismatch",
+    "reanimeCandidate": "Separate JSON server-list transport from HTML catalogue transport, mode-specific scheduling key and response cap; fail closed at embed boundary"
+  },
+  "checks": {
+    "localNode": "PASS 12/12 test groups in Node v22.16.0, including 7 nested prepared-route checks and 11 partner-adapter groups with actual standalone ZIP build/VM test; exact local Git source/test/builder hashes matched",
+    "candidateConnectorFixtures": "PASS 28 checks: scheduling 7, native catalogue 7, Home continuity 4, handoff 10; exact staged source evaluated using isolated JS connector runtime, not local Node",
+    "liveMetadata": "PASS: connector fetchv2 shim over current public Re:ANIME metadata; HTTP 200 title, episode list and server list; exact episode 11, The Banquet, 3 matching SUB handoffs; no native media result",
+    "localDeliveryTlsRetest": "NOT RUN: test harness updated for new JSON interface",
+    "fullNpm": "BLOCKED direct GitHub DNS; no full checkout",
+    "nativeUpdatedAdapter": "NOT TESTED; case 09 acceptance applies to original diagnostic only",
+    "liveFlixCloudMedia": "BLOCKED: supported compatible rendition endpoint not verified",
+    "release": "Unchanged bundle 22 and public Re:ANIME beta.15"
+  },
+  "sourceBlobs": {
+    "src/video/packaged-route.mjs": "fd6705d6d5f58930052cec6f9c7654014641e498",
+    "src/video/partner-adapter.mjs": "4abefa57e0d0913840d6ed652a7474645d411135",
+    "tests/packaged-route.test.mjs": "636551e894a062044f9bff5e1960c2d644e30b5b",
+    "tests/partner-adapter.test.mjs": "e63bebdbf657081ee002ffadca8e33d053fb62e1",
+    "scripts/test-delivery-route.mjs": "6be9e56fedcc494d1774731c7b5733d67350f821",
+    "src/anime/reanime-cz-runtime.mjs": "db36584704dc6c385b7187e1285b5283b1ea807e",
+    "src/anime/reanime-cz-scheduling.mjs": "3b20e176743bf55e4269cc55034a2a0ec0d02d74",
+    "src/anime/reanime-cz-handoff.mjs": "7bb2e9cc7173f0615477361c5d032621a3a8845f",
+    "tests/reanime-cz-handoff.test.mjs": "80cb57c776c08c46a7f2365386e14f0ef7ef762e"
+  },
+  "workflowDispatches": 0
+}

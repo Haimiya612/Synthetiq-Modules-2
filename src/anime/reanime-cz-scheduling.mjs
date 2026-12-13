@@ -2,14 +2,15 @@
 const priorRead=read;
 const queuedReads=new Map();
 let readTail=Promise.resolve();
-read=function(url,parse){
-  const existing=queuedReads.get(url);
+read=function(url,parse,mode='html'){
+  const key=mode+'|'+url;
+  const existing=queuedReads.get(key);
   if(existing)return existing;
   // Respect the manifest's single-request cap; bound queued distinct requests.
   if(queuedReads.size>=3)return Promise.reject(Error('BUSY'));
-  const work=readTail.then(()=>priorRead(url,parse));
-  const result=work.finally(()=>{if(queuedReads.get(url)===result)queuedReads.delete(url);});
-  queuedReads.set(url,result);
+  const work=readTail.then(()=>priorRead(url,parse,mode));
+  const result=work.finally(()=>{if(queuedReads.get(key)===result)queuedReads.delete(key);});
+  queuedReads.set(key,result);
   readTail=result.catch(()=>{});
   return result;
 };

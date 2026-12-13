@@ -33,9 +33,9 @@ function get(url, headers = {}) {
   });
 }
 const route = createPackagedRoute({assetOrigin:origin,assets,fetcher:async(url,headers,method,body,options)=>{
-  assert.equal(method,'GET');assert.equal(options.followRedirects,false);
+  assert.equal(method,'GET');assert.equal(options.followRedirects,true);
   const r=await get(url,headers);
-  return {ok:r.status===200,status:r.status,bodyBytes:r.bytes.length,text:async()=>r.bytes.toString('utf8')};
+  return {ok:r.status===200,status:r.status,bodyBytes:r.bytes.length,json:async()=>JSON.parse(r.bytes.toString('utf8')),text:async()=>{throw Error('JSON-only fixture route');}};
 }});
 const resolve = createPlaybackBridge({primary:route,fallback:{mediaOrigins:[origin],resolve:async q=>({...q,status:'unavailable'})},verify:async(stream,q)=>{
   const dir=origin+'/fixture/'+q.language+'/';

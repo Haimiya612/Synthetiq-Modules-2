@@ -5,7 +5,7 @@ const origin='https://partner.invalid', cdn='https://media.partner.invalid';
 const mk=(i)=>({id:'title-'+i,title:'Anime '+i,description:'Original fixture '+i,image:cdn+'/cover.png',episodes:[{id:'ep1',number:1,title:'Episode 1',audio:{sub:{url:cdn+'/test.m3u8',streamType:'hls',subtitles:[{url:cdn+'/en.vtt',label:'English',lang:'en'}]}}}]});
 const build=(options={})=>{
  let data={schemaVersion:1,titles:Array.from({length:25},(_,i)=>mk(i+1))};let count=0,time=0;
- const adapter=createPartnerAdapter({catalogueUrl:origin+'/catalog.json',mediaOrigins:[cdn],artworkOrigins:[cdn],now:()=>time,fetcher:async(...args)=>{count++;assert.equal(args[0],origin+'/catalog.json');assert.equal(args[4].followRedirects,false);return {ok:true,status:200,bodyDropped:false,text:async()=>JSON.stringify(data),...options};}});
+ const adapter=createPartnerAdapter({catalogueUrl:origin+'/catalog.json',mediaOrigins:[cdn],artworkOrigins:[cdn],now:()=>time,fetcher:async(...args)=>{count++;assert.equal(args[0],origin+'/catalog.json');assert.equal(args[4].followRedirects,true);return {ok:true,status:200,bodyDropped:false,bodyBytes:1240,text:async()=>'',json:async()=>data,...options};}});
  return {adapter,data,count:()=>count,advance:n=>time+=n};
 };
 test('homepage and one-based pagination, stable references',async()=>{const {adapter:a}=build();const home=await a.discoveryHome();const p1=await a.discoveryFeed('catalogue',1);const p2=await a.discoveryFeed('catalogue',2);assert.equal(home.sections[0].items.length,20);assert.deepEqual(home.sections[0].items,p1.items);assert.equal(p1.hasMore,true);assert.equal(p2.items.length,5);assert.equal(p2.hasMore,false);assert.equal((await a.discoveryFeed('catalogue',3)).items.length,0);assert.equal(new Set([...p1.items,...p2.items].map(x=>x.id)).size,25);});
@@ -25,8 +25,10 @@ test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=
  await buildPartnerModule(config,out);await assert.rejects(buildPartnerModule(config,out),/EEXIST/);
  const entries=execFileSync('unzip',['-Z1',out],{encoding:'utf8'}).trim().split('\n');assert.deepEqual(entries,[config.id+'/module.json',config.id+'/index.js']);
  const manifest=JSON.parse(execFileSync('unzip',['-p',out,entries[0]],{encoding:'utf8'}));assert.equal(manifest.contractVersion,4);assert.equal(manifest.config.capabilities.discovery_v1,true);
- const context=createContext({fetchv2:async()=>({ok:true,status:200,text:async()=>JSON.stringify({schemaVersion:1,titles:[mk(1)]})})});
+ const context=createContext({fetchv2:async()=>({ok:true,status:200,text:async()=>'',json:async()=>({schemaVersion:1,titles:[mk(1)]})})});
  assert.equal(runInContext('typeof URL',context),'undefined');runInContext(execFileSync('unzip',['-p',out,entries[1]],{encoding:'utf8'}),context);
  const home=await context.discoveryHome();const [ep]=await context.extractEpisodes(home.sections[0].items[0].href);assert.equal((await context.extractStreamUrl(ep.href,'sub')).url,cdn+'/test.m3u8');
 });
 test('strict URL parser rejects ambiguous and non-HTTPS authorities',async()=>{for(const u of ['https://media.partner.invalid@other.invalid/test.m3u8','https://media.partner.invalid\\@other.invalid/test.m3u8','http://media.partner.invalid/test.m3u8','https://media.partner.invalid:443/test.m3u8','https://%6dedia.partner.invalid/test.m3u8']){const b=build();b.data.titles[0].episodes[0].audio.sub.url=u;await assert.rejects(b.adapter.discoveryHome(),/URL/);}});
+
+test('native JSON parse errors, redirects and oversized bodies fail closed',async()=>{await assert.rejects(build({json:async()=>{throw Error('EOF');}}).adapter.discoveryHome(),/JSON invalid/);await assert.rejects(build({json:async()=>null}).adapter.discoveryHome(),/schema/);await assert.rejects(build({finalUrlKnown:true,finalUrl:'https://other.invalid/catalog.json'}).adapter.discoveryHome(),/redirect/);await assert.rejects(build({bodyBytes:1048577}).adapter.discoveryHome(),/too large/);});

@@ -12,13 +12,14 @@ const detail='<main><h1>Alpha</h1><p class="leading-6">Description</p><a href="'
 const listing=(mapping='anilist_id:1234',sub=true,dub=false)=>'<main><h1>Alpha</h1></main><script>const x={data:{anime:{anime_id:"alpha-abc123",'+mapping+'},episodes:[{episode_number:1,number:1,episodeId:"ep-1",title:"Episode 1",subbed:'+sub+',dubbed:'+dub+',playable:true}]}};</script>';
 const row=(lang='sub',href='https://flixcloud.cc/e/example123?v=1')=>({serverName:'HD-1',dataType:lang,dataLink:href,softsub:false,hardsub:false});
 const payload=servers=>JSON.stringify({success:true,servers});
-const ok=h=>({ok:true,status:200,bodyBytes:h.length,text:async()=>h});
+const ok=h=>({ok:true,status:200,bodyBytes:h.length,text:async()=>h,json:async()=>JSON.parse(h)});
+const jsonOK=h=>({ok:true,status:200,bodyBytes:h.length,text:async()=>{throw Error('JSON route must not use text');},json:async()=>JSON.parse(h)});
 const eq=(a,b)=>{if(a!==b)throw Error('Expected '+b+', got '+a);};
 async function run(init){
  const tests=[];async function check(n,fn){try{await fn();tests.push(n);}catch(e){throw Error(n+': '+e.message);}}
  async function rejects(fn,re){try{await fn();}catch(e){if(re.test(e.message))return;throw e;}throw Error('Expected rejection');}
  function build(rows=[row()],html=listing()){
-  const calls=[];const h=init(async url=>{calls.push(url);if(url===canonical)return ok(detail);if(url===watch)return ok(html);if(url===api)return ok(payload(rows));throw Error('Unexpected request');});
+  const calls=[];const h=init(async (url,headers,method,body,options)=>{calls.push(url);if(url===canonical)return ok(detail);if(url===watch)return ok(html);if(url===api){eq(headers.Accept,'application/json');eq(options.followRedirects,true);eq(options.maxBytesHint,65536);return jsonOK(payload(rows));}throw Error('Unexpected request');});
   return {h,calls};
  }
  await check('exact mapped title and episode connect to public server list',async()=>{const {h,calls}=build();const v=await h.extractEpisodes(canonical);eq(v[0].href,ep);eq(v[0].subAvailable,false);await rejects(()=>h.extractStreamUrl(ep,'sub'),/1 matching host handoff/);eq(calls.join(','),[canonical,watch,api].join(','));});
@@ -32,11 +33,12 @@ async function run(init){
  await check('same URL concurrent SUB and DUB share raw list, then filter independently',async()=>{
    let calls=0;let release;
    const gate=new Promise(r=>release=r);
-   const h=init(async url=>{if(url===canonical)return ok(detail);if(url===watch)return ok(listing('anilist_id:1234',true,true));if(url===api){calls++;await gate;return ok(payload([row('sub'),row('dub'),row('dub','https://flixcloud.cc/e/example456?v=1')]));}throw Error('Unexpected request');});
+   const h=init(async url=>{if(url===canonical)return ok(detail);if(url===watch)return ok(listing('anilist_id:1234',true,true));if(url===api){calls++;await gate;return jsonOK(payload([row('sub'),row('dub'),row('dub','https://flixcloud.cc/e/example456?v=1')]));}throw Error('Unexpected request');});
    await h.extractEpisodes(canonical);
    const a=rejects(()=>h.extractStreamUrl(ep,'sub'),/1 matching host/),b=rejects(()=>h.extractStreamUrl(ep,'dub'),/2 matching host/);
    await Promise.resolve();release();await Promise.all([a,b]);eq(calls,1);
  });
+ await check('JSON body drop, oversized response and changed final URL stop before native handoff',async()=>{for(const [patch,re] of [[{bodyDropped:true},/BODY_INVALID/],[{bodyBytes:65537},/BODY_INVALID/],[{finalUrlKnown:true,finalUrl:'https://outside.example'},/REDIRECT/]]){const h=init(async url=>url===canonical?ok(detail):url===watch?ok(listing()):{...jsonOK(payload([row()])),...patch,json:async()=>{throw Error('Unexpected body read');}});await rejects(()=>h.extractStreamUrl(ep,'sub'),re);}});
  return tests;
 }
 test('exact Re:ANIME hosting handoff and native fail-closed boundary',async()=>{await run(init);});

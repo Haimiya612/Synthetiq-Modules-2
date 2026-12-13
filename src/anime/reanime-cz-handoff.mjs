@@ -51,9 +51,7 @@ listedEpisodeData=function(html,canonical){
   while(contexts16.size>8)contexts16.delete(contexts16.keys().next().value);
   return episodes;
 };
-function parseHandoffs16(raw){
-  if(typeof raw!=='string'||raw.length>65536)throw Error('HANDOFF_SCHEMA');
-  let data;try{data=JSON.parse(raw);}catch{throw Error('HANDOFF_SCHEMA');}
+function parseHandoffs16(data){
   if(!data||data.success!==true||!Array.isArray(data.servers)||data.servers.length>30)throw Error('HANDOFF_SCHEMA');
   const seen=new Set(),out=[];
   for(const row of data.servers){
@@ -86,7 +84,7 @@ async function resolveEpisodeHandoff16(episodeHref,language,fresh=false){
   if(!episode)throw Error('Unknown episode reference');
   if(!episode.playable||!episode[language])throw Error('Requested language unavailable on provider');
   const url=base+'/api/flix/'+saved.context.anilist+'/'+episode.number;
-  const servers=(await read(url,parseHandoffs16)).filter(row=>row.language===language);
+  const servers=(await read(url,parseHandoffs16,'json')).filter(row=>row.language===language);
   if(!servers.length)throw Error('No matching provider handoff');
   return {canonical,number:episode.number,language,servers};
 }

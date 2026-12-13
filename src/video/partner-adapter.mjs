@@ -33,13 +33,12 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
     if(!fresh && cache && now() - cache.at < ttl) return cache.rows;
     if(pending) return pending;
     const task = (async()=>{
-      const r = await fetcher(endpoint, {Accept:'application/json'}, 'GET', null, {followRedirects:false,maxBytesHint:limit});
-      if(!r.ok || r.status < 200 || r.status >= 300) throw Error('Provider HTTP '+r.status);
+      const r = await fetcher(endpoint, {Accept:'application/json'}, 'GET', null, {followRedirects:true,maxBytesHint:limit});
+      if(!r?.ok || r.status < 200 || r.status >= 300) throw Error('Provider HTTP '+(r?.status??0));
+      if(r.finalUrlKnown && r.finalUrl!==endpoint) throw Error('Unexpected catalogue redirect');
       if(r.bodyDropped || r.bodyBytes > limit) throw Error('Catalogue too large');
-      const raw = await r.text();
-      if(typeof raw !== 'string' || raw.length > limit) throw Error('Catalogue too large');
-      const data = JSON.parse(raw);
-      if(data.schemaVersion !== 1 || !Array.isArray(data.titles) || data.titles.length > 500) throw Error('Invalid provider catalogue schema');
+      let data;try{data=await r.json();}catch{throw Error('Provider JSON invalid');}
+      if(!data||typeof data!=='object'||Array.isArray(data)||data.schemaVersion !== 1 || !Array.isArray(data.titles) || data.titles.length > 500) throw Error('Invalid provider catalogue schema');
       const ids = new Set();
       const rows = data.titles.map(t=>{
         const id=key(t.id); if(ids.has(id)) throw Error('Duplicate title ID'); ids.add(id);

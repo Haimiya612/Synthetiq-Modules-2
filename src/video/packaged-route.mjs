@@ -17,13 +17,12 @@ export function createPackagedRoute({assetOrigin,assets,fetcher}){
     const id=exact(q),a=entries.get(key(q));
     if(!a)return {...id,status:'unavailable'};
     const root=assetOrigin+a.directory+'/';
-    const r=await fetcher(root+'manifest.json',{Accept:'application/json'},'GET',null,{followRedirects:false,maxBytesHint:65536});
+    const r=await fetcher(root+'manifest.json',{Accept:'application/json'},'GET',null,{followRedirects:true,maxBytesHint:65536});
     if(r?.status===401||r?.status===403)return {...id,status:'denied'};
     if(!r?.ok||r.status<200||r.status>=300||r.bodyDropped||r.bodyBytes>65536||(r.finalUrlKnown&&r.finalUrl!==root+'manifest.json'))throw Error('Asset manifest transport failed');
-    const raw=await r.text();
-    if(typeof raw!=='string'||raw.length>65536)throw Error('Asset manifest too large');
-    const m=JSON.parse(raw);
-    if(!m||m.schemaVersion!==1||Object.keys(id).some(k=>m[k]!==id[k])||m.audioLanguage!==a.audioLanguage)throw Error('Asset identity mismatch');
+    // Native device case 09 passed this reader; case 10 returned empty text.
+    let m;try{m=await r.json();}catch{throw Error('Asset manifest JSON invalid');}
+    if(!m||typeof m!=='object'||Array.isArray(m)||m.schemaVersion!==1||Object.keys(id).some(k=>m[k]!==id[k])||m.audioLanguage!==a.audioLanguage)throw Error('Asset identity mismatch');
     if(m.videoCodec!=='h264'||m.audioCodec!=='aac'||m.decodeToEOF!=='PASS'||!Number.isSafeInteger(m.height)||m.height<1||m.height>8640||!Array.isArray(m.renditions)||m.renditions.length!==2||!Array.isArray(m.subtitles)||m.subtitles.length>1)throw Error('Unsupported asset manifest');
     const paths=new Map([['hls','index.m3u8'],['mp4','video.mp4']]),seen=new Set();
     if(!m.sha256||!digest(m.sha256['init.mp4'])||!Object.keys(m.sha256).some(k=>/^segment-\d{5}\.m4s$/.test(k)&&digest(m.sha256[k])))throw Error('Missing package checksums');
