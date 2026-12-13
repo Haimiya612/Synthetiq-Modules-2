@@ -112,6 +112,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -132,7 +138,13 @@
       "reason": "Owner paused native playback due to unresolved FlixCloud input; preserve published metadata beta and development source.",
       "otherListedNames": [
         "AniDream"
-      ]
+      ],
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
+      }
     },
     {
       "ordinal": 9,
@@ -171,6 +183,12 @@
         "paging": "Two release pages, 14 entries each, no overlap; end unverified.",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "A-priority-discovery",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -191,6 +209,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -226,6 +250,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -243,6 +273,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -260,6 +296,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -277,6 +319,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -306,6 +354,12 @@
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false,
         "integrationDocs": "https://anixo.buzz/#docs"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -323,6 +377,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -353,6 +413,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -398,6 +464,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -416,6 +488,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -434,6 +512,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -462,6 +546,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -480,6 +570,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -498,6 +594,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -515,6 +617,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -533,6 +641,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -561,6 +675,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -579,6 +699,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -607,6 +733,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -625,6 +757,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -653,6 +791,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -680,6 +824,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -708,6 +858,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -726,6 +882,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -754,6 +916,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -771,6 +939,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -791,6 +965,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -809,6 +989,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -879,6 +1065,21 @@
         "documentation": "https://anikura.club/api renders Not found despite HTTP 200; terms describe independent playback providers.",
         "nativePlayback": "NOT QUALIFIED",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "A-priority-discovery",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false,
+        "implementation": {
+          "stage": "Metadata lookup development source only",
+          "source": "src/anime/anikura-metadata.mjs",
+          "tests": "tests/anikura-metadata.test.mjs",
+          "localNode": "PASS 9/9",
+          "liveMetadata": "PASS exact staged source via connector transport shim; provider id 69, 64 unique episodes, poster and banner present, cache repeat no second request",
+          "liveHome": "NOT IMPLEMENTED: supported search and discovery feed not established",
+          "nativePlayback": "NOT IMPLEMENTED: no supported media input"
+        }
       }
     },
     {
@@ -897,6 +1098,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -914,6 +1121,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -932,6 +1145,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -950,6 +1169,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -968,6 +1193,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -996,6 +1227,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1014,6 +1251,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1042,6 +1285,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1070,6 +1319,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1088,6 +1343,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1105,6 +1366,12 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1123,6 +1390,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1141,6 +1414,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1149,7 +1428,13 @@
       "kind": "anime",
       "disposition": "previously-blocked",
       "reason": "Historical HTTP 401 on unauthenticated catalogue; reported DASH compatibility unverified. Revisit only with supported access.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "compatibilityAudit": {
+        "group": "D-blocked-or-failed-qualification",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
+      }
     },
     {
       "ordinal": 58,
@@ -1169,6 +1454,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1187,6 +1478,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1215,6 +1512,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1233,6 +1536,12 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "compatibilityAudit": {
+        "group": "C-no-established-native-interface",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1261,6 +1570,12 @@
         "paging": "not tested",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "B-native-unknown",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1289,6 +1604,12 @@
         "paging": "Second page had 20 title links absent from first; end unverified.",
         "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
         "publicationEligible": false
+      },
+      "compatibilityAudit": {
+        "group": "A-priority-discovery",
+        "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
+        "nativeProviderPlayback": "NOT QUALIFIED",
+        "publishable": false
       }
     },
     {
@@ -1594,5 +1915,29 @@
       ],
       "remainingDependency": "Provider-supported native playback contract and authorized test asset. Browser discovery is not proof of API, playback compatibility, or permission to repurpose protected media."
     }
+  },
+  "compatibilityAudit": {
+    "id": "A03-001",
+    "date": "2026-12-13",
+    "baseline": "7098cbe8385e6d087650a86955b3ca67dcd12ed6",
+    "animeCandidates": 52,
+    "counts": {
+      "A-priority-discovery": 3,
+      "B-native-unknown": 26,
+      "C-no-established-native-interface": 16,
+      "D-blocked-or-failed-qualification": 7
+    },
+    "nativeQualified": 0,
+    "excludedUpstreamNameOverlaps": [
+      "Miruro",
+      "Ani.pm",
+      "JustAnime",
+      "KickAssAnime",
+      "Anikage"
+    ],
+    "possibleDuplicate": "KotoPlay",
+    "donghuaSeparate": 7,
+    "scope": "All 52 anime entries; native Player qualification distinct from discovery/documentation, owner-forwarded browser reports and historical provider blockers. All 57 new pending entries including donghua were initially screened. No assumption about private partner access. No new module release.",
+    "remaining": "An actual supported native playback contract and authorized test asset; independent live discovery contract and native acceptance remain mandatory."
   }
 }
