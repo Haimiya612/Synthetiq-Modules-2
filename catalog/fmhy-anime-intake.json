@@ -150,7 +150,16 @@
       "disposition": "upstream-name-overlap",
       "reason": "Matching upstream module name; exclude from new module work pending confirmation of provider identity.",
       "upstreamPackage": "modules/AniPM-0.1.0-beta.10.zip",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "upstream-overlap-embed-contract",
+        "finding": "Already represented by upstream AniPM. Current public player developer guide documents an embedded player rather than a native direct media interface; do not duplicate or assume broader access.",
+        "source": "https://ani.nz/developers",
+        "evidence": "First-party developer guide, HTTP 200.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 13,
@@ -158,7 +167,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "terms-restriction",
+        "finding": "Published terms prohibit scraping, reverse engineering and downloading or redistribution; no permission for this integration verified.",
+        "source": "https://animex.one/terms",
+        "evidence": "First-party terms indexed by web search.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 14,
@@ -166,7 +184,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed provider pages identify non-affiliated third-party media. No developer native delivery contract verified.",
+        "source": "https://anilight.live/",
+        "evidence": "First-party indexed pages only; no media requests.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 15,
@@ -174,7 +201,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-not-found",
+        "finding": "Targeted search did not establish a first-party developer contract. Not proof that no interface exists.",
+        "source": "https://nekowatch.xyz/",
+        "evidence": "Search only.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 16,
@@ -182,7 +218,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Terms identify third-party media and prohibit bypassing access restrictions and disruptive scraping; no native delivery contract established.",
+        "source": "https://anidap.lol/terms",
+        "evidence": "First-party terms indexed by web search.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 17,
@@ -198,7 +243,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Changelog describes built-in and third-party embedded players. No documented external native delivery contract established.",
+        "source": "https://anistream.one/changelog",
+        "evidence": "First-party changelog, recent entry December 1, 2026.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 19,
@@ -234,7 +288,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-blocked",
+        "finding": "Targeted documentation search encountered robots restriction; no conclusion about provider capability.",
+        "source": "https://anime.nexus/",
+        "evidence": "Search restriction; no attempted bypass.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 23,
@@ -282,7 +345,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-not-found",
+        "finding": "Targeted search did not establish a first-party developer contract. Not proof that no interface exists.",
+        "source": "https://anizone.to/",
+        "evidence": "Search only.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 29,
@@ -379,7 +451,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documented-embed-only",
+        "finding": "Published player API describes iframe pages, not JSON or native media. No supported native rendition contract verified.",
+        "source": "https://api.yenime.net/",
+        "evidence": "First-party developer page, HTTP 200; no media requests.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 41,
@@ -421,7 +502,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Public catalogue is indexed; targeted documentation search did not establish a supported native media contract.",
+        "source": "https://anify.to/",
+        "evidence": "First-party indexed catalogue, no direct media testing.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 46,
@@ -493,7 +583,16 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Security policy describes third-party stream proxy dependencies and API protections. Its security-research scope is not a native integration license.",
+        "source": "https://animedex.fun/security",
+        "evidence": "First-party security policy indexed by web search.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false
+      }
     },
     {
       "ordinal": 55,
@@ -634,6 +733,28 @@
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
       "otherListedNames": []
+    }
+  ],
+  "qualificationBatches": [
+    {
+      "id": "A02-001",
+      "date": "2026-12-13",
+      "scope": "Public developer contracts, terms and operator statements; no stream extraction, media requests, credentials or bypass. Directory listing is not an integration authorization.",
+      "reviewedEntries": 11,
+      "newCandidateEntries": 10,
+      "upstreamOverlapEntries": 1,
+      "nativeQualified": 0,
+      "remainingUnreviewedPending": 47,
+      "counts": {
+        "documented-embed-only": 1,
+        "terms-restriction": 1,
+        "native-contract-unverified": 5,
+        "upstream-overlap-embed-contract": 1,
+        "documentation-access-blocked": 1,
+        "documentation-not-found": 2
+      },
+      "next": "Implement against a documented or explicitly permitted native delivery contract once established. Existing snapshot and dispositions preserved; qualification is a separate evidence layer.",
+      "workflowDispatches": 0
     }
   ]
 }
