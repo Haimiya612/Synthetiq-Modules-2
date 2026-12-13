@@ -1,0 +1,26 @@
+{
+  "baseline": "28ab2a03c93dfe581c3221ed49928e47f5d17aae",
+  "scope": "original fixed fixture; separate dynamic response-body probes; no provider media",
+  "previousDeviceAcceptance": "Owner-reported PASS for beta.3 direct HLS and MP4; see bridge-control-device-candidate.json",
+  "checks": {
+    "localNodeTests": "PASS 7/7 using actual Node 22.16.0 and simulated fetchv2 responses",
+    "syntax": "PASS",
+    "sourceBlobs": "PASS exact local and connector hashes 3/3",
+    "fixtureManifest": "PASS exact Git blob identity",
+    "localDiagnosticZip": "PASS unzip -t",
+    "localDiagnosticSHA256": "PASS matches connector built package",
+    "originalReanimePackageSHA256": "PASS",
+    "previousSignatures": "PASS 4/4 local verification",
+    "newSignatures": "PASS 4/4 local signing/verification with pinned key",
+    "fullNpm": "BLOCKED direct GitHub DNS",
+    "fullBuild": "NOT RUN complete checkout; local assembly and deterministic ZIP tested",
+    "nativeDynamic": "NOT TESTED",
+    "liveFlixCloud": "BLOCKED: supported compatible input not verified"
+  },
+  "deviceCases": [
+    "05 - Dynamic HLS (response.json)",
+    "06 - Dynamic HLS (response.text)"
+  ],
+  "bundleVersion": 20,
+  "workflowDispatches": 0
+}

@@ -11,18 +11,18 @@
       "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
       "moduleIdentityNumber": 985731,
       "contentType": "video",
-      "version": "0.1.0-beta.3",
-      "packageFile": "player-format-diagnostic-0.1.0-beta.3.zip",
+      "version": "0.1.0-beta.4",
+      "packageFile": "player-format-diagnostic-0.1.0-beta.4.zip",
       "presentation": {
         "category": "Diagnostics",
-        "purpose": "Public HLS/DASH baseline and independent original bridge fMP4 HLS and MP4 controls; direct pinned media resolution. Device playback acceptance pending.",
+        "purpose": "Preserved working original HLS/MP4 controls plus independent dynamic JSON and text resolution probes.",
         "recommended": false
       },
       "changelog": [
-        "Fix the beta.2 pre-play JSON Unexpected EOF failure by resolving only the fixed, commit-pinned original HLS and MP4 URLs directly. No runtime manifest fetch, JSON parsing, or format fallback. Build checks all seven pinned fixture Git identities. Preserve existing controls and identity."
+        "Preserve all four beta.3 controls. Add two independent dynamic HLS probes against the exact original manifest using response.json() and response.text(), with stage-specific errors and no hidden fallback. Native dynamic resolution requires device acceptance."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797145320000
+      "publishedAtMs": 1797145800000
     },
     {
       "moduleId": "reanime-v1",
@@ -46,5 +46,5 @@
       "publishedAtMs": 1797107155044
     }
   ],
-  "publishedAtMs": 1797145320000
+  "publishedAtMs": 1797145800000
 }
