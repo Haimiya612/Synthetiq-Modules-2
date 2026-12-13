@@ -28,11 +28,30 @@
     "previousBundle18Signatures": "PASS 4/4 independently verified locally",
     "fullNpm": "BLOCKED direct GitHub DNS",
     "localFullBuildWithAllAssets": "NOT RUN; exact local assemble + ZIP tested, asset bytes separately verified via connector",
-    "nativeDevice": "NOT TESTED beta.3",
-    "publicBinaryDelivery": "NOT VERIFIED",
+    "nativeDevice": "PASS (owner-reported beta.3 playback of cases 03 and 04; individual seek/audio/caption/EOF acceptance not separately reported)",
+    "publicBinaryDelivery": "PASS for playback of both original controls as reported by owner; independent byte-range and response-header measurements not performed",
     "liveFlixCloud": "BLOCKED"
   },
   "fixtureRevision": "74bf9379052749628250abcfca1a5097d1c93303",
   "bundleVersion": 19,
-  "workflowDispatches": 0
+  "workflowDispatches": 0,
+  "deviceAcceptance": {
+    "evidenceType": "Owner-reported physical-device playback acceptance in follow-up to beta.3 retest",
+    "testedRevision": "2edc53524fd616ca8f8a94c227bfc09709a16bac",
+    "moduleVersion": "0.1.0-beta.3",
+    "bundleVersion": 19,
+    "moduleIdentityNumber": 985731,
+    "app": "Synthetiq Player 9.0.112+292",
+    "os": "iOS 27.0 (24A5380h)",
+    "platformContext": "App and OS from preceding beta.2 device log; no new environment log supplied",
+    "results": {
+      "bridgeFmp4Hls": "PASS (owner reports works)",
+      "bridgeDirectMp4": "PASS (owner reports works)",
+      "seeking": "NOT SEPARATELY REPORTED",
+      "audio": "NOT SEPARATELY REPORTED",
+      "captions": "NOT SEPARATELY REPORTED",
+      "playbackToEOF": "NOT SEPARATELY REPORTED"
+    },
+    "interpretation": "Both original fixed test media formats play in the unmodified Player according to the owner. Dynamic provider resolution, native MKV input, full-length media and FlixCloud input are not established."
+  }
 }
