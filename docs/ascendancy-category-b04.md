@@ -1,0 +1,20 @@
+# ASCENDANCY — B04 signed native delivery compatibility
+
+Baseline cf0322c9f9e9441db65abe96fe98ecb1eb24c58f. The B03 shortlist remains unchanged. This source-only update addresses a bridge limitation for explicitly permitted external-player integrations; it does not establish that any shortlisted provider supplies such an interface.
+
+## Contract
+
+The existing createPlaybackBridge accepts an optional signedDelivery policy per approved route. Default routes still reject query-bearing URLs. The opt-in specifies an allowlist of exact HTTPS origins and non-root path prefixes, with integer minValidityMs (at least 30 seconds) and maxValidityMs (at most 24 hours). All media and caption records on that route must carry an expiresAtMs value from the trusted operator response, including query-free records. Expiry is checked before and after verification; the minimum must be chosen for actual playback and seek requirements. The library does not create, discover, refresh independently, decode, strip or rewrite authentication tokens. It preserves the exact URL string and the existing V4 stream result shape. Fresh requests still invoke the configured resolver.
+
+A caller must have a supported operator contract and an independently verified asset mapping. The verifier is responsible for actual authorization, content identity, HTTPS redirects, child playlists, segments and captions; this change does not implement that verifier or enforce runtime access conditions on the player's future network requests. Expired, malformed or out-of-scope responses fail closed. Denial and transport errors stop resolution rather than switching routes. Exceptions raised by opted-in resolver/verifier callbacks are replaced with generic errors to avoid leaking URLs; callers must also avoid recording credential-bearing values. No Player modification. No automatic token forwarding to relative HLS children, no credential export, and no relaxation for legacy routes. A signed delivery contract without sufficient validity or a supported renewal mechanism is not qualified.
+
+## Verification
+
+- Exact old source/test blobs matched main before editing. Local Node v22.16.0 syntax PASS; 11/11 Node subtests PASS (legacy suite's ten internal checks plus ten new signed-route tests). New source, unit test and smoke script Git blob IDs: 7b8c514451b25c33f67926266c70383917cc4c21, a90b90e440af65161124e930a60c72af1c502dec, dbb8f7cf77a50581eee6c097fa26b1e8e143898d.
+- Standalone local smoke test generated an original six-second H.264/AAC clip and WebVTT, then served it on loopback HTTPS using temporary certificate and per-resource signatures. FFprobe identified H.264/AAC; FFmpeg decoded both signed HLS and MP4 directly over verified TLS to EOF and sought to second 3. VTT bytes retrieved correctly. HLS traversed three distinct media segments; observed 22 authorized requests including 19 range requests. Unsigned, tampered and expired requests returned HTTP 403 (3/3). This verifies a locally controlled delivery contract, not actual provider playback, caption rendering or physical-device support.
+- Reproduce targeted tests with node --test tests/playback-bridge.test.mjs tests/signed-playback-bridge.test.mjs. Optional smoke test: node scripts/test-signed-delivery.mjs (requires FFmpeg/FFprobe/OpenSSL and permission to bind unused loopback TCP port 443). No external network or persisted test keys.
+- Direct GitHub checkout was retried and failed DNS. Full npm test/check, official module tester, live provider decode and physical device acceptance not run. No new signed module package or release; Bundle 22 unchanged. No CI.
+
+## Remaining work
+
+AnimeParadise, animeY, WatchAnimeX, AnimeStream and Anistream remain unqualified. Actual supported operator media/identity/expiry contract and cleared test asset are still absent. The generic opt-in does not establish AnimeParadise's particular URL semantics or grant access to browser-only resources. Existing Home/discovery implementation requirements remain unchanged. No further speculative provider-specific code or repeat screening needed until a usable input is available.

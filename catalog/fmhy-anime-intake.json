@@ -2414,6 +2414,20 @@
       "nativeQualified": 0,
       "localVerification": "PASS one Node suite with ten internal checks; exact Git blob hashes verified; fixture-only.",
       "next": "Obtain one operator-supported native response and matching cleared test asset; no further generic framework changes or repeat screening."
+    },
+    "bridgeDevelopment": {
+      "id": "B04",
+      "date": "2026-12-13",
+      "baseline": "cf0322c9f9e9441db65abe96fe98ecb1eb24c58f",
+      "scope": "Explicitly opted-in, operator-issued signed HTTPS media delivery; generic library only. Existing unsigned routes unchanged. No provider configured.",
+      "source": "src/video/playback-bridge.mjs",
+      "tests": "tests/signed-playback-bridge.test.mjs",
+      "smoke": "scripts/test-signed-delivery.mjs",
+      "localVerification": "PASS 11/11 Node subtests (one legacy suite containing 10 internal checks, 10 new tests); loopback TLS HLS and MP4 FFprobe codec verification, FFmpeg decode-to-EOF and seek, signed VTT retrieval, 3 unsigned/tampered/expired requests denied, 3 distinct HLS segments, 19 range requests in observed run.",
+      "nativeProviderPlayback": "NOT TESTED",
+      "deviceAcceptance": "NOT TESTED",
+      "nativeQualified": 0,
+      "next": "Use only an operator-supported native media response with exact identity and a verified authorization/expiry contract. No public module configured."
     }
   }
 }
