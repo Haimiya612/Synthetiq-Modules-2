@@ -188,7 +188,16 @@
         "group": "A-priority-discovery",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "homeDevelopment": {
+          "source": "src/anime/shared-home.mjs",
+          "localFixtureTests": "PASS 9/9 test groups across shared helper",
+          "evidence": "First-party public Home currently displays featured, latest updates, seasonal and top trending. Dot reported independent search and two distinct pages of 14 release entries.",
+          "decision": "Home layout can mirror observed sections, but actual discovery and native playback contracts remain unverified.",
+          "providerHome": "NOT IMPLEMENTED",
+          "nativePlayback": "BLOCKED — no supported provider media input established",
+          "publicationEligible": false
+        }
       }
     },
     {
@@ -1079,6 +1088,15 @@
           "liveMetadata": "PASS exact staged source via connector transport shim; provider id 69, 64 unique episodes, poster and banner present, cache repeat no second request",
           "liveHome": "NOT IMPLEMENTED: supported search and discovery feed not established",
           "nativePlayback": "NOT IMPLEMENTED: no supported media input"
+        },
+        "homeDevelopment": {
+          "source": "src/anime/shared-home.mjs",
+          "localFixtureTests": "PASS 9/9 test groups across shared helper",
+          "evidence": "Read-only documented catalogue lookup implemented in A03.001; browser library expansion from 40 to 120 and independent search reported by Dot. No supported discovery feed or native playback interface supplied.",
+          "decision": "Metadata adapter remains usable; library Home requires approved live discovery and paging contract.",
+          "providerHome": "NOT IMPLEMENTED",
+          "nativePlayback": "BLOCKED — no supported provider media input established",
+          "publicationEligible": false
         }
       }
     },
@@ -1609,7 +1627,16 @@
         "group": "A-priority-discovery",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "homeDevelopment": {
+          "source": "src/anime/shared-home.mjs",
+          "localFixtureTests": "PASS 9/9 test groups across shared helper",
+          "evidence": "Queued domain shows series archive and filters; Dot reported distinct second-page title links. Exact provider-family identity and native playback contract remain unverified.",
+          "decision": "Use only provider-defined release and catalogue sections; do not invent featured/trending rankings.",
+          "providerHome": "NOT IMPLEMENTED",
+          "nativePlayback": "BLOCKED — no supported provider media input established",
+          "publicationEligible": false
+        }
       }
     },
     {
@@ -1938,6 +1965,18 @@
     "possibleDuplicate": "KotoPlay",
     "donghuaSeparate": 7,
     "scope": "All 52 anime entries; native Player qualification distinct from discovery/documentation, owner-forwarded browser reports and historical provider blockers. All 57 new pending entries including donghua were initially screened. No assumption about private partner access. No new module release.",
-    "remaining": "An actual supported native playback contract and authorized test asset; independent live discovery contract and native acceptance remain mandatory."
+    "remaining": "An actual supported native playback contract and authorized test asset; independent live discovery contract and native acceptance remain mandatory.",
+    "latestWork": {
+      "id": "A03-002",
+      "baseline": "9c2b69174533233b664312eb871936e4b8f1d08d",
+      "scope": "Shared Re:ANIME-style V4 Home composition and discovery controller for authorized normalized provider data. No provider network integration or playable package added.",
+      "localTests": "PASS 9/9 Node v22.16.0; syntax PASS",
+      "candidateOrder": [
+        "Anikura",
+        "Gotaku",
+        "9anime"
+      ],
+      "nativeQualified": 0
+    }
   }
 }
