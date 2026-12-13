@@ -28,7 +28,7 @@
     "signatures": "PASS 4/4 local Node crypto verification with pinned publisher key",
     "fullNpm": "BLOCKED direct GitHub DNS",
     "fullBuild": "NOT RUN complete checkout",
-    "nativeDynamic": "NOT TESTED beta.6",
+    "nativeDynamic": "PASS case 09 (owner-reported); FAIL case 10 (reported log)",
     "liveFlixCloud": "BLOCKED"
   },
   "deviceCases": [
@@ -36,5 +36,19 @@
     "10 - Follow redirects (text)"
   ],
   "bundleVersion": 22,
-  "workflowDispatches": 0
+  "workflowDispatches": 0,
+  "deviceAcceptance": {
+    "evidenceType": "Owner-reported on-device beta.6 results",
+    "app": "Synthetiq Player 9.0.112+292",
+    "os": "iOS 27.0 (24A5380h)",
+    "moduleIdentityNumber": 985731,
+    "moduleVersion": "0.1.0-beta.6",
+    "bundleVersion": 22,
+    "testedRevision": "42d51b5ea4cf0b7143e64908586ad93c06203dcf",
+    "cases": {
+      "10": "FAIL (BRIDGE_QA_TEXT_EMPTY; followRedirects:true, HTTP 200, 1240 reported bytes, text/plain; charset=utf-8, no body-drop marker, zero startup attempts)",
+      "09": "PASS (owner reports works; native JSON reader and followRedirects:true)"
+    },
+    "interpretation": "The tested original fixture resolves dynamically and plays using response.json() with followRedirects:true. Text reading is still unreliable for this fixture. Cause inside Player remains unverified. The result does not verify a general provider resolver, FlixCloud input, or full-length media."
+  }
 }
