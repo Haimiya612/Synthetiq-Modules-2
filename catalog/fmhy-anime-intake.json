@@ -432,7 +432,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://anistream.one/changelog",
+          "finding": "Operator changelog distinguishes built-in and third-party embedded playback, caption and seeking features, server switching and browser casting. Casting is not native external integration. No supported native API or cleared media resource established.",
+          "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -601,7 +610,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://anv.to/",
+          "finding": "Current indexed Home shows recent episode records; no supported native interface established.",
+          "status": "unverified",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -649,7 +667,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://animey.to/dmca",
+          "finding": "Operator copyright page dated October 11, 2026 expressly describes both service-controlled delivery and linked media. Help describes server, language and quality selection. Browse displays 24 titles; no supported native integration interface established.",
+          "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -754,7 +781,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://lunarx.to/login",
+          "finding": "Indexed public pages include extension-block notice and login challenge. No attempt to circumvent; no native interface established.",
+          "status": "restriction-observed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -812,7 +848,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://anime.uniquestream.net/terms/",
+          "finding": "August 11, 2026 terms identify service-managed and third-party media. About page distinguishes discovery and actual availability. Indexed Home and episode pages show failed sections; native transport not established. Official distributor labels do not establish native integration rights.",
+          "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1184,7 +1229,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://www.animeparadise.moe/",
+          "finding": "Public Home, genre search and episode pages indexed. Third-party developer claims about HLS are not operator documentation or an authorized test asset. Do not rely on protected signed session links.",
+          "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1207,7 +1261,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://anify.to/",
+          "finding": "Public catalogue indexed. Similarly named historical open-source project does not independently establish a supported API for this deployed service.",
+          "status": "unverified",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1279,7 +1342,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://status.watchanimez.me/",
+          "finding": "Public status page distinguishes catalogue, playback gateway and live presence services; no external native contract established.",
+          "status": "partner-contract-needed",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1452,7 +1524,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://animedex.fun/security",
+          "finding": "Current operator describes rate limiting and bot filtering. Separately named older AnimeDex project is not verified as the current operator's integration interface.",
+          "status": "unverified",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1500,7 +1581,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://www.pahenime.com/",
+          "finding": "Indexed latest releases page displayed Error loading data while separate title index remained readable. No native contract established.",
+          "status": "unverified",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -1656,7 +1746,16 @@
         "group": "B-native-unknown",
         "scope": "Current documented interface and reported browser evidence; not proof of device playback or permanent incompatibility.",
         "nativeProviderPlayback": "NOT QUALIFIED",
-        "publishable": false
+        "publishable": false,
+        "categoryBReview": {
+          "batch": "B01",
+          "date": "2026-12-13",
+          "source": "https://kawaiianime.cc/",
+          "finding": "Current indexed Home describes Arabic catalogue. No supported native interface established; language priority lower.",
+          "status": "unverified",
+          "nativePlayback": "NOT TESTED",
+          "publishable": false
+        }
       }
     },
     {
@@ -2098,5 +2197,22 @@
       ],
       "nativeQualified": 0
     }
+  },
+  "categoryB": {
+    "id": "B01",
+    "baseline": "cb4a1ebe7e07cf0774e3743eb4df42650bea796a",
+    "date": "2026-12-13",
+    "ownerDecision": "Pause Category A without deleting its source; continue Category B. Do not classify untested providers as permanently incompatible.",
+    "candidateCount": 26,
+    "reviewedThisBatch": 11,
+    "nativeQualified": 0,
+    "priority": [
+      "AnimeStream",
+      "animeY",
+      "AnimeParadise",
+      "Anistream",
+      "WatchAnimeX"
+    ],
+    "scope": "Targeted documentation recheck only; no media requests, new code, guessed endpoints or module release."
   }
 }
