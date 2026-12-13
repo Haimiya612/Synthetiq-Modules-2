@@ -209,6 +209,16 @@
           "limitation": "Another ordinary connector fetch returned only a JavaScript application shell. Native GET rendering not established. Full catalogue, search and pagination contracts remain unverified.",
           "nativePlayback": "BLOCKED — no supported exact-asset HLS/MP4 or authorized original-file contract verified",
           "publishable": false
+        },
+        "runtimeComposition": {
+          "stage": "A03-003",
+          "source": "src/anime/category-a-runtime.mjs",
+          "tests": "tests/category-a-runtime.test.mjs",
+          "status": "Shared fixture-tested handler composition; no configured live provider transport or new module package",
+          "metadata": "Operator details and episode callbacks required",
+          "nativePlayback": "BLOCKED — no supported input established",
+          "localNode": "PASS 10/10 targeted fixture tests total across three provider identities",
+          "publishable": false
         }
       }
     },
@@ -1121,6 +1131,16 @@
           "limitation": "Only one current hero observed; no native full discovery/search/paging interface established. Native module transport not tested.",
           "nativePlayback": "BLOCKED — no supported exact-asset HLS/MP4 or authorized original-file contract verified",
           "publishable": false
+        },
+        "runtimeComposition": {
+          "stage": "A03-003",
+          "source": "src/anime/category-a-runtime.mjs",
+          "tests": "tests/category-a-runtime.test.mjs",
+          "status": "Shared fixture-tested handler composition; no configured live provider transport or new module package",
+          "metadata": "Documented lookup wired via metadata adapter; operator discovery and episode audio-availability callbacks still required",
+          "nativePlayback": "BLOCKED — no supported input established",
+          "localNode": "PASS 10/10 targeted fixture tests total across three provider identities",
+          "publishable": false
         }
       }
     },
@@ -1671,6 +1691,16 @@
           "paging": "Two ordinary archive page forms compared: query-parameter page 2 returned five distinct title cards (0 overlap); path-based page 2 repeated first page and was rejected. Fourth artwork shard accepted after local regression test.",
           "limitation": "Only first two distinct catalogue snapshots tested, end-of-feed and provider-family identity unverified. Full Home and native episode mapping not established.",
           "nativePlayback": "BLOCKED — no supported exact-asset HLS/MP4 or authorized original-file contract verified",
+          "publishable": false
+        },
+        "runtimeComposition": {
+          "stage": "A03-003",
+          "source": "src/anime/category-a-runtime.mjs",
+          "tests": "tests/category-a-runtime.test.mjs",
+          "status": "Shared fixture-tested handler composition; no configured live provider transport or new module package",
+          "metadata": "Operator details and episode callbacks required",
+          "nativePlayback": "BLOCKED — no supported input established",
+          "localNode": "PASS 10/10 targeted fixture tests total across three provider identities",
           "publishable": false
         }
       }
