@@ -92,7 +92,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No first-party developer contract located; direct public page retrieval unavailable in web tool.",
+        "source": "https://animepahe.pw/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 7,
@@ -345,7 +355,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "Homepage states media is hosted by third parties. Native contract not established.",
+        "source": "https://zanix.tr/home",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 24,
@@ -371,7 +391,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://anv.to/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 26,
@@ -379,7 +409,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "About page states independent third-party video hosting and Taizen catalogue metadata.",
+        "source": "https://meguanime.com/about",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 27,
@@ -387,7 +427,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Help describes multiple servers, SUB/DUB and quality selection; copyright page describes own infrastructure as well as links. External native contract unverified.",
+        "source": "https://animey.to/help",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 28,
@@ -412,7 +462,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "catalogue-only-documented",
+        "finding": "Copyright and credits page states no episode hosting, uploading or streaming; AniList metadata.",
+        "source": "https://hinatatv.site/dmca",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 30,
@@ -420,7 +480,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://banime.top/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 31,
@@ -428,7 +498,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed sign-in page describes AniList integration and community functions; no external playback API established.",
+        "source": "https://lunarx.to/login",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 32,
@@ -436,7 +516,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable. Alternate domain not assessed.",
+        "source": "https://anisnatch.cz/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 33,
@@ -444,7 +534,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Terms describe managed and third-party delivery, with no unauthorized automated scraping or private API misuse. Supported native interface not established.",
+        "source": "https://anime.uniquestream.net/terms/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 34,
@@ -452,7 +552,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://anigato.lol/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 35,
@@ -469,7 +579,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "FAQ states independent third-party delivery and server selection; no external native contract established.",
+        "source": "https://yumezone.live/faq",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 37,
@@ -495,7 +615,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "Privacy policy describes third-party embedded video players.",
+        "source": "https://animotvslash.org/privacy-policy/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 39,
@@ -540,7 +670,17 @@
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
       "otherListedNames": [
         "AniHost"
-      ]
+      ],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed public catalogue describes SUB/DUB, genres and an Android app. No external native API established; alternate name not assessed.",
+        "source": "https://animetvplus.xyz/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 42,
@@ -548,7 +688,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed public catalogue exposes genres and titles. Native delivery contract not established.",
+        "source": "https://2dhive.com/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 43,
@@ -556,7 +706,49 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documented-metadata-api",
+        "finding": "Indexed developer guide documents keyless read-only catalogue and comments APIs. Its documented catalogue example returned HTTP 200 with ok:true and data.episodes length 64. Direct developer guide fetch returned a not-found page; current documentation availability uncertain. No rendition field in observed catalogue response.",
+        "source": "https://anikura.club/api",
+        "evidence": "Indexed first-party developer guide plus fresh live documented metadata example via connector; documentation page currently returned Not found.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access",
+        "liveMetadata": {
+          "httpStatus": 200,
+          "request": "https://anikura.club/api/v1/catalog?mal=5114",
+          "ok": true,
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "episodeCount": 64,
+          "bodyBytes": 5607,
+          "dataKeys": [
+            "id",
+            "title",
+            "title_alternative",
+            "title_native",
+            "synopsis",
+            "year",
+            "season",
+            "status",
+            "score",
+            "rating",
+            "episode_count",
+            "duration_minutes",
+            "poster",
+            "banner",
+            "url",
+            "episodes"
+          ],
+          "episodeKeys": [
+            "number",
+            "title",
+            "title_japanese"
+          ],
+          "nativeRendition": "not present in observed response"
+        }
+      }
     },
     {
       "ordinal": 44,
@@ -564,7 +756,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed sign-up page describes HD playback and progress tracking; no developer contract established.",
+        "source": "https://www.animeparadise.moe/signup",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 45,
@@ -625,7 +827,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Public status page distinguishes catalogue API and playback gateway; no supported native external interface established.",
+        "source": "https://status.watchanimez.me/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 49,
@@ -633,7 +845,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://koianime.lol/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 50,
@@ -659,7 +881,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-blocked",
+        "finding": "Web search explicitly reports robots restriction; no inference about private partner access or capability.",
+        "source": "https://anime.way2movies.vip/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 52,
@@ -685,7 +917,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "Homepage states non-affiliated third-party content and identifies AniList metadata.",
+        "source": "https://aniclover.cc/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 54,
@@ -710,7 +952,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "Homepage states non-affiliated third-party content and AniList metadata.",
+        "source": "https://www.enma.lol/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 56,
@@ -718,7 +970,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed catalogue accessible; no documented native interface established.",
+        "source": "https://pahenime.com/list",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 57,
@@ -736,7 +998,17 @@
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
       "otherListedNames": [
         "sakusaku"
-      ]
+      ],
+      "qualification": {
+        "status": "third-party-playback",
+        "finding": "Indexed homepage explicitly describes third-party embeds and no video file hosting. Alternate listed name not assessed.",
+        "source": "https://yomi.to/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 59,
@@ -744,7 +1016,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed public catalogue accessible; no developer playback contract established.",
+        "source": "https://anihq.cc/home/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 60,
@@ -752,7 +1034,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://kototv.to/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 61,
@@ -778,7 +1070,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://kawaiianime.cc/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 63,
@@ -786,7 +1088,17 @@
       "kind": "anime",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "documentation-access-unavailable",
+        "finding": "No developer documentation located; direct public page retrieval unavailable.",
+        "source": "https://9animstv.to/",
+        "evidence": "Targeted documentation search and public web retrieval result; tool limitation, not provider outage.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 64,
@@ -804,7 +1116,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Privacy policy discusses embedded third-party content generally; native video contract not established.",
+        "source": "https://animexin.dev/privacy-policy/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 66,
@@ -812,7 +1134,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "rights-and-native-contract-unverified",
+        "finding": "Terms state the operator does not hold licenses to videos and uses third-party content. Separate rights and native integration contract needed; no inference about user's private arrangements.",
+        "source": "https://luciferdonghua.in/terms-and-conditions/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 67,
@@ -820,7 +1152,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed public donghua catalogue accessible; no developer playback contract established.",
+        "source": "https://lmanime.com/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 68,
@@ -828,7 +1170,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Privacy policy discusses embedded content and operator contact channels; native playback contract not established.",
+        "source": "https://donghuastream.org/privacy-policy/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 69,
@@ -836,7 +1188,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Indexed public catalogue is branded Donghua4K. Exact alias and native playback contract unverified.",
+        "source": "https://donghua4k.net/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 70,
@@ -844,7 +1206,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "native-contract-unverified",
+        "finding": "Policy credits respective third-party content owners; no developer playback contract established.",
+        "source": "https://animekhor.org/privacy-policy/",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     },
     {
       "ordinal": 71,
@@ -852,7 +1224,17 @@
       "kind": "donghua",
       "disposition": "pending-qualification",
       "reason": "No provider delivery interface or integration permission assessed in this intake.",
-      "otherListedNames": []
+      "otherListedNames": [],
+      "qualification": {
+        "status": "rights-and-native-contract-unverified",
+        "finding": "Crimson Translation storefront terms describe limited personal use and prohibit circumvention or redistribution absent authorization; native delivery contract not established.",
+        "source": "https://crimsonfansubs.com/en-sek/pages/terms-of-service",
+        "evidence": "First-party indexed page, not playback verification.",
+        "checkedDate": "2026-12-13",
+        "nativePlayback": "NOT TESTED",
+        "eligibleForPublication": false,
+        "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      }
     }
   ],
   "qualificationBatches": [
@@ -894,6 +1276,119 @@
       },
       "next": "Use an actual supported partner native playback response or approved media resource to implement and test the first provider-specific module on the existing V7 bridge; no additional synthetic controls required.",
       "workflowDispatches": 0
+    },
+    {
+      "id": "A02-003",
+      "date": "2026-12-13",
+      "scope": "Targeted public developer documentation and indexed operator pages across all remaining candidate entries. One documented metadata API example verified live. No media retrieval, credential export or access-control bypass. Partner access owner-reported; public documentation and actual integration readiness remain separate.",
+      "reviewedEntries": 35,
+      "newCandidateEntries": 35,
+      "nativeQualified": 0,
+      "remainingUnreviewedPending": 0,
+      "counts": {
+        "documentation-access-unavailable": 9,
+        "third-party-playback": 7,
+        "native-contract-unverified": 14,
+        "catalogue-only-documented": 1,
+        "documented-metadata-api": 1,
+        "documentation-access-blocked": 1,
+        "rights-and-native-contract-unverified": 2
+      },
+      "next": "Dot browser handoff for 17 tool-limited entries and Anikura developer-page availability. Obtain supported partner native delivery contract for other candidates before module implementation.",
+      "workflowDispatches": 0
     }
-  ]
+  ],
+  "browserHandoff": {
+    "id": "A02-DOT-001",
+    "status": "PREPARED_NOT_SENT",
+    "scope": "Normal supported browser access and official developer/partner documentation only; stop at restrictions. No automated playback extraction, account secrets, session URLs or circumvention. User will forward assignment.",
+    "entries": [
+      {
+        "name": "animepahe",
+        "source": "https://animepahe.pw/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "Gotaku",
+        "source": "https://gotaku.to/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "AniXo",
+        "source": "https://anixo.live/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "WeebTube",
+        "source": "https://weebtube.cc/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "Anime Nexus",
+        "source": "https://anime.nexus/",
+        "status": "documentation-access-blocked"
+      },
+      {
+        "name": "anv",
+        "source": "https://anv.to/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "bAnime",
+        "source": "https://banime.top/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "AniSnatch",
+        "source": "https://anisnatch.cz/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "AniGato",
+        "source": "https://anigato.lol/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "AniChan",
+        "source": "https://anichan.to/",
+        "status": "documentation-access-blocked"
+      },
+      {
+        "name": "Itasha",
+        "source": "https://itasha.live/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "KOIanime",
+        "source": "https://koianime.lol/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "Way2Movies Anime",
+        "source": "https://anime.way2movies.vip/",
+        "status": "documentation-access-blocked"
+      },
+      {
+        "name": "Tatakai",
+        "source": "https://tatakai.me/browse",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "KoToTV",
+        "source": "https://kototv.to/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "Kawaii Anime",
+        "source": "https://kawaiianime.cc/",
+        "status": "documentation-access-unavailable"
+      },
+      {
+        "name": "9anime",
+        "source": "https://9animstv.to/",
+        "status": "documentation-access-unavailable"
+      }
+    ],
+    "additionalDocumentationCheck": "Anikura: indexed developer page currently returns Not found, but documented catalogue example responded successfully. Verify current official documentation and whether a supported native media contract exists."
+  }
 }
