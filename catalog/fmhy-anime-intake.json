@@ -102,6 +102,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Latest releases and art; UUID-shaped title references and episode associations visible.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -151,6 +161,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Featured, latest, seasonal and trending; title ID and episode/language selection.",
+        "search": "Browser search distinguishes A Silent Voice and specials.",
+        "paging": "Two release pages, 14 entries each, no overlap; end unverified.",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -275,6 +295,17 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Featured/new releases, artwork, numeric title and episode routes; documented AniList/MAL iframe integration, one-based episodes, Japanese SUB/English DUB, advertised WebVTT and 1080p presets. Documentation protects raw upstream links.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false,
+        "integrationDocs": "https://anixo.buzz/#docs"
       }
     },
     {
@@ -312,6 +343,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "New episodes, seasonal, genre, top-rated and popular filters, artwork; exact episode binding unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -347,6 +388,16 @@
         "checkedDate": "2026-12-13",
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "restriction",
+        "discovery": "Prior access restriction respected; website availability and contracts unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -401,6 +452,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Featured, recent and trending; slugs and episode numbers. Browse search and genre UI; stopped at ad-block notice.",
+        "search": "UI only",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -490,6 +551,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Spotlight, trending, popular and upcoming with artwork; consent banner.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -526,6 +597,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Advertises HD and soft/hard subtitles; third-party aggregate; exact identity and renditions unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -562,6 +643,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Featured art, episode previews, New Episodes, Popular This Season; stable IDs unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -607,6 +698,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "restriction",
+        "discovery": "Prior access restriction respected; website availability and contracts unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -643,6 +744,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Featured, new episodes, trending/popularity routes and artwork; title slugs and SUB/DUB labels visible.",
+        "search": "UI only",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -748,6 +859,26 @@
           ],
           "nativeRendition": "not present in observed response"
         }
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "metadata": {
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "malId": 5114,
+          "anilistId": 5114,
+          "anikuraId": 69,
+          "uniqueEpisodes": 64,
+          "fields": "number and titles; no stream, audio, caption or quality fields",
+          "example": "https://anikura.club/api/v1/catalog?mal=5114"
+        },
+        "discovery": "Browser library Load More expanded 40 to 120 unique titles.",
+        "search": "Mushishi search returned titles outside the 120 loaded.",
+        "paging": "Browser expansion verified; supported discovery API and end-of-feed not verified.",
+        "documentation": "https://anikura.club/api renders Not found despite HTTP 200; terms describe independent playback providers.",
+        "nativePlayback": "NOT QUALIFIED",
+        "publicationEligible": false
       }
     },
     {
@@ -855,6 +986,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Home and Discover reported AniList failure and displayed sample data; genuine live discovery NOT QUALIFIED.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -891,6 +1032,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "restriction",
+        "discovery": "Prior access restriction respected; website availability and contracts unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -909,6 +1060,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Spotlight, latest, trending and artwork; sample title with AniList identity, episode list and official Crunchyroll referrals, not native media.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -1044,6 +1205,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Spotlight and popular browse; title slug and episode number; separate SUB/DUB episode counts visible.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -1080,6 +1251,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Featured, new episodes, trending, popular, genres; numeric title/episode routes; advertised Arabic subtitles, actual format unverified.",
+        "search": "not tested",
+        "paging": "not tested",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -1098,6 +1279,16 @@
         "nativePlayback": "NOT TESTED",
         "eligibleForPublication": false,
         "partnerInterface": "NOT PROVIDED to this integration session; no conclusion about operator access"
+      },
+      "browserEvidence": {
+        "source": "Owner-forwarded Dot A02-DOT-001 report; not independently reproduced",
+        "date": "2026-12-13",
+        "access": "readable",
+        "discovery": "Latest releases, movies, genres; exact provider family and episode binding unverified.",
+        "search": "not tested",
+        "paging": "Second page had 20 title links absent from first; end unverified.",
+        "nativePlayback": "NOT QUALIFIED: supported native media contract and cleared test resource not established",
+        "publicationEligible": false
       }
     },
     {
@@ -1300,7 +1491,7 @@
   ],
   "browserHandoff": {
     "id": "A02-DOT-001",
-    "status": "PREPARED_NOT_SENT",
+    "status": "RESULTS_RECORDED",
     "scope": "Normal supported browser access and official developer/partner documentation only; stop at restrictions. No automated playback extraction, account secrets, session URLs or circumvention. User will forward assignment.",
     "entries": [
       {
@@ -1389,6 +1580,19 @@
         "status": "documentation-access-unavailable"
       }
     ],
-    "additionalDocumentationCheck": "Anikura: indexed developer page currently returns Not found, but documented catalogue example responded successfully. Verify current official documentation and whether a supported native media contract exists."
+    "additionalDocumentationCheck": "Anikura: indexed developer page currently returns Not found, but documented catalogue example responded successfully. Verify current official documentation and whether a supported native media contract exists.",
+    "results": {
+      "source": "Owner-forwarded Dot report, not independent connector verification",
+      "reviewed": 17,
+      "readable": 14,
+      "restrictions": 3,
+      "nativeQualified": 0,
+      "additionalMetadataCandidate": "Anikura",
+      "priority": [
+        "Anikura",
+        "Gotaku"
+      ],
+      "remainingDependency": "Provider-supported native playback contract and authorized test asset. Browser discovery is not proof of API, playback compatibility, or permission to repurpose protected media."
+    }
   }
 }
