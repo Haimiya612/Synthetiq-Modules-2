@@ -11,18 +11,18 @@
       "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
       "moduleIdentityNumber": 985731,
       "contentType": "video",
-      "version": "0.1.0-beta.5",
-      "packageFile": "player-format-diagnostic-0.1.0-beta.5.zip",
+      "version": "0.1.0-beta.6",
+      "packageFile": "player-format-diagnostic-0.1.0-beta.6.zip",
       "presentation": {
         "category": "Diagnostics",
-        "purpose": "Preserve direct controls and prior dynamic tests; compare identical manifest served as application/json.",
+        "purpose": "Preserve all controls and isolate fetchv2 followRedirects behavior using the original fixture.",
         "recommended": false
       },
       "changelog": [
-        "Add independent JSON MIME probes 07 and 08 using the same immutable original manifest via jsDelivr. Keep the six prior controls and the exact working HLS output. No automatic fallback. Device acceptance pending."
+        "Add independent followRedirects:true probes 09 and 10. Preserve the previous eight controls, exact manifest, reader, headers and media output. Reject final URL mismatch; no fallback. Device acceptance pending."
       ],
       "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797152580000
+      "publishedAtMs": 1797156000000
     },
     {
       "moduleId": "reanime-v1",
@@ -46,5 +46,5 @@
       "publishedAtMs": 1797107155044
     }
   ],
-  "publishedAtMs": 1797152580000
+  "publishedAtMs": 1797156000000
 }

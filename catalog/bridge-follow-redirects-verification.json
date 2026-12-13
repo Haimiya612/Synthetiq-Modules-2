@@ -1,0 +1,40 @@
+{
+  "baseline": "e7e40b0837d2fbc1103646c7e6504893c12ab6db",
+  "scope": "Owner-reported beta.5 failure on application/json and followRedirects controlled comparison on original media only",
+  "deviceEvidence": {
+    "app": "Synthetiq Player 9.0.112+292",
+    "os": "iOS 27.0 (24A5380h)",
+    "moduleVersion": "0.1.0-beta.5",
+    "json": "FAIL BRIDGE_QA_NATIVE_JSON_FAILED",
+    "text": "FAIL BRIDGE_QA_TEXT_EMPTY",
+    "httpStatus": 200,
+    "bodyBytes": 1240,
+    "contentType": "application/json; charset=utf-8",
+    "startupAttempts": 0
+  },
+  "hypothesis": "No-follow mode body handling: existing working Re:ANIME catalogue read uses followRedirects:true. The module guide cautions against relying on complete response bodies when false. MIME change alone did not help. Native runtime cause still unverified.",
+  "comparison": {
+    "cases": "09 vs 05; 10 vs 06",
+    "changed": "followRedirects false -> true only in the HTTP request",
+    "same": "original manifest endpoint, headers, method, body, maxBytesHint, reader, exact result",
+    "security": "Known final URL mismatch rejected; only pinned original fixture, no fallback."
+  },
+  "checks": {
+    "localNodeTests": "PASS 11/11 Node 22.16.0, exact source and tests, simulated fetchv2, minimal local assemble shim",
+    "syntax": "PASS",
+    "sourceBlobs": "PASS tested JS and test exact Git IDs",
+    "fixtureManifest": "PASS exact original Git identity",
+    "packageAndBundle": "Deterministic stored ZIP generation via repository builder function; original Re:ANIME SHA256 verified unchanged",
+    "signatures": "PASS 4/4 local Node crypto verification with pinned publisher key",
+    "fullNpm": "BLOCKED direct GitHub DNS",
+    "fullBuild": "NOT RUN complete checkout",
+    "nativeDynamic": "NOT TESTED beta.6",
+    "liveFlixCloud": "BLOCKED"
+  },
+  "deviceCases": [
+    "09 - Follow redirects (JSON)",
+    "10 - Follow redirects (text)"
+  ],
+  "bundleVersion": 22,
+  "workflowDispatches": 0
+}

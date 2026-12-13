@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1797152580000,
+  "publishedAtMs": 1797156000000,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 21,
+    "version": 22,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-21.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-21.zip",
-    "sha256": "88e6b2b399d6f2843e5dbebb673a12f569935c5d33c1e5f63165ec23c555b550",
-    "signature": "wGv2AgQw8n/KNx3tLgDhccakADleetEpvGNYeBf+XUqgrbOaqZwxJLtrfnItZQzSzk0jlaFNA6diOCR4TQ1YtQ=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-22.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-22.zip",
+    "sha256": "0e21f01ae456bbe5c4112ca185f80ed31c6ab5bebc52c1d929ec22b213ad7092",
+    "signature": "ES72eKUaSHXzqUzfZRgWoNRkyHn+SMiNVJ01AZKtaLjRpMIs5x2hEUQPgdro2+F9FrSQByzlR1Rsjb+A7uY7Zw=="
   },
   "modules": [
     {
@@ -26,21 +26,21 @@
       "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
       "moduleIdentityNumber": 985731,
       "contentType": "video",
-      "version": "0.1.0-beta.5",
+      "version": "0.1.0-beta.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.5.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.5.zip",
-      "sha256": "8c61778333e6012cc87b3f7fb78d8b035951dd57b410d7de4b9d221a1d8c6cf8",
-      "publishedAtMs": 1797152580000,
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.6.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.6.zip",
+      "sha256": "8ee4f236375c309b17d2d79b64f407f936dafaf8ff89ac51203594954416e3bb",
+      "publishedAtMs": 1797156000000,
       "presentation": {
         "category": "Diagnostics",
-        "purpose": "Preserve direct controls and prior dynamic tests; compare identical manifest served as application/json.",
+        "purpose": "Preserve all controls and isolate fetchv2 followRedirects behavior using the original fixture.",
         "recommended": false
       },
       "changelog": [
-        "Add independent JSON MIME probes 07 and 08 using the same immutable original manifest via jsDelivr. Keep the six prior controls and the exact working HLS output. No automatic fallback. Device acceptance pending."
+        "Add independent followRedirects:true probes 09 and 10. Preserve the previous eight controls, exact manifest, reader, headers and media output. Reject final URL mismatch; no fallback. Device acceptance pending."
       ],
-      "signature": "EnhHXYNtCT+rp1MNRLAqeGikKfrmXEdABQ80bzgYGC+AmeBm0gw2IxIiVMY6LVkTjegxXOaK2/ecNOCVefAReQ=="
+      "signature": "tX9gV4R5X515Odwfj4leFzXOEkqp9rYCynUEX+Tn0ov36YYJIetOKNmGlzrbudiv2OgGPOVA0TPAJAjB3SEfkg=="
     },
     {
       "moduleId": "reanime-v1",
@@ -67,5 +67,5 @@
       "signature": "GLBMuC3DL7zmfnifK9UXLMW7raDVfHLMkpiW5mWtnM7lq9c4IEgTMBVHqmvI7wHKxalozpOmyzLG6sEXydDvaQ=="
     }
   ],
-  "signature": "MK0F4b40/WVbfXsNzHCTsV0/DUozkcERWiNs/3HlZBrI6SeFvIru+wPlMHbnTckDbyPvw85hee9LXVnSPSotLg=="
+  "signature": "EE09xqFg9+IDIF2YwKI/K3PtXswdLUPI0C1CThmxZYqfbHomUM/7ROAxUXtN1B8ruDt0Zbc5NQjkPYU76kVvPA=="
 }
