@@ -25,13 +25,44 @@ correctly exited 1. This is specific to this generated fixture, the tested
 seek command and local reference decoder. It does not show that fMP4 in
 general, an actual iPhone, or a particular provider fails to seek.
 
+## Decoder comparison at `ec89f7ca8687fa8bbd748dd3f19c851531416b48`
+
+The same generated media and same gate were tested with FFmpeg 7.1.6 and a locally
+built upstream FFmpeg [`n8.0` tag](https://github.com/FFmpeg/FFmpeg/releases/tag/n8.0)
+at commit `140fd653aed8cad774f991ba083e2d01e86420c7`. Both runs reported matching
+whole-fixture SHA-256 `e93a5aba36b8ad81cc71e9f891e483d2d8fdc88c156a40c736672bf2c56080cb`.
+
+| Input seek | FFmpeg 7.1.6 | FFmpeg n8.0 |
+|---|---:|---:|
+| MPEG-TS HLS | PASS: 47 frames / 96000 samples | PASS: 47 / 96000 |
+| fMP4 HLS | FAIL: 0 frames / 0 samples | PASS: 47 / 96000 |
+| Direct MP4 | PASS: 48 frames / 96000 samples | PASS: 48 / 96000 |
+
+All three full decodes and both WebVTT checks passed. This isolates an FFmpeg
+version difference, not bad fixture bytes. The [upstream report and patch rationale](https://ffmpeg.org/pipermail/ffmpeg-devel/2024-November/335634.html)
+describe stale MOV fragment and sample state after HLS resets the underlying read
+position; the [n8.0 announcement](https://ffmpeg.org/pipermail/ffmpeg-cvslog/2025-August/149746.html)
+includes the demuxer reset fix. Use an FFmpeg build with the fix as the
+local reference for fMP4 input seek. No changes were made to the fixture or its
+frame/audio assertions; a failing reference decoder still fails the gate.
+The n8.0 build here is a pinned comparison, not a recommendation to deploy that release.
+
+For a causal check, a second local n8.0 binary was compiled with only the
+position-zero reset in `mov_read_packet` disabled. With the identical fixture
+digest it returned to 0 frames / 0 samples on the fMP4 seek, without changing
+the other checks. The unmodified n8.0 binary passed again on retest.
+
 Reproduce from repository root with Python 3 and FFmpeg/FFprobe with libx264:
 
     python3 -B scripts/test-playback-smoke.py
     python3 -B scripts/playback-smoke.py
+    python3 -B scripts/playback-smoke.py --decoder-dir /absolute/path/to/another/ffmpeg-bin-directory
 
-Tested with Python 3.12.16 and FFmpeg/FFprobe 7.1.6. Two fixture-grading unit
-tests passed, including wrong moment, zero and truncated output controls.
-`npm test`: 210/210; `npm run check`: signed catalogue with one module OK.
+The last invocation uses the alternate `ffmpeg` and `ffprobe` for inspecting
+and decoding the served media. Generation and the local frame identity reference
+still use `ffmpeg` on PATH. The report records both tool versions and fixture
+digest. Tested with Python 3.12.16; two fixture-grading unit tests passed,
+including wrong moment, zero and truncated output controls. `npm test`:
+231/231 at ec89f7c; `npm run check`: signed catalogue with one module OK.
 App import, native playback, live-provider media, alternate-audio switching,
 caption selection/rendering, and physical-device seeking: not tested here.

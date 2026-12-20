@@ -28,11 +28,11 @@
     "animeRows": 59,
     "animeGrades": {
       "A": 0,
-      "B": 33,
+      "B": 39,
       "C": 5,
-      "D": 8,
+      "D": 11,
       "E": 0,
-      "U": 13
+      "U": 4
     }
   },
   "changes": {
@@ -55,6 +55,35 @@
       }
     ],
     "removedPreviousRows": []
+  },
+  "latestEvidencePass": {
+    "id": "2026-12-20-insufficient-evidence-followup",
+    "date": "2026-12-20",
+    "baselineRevision": "ec89f7ca8687fa8bbd748dd3f19c851531416b48",
+    "scope": "Previously insufficient FMHY anime rows only. Public consumer pages, indexed pages and terms; individual observations do not constitute granted integration rights. No media tested.",
+    "reviewedRows": [
+      9,
+      15,
+      20,
+      21,
+      23,
+      33,
+      36,
+      37,
+      39,
+      55,
+      59
+    ],
+    "carriedSameDayRows": [
+      47,
+      54
+    ],
+    "stillInsufficientRows": [
+      15,
+      21,
+      47,
+      54
+    ]
   },
   "rows": [
     {
@@ -261,13 +290,16 @@
         "ordinal": 9,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "B",
       "queue": "upstream-overlap-review",
       "evidence": {
-        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
-        "sources": []
+        "finding": "Miruro’s public landing page identifies miruro.cx as primary and AniVault as a partner. The consumer catalogue is visible on miruro.cx; neither statement establishes a common operator, duplicate package identity, catalogue reuse rights or native integration.",
+        "asOf": "2026-12-20",
+        "basis": "focused-consumer-page-review",
+        "sources": [
+          "https://www.miruro.com/",
+          "https://www.miruro.cx/"
+        ]
       },
       "nativeEvidence": null
     },
@@ -444,9 +476,9 @@
       "grade": "U",
       "queue": "qualification",
       "evidence": {
-        "finding": "No attributable provider contract or catalogue evidence established in the reviewed materials. Failed retrieval does not establish an outage.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
+        "finding": "No attributable provider contract or catalogue evidence established in the reviewed materials. Failed retrieval does not establish an outage. A targeted documentation recheck found no attributable developer material.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
         "sources": [
           "https://nekowatch.xyz/"
         ]
@@ -591,13 +623,16 @@
         "ordinal": 20,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "B",
       "queue": "upstream-overlap-review",
       "evidence": {
-        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
-        "sources": []
+        "finding": "About and DMCA pages describe an AniList-backed consumer catalogue and third-party media. No developer grant, cleared playback resource or duplicate package identity established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-consumer-and-policy-review",
+        "sources": [
+          "https://justanime.to/about",
+          "https://justanime.to/dmca"
+        ]
       },
       "nativeEvidence": null
     },
@@ -620,10 +655,12 @@
       "grade": "U",
       "queue": "upstream-overlap-review",
       "evidence": {
-        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
-        "sources": []
+        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback. The reviewed retrieval was blocked by robots rules. That limits the available evidence; it does not establish a provider integration restriction or outage.",
+        "asOf": "2026-12-20",
+        "basis": "focused-index-access-review",
+        "sources": [
+          "https://kaa.lt/"
+        ]
       },
       "nativeEvidence": null
     },
@@ -671,12 +708,12 @@
         "ordinal": 23,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "B",
       "queue": "qualification",
       "evidence": {
-        "finding": "Homepage states media is hosted by third parties. Native contract not established.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
+        "finding": "Indexed Home shows Spotlight, New and A–Z sections and identifies third-party delivery. Direct retrieval and live module discovery were not established; no developer grant or cleared media demonstrated.",
+        "asOf": "2026-12-20",
+        "basis": "focused-index-review",
         "sources": [
           "https://zanix.tr/home"
         ]
@@ -955,13 +992,14 @@
         "ordinal": 32,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "B",
       "queue": "qualification",
       "evidence": {
-        "finding": "Reported site advertises soft/hard subtitles and third-party aggregation; exact catalogue and episode identity were not established.",
-        "asOf": "2026-12-13",
-        "basis": "historical-browser-report",
+        "finding": "The .site page identifies .cz as official and describes a SUB/DUB catalogue. The .cz page was only a JavaScript shell in this review. A functioning live module, actual language tracks and external playback rights were not verified.",
+        "asOf": "2026-12-20",
+        "basis": "focused-consumer-page-review",
         "sources": [
+          "https://anisnatch.site/",
           "https://anisnatch.cz/"
         ]
       },
@@ -1039,13 +1077,16 @@
         "ordinal": 35,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "B",
       "queue": "upstream-overlap-review",
       "evidence": {
-        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
-        "sources": []
+        "finding": "Public catalogue taxonomy and DMCA references to third-party media support consumer discovery only. The site’s MIT software claim does not license catalogue content or video; no native grant or duplicate package identity established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-consumer-and-policy-review",
+        "sources": [
+          "https://anikage.cc/",
+          "https://anikage.cc/dmca"
+        ]
       },
       "nativeEvidence": null
     },
@@ -1065,13 +1106,14 @@
         "ordinal": 36,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "D",
       "queue": "qualification",
       "evidence": {
-        "finding": "FAQ states independent third-party delivery and server selection; no external native contract established.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
+        "finding": "The legal page limits ordinary use to personal browser use and the FAQ identifies third-party delivery. No external integration grant was shown. This grades the restricted ordinary-use route, not a provider outage or any future direct agreement.",
+        "asOf": "2026-12-20",
+        "basis": "focused-terms-review",
         "sources": [
+          "https://yumezone.live/legal",
           "https://yumezone.live/faq"
         ]
       },
@@ -1121,14 +1163,15 @@
         "ordinal": 38,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "D",
       "queue": "qualification",
       "evidence": {
-        "finding": "Privacy policy describes third-party embedded video players.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
+        "finding": "Terms prohibit scraping and the app page documents the operator’s own app, not third-party integration. No ordinary approved extraction route was verified. The restriction is scoped to that use, not to the provider’s ability to play video.",
+        "asOf": "2026-12-20",
+        "basis": "focused-terms-review",
         "sources": [
-          "https://animotvslash.org/privacy-policy/"
+          "https://animotvslash.org/terms-of-service/",
+          "https://animotvslash.org/app/"
         ]
       },
       "nativeEvidence": null
@@ -1579,13 +1622,15 @@
         "ordinal": 54,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "D",
       "queue": "qualification",
       "evidence": {
-        "finding": "Current operator describes rate limiting and bot filtering. Separately named older AnimeDex project is not verified as the current operator's integration interface.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
+        "finding": "Terms limit ordinary use to personal use and restrict extraction for redistribution. No exception for this integration was established. The similarly named older software project is not verified as the current operator’s integration interface.",
+        "asOf": "2026-12-20",
+        "basis": "focused-terms-review",
         "sources": [
+          "https://animedex.fun/terms",
+          "https://animedex.fun/about",
           "https://animedex.fun/security"
         ]
       },
@@ -1694,14 +1739,17 @@
         "ordinal": 58,
         "relation": "same-listed-names"
       },
-      "grade": "U",
+      "grade": "B",
       "queue": "qualification",
       "evidence": {
-        "finding": "Indexed homepage explicitly describes third-party embeds and no video file hosting. Alternate listed name not assessed.",
-        "asOf": "2026-12-13",
-        "basis": "historical-intake",
+        "finding": "Consumer catalogue surfaces observed for Yomi and, separately, sakusaku; the FMHY grouping does not establish a shared operator or reuse permission. No authorized catalogue integration or native media fixture established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-consumer-and-policy-review",
         "sources": [
-          "https://yomi.to/"
+          "https://yomi.to/",
+          "https://yomi.is/",
+          "https://sakusaku.to/en/",
+          "https://sakusaku.to/en/terms"
         ]
       },
       "nativeEvidence": null
@@ -1725,7 +1773,7 @@
       "grade": "B",
       "queue": "qualification",
       "evidence": {
-        "finding": "Website lists episodes with English audio/subtitle labels. Its DMCA page identifies third-party delivery only; actual tracks and external playback rights not verified.",
+        "finding": "The site lists episodes and Sub/Dub labels. Actual tracks are unverified. Its current DMCA page documents takedowns, not external use permission or delivery architecture.",
         "asOf": "2026-12-20",
         "basis": "focused-documentation-review",
         "sources": [

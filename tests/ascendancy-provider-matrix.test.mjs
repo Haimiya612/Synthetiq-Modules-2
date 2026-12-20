@@ -143,3 +143,26 @@ test('row counts, exclusions, holds and native status agree across the snapshot'
   for (const name of ['Anikura','Gotaku','9anime','Re:ANIME']) assert.equal(byName(name).queue, 'owner-paused');
   assert.equal(byName('Aniyan').queue,'label-change-review');
 });
+
+test('follow-up covers the 13 previously insufficient anime rows without claiming native access', () => {
+  const review = matrix.latestEvidencePass;
+  assert.equal(review.date, matrix.snapshotDate);
+  assert.deepEqual(review.reviewedRows, [9,15,20,21,23,33,36,37,39,55,59]);
+  assert.deepEqual(review.carriedSameDayRows, [47,54]);
+  const seen = review.reviewedRows.concat(review.carriedSameDayRows);
+  assert.equal(new Set(seen).size, 13);
+  const rows = new Map(matrix.rows.map(r => [r.row,r]));
+  const expectedGrades = { 9:'B', 15:'U', 20:'B', 21:'U', 23:'B', 33:'B', 36:'B', 37:'D', 39:'D', 47:'U', 54:'U', 55:'D', 59:'B' };
+  for (const n of seen) {
+    const row = rows.get(n);
+    assert.equal(row.lane, 'anime');
+    assert.equal(row.grade, expectedGrades[n]);
+    assert.equal(row.evidence.asOf, review.date);
+    assert.ok(row.evidence.sources.some(source => source.startsWith('https://')));
+    assert.equal(row.evidence.externalOnly, undefined);
+    assert.equal(row.nativeEvidence, null);
+  }
+  assert.deepEqual(review.stillInsufficientRows, [15,21,47,54]);
+  assert.deepEqual(keys(matrix.rows.filter(r => r.grade === 'U')), review.stillInsufficientRows);
+  assert.deepEqual(matrix.summary.animeGrades, { A:0, B:39, C:5, D:11, E:0, U:4 });
+});

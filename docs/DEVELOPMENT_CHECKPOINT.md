@@ -29,3 +29,7 @@ Reviewed the [public static tester](https://github.com/kas021/synthetiq-module-t
 1. Keep AnimeDoc outside the FMHY-only active queue; historical preflight remains available but its authenticated/paid playback is not authorized. Keep earlier Re:ANIME/FlixCloud and Category A/B records intact.
 2. Advance only on direct evidence: permission to integrate, documented native HLS/MP4 interface, and a cleared asset with exact episode and language. Aniraku's own-client API is not that evidence; Shonen's documented browser embedding is not a raw media grant.
 3. When one becomes eligible, use the SDK and adapter tests, verify startup, seek/EOF, audio and captions on the installed Player, then request approval for the signed main-feed update. Otherwise continue the 13 unresolved anime rows and keep known findings timestamped.
+
+## Pass 2 — automatic lead handoff
+
+The initial counts above are the first-batch snapshot. The follow-up documentation check found six catalogue-only leads, three scoped restrictions and four still unresolved. Current counts: **A0/B39/C5/D11/E0/U4** (59 anime rows). The intake agents sent qualified observations directly to the catalogue and playback lanes. No evidence packet was ready for native integration. Use the [handoff procedure](ascendancy-provider-handoff.md) to route evidence without converting a listing, browser embed or marketing claim into a native result.
