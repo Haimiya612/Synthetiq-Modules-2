@@ -35,7 +35,8 @@ export function overlayProviderCoverage(jobs, snapshot) {
 export function prioritizeScoutWork(overlaid) {
   const scoutable = new Set(['research-documentation','await-external-contract']);
   const priorityRank = {'uncovered-alias-first':0,'no-known-overlap':1,'verify-possible-overlap':2};
-  return overlaid.filter(job => scoutable.has(job.action) && job.coverage.uncoveredNames.length)
-    .map(job => ({row:job.row, names:job.coverage.uncoveredNames, action:job.action, priority:job.coverage.priority}))
+  return overlaid.filter(job => scoutable.has(job.action))
+    .map(job => ({row:job.row, names:job.coverage.uncoveredNames.filter(n=>!job.restrictedNames?.includes(n)), action:job.action, priority:job.coverage.priority}))
+    .filter(job=>job.names.length)
     .sort((a,b) => priorityRank[a.priority]-priorityRank[b.priority] || a.row-b.row);
 }

@@ -47,3 +47,17 @@ test('owner-paused providers cannot enter review even with an otherwise valid le
   const jobs=planProviderWork(matrix,[{row:1,provider:'Provider',evidence:fixtureLead}]);
   assert.equal(jobs[0].action,'hold-owner-paused');
 });
+
+test('an exact-name restriction blocks that packet, not its grouped alternative',()=>{
+  const matrix={...m(r(1,'B',{listedNames:['Restricted','Independent']})),aliasRestrictions:[
+    {row:1,name:'Restricted',route:'external-automation',evidence:'https://example.invalid/terms',asOf:'2026-12-20'}
+  ]};
+  const held=planProviderWork(matrix,[{row:1,provider:'Restricted',evidence:fixtureLead}])[0];
+  const next=planProviderWork(matrix,[{row:1,provider:'Independent',evidence:fixtureLead}])[0];
+  assert.deepEqual(held.blockers,['ALIAS_ROUTE_RESTRICTED']);
+  assert.deepEqual(held.restrictedNames,['Restricted']);
+  assert.equal(held.action,'await-external-contract');
+  assert.equal(next.action,'engineering-review');
+  matrix.aliasRestrictions[0].name='Different provider';
+  assert.throws(()=>planProviderWork(matrix),/Restricted name does not match/);
+});

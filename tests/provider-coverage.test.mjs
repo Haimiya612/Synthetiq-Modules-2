@@ -50,6 +50,7 @@ test('rejects duplicate or mismatched coverage records and unpinned collection r
 test('scout order surfaces uncovered aliases, not owner holds, exact coverage, or browser-only rows',()=>{
   const queue=prioritizeScoutWork(report);
   assert.deepEqual(queue[0].names,['AniVault']);
+  assert.deepEqual(queue.find(j=>j.row===11).names,['All Manga']);
   assert.ok(queue.every(j=>![8,12,17,20,21,24,36,51,64].includes(j.row)));
   assert.ok(queue.every(j=>j.names.length));
 });

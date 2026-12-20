@@ -2060,5 +2060,21 @@
       34,
       61
     ]
-  }
+  },
+  "aliasRestrictions": [
+    {
+      "row": 8,
+      "name": "AniDream",
+      "route": "external-automation",
+      "evidence": "https://anidream.to/forums/shiroko-is-now-anidream-dd8e2293",
+      "asOf": "2026-12-20"
+    },
+    {
+      "row": 11,
+      "name": "MKissa",
+      "route": "external-automation",
+      "evidence": "https://mkissa.to/abouts/teoservice",
+      "asOf": "2026-12-20"
+    }
+  ]
 }

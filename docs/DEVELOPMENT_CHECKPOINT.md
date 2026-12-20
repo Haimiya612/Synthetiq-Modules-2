@@ -39,3 +39,7 @@ The initial counts above are the first-batch snapshot. The follow-up documentati
 [Pass 3](ascendancy-coverage-pass-3.md) reconciles all 59 anime rows against the pinned Modules 1 and Shionami snapshots and records 32 targeted documentation dispositions. Five exact Modules 1 names overlap; Shionami adds two separate profiles for providers already in those five. The queue prefers uncovered names, treats near-name matches as uncertain, and cannot route owner-paused or restricted rows to engineering. Current qualifying counts: **A0/B36/C5/D14/E0/U4**. Taizen is a conditional, attributed metadata path upstream of MeguAnimes, not a new playable anime module. No feed, signing, or CI change.
 
 The [offline Taizen prototype](ascendancy-taizen-metadata-qa.md) tests exact IDs, partial errors, sparse episodes, and a visible linked footer. It does not call the API or enter Player; the required attribution surface is not documented for all Player views.
+
+## Pass 4 — supported Player playback routes
+
+Use the [route and device-evidence matrix](ascendancy-player-playback-routes.md) for all future playback work. It separates documented Player inputs, exact-build owned fixture receipts, local FFmpeg controls and app-level non-module input features. No external provider qualified. [Alias-scoped evidence](ascendancy-alias-provenance.md) does not extend an operator's policy to adjoining FMHY names. Two-page Taizen metadata QA and a packager preflight regression improve development controls without changing the production feed.

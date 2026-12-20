@@ -1,6 +1,6 @@
 # Synthetiq Player SDK: anime video adapters
 
-**Compatibility boundary.** The [Player guide](https://www.synthetiq.uk/modules/) describes V9/V9.1 and cites V9.1 source `6fa31c5c`. The target here is **iOS Player 9.0.112+292**. Prior project tests saw a particular HLS fixture play on that build; they did not establish V4 discovery, direct MP4 or playback from any new provider. The contract number belongs to the package, not the app. No app, media or module code was run for this reference.
+**Compatibility boundary.** The [Player guide](https://www.synthetiq.uk/modules/) describes V9/V9.1 and cites V9.1 source `6fa31c5c`. The target here is **iOS Player 9.0.112+292**. Prior project tests saw a particular HLS fixture play on that build; later owned fMP4 HLS and MP4 startup was owner-reported, not a fully enumerated physical acceptance pass. Provider playback and broader discovery behavior are not established by those controls. The contract number belongs to the package, not the app. No app, media or module code was run for this reference.
 
 ## Package and identity
 
@@ -37,3 +37,5 @@ For HLS inspect the actual playlist, child (if multivariant), init (fMP4 via `EX
 2. The [TS/fMP4 synthetic VOD example](https://www.synthetiq.uk/modules/#working-video-module-original-mpeg-ts-and-fmp4-test-streams) is CC0, not anime. The [MIT local text example](https://www.synthetiq.uk/modules/example/README.md) shows ZIP layout and ID continuity; it cannot demonstrate streaming.
 3. The [pinned inspector](https://github.com/kas021/synthetiq-module-tester/tree/b4686e8c592a1e73eb0c940f4cc7730bf745dac3) checks package and JS structure. Its [version check](https://github.com/kas021/synthetiq-module-tester/blob/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/lib/inspect.js) rejects numbers below 3; accepting 4 does not exercise discovery. Review dependencies before use. `node bin/synthetiq-module-tester.js <zip> --json` is a static test, not a Player invocation.
 4. Record package validation, fixture-handler tests, authorized media transport, exact-build import, and physical playback **separately**. For a real provider note the exact title/episode/language and test start, seek, audible track, captions, reopen and EOF. Leave missing stages `UNVERIFIED`; report an unavailable static tester as `TESTER_UNAVAILABLE`. No claim of provider support from discovery alone.
+
+See the [playback route and build-specific evidence matrix](ascendancy-player-playback-routes.md) before assigning a provider candidate.
