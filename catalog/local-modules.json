@@ -5,26 +5,6 @@
   "enabled": true,
   "modules": [
     {
-      "moduleId": "local-player-format-diagnostic-v1",
-      "name": "Player Format Diagnostic",
-      "moduleFamilyId": "local-player-format-diagnostic",
-      "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
-      "moduleIdentityNumber": 985731,
-      "contentType": "video",
-      "version": "0.1.0-beta.6",
-      "packageFile": "player-format-diagnostic-0.1.0-beta.6.zip",
-      "presentation": {
-        "category": "Diagnostics",
-        "purpose": "Preserve all controls and isolate fetchv2 followRedirects behavior using the original fixture.",
-        "recommended": false
-      },
-      "changelog": [
-        "Add independent followRedirects:true probes 09 and 10. Preserve the previous eight controls, exact manifest, reader, headers and media output. Reject final URL mismatch; no fallback. Device acceptance pending."
-      ],
-      "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797156000000
-    },
-    {
       "moduleId": "reanime-v1",
       "name": "Re:ANIME · Discovery Beta",
       "moduleFamilyId": "reanime-v1",
@@ -46,5 +26,5 @@
       "publishedAtMs": 1797107155044
     }
   ],
-  "publishedAtMs": 1797156000000
+  "publishedAtMs": 1797729412766
 }

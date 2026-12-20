@@ -1,6 +1,6 @@
 # Synthetiq Modules 2
 
-The main catalogue contains the restored, device-tested Player Format Diagnostic beta. Re:ANAME is not published. This is the only supported import URL:
+The main catalogue lists Re:ANIME · Discovery Beta (0.1.0-beta.15) for browsing and episode metadata only. Native playback is not available. The Player Format Diagnostic is no longer listed. Use this import URL:
 
 https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json
 
@@ -12,7 +12,7 @@ Do not publish to `experimental.json` or to an experimental branch or feed. A be
 
 ## Independent publisher signing
 
-When enabled, the main index includes a signed bundle of the exact published module ZIPs. Bundle 6 retains the original diagnostic ZIP and updates the Re:ANIME metadata beta with the same publisher key; bundle 1 remains retired. Future publications must increment the bundle version. Keep the private P-256 JWK offline and outside the repository; `catalog/signing.json` contains the public half only. Do not rotate or replace the key casually. Build a new versioned bundle from the exact module ZIPs, update the local catalogue and signing configuration, then set `MODULE_REPOSITORY_SIGNING_KEY_FILE` to the private JWK path for `npm run sync`. Run `npm test` and `npm run check` locally. Verification does not require the private key. Requires Node.js 22+, zip and unzip. The owner successfully imported the independently signed index and bundle on the tested iOS build. This confirms import compatibility for that release, not official Synthetiq trust.
+The main index and bundle use independent publisher signatures. Bundle 23 rotates the publisher key and contains only the Re:ANIME package. Clients that pin the previous publisher key may require approval or a fresh import of the same URL. Historical bundles and package ZIPs remain unchanged. Increment the bundle version for future releases. Keep the private P-256 JWK offline and outside the repository; `catalog/signing.json` contains only the public key. Set `MODULE_REPOSITORY_SIGNING_KEY_FILE` to the private JWK path for `npm run sync`, then run `npm test` and `npm run check`. Verification does not require the private key. Requires Node.js 22+, zip and unzip. Independent signing does not imply official Synthetiq trust.
 
 For Re:ANIME metadata beta diagnostics, search `runtime qa` and open the report card after attempting homepage and search. This is diagnostic information, not a playable catalogue.
 

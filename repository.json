@@ -3,45 +3,22 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1797156000000,
+  "publishedAtMs": 1797729412766,
   "publicKeyJwk": {
     "kty": "EC",
-    "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
-    "y": "VpRpw2H0z9Gbe0XrKAxoKwwvzEGSK0n1dv_YLWl_rPI",
+    "x": "Y55LJskYQpErWcLwthkpYNSK_t-0xJ2ZjWzpCFrRkPs",
+    "y": "aN0WB07_HyLgFsw6iXeKWO_RBRUfDMU7RJXKV7ML4Ns",
     "crv": "P-256"
   },
   "bundle": {
-    "version": 22,
+    "version": 23,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-22.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-22.zip",
-    "sha256": "0e21f01ae456bbe5c4112ca185f80ed31c6ab5bebc52c1d929ec22b213ad7092",
-    "signature": "ES72eKUaSHXzqUzfZRgWoNRkyHn+SMiNVJ01AZKtaLjRpMIs5x2hEUQPgdro2+F9FrSQByzlR1Rsjb+A7uY7Zw=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-23.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-23.zip",
+    "sha256": "138820411c28ad9774b9fcda0090e4bd8161e432857ed376f806867d0d797533",
+    "signature": "Z2F1MTJhYiK1pmcX/OTe2fkr5Ax9tqTZ6Kt1ZNv8QUcoPoBU1uk5BVa9HmpBl+1qdIstdqQGi/Mq7qnOf118FA=="
   },
   "modules": [
-    {
-      "moduleId": "local-player-format-diagnostic-v1",
-      "name": "Player Format Diagnostic",
-      "moduleFamilyId": "local-player-format-diagnostic",
-      "moduleIdentity": "LOCAL-VID-985731-FORMAT-QA",
-      "moduleIdentityNumber": 985731,
-      "contentType": "video",
-      "version": "0.1.0-beta.6",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.6.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/player-format-diagnostic-0.1.0-beta.6.zip",
-      "sha256": "8ee4f236375c309b17d2d79b64f407f936dafaf8ff89ac51203594954416e3bb",
-      "publishedAtMs": 1797156000000,
-      "presentation": {
-        "category": "Diagnostics",
-        "purpose": "Preserve all controls and isolate fetchv2 followRedirects behavior using the original fixture.",
-        "recommended": false
-      },
-      "changelog": [
-        "Add independent followRedirects:true probes 09 and 10. Preserve the previous eight controls, exact manifest, reader, headers and media output. Reject final URL mismatch; no fallback. Device acceptance pending."
-      ],
-      "signature": "tX9gV4R5X515Odwfj4leFzXOEkqp9rYCynUEX+Tn0ov36YYJIetOKNmGlzrbudiv2OgGPOVA0TPAJAjB3SEfkg=="
-    },
     {
       "moduleId": "reanime-v1",
       "name": "Re:ANIME · Discovery Beta",
@@ -64,8 +41,8 @@
       "changelog": [
         "Read explicit public episode listings with stable metadata-only identities. Preserve native playback fail-closed behavior and do not claim SUB/DUB streams. Add short-lived Home snapshot and wider unique-artwork previews, preserve the native poster grid."
       ],
-      "signature": "GLBMuC3DL7zmfnifK9UXLMW7raDVfHLMkpiW5mWtnM7lq9c4IEgTMBVHqmvI7wHKxalozpOmyzLG6sEXydDvaQ=="
+      "signature": "cKaLu4eDZmMjWFiegIWp1mncvDyKBz/CvxWadqhWXAhQYoEC4w90d7GWQEQqOmbwBcjQMHRvTSg6RbfYUq9aKQ=="
     }
   ],
-  "signature": "EE09xqFg9+IDIF2YwKI/K3PtXswdLUPI0C1CThmxZYqfbHomUM/7ROAxUXtN1B8ruDt0Zbc5NQjkPYU76kVvPA=="
+  "signature": "nb3FktB5LfWUIbygRCHYsWMj97MQpmj+SyPGK97vxat1hAL78bQax3eO8brVhjXrHu9prw1MzsSoIuzSEHvWJg=="
 }

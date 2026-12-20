@@ -1,11 +1,11 @@
 {
-  "bundleVersion": 22,
-  "bundleFile": "Synthetiq-Modules-2-Bundle-22.zip",
+  "bundleVersion": 23,
+  "bundleFile": "Synthetiq-Modules-2-Bundle-23.zip",
   "minAppVersion": "9.0.112",
   "publicKeyJwk": {
     "kty": "EC",
-    "x": "BG8ZnwKXodN8BYTPP5JT1-bFXRCqq5bCivztlbbOcjk",
-    "y": "VpRpw2H0z9Gbe0XrKAxoKwwvzEGSK0n1dv_YLWl_rPI",
+    "x": "Y55LJskYQpErWcLwthkpYNSK_t-0xJ2ZjWzpCFrRkPs",
+    "y": "aN0WB07_HyLgFsw6iXeKWO_RBRUfDMU7RJXKV7ML4Ns",
     "crv": "P-256"
   }
 }
