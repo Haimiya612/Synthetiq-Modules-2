@@ -164,5 +164,17 @@ test('follow-up covers the 13 previously insufficient anime rows without claimin
   }
   assert.deepEqual(review.stillInsufficientRows, [15,21,47,54]);
   assert.deepEqual(keys(matrix.rows.filter(r => r.grade === 'U')), review.stillInsufficientRows);
-  assert.deepEqual(matrix.summary.animeGrades, { A:0, B:39, C:5, D:11, E:0, U:4 });
+});
+test('upstream coverage is separate from rights and links the scoped restrictions', () => {
+  const follow=matrix.coverageReview;
+  assert.equal(follow.date,matrix.snapshotDate);
+  assert.equal(follow.source,'catalog/ascendancy-upstream-coverage.json');
+  assert.deepEqual(follow.restrictedOrdinaryRoutes,[18,34,61]);
+  for (const id of follow.restrictedOrdinaryRoutes) {
+    const row=matrix.rows.find(r=>r.row===id);
+    assert.equal(row.grade,'D');
+    assert.equal(row.nativeEvidence,null);
+    assert.ok(row.evidence.sources.some(s=>s.includes('/terms')));
+  }
+  assert.deepEqual(matrix.summary.animeGrades, { A:0, B:36, C:5, D:14, E:0, U:4 });
 });

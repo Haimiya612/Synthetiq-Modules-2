@@ -5,7 +5,7 @@ const m=(...rows)=>({schemaVersion:1,source:'https://fmhy.net/video#anime-stream
 const r=(row,grade,other={})=>({row,grade,kind:'anime',lane:'anime',listedNames:['Example '+row],...other});
 test('routes all grades deterministically; A goes to review, not publish or playback',()=>{
   const grades=['U','E','D','C','B','A'];
-  const jobs=planProviderWork(m(...grades.map((g,i)=>r(6-i,g,g==='A'?{nativeEvidence:{scope:'fixture evidence supplied'}}:{}))));
+  const jobs=planProviderWork(m(...grades.map((g,i)=>r(6-i,g,g==='A'?{nativeEvidence:'catalog/audit/native-receipt.json'}:{}))));
   assert.deepEqual(jobs.map(j=>j.row),[1,2,3,4,5,6]);
   assert.deepEqual(jobs.map(j=>j.action),['review-native-evidence','await-external-contract','web-embed-only','stop-restricted','stop-unavailable','research-documentation']);
 });
@@ -40,4 +40,10 @@ test('incomplete evidence stays blocked and aliases cannot inherit a packet impl
   assert.ok(incomplete[0].blockers.length);
   assert.throws(()=>planProviderWork(matrix,[{row:1,provider:'Different operator',evidence:fixtureLead}]),/does not match/);
   assert.throws(()=>planProviderWork(matrix,[{row:2,provider:'Provider',evidence:fixtureLead}]),/does not name/);
+});
+
+test('owner-paused providers cannot enter review even with an otherwise valid lead',()=>{
+  const matrix=m(r(1,'B',{listedNames:['Provider'],queue:'owner-paused'}));
+  const jobs=planProviderWork(matrix,[{row:1,provider:'Provider',evidence:fixtureLead}]);
+  assert.equal(jobs[0].action,'hold-owner-paused');
 });

@@ -33,3 +33,9 @@ Reviewed the [public static tester](https://github.com/kas021/synthetiq-module-t
 ## Pass 2 — automatic lead handoff
 
 The initial counts above are the first-batch snapshot. The follow-up documentation check found six catalogue-only leads, three scoped restrictions and four still unresolved. Current counts: **A0/B39/C5/D11/E0/U4** (59 anime rows). The intake agents sent qualified observations directly to the catalogue and playback lanes. No evidence packet was ready for native integration. Use the [handoff procedure](ascendancy-provider-handoff.md) to route evidence without converting a listing, browser embed or marketing claim into a native result.
+
+## Pass 3 — coverage-aware scout order
+
+[Pass 3](ascendancy-coverage-pass-3.md) reconciles all 59 anime rows against the pinned Modules 1 and Shionami snapshots and records 32 targeted documentation dispositions. Five exact Modules 1 names overlap; Shionami adds two separate profiles for providers already in those five. The queue prefers uncovered names, treats near-name matches as uncertain, and cannot route owner-paused or restricted rows to engineering. Current qualifying counts: **A0/B36/C5/D14/E0/U4**. Taizen is a conditional, attributed metadata path upstream of MeguAnimes, not a new playable anime module. No feed, signing, or CI change.
+
+The [offline Taizen prototype](ascendancy-taizen-metadata-qa.md) tests exact IDs, partial errors, sparse episodes, and a visible linked footer. It does not call the API or enter Player; the required attribution surface is not documented for all Player views.

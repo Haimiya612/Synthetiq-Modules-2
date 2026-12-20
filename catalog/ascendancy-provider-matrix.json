@@ -28,9 +28,9 @@
     "animeRows": 59,
     "animeGrades": {
       "A": 0,
-      "B": 39,
+      "B": 36,
       "C": 5,
-      "D": 11,
+      "D": 14,
       "E": 0,
       "U": 4
     }
@@ -565,13 +565,14 @@
         "ordinal": 18,
         "relation": "same-listed-names"
       },
-      "grade": "B",
+      "grade": "D",
       "queue": "qualification",
       "evidence": {
-        "finding": "Operator changelog distinguishes built-in and third-party embedded players. It documents playback in the service, not an outbound third-party native integration; externally usable metadata API not verified.",
+        "finding": "Anistream terms scope ordinary use to personal and non-commercial use and restrict scraping and stream redistribution; its changelog describes incoming embeds in its own browser player. No allowed native interface found.",
         "asOf": "2026-12-20",
         "basis": "focused-documentation-review",
         "sources": [
+          "https://anistream.one/terms",
           "https://anistream.one/changelog"
         ]
       },
@@ -1021,14 +1022,15 @@
         "ordinal": 33,
         "relation": "same-listed-names"
       },
-      "grade": "B",
+      "grade": "D",
       "queue": "qualification",
       "evidence": {
-        "finding": "Public catalogue/title pages previously indexed. Current terms restrict use to personal viewing and prohibit unauthorized scraping/private API use. No external playback grant or cleared fixture established.",
+        "finding": "AnimeStream terms allow personal viewing but restrict unauthorized scraping, private API use, mirroring and redistribution. No separate supported external native interface found.",
         "asOf": "2026-12-20",
         "basis": "focused-documentation-review",
         "sources": [
-          "https://anime.uniquestream.net/terms/"
+          "https://anime.uniquestream.net/terms/",
+          "https://anime.uniquestream.net/about"
         ]
       },
       "nativeEvidence": null
@@ -1799,15 +1801,14 @@
         "ordinal": 60,
         "relation": "same-listed-names"
       },
-      "grade": "B",
+      "grade": "D",
       "queue": "qualification",
       "evidence": {
-        "finding": "Indexed www Home and separate public catalogue/search pages readable, with featured, latest, trending and upcoming sections. Operator footer states non-affiliated third-party delivery. No supported native interface established.",
-        "asOf": "2026-12-13",
-        "basis": "historical-browser-report",
+        "finding": "KoToTV terms limit ordinary use to personal and non-commercial viewing, restrict redistribution/mirroring and name third-party embeds. The AniKoto near-name is not a verified source match.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
         "sources": [
-          "https://www.kototv.to/",
-          "https://kototv.to/"
+          "https://kototv.to/terms"
         ]
       },
       "nativeEvidence": null
@@ -2050,5 +2051,14 @@
       "grade": null,
       "queue": "out-of-scope"
     }
-  ]
+  ],
+  "coverageReview": {
+    "date": "2026-12-20",
+    "source": "catalog/ascendancy-upstream-coverage.json",
+    "restrictedOrdinaryRoutes": [
+      18,
+      34,
+      61
+    ]
+  }
 }

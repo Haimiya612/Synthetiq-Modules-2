@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "matrixSource": "https://fmhy.net/video#anime-streaming",
+  "verifiedAt": "2026-12-20",
+  "collections": {
+    "modules-1": {
+      "platform": "Synthetiq Player",
+      "repository": "kas021/Synthetiq-Modules",
+      "revision": "c619a75c3d23503ddfcd609334141612695508dd",
+      "bundle": 184,
+      "indexBlob": "c38b0347700f5d490ee7dc3770f65a97e63c94fb"
+    },
+    "shionami": {
+      "platform": "Shionami",
+      "repository": "kas021/Shionami-Modules-Public",
+      "revision": "99c6382d8d7d4b28d07f71981b0aa56986a85cb7",
+      "contract": "shionami/connections-1"
+    },
+    "modules-2": {
+      "platform": "Synthetiq Player",
+      "repository": "Haimiya612/Synthetiq-Modules-2",
+      "revision": "2d1cb60a14c84d192f16f18a4c1649f5650cf042",
+      "bundle": 23
+    }
+  },
+  "matches": [
+    {"row":8,"name":"Re:ANIME","collection":"modules-2","confidence":"verified-listed","id":"reanime-v1","version":"0.1.0-beta.15","note":"Discovery only; AniDream not implied."},
+    {"row":9,"name":"Miruro","collection":"modules-1","confidence":"verified-listed","id":"miruro-v3","version":"4.1.3-beta.8","note":"Brand match. Published package is not evidence that Miruro itself grants native delivery; AniVault is a separately listed partner."},
+    {"row":12,"name":"Ani.pm","collection":"modules-1","confidence":"verified-listed","id":"anipm-v1","version":"0.1.0-beta.11","note":"Name and known feed domain match."},
+    {"row":20,"name":"JustAnime","collection":"modules-1","confidence":"verified-listed","id":"justanime-v1","version":"1.0.2","note":"Name and justanime.to match."},
+    {"row":21,"name":"KickAssAnime","collection":"modules-1","confidence":"verified-listed","id":"kickassanime-v3","version":"4.2.1","note":"Feed documents kaa.lt and later domain migration; this is not a live check."},
+    {"row":21,"name":"KickAssAnime","collection":"shionami","confidence":"verified-listed","id":"aroki.kaa","version":"1.0.1","note":"Shionami connection profile, not a Player package."},
+    {"row":36,"name":"Anikage","collection":"modules-1","confidence":"verified-listed","id":"anikage-v1","version":"1.1.3","note":"Name and anikage.cc match."},
+    {"row":36,"name":"Anikage","collection":"shionami","confidence":"verified-listed","id":"aroki.anikage","version":"1.0.1","note":"Shionami connection profile, not a Player package."},
+    {"row":61,"name":"KoToTV","collection":"modules-1","confidence":"possible-name-only","id":"anikoto","version":"5.0.6-beta.4","note":"KoToTV and AniKoto are a near-name pair but actual domains and operator continuity are not verified; not a duplicate."}
+  ]
+}

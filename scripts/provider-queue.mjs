@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { overlayProviderCoverage, prioritizeScoutWork } from '../src/anime/provider-coverage.mjs';
 import { validateNativeLead } from '../src/anime/native-lead.mjs';
 
 const allowedGrades = new Set(['A', 'B', 'C', 'D', 'E', 'U']);
@@ -39,17 +40,18 @@ export function planProviderWork(matrix, packets = []) {
         !row.listedNames.length || row.listedNames.some(n => typeof n !== 'string' || !n.trim())) {
       throw Error('Invalid anime qualification row: ' + row.row);
     }
-    if (row.grade === 'A' && (!row.nativeEvidence || typeof row.nativeEvidence !== 'object')) {
+    if (row.grade === 'A' && (typeof row.nativeEvidence !== 'string' || !/^catalog\/[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.json$/.test(row.nativeEvidence))) {
       throw Error('Native evidence missing for row: ' + row.row);
     }
     const job = { row: row.row, names: [...row.listedNames], grade: row.grade,
       action: routes[row.grade], reviewedAt: row.evidence?.asOf ?? null };
+    if (row.queue === 'owner-paused') job.action = 'hold-owner-paused';
     const packet = byRow.get(row.row);
     if (packet) {
       pending.delete(row.row);
       if (!row.listedNames.includes(packet.provider)) throw Error('Lead provider does not match FMHY row: ' + row.row);
       // A packet cannot override an unresolved, embed-only, restricted or retired row.
-      if (row.grade === 'B') {
+      if (row.grade === 'B' && job.action !== 'hold-owner-paused') {
         const validation = validateNativeLead(packet.evidence);
         if (validation.ready) {
           job.action = 'engineering-review';
@@ -67,12 +69,14 @@ export function planProviderWork(matrix, packets = []) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   try {
-    if (process.argv.length > 4) throw Error('Usage: node scripts/provider-queue.mjs [matrix.json] [local-leads.json]');
+    if (process.argv.length > 5) throw Error('Usage: node scripts/provider-queue.mjs [matrix.json] [local-leads.json] [coverage.json]');
     const path = process.argv[2] ?? new URL('../catalog/ascendancy-provider-matrix.json', import.meta.url);
     const packets = process.argv[3] ? JSON.parse(await readFile(process.argv[3], 'utf8')) : [];
-    const jobs = planProviderWork(JSON.parse(await readFile(path, 'utf8')), packets);
-    const counts = Object.fromEntries([...Object.values(routes), 'engineering-review'].map(a => [a, jobs.filter(j => j.action === a).length]));
-    console.log(JSON.stringify({ counts, jobs }, null, 2));
+    const coveragePath = process.argv[4] ?? new URL('../catalog/ascendancy-upstream-coverage.json', import.meta.url);
+    const routed = planProviderWork(JSON.parse(await readFile(path, 'utf8')), packets);
+    const jobs = overlayProviderCoverage(routed, JSON.parse(await readFile(coveragePath, 'utf8')));
+    const counts = Object.fromEntries([...Object.values(routes), 'engineering-review', 'hold-owner-paused'].map(a => [a, jobs.filter(j => j.action === a).length]));
+    console.log(JSON.stringify({ counts, scoutOrder: prioritizeScoutWork(jobs), jobs }, null, 2));
   } catch (e) {
     console.error('Provider queue failed:', e.message);
     process.exitCode = 1;
