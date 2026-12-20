@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "snapshotDate": "2026-12-20",
+  "canonicalSource": {
+    "ref": "e9f7f5b197622e15fffdc4442cd78bee80ccc5fa",
+    "gitBlob": "563ab8d12c4ea09c398398b8267cdb95578ede7e",
+    "firstLine": 303,
+    "lastLine": 376
+  },
+  "rows": [
+    {
+      "row": 1,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "EverythingMoe",
+          "url": "https://everythingmoe.com/",
+          "role": "resource"
+        },
+        {
+          "ordinal": 2,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/everythingmoe/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/GuueaDgKdS",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Wotaku",
+          "url": "https://wotaku.wiki/websites",
+          "role": "resource"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/vShRGx8ZBC",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "GitHub",
+          "url": "https://github.com/wotakumoe/Wotaku",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "The Index",
+          "url": "https://theindex.moe/library/anime",
+          "role": "resource"
+        },
+        {
+          "ordinal": 2,
+          "label": "Wiki",
+          "url": "https://thewiki.moe/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/Snackbox",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "JustIndex",
+          "url": "https://justindex.cc/",
+          "role": "resource"
+        },
+        {
+          "ordinal": 2,
+          "label": "Mirrors",
+          "url": "https://projectjust.xyz/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/ProjectJust",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 4,
+          "label": "Discord",
+          "url": "https://discord.gg/P3yqksmGun",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anime Streaming Apps",
+          "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_anime_streaming_apps",
+          "role": "resource"
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "animepahe",
+          "url": "https://animepahe.pw/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Enhancements",
+          "url": "https://update.greasyfork.org/scripts/520048/AnimePahe%20Improvements.user.js",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Downloader",
+          "url": "https://github.com/KevCui/animepahe-dl",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Aniyan",
+          "url": "https://aniyan.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Anisuge",
+          "url": "https://animesuge.cz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 3,
+          "label": "Backups",
+          "url": "https://anikoto.site/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 4,
+          "label": "2",
+          "url": "https://animesuge.bid/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 5,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/animekoto/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 6,
+          "label": "Telegram",
+          "url": "https://t.me/animesugetv",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 7,
+          "label": "Discord",
+          "url": "https://discord.gg/dWGYBYjs9",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Re:ANIME",
+          "url": "https://reanime.cz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "2",
+          "url": "https://reanime.wtf/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 3,
+          "label": "AniDream",
+          "url": "https://anidream.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 4,
+          "label": "Index",
+          "url": "https://reindex.to/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 5,
+          "label": "Status",
+          "url": "https://restatus.me/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 6,
+          "label": "Discord",
+          "url": "https://discord.gg/SMNYA4Q6vD",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Miruro",
+          "url": "https://miruro.to",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "2",
+          "url": "https://miruro.cx/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 3,
+          "label": "AniVault",
+          "url": "https://anivault.moe/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 4,
+          "label": "Status",
+          "url": "https://status.miruro.com/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 5,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/miruro/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 6,
+          "label": "Discord",
+          "url": "https://discord.com/invite/kuon",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Gotaku",
+          "url": "https://gotaku.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "2",
+          "url": "https://gotaku.ch",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 3,
+          "label": "3",
+          "url": "https://gotaku.li",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 4,
+          "label": "Mirrors",
+          "url": "https://igotaku.to/",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "MKissa",
+          "url": "https://mkissa.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "All Manga",
+          "url": "https://allmanga.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.com/invite/6nce6cyJyM",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Ani.pm",
+          "url": "https://anipm.pk/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "2",
+          "url": "https://ani.nz/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 3,
+          "label": "3",
+          "url": "https://ani.vg/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 4,
+          "label": "4",
+          "url": "https://anipm.tv/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 5,
+          "label": "5",
+          "url": "https://ani.pm/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 6,
+          "label": "Status",
+          "url": "https://anipm.tv/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 7,
+          "label": "Discord",
+          "url": "https://discord.com/invite/anipm",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeX",
+          "url": "https://animex.one/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.com/invite/xNZcSQRbTm",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniLight",
+          "url": "https://anilight.live/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.com/invite/zwv8PpAJmA",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 15,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "NekoWatch",
+          "url": "https://nekowatch.xyz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.com/invite/6yeG3G654x",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anidap",
+          "url": "https://anidap.lol",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/CGZEvjx53u",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniXo",
+          "url": "https://anixo.live/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "2",
+          "url": "https://anixo.cfd/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/2DyEmhfSM",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 18,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anistream",
+          "url": "https://anistream.one/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/kwgASavPvG",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 19,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "WeebTube",
+          "url": "https://weebtube.cc/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "JJBA.lol",
+          "url": "https://jjba.lol/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 3,
+          "label": "Status",
+          "url": "https://jjba.site/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 4,
+          "label": "Discord",
+          "url": "https://discord.com/invite/vJW2vwzTGD",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "JustAnime",
+          "url": "https://justanime.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Mirrors",
+          "url": "https://projectjust.xyz/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/ProjectJust/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 4,
+          "label": "Discord",
+          "url": "https://discord.gg/P3yqksmGun",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 21,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "KickAssAnime",
+          "url": "https://kaa.lt/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Telegram",
+          "url": "https://t.me/kickassanimev3",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/6EGTnNQAaV",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anime Nexus",
+          "url": "https://anime.nexus/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/cDZwX3XEkc",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Zanix",
+          "url": "https://zanix.tr/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Kuroko",
+          "url": "https://kuroko.cc/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/officialKuroko/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/cdBcrvR7es",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "anv",
+          "url": "https://anv.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 26,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "MeguAnimes",
+          "url": "https://meguanime.com/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/meguanime",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 27,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "animeY",
+          "url": "https://animey.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 28,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniZone",
+          "url": "https://anizone.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "HinataTV",
+          "url": "https://hinatatv.site/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Aniraku",
+          "url": "https://www.aniraku.tech/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 31,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "bAnime",
+          "url": "https://banime.top/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Status",
+          "url": "https://status.banime.top/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/tJqRjg5WzH",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 32,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Lunar",
+          "url": "https://lunarx.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Telegram",
+          "url": "https://t.me/lunarcommunity",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 33,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniSnatch",
+          "url": "https://anisnatch.cz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "2",
+          "url": "https://anisnatch.site/",
+          "role": "numbered-mirror"
+        },
+        {
+          "ordinal": 3,
+          "label": "Telegram",
+          "url": "https://t.me/anisnatch",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 4,
+          "label": "Discord",
+          "url": "https://discord.com/invite/3zrNYqeT4e",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 34,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeStream",
+          "url": "https://anime.uniquestream.net/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 35,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniGato",
+          "url": "https://anigato.lol/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 36,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anikage",
+          "url": "https://anikage.cc/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 37,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "YumeZone",
+          "url": "https://yumezone.live/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/VPNSMcG6jM",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniChan",
+          "url": "https://anichan.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimoTVSlash",
+          "url": "https://animotvslash.org/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 40,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Itasha",
+          "url": "https://itasha.live/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 41,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Yenime",
+          "url": "https://yenime.net/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "animeTVplus",
+          "url": "https://animetvplus.xyz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "AniHost",
+          "url": "https://anihosts.xyz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/CW9kFv2SPT",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 43,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "2Dhive",
+          "url": "https://2dhive.com/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 44,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anikura",
+          "url": "https://anikura.club/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "X",
+          "url": "https://x.com/anikuratv",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Telegram",
+          "url": "https://t.me/anikuraclub",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 45,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeParadise",
+          "url": "https://www.animeparadise.moe/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.com/invite/q3N6eWMMNP",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 46,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Anify",
+          "url": "https://anify.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 47,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Tsukuyomi",
+          "url": "https://tsukuyomi.tv/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/YMuM7RuWnY",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Kyren",
+          "url": "https://kyren.moe/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 49,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "WatchAnimeX",
+          "url": "https://watchanimez.me/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 50,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "KOIanime",
+          "url": "https://koianime.lol/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 51,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Shonen",
+          "url": "https://shonen.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Way2Movies Anime",
+          "url": "https://anime.way2movies.vip/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 53,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Tatakai",
+          "url": "https://tatakai.me/browse",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 54,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Aniclover",
+          "url": "https://aniclover.cc/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 55,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeDex",
+          "url": "https://animedex.fun/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Enma",
+          "url": "https://www.enma.lol/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 57,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Pahenime",
+          "url": "https://pahenime.com/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 58,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeOnsen",
+          "url": "https://animeonsen.xyz/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.com/invite/U56ZMrD",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 59,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Yomi",
+          "url": "https://yomi.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "sakusaku",
+          "url": "https://sakusaku.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AniHQ",
+          "url": "https://anihq.cc/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 61,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "KoToTV",
+          "url": "https://kototv.to/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Mirrors",
+          "url": "https://hianime.help/",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.gg/BkrKr2MZaE",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 62,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Zenbu",
+          "url": "https://zen-bu.cc/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 63,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Kawaii Anime",
+          "url": "https://kawaiianime.cc/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "9anime",
+          "url": "https://9animstv.to/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 65,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Kuroiru",
+          "url": "https://kuroiru.co/",
+          "role": "resource"
+        },
+        {
+          "ordinal": 2,
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/StreamingAnime/",
+          "role": "resource"
+        },
+        {
+          "ordinal": 3,
+          "label": "Discord",
+          "url": "https://discord.com/invite/ys6NASYQSd",
+          "role": "auxiliary"
+        },
+        {
+          "ordinal": 4,
+          "label": "Anime Streaming CSE",
+          "url": "https://cse.google.com/cse?cx=006516753008110874046:vzcl7wcfhei",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 66,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeXin",
+          "url": "https://animexin.dev/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 67,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Lucifer Donghua",
+          "url": "https://luciferdonghua.in/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Telegram",
+          "url": "https://telegram.me/luciferdonghuaz",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 68,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "LMANIME",
+          "url": "https://lmanime.com/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 69,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "DonghuaStream",
+          "url": "https://donghuastream.org/",
+          "role": "provider"
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "CKSub",
+          "url": "https://donghua4k.net/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Telegram",
+          "url": "https://t.me/CKSubORG",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "AnimeKhor",
+          "url": "https://animekhor.org/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Telegram",
+          "url": "https://t.me/AnimeKhorOfficial",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "row": 72,
+      "links": [
+        {
+          "ordinal": 1,
+          "label": "Crimson Subs",
+          "url": "https://crimsonfansubs.com/",
+          "role": "provider"
+        },
+        {
+          "ordinal": 2,
+          "label": "Discord",
+          "url": "https://discord.gg/PmYn97vtue",
+          "role": "auxiliary"
+        }
+      ]
+    }
+  ]
+}

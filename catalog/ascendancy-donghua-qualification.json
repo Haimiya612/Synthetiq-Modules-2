@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "checkedAt": "2026-12-20",
+  "policy": "Exact directly listed provider links only. Site or search-index catalogue observations are not an external-use grant. No player or media requested.",
+  "entries": [
+    {"row":66,"name":"AnimeXin","url":"https://animexin.dev/","grade":"B","retrieval":"indexed-historical","finding":"An older first-party index shows numbered Donghua releases, search, and Indonesian or English subtitle labels. Current direct access not verified.","nativeEvidence":null},
+    {"row":67,"name":"Lucifer Donghua","url":"https://luciferdonghua.in/","grade":"B","retrieval":"homepage","finding":"Public schedule, ongoing series and numbered releases with English subtitle labels. No external native interface or cleared fixture documented on the reviewed target.","nativeEvidence":null},
+    {"row":68,"name":"LMANIME","url":"https://lmanime.com/","grade":"B","retrieval":"homepage","finding":"Public search, recent releases, completed series and numbered Sub-labelled episodes. A partner link is not a native integration grant.","nativeEvidence":null},
+    {"row":69,"name":"DonghuaStream","url":"https://donghuastream.org/","grade":"B","retrieval":"indexed-root","finding":"First-party indexed root lists numbered releases and multilingual subtitle labels; direct retrieval unavailable. Consumer download labels are not external native permission.","nativeEvidence":null},
+    {"row":70,"name":"CKSub","url":"https://donghua4k.net/","grade":"B","retrieval":"homepage","finding":"The directly listed site uses Donghua4K branding and shows search and numbered Sub-labelled releases. No external permitted native route found.","nativeEvidence":null},
+    {"row":71,"name":"AnimeKhor","url":"https://animekhor.org/","grade":"B","retrieval":"indexed-root","finding":"First-party indexed root lists numbered releases and English or Indonesian subtitle labels; direct retrieval unavailable. No native contract verified.","nativeEvidence":null},
+    {"row":72,"name":"Crimson Subs","url":"https://crimsonfansubs.com/","grade":"D","retrieval":"members-only-page","finding":"The public landing page describes members-only feeds and videos. Download links and RSS listed as membership benefits do not provide public external native permission or a cleared fixture.","nativeEvidence":null}
+  ]
+}

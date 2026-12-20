@@ -43,3 +43,7 @@ The [offline Taizen prototype](ascendancy-taizen-metadata-qa.md) tests exact IDs
 ## Pass 4 — supported Player playback routes
 
 Use the [route and device-evidence matrix](ascendancy-player-playback-routes.md) for all future playback work. It separates documented Player inputs, exact-build owned fixture receipts, local FFmpeg controls and app-level non-module input features. No external provider qualified. [Alias-scoped evidence](ascendancy-alias-provenance.md) does not extend an operator's policy to adjoining FMHY names. Two-page Taizen metadata QA and a packager preflight regression improve development controls without changing the production feed.
+
+## Complete-list scope
+
+The owner later supplied all 72 Anime Streaming rows explicitly, including the seven separately labeled Donghua rows. The [full-list receipt](ascendancy-full-fmhy-scope.md) now records those alongside the 59 anime and six nonprovider rows. The exact-link inventory distinguishes named destinations, inline mirrors and references without following indexes into new providers. No qualified native route emerged; existing holds and production remain unchanged.
