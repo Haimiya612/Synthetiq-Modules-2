@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-20",
+  "source": "https://fmhy.net/video#anime-streaming",
+  "listingSnapshot": {
+    "path": "catalog/intake/fmhy-anime-streaming-2026-12-20.csv",
+    "sha256": "d0726f9630e6cd8f95128311223f3b28e883cb168e4a5955b7a62f475f5aea09"
+  },
+  "previousSnapshot": {
+    "path": "catalog/fmhy-anime-intake.json",
+    "date": "2026-12-13",
+    "gitBlob": "e6d08db82ec1de29349b8d06411b0549881aa974",
+    "baselineRevision": "2d1cb60a14c84d192f16f18a4c1649f5650cf042"
+  },
+  "scope": "Grouped FMHY Anime Streaming listings, not unique operators; language labels and mirrors are directory claims, not validated features. Grades apply only to the named entry for which evidence exists, not across untested aliases. No new media tests in this reconciliation.",
+  "grades": {
+    "A": "Authorized native playback verified for an exact episode and language, with cleared media and native device evidence.",
+    "B": "Catalogue or metadata plausible/supported, native playback unresolved; not a right to reuse metadata.",
+    "C": "First-party documentation supports an external non-native route (for example an iframe). No grant for raw streams, repackaging or unrestricted distribution.",
+    "D": "Evidence of a restriction or failed required capability, scoped to the observed route and date; not proof of permanent incompatibility.",
+    "E": "Provider unavailable with affirmative operator evidence; client access errors alone do not qualify.",
+    "U": "Insufficient attributable evidence for any other grade."
+  },
+  "summary": {
+    "directoryRows": 72,
+    "resourceRows": 6,
+    "donghuaRows": 7,
+    "animeRows": 59,
+    "animeGrades": {
+      "A": 0,
+      "B": 33,
+      "C": 5,
+      "D": 8,
+      "E": 0,
+      "U": 13
+    }
+  },
+  "changes": {
+    "addedListingRows": [
+      30
+    ],
+    "relabeledListingRows": [
+      {
+        "previousRow": 7,
+        "row": 7,
+        "oldNames": [
+          "KotoPlay",
+          "Anisuge"
+        ],
+        "newNames": [
+          "Aniyan",
+          "Anisuge"
+        ],
+        "operatorContinuity": "unverified"
+      }
+    ],
+    "removedPreviousRows": []
+  },
+  "rows": [
+    {
+      "row": 1,
+      "listedNames": [
+        "EverythingMoe"
+      ],
+      "kind": "directory",
+      "lane": "resource",
+      "domains": [
+        "everythingmoe.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": null,
+      "previous": {
+        "ordinal": 1,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 2,
+      "listedNames": [
+        "Wotaku"
+      ],
+      "kind": "directory",
+      "lane": "resource",
+      "domains": [
+        "wotaku.wiki"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": null,
+      "previous": {
+        "ordinal": 2,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 3,
+      "listedNames": [
+        "The Index"
+      ],
+      "kind": "directory",
+      "lane": "resource",
+      "domains": [
+        "theindex.moe"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": null,
+      "previous": {
+        "ordinal": 3,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 4,
+      "listedNames": [
+        "JustIndex"
+      ],
+      "kind": "directory",
+      "lane": "resource",
+      "domains": [
+        "justindex.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": null,
+      "previous": {
+        "ordinal": 4,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 5,
+      "listedNames": [
+        "Anime Streaming Apps"
+      ],
+      "kind": "app-directory",
+      "lane": "resource",
+      "domains": [],
+      "numberedMirrors": [],
+      "listingSubDub": null,
+      "previous": {
+        "ordinal": 5,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 6,
+      "listedNames": [
+        "animepahe"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animepahe.pw"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 6,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Direct public retrieval unavailable. Prior Dot report describes releases and title references; no supported native contract independently verified.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://animepahe.pw/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 7,
+      "listedNames": [
+        "Aniyan",
+        "Anisuge"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "aniyan.to",
+        "animesuge.cz"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 7,
+        "relation": "listing-relabeled"
+      },
+      "grade": "B",
+      "queue": "label-change-review",
+      "evidence": {
+        "finding": "Help describes browser server selection; its contact page attributes video delivery to third parties. No external catalogue or native playback contract established. The grouped alternate name was not independently assessed.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://aniyan.to/help",
+          "https://aniyan.to/contact"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 8,
+      "listedNames": [
+        "Re:ANIME",
+        "AniDream"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "reanime.cz",
+        "anidream.to"
+      ],
+      "numberedMirrors": [
+        "reanime.wtf"
+      ],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 8,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "owner-paused",
+      "evidence": {
+        "finding": "Verified title/episode metadata exists. The existing browser-host handoff is not a native rendition; no cleared external HLS/MP4 was established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "catalog/reanime-cz-beta16-handoff-verification.json"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 9,
+      "listedNames": [
+        "Miruro",
+        "AniVault"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "miruro.to",
+        "anivault.moe"
+      ],
+      "numberedMirrors": [
+        "miruro.cx"
+      ],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 9,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "upstream-overlap-review",
+      "evidence": {
+        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": []
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 10,
+      "listedNames": [
+        "Gotaku"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "gotaku.to"
+      ],
+      "numberedMirrors": [
+        "gotaku.ch",
+        "gotaku.li"
+      ],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 10,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "owner-paused",
+      "evidence": {
+        "finding": "Historical browser evidence: independent search and two distinct lists of releases. No supported native contract verified; owner-paused.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://gotaku.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 11,
+      "listedNames": [
+        "MKissa",
+        "All Manga"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "mkissa.to",
+        "allmanga.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 11,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "The about page describes a catalogue, not hosted episode streams. No external native media rights established for either listed name.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://mkissa.to/abouts/about"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 12,
+      "listedNames": [
+        "Ani.pm"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anipm.pk"
+      ],
+      "numberedMirrors": [
+        "ani.nz",
+        "ani.vg",
+        "anipm.tv",
+        "ani.pm"
+      ],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 12,
+        "relation": "same-listed-names"
+      },
+      "grade": "C",
+      "queue": "upstream-overlap-review",
+      "evidence": {
+        "finding": "Documented external browser embed. A package-name overlap also warrants independent identity review; no native grant inferred.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://ani.nz/developers"
+        ],
+        "externalOnly": {
+          "type": "documented-iframe",
+          "source": "https://ani.nz/developers"
+        }
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 13,
+      "listedNames": [
+        "AnimeX"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animex.one"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 13,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Published terms restrict automated access and redistribution; an integration exception is not established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://animex.one/terms"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 14,
+      "listedNames": [
+        "AniLight"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anilight.live"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 14,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed Home shows trending, seasonal, recently added and upcoming section labels; operator states media comes from non-affiliated third parties. Terms retrieval unavailable. No native contract established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://anilight.live/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 15,
+      "listedNames": [
+        "NekoWatch"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "nekowatch.xyz"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 15,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "No attributable provider contract or catalogue evidence established in the reviewed materials. Failed retrieval does not establish an outage.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://nekowatch.xyz/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 16,
+      "listedNames": [
+        "Anidap"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anidap.lol"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 16,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Operator confirms aggregation of independent metadata and streaming services, not hosting. Home advertises 360p–1080p and multiple languages; terms prohibit bypass. No native interface established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://anidap.lol/about",
+          "https://anidap.lol/terms"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 17,
+      "listedNames": [
+        "AniXo"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anixo.live"
+      ],
+      "numberedMirrors": [
+        "anixo.cfd"
+      ],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 17,
+        "relation": "same-listed-names"
+      },
+      "grade": "C",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Documented external iframe integration for title and episode; does not authorize direct media playback.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anixo.buzz/#docs",
+          "https://anixo.live/"
+        ],
+        "externalOnly": {
+          "type": "documented-iframe",
+          "source": "https://anixo.buzz/#docs"
+        }
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 18,
+      "listedNames": [
+        "Anistream"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anistream.one"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 18,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Operator changelog distinguishes built-in and third-party embedded players. It documents playback in the service, not an outbound third-party native integration; externally usable metadata API not verified.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://anistream.one/changelog"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 19,
+      "listedNames": [
+        "WeebTube",
+        "JJBA.lol"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "weebtube.cc",
+        "jjba.lol"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 19,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Direct public retrieval unavailable. Dot previously observed seasonal and genre browsing; supported contract remains unverified.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://weebtube.cc/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 20,
+      "listedNames": [
+        "JustAnime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "justanime.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 20,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "upstream-overlap-review",
+      "evidence": {
+        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": []
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 21,
+      "listedNames": [
+        "KickAssAnime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "kaa.lt"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 21,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "upstream-overlap-review",
+      "evidence": {
+        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": []
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 22,
+      "listedNames": [
+        "Anime Nexus"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anime.nexus"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 22,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Access restriction reported; no conclusion about availability or private contracts.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anime.nexus/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 23,
+      "listedNames": [
+        "Zanix"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "zanix.tr"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 23,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Homepage states media is hosted by third parties. Native contract not established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://zanix.tr/home"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 24,
+      "listedNames": [
+        "Kuroko"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "kuroko.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 24,
+        "relation": "same-listed-names"
+      },
+      "grade": "C",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "First-party developer guide documents an iframe integration under its terms. A signed browser session is not an external native media grant.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://kuroko.cc/developers"
+        ],
+        "externalOnly": {
+          "type": "documented-iframe",
+          "source": "https://kuroko.cc/developers"
+        }
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 25,
+      "listedNames": [
+        "anv"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anv.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 25,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Current indexed Home shows recent episode records; no supported native interface established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anv.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 26,
+      "listedNames": [
+        "MeguAnimes"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "meguanime.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 26,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "About page states independent third-party video hosting and Taizen catalogue metadata.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://meguanime.com/about"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 27,
+      "listedNames": [
+        "animeY"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animey.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 27,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Catalogue and browser server, language and quality choices have been documented. No external native integration contract or cleared fixture established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://animey.to/help"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 28,
+      "listedNames": [
+        "AniZone"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anizone.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 28,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed catalogue, episode listings and tags readable. Community integration reports do not establish an operator-supported native interface or authorized fixture.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://anizone.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 29,
+      "listedNames": [
+        "HinataTV"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "hinatatv.site"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 29,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Copyright and credits page states no episode hosting, uploading or streaming; AniList metadata.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://hinatatv.site/dmca"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 30,
+      "listedNames": [
+        "Aniraku"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "www.aniraku.tech"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": null,
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Operator publishes a catalogue and episode metadata schema. App terms grant no rights to third-party media or services. No external-client entitlement or cleared episode fixture established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://github.com/Aniraku/Aniraku-Backend/blob/main/docs/openapi.yaml",
+          "https://github.com/Aniraku/Aniraku-App/blob/main/TERMS.md"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 31,
+      "listedNames": [
+        "bAnime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "banime.top"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 30,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Direct public retrieval unavailable. Dot previously reported spotlight, trending and consent banner. Native contract unverified.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://banime.top/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 32,
+      "listedNames": [
+        "Lunar"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "lunarx.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 31,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Prior catalogue review reported an extension-block notice and login challenge; no supported integration established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://lunarx.to/login"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 33,
+      "listedNames": [
+        "AniSnatch"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anisnatch.cz"
+      ],
+      "numberedMirrors": [
+        "anisnatch.site"
+      ],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 32,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Reported site advertises soft/hard subtitles and third-party aggregation; exact catalogue and episode identity were not established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anisnatch.cz/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 34,
+      "listedNames": [
+        "AnimeStream"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anime.uniquestream.net"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 33,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Public catalogue/title pages previously indexed. Current terms restrict use to personal viewing and prohibit unauthorized scraping/private API use. No external playback grant or cleared fixture established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://anime.uniquestream.net/terms/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 35,
+      "listedNames": [
+        "AniGato"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anigato.lol"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 34,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Direct public retrieval unavailable. Prior browser report describes featured, new episodes and seasonal sections.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anigato.lol/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 36,
+      "listedNames": [
+        "Anikage"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anikage.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 35,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "upstream-overlap-review",
+      "evidence": {
+        "finding": "Historical package-name overlap; do not assume common operator, duplicate identity, or provider playback.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": []
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 37,
+      "listedNames": [
+        "YumeZone"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "yumezone.live"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 36,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "FAQ states independent third-party delivery and server selection; no external native contract established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://yumezone.live/faq"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 38,
+      "listedNames": [
+        "AniChan"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anichan.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 37,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Access restriction reported; no conclusion about availability or private contracts.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anichan.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 39,
+      "listedNames": [
+        "AnimoTVSlash"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animotvslash.org"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 38,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Privacy policy describes third-party embedded video players.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://animotvslash.org/privacy-policy/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 40,
+      "listedNames": [
+        "Itasha"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "itasha.live"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 39,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Direct public retrieval unavailable. Prior browser report describes search UI and SUB/DUB labels, not a supported native contract.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://itasha.live/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 41,
+      "listedNames": [
+        "Yenime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "yenime.net"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 40,
+        "relation": "same-listed-names"
+      },
+      "grade": "C",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Published player API documents an external iframe, not a native stream response.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://api.yenime.net/"
+        ],
+        "externalOnly": {
+          "type": "documented-iframe",
+          "source": "https://api.yenime.net/"
+        }
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 42,
+      "listedNames": [
+        "animeTVplus",
+        "AniHost"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animetvplus.xyz",
+        "anihosts.xyz"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 41,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed Home shows New, Popular, Simulcast and an Android app link. App page could not be retrieved. Third-party integration claims are not operator documentation or native verification.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://animetvplus.xyz/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 43,
+      "listedNames": [
+        "2Dhive"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "2dhive.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 42,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed Home shows a six-item featured carousel and genre discovery. No attributable operator native playback API verified.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://2dhive.com/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 44,
+      "listedNames": [
+        "Anikura"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anikura.club"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 43,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "owner-paused",
+      "evidence": {
+        "finding": "Documented metadata example returned genuine numbered episodes; no native rendition in that response. Owner-paused.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anikura.club/api"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 45,
+      "listedNames": [
+        "AnimeParadise"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "www.animeparadise.moe"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 44,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Historical index evidence for Home, genre and episode pages. Focused recheck did not independently verify first-party developer documentation; third-party SDK is not authorization.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": []
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 46,
+      "listedNames": [
+        "Anify"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anify.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 45,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Public catalogue indexed. Similarly named historical open-source project does not independently establish a supported API for this deployed service.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://anify.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 47,
+      "listedNames": [
+        "Tsukuyomi"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "tsukuyomi.tv"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 46,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "This review found marketing claims of SUB/DUB only. Previously indexed section labels do not establish an integration or populated catalogue; no attributable external interface verified.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://tsukuyomi.tv/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 48,
+      "listedNames": [
+        "Kyren"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "kyren.moe"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 47,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Section 5 restricts republishing or framing Kyren and its data. Third parties host media; an English title toggle does not verify English audio. Restriction applies to that use, not a provider outage.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://kyren.moe/terms"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 49,
+      "listedNames": [
+        "WatchAnimeX"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "watchanimez.me"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 48,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Status page separates catalogue API and playback gateway for its own service. No published external-client entitlement or cleared fixture established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://status.watchanimez.me/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 50,
+      "listedNames": [
+        "KOIanime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "koianime.lol"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 49,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Prior browser review encountered an upstream failure and sample catalogue. No genuine live Home qualified; not a current outage claim.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://koianime.lol/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 51,
+      "listedNames": [
+        "Shonen"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "shonen.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 50,
+        "relation": "same-listed-names"
+      },
+      "grade": "C",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Operator documents a website iframe with an allowed parent origin and episode/language selection. It returns player HTML only and requires necessary rights. The separately licensed ID-only dataset does not grant artwork, catalogue or media rights.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://shonen.to/embed-info",
+          "https://shonen.to/embed/openapi.json",
+          "https://shonen.to/about"
+        ],
+        "externalOnly": {
+          "type": "documented-iframe",
+          "source": "https://shonen.to/embed-info"
+        }
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 52,
+      "listedNames": [
+        "Way2Movies Anime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anime.way2movies.vip"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 51,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Access restriction reported; no conclusion about availability or private contracts.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://anime.way2movies.vip/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 53,
+      "listedNames": [
+        "Tatakai"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "tatakai.me"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 52,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Public catalogue and episode list with official-service referrals were reported. Referrals do not authorize a new external streaming integration.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://tatakai.me/browse"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 54,
+      "listedNames": [
+        "Aniclover"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "aniclover.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 53,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "The website did not load a usable catalogue in this review. Credits refer to AniList metadata and third-party media, not an Aniclover developer contract. This is not a provider-outage claim.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://aniclover.cc/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 55,
+      "listedNames": [
+        "AnimeDex"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animedex.fun"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 54,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Current operator describes rate limiting and bot filtering. Separately named older AnimeDex project is not verified as the current operator's integration interface.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://animedex.fun/security"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 56,
+      "listedNames": [
+        "Enma"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "www.enma.lol"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 55,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Homepage states non-affiliated third-party content and AniList metadata.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://www.enma.lol/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 57,
+      "listedNames": [
+        "Pahenime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "pahenime.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 56,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed latest releases page displayed Error loading data while separate title index remained readable. No native contract established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://www.pahenime.com/",
+          "https://pahenime.com/list"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 58,
+      "listedNames": [
+        "AnimeOnsen"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "animeonsen.xyz"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 57,
+        "relation": "same-listed-names"
+      },
+      "grade": "D",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Ordinary catalogue request previously returned 401; no approved catalogue credentials or HLS/MP4 contract verified.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "catalog/animeonsen-verification.json"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 59,
+      "listedNames": [
+        "Yomi",
+        "sakusaku"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "yomi.to",
+        "sakusaku.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 58,
+        "relation": "same-listed-names"
+      },
+      "grade": "U",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed homepage explicitly describes third-party embeds and no video file hosting. Alternate listed name not assessed.",
+        "asOf": "2026-12-13",
+        "basis": "historical-intake",
+        "sources": [
+          "https://yomi.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 60,
+      "listedNames": [
+        "AniHQ"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "anihq.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 59,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Website lists episodes with English audio/subtitle labels. Its DMCA page identifies third-party delivery only; actual tracks and external playback rights not verified.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://anihq.cc/",
+          "https://anihq.cc/dmca/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 61,
+      "listedNames": [
+        "KoToTV"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "kototv.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 60,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Indexed www Home and separate public catalogue/search pages readable, with featured, latest, trending and upcoming sections. Operator footer states non-affiliated third-party delivery. No supported native interface established.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://www.kototv.to/",
+          "https://kototv.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 62,
+      "listedNames": [
+        "Zenbu"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "zen-bu.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 61,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Operator identifies AniList metadata and third-party playback. No provider-native interface, media rights or cleared fixture established.",
+        "asOf": "2026-12-20",
+        "basis": "focused-documentation-review",
+        "sources": [
+          "https://zen-bu.cc/tos"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 63,
+      "listedNames": [
+        "Kawaii Anime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "kawaiianime.cc"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 62,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "qualification",
+      "evidence": {
+        "finding": "Current indexed Home describes Arabic catalogue. No supported native interface established; language priority lower.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://kawaiianime.cc/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 64,
+      "listedNames": [
+        "9anime"
+      ],
+      "kind": "anime",
+      "lane": "anime",
+      "domains": [
+        "9animstv.to"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub / Dub",
+      "previous": {
+        "ordinal": 63,
+        "relation": "same-listed-names"
+      },
+      "grade": "B",
+      "queue": "owner-paused",
+      "evidence": {
+        "finding": "Historical browser evidence: discovery and pagination only; provider-family identity and exact episode binding not verified. Owner-paused.",
+        "asOf": "2026-12-13",
+        "basis": "historical-browser-report",
+        "sources": [
+          "https://9animstv.to/"
+        ]
+      },
+      "nativeEvidence": null
+    },
+    {
+      "row": 65,
+      "listedNames": [
+        "Kuroiru",
+        "Anime Streaming CSE"
+      ],
+      "kind": "search",
+      "lane": "resource",
+      "domains": [
+        "kuroiru.co",
+        "cse.google.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": null,
+      "previous": {
+        "ordinal": 64,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 66,
+      "listedNames": [
+        "AnimeXin"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "animexin.dev"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 65,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 67,
+      "listedNames": [
+        "Lucifer Donghua"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "luciferdonghua.in"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 66,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 68,
+      "listedNames": [
+        "LMANIME"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "lmanime.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 67,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 69,
+      "listedNames": [
+        "DonghuaStream"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "donghuastream.org"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 68,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 70,
+      "listedNames": [
+        "CKSub"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "donghua4k.net"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 69,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 71,
+      "listedNames": [
+        "AnimeKhor"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "animekhor.org"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 70,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    },
+    {
+      "row": 72,
+      "listedNames": [
+        "Crimson Subs"
+      ],
+      "kind": "donghua",
+      "lane": "donghua",
+      "domains": [
+        "crimsonfansubs.com"
+      ],
+      "numberedMirrors": [],
+      "listingSubDub": "Sub",
+      "previous": {
+        "ordinal": 71,
+        "relation": "same-listed-names"
+      },
+      "grade": null,
+      "queue": "out-of-scope"
+    }
+  ]
+}

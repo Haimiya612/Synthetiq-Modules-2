@@ -1,0 +1,31 @@
+# ASCENDANCY development checkpoint — 2026-12-20
+
+## Baseline and boundaries
+
+- Production baseline: `2d1cb60a14c84d192f16f18a4c1649f5650cf042`, Bundle 23, Re:ANIME Discovery beta.15 only. It has no native playback. Preserve the existing public key, immutable packages, historical diagnostics, and unchanged main import URL.
+- Development target: Synthetiq Player 9.0.112+292 on iOS. The [official Player guide](https://www.synthetiq.uk/modules/) describes V9/V9.1 and a later reference source; a local Node check does not certify that installed build.
+- This change set contains development code, tests, and evidence, not module ZIPs or a feed update. No live Player change, credentials, CI, or paid services.
+
+## Workstreams and evidence
+
+| Lane | Result |
+| --- | --- |
+| SDK | Read the official HTML and [complete Markdown](https://www.synthetiq.uk/modules/guide.md); assess Prompt Builder constraints before every adapter. The linked demonstration ZIP is MIT and text-only; it is not an anime or video fixture. |
+| Provider queue | [Current matrix](../catalog/ascendancy-provider-matrix.json) joins the 72-row December 20 snapshot with 71 historical rows. Of 59 anime rows: A 0, B 33, C 5, D 8, E 0, U 13. Some grades carry historical evidence, not new live tests. The seven separately tagged Donghua listings and six nonprovider rows are not counted as anime candidates. |
+| Adapter | Opt-in [offset paging helper](ascendancy-offset-feed.md) for a documented fixed window and trustworthy totals; no provider assumed and no provider made playable. |
+| Playback | [Generated controls](ascendancy-owned-playback-control.md) separate real decoded frames and audio from FFmpeg exit status. fMP4 input seek returned no samples or frames in this environment despite a zero decoder exit. This is not a Player or provider result. |
+| QA | Cover same-name/different-ID results, reject duplicates and malformed pages, verify retry and true exhaustion. |
+| Release | [Read-only preflight](PACKAGING_AND_RELEASE.md) rejects identity, versioned byte or publisher-key drift. The checked-in public verifier passes Bundle 23. |
+
+Reviewed the [public static tester](https://github.com/kas021/synthetiq-module-tester) at `b4686e8c592a1e73eb0c940f4cc7730bf745dac3`; its pinned dependency was installed in an isolated checkout with lifecycle scripts disabled. Its three own tests and static inspections of the official local text demo and the Re:ANIME ZIP passed. The tool does not execute modules or import them into Player. Native import after the publisher transition and physical playback of this batch: **NOT TESTED**. Live native eligibility: **BLOCKED** without a cleared provider contract and exact test asset.
+
+## Read-only references
+
+- [Official Player collection](https://github.com/kas021/Synthetiq-Modules) and [Module Testing PL](https://github.com/kas021/Module-Testing-PL): signed binaries and identity/import references, not source templates. [Testing Modules 1–4](https://github.com/kas021/Testing-Modules-1-2-3-4) is a Player QA distribution, not grounds to copy package internals.
+- [Manga sources](https://github.com/Synthetiq-HQ/synthetiq-manga-sources), [Aroki](https://github.com/kas021/AROKI-Connectors), [Aroki testing](https://github.com/kas021/Testing-Modules-AR) and [AnyGo](https://github.com/kas021/AnyGo-Sources) are app-specific references; their loose sources/manifests are not evidence of Player V4 compatibility. No code/packages were copied from these repositories and no reuse permission was inferred from public visibility.
+
+## Resume without repeating intake
+
+1. Keep AnimeDoc outside the FMHY-only active queue; historical preflight remains available but its authenticated/paid playback is not authorized. Keep earlier Re:ANIME/FlixCloud and Category A/B records intact.
+2. Advance only on direct evidence: permission to integrate, documented native HLS/MP4 interface, and a cleared asset with exact episode and language. Aniraku's own-client API is not that evidence; Shonen's documented browser embedding is not a raw media grant.
+3. When one becomes eligible, use the SDK and adapter tests, verify startup, seek/EOF, audio and captions on the installed Player, then request approval for the signed main-feed update. Otherwise continue the 13 unresolved anime rows and keep known findings timestamped.
