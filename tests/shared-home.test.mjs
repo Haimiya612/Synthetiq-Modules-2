@@ -36,3 +36,51 @@ test('bad feed and section contracts reject; no false viewAll',async()=>{
 test('failed Home and feed retry without caching failure',async()=>{
   let count=0;const b=setup({home:()=>{if(++count===1)throw Error('unavailable');return {sections:[]}}});await assert.rejects(b.a.discoveryHome(),/unavailable/);assert.equal((await b.a.discoveryHome()).sections.at(-1).id,'all-anime');let n=0;const c=setup({pages:(_,page)=>{if(++n===1)throw Error('unavailable');return {page,items:seq(0,1),hasMore:false}}});await assert.rejects(c.a.discoveryFeed('all',1),/unavailable/);assert.equal((await c.a.discoveryFeed('all',1)).items.length,1);
 });
+
+test('empty first catalogue page remains retryable while continuation pages still cache',async()=>{
+  let populated=false;
+  const {a,counts}=setup({sections:[],pages:(_,page)=>({
+    page,items:populated&&page===1?[card(1)]:[],hasMore:false
+  })});
+  const empty=await Promise.all([a.discoveryHome(),a.discoveryHome()]);
+  assert.deepEqual(empty,[{sections:[]},{sections:[]}]);
+  assert.deepEqual(counts(),[1,1,0]);
+  populated=true;
+  const home=await a.discoveryHome();
+  assert.equal(home.sections.at(-1).items[0].id,'id-1');
+  assert.deepEqual(await a.discoveryFeed('all',2),{items:[],page:2,hasMore:false});
+  assert.deepEqual(await a.discoveryFeed('all',2),{items:[],page:2,hasMore:false});
+  assert.deepEqual(counts(),[2,3,0]);
+});
+
+test('preview-only Home is not frozen when its live catalogue grid was empty',async()=>{
+  let populated=false;
+  const {a,counts}=setup({sections:[section('featured',100,1,'hero')],pages:(_,page)=>({
+    page,items:populated?[card(1)]:[],hasMore:false
+  })});
+  assert.deepEqual((await a.discoveryHome()).sections.map(s=>s.id),['featured']);
+  populated=true;
+  assert.deepEqual((await a.discoveryHome()).sections.map(s=>s.id),['featured','all-anime']);
+  assert.deepEqual(counts(),[2,2,0]);
+});
+
+test('sparse feed, search and Home card lists fail closed rather than returning null cards',async()=>{
+  const sparse=[card(1),,card(3)];
+  const {a}=setup({
+    sections:[{...section('latest',100,2),items:sparse}],
+    pages:(_,p)=>({page:p,items:p===1?[card(4)]:sparse,hasMore:false}),
+    search:()=>sparse
+  });
+  await assert.rejects(a.discoveryFeed('all',2),/Invalid or duplicate discovery card/);
+  await assert.rejects(a.searchResults('sparse'),/Invalid or duplicate discovery card/);
+  await assert.rejects(a.discoveryHome(),/Invalid or duplicate discovery card/);
+});
+
+test('sparse configured feed IDs fail before any provider read',()=>{
+  let reads=0;
+  const load=()=>{reads++;};
+  assert.throws(()=>createAnimeDiscovery({
+    loadHome:load,loadFeed:load,loadSearch:load,feedIds:['all',,'latest']
+  }),/Invalid discovery configuration/);
+  assert.equal(reads,0);
+});

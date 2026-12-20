@@ -6,7 +6,7 @@ const copy = x => JSON.parse(JSON.stringify(x));
 function cards(rows, cap) {
   if (!Array.isArray(rows) || rows.length > cap) throw Error('Invalid discovery cards');
   const seen = new Set();
-  return rows.map(c => {
+  return Array.from(rows, c => {
     if (!c || typeof c.id !== 'string' || !c.id || c.id.length > 1024 || seen.has(c.id) ||
         typeof c.href !== 'string' || !c.href || c.href.length > 1024 ||
         typeof c.title !== 'string' || !c.title.trim() || c.title.length > 400 ||
@@ -18,7 +18,7 @@ function cards(rows, cap) {
 }
 export function createAnimeDiscovery({loadHome, loadFeed, loadSearch, feedIds, now = Date.now}) {
   if (![loadHome,loadFeed,loadSearch,now].every(f=>typeof f==='function') || !Array.isArray(feedIds) ||
-      !feedIds.includes('all') || feedIds.some(x=>!idOK(x)) || new Set(feedIds).size!==feedIds.length) throw Error('Invalid discovery configuration');
+      !feedIds.includes('all') || Array.from(feedIds).some(x=>!idOK(x)) || new Set(feedIds).size!==feedIds.length) throw Error('Invalid discovery configuration');
   const allowed = new Set(feedIds), pages = new Map(), pending = new Map();
   let snapshot, homePending;
   const fresh = at => now()-at >= 0 && now()-at < TTL;
@@ -36,7 +36,9 @@ export function createAnimeDiscovery({loadHome, loadFeed, loadSearch, feedIds, n
       const sig=JSON.stringify(items.map(c=>c.id).sort());
       if(items.length&&[...pages].some(([key,v])=>key!==k&&key.startsWith(id+':')&&fresh(v.at)&&v.sig===sig))throw Error('Repeated provider page');
       const value={items,page,hasMore:p.hasMore};
-      pages.delete(k);pages.set(k,{at:now(),sig,value});
+      pages.delete(k);
+      // Do not hide a newly populated catalogue behind a cached empty first page.
+      if(id!=='all'||page!==1||items.length)pages.set(k,{at:now(),sig,value});
       while(pages.size>16)pages.delete(pages.keys().next().value);
       return value;
     });
@@ -88,8 +90,8 @@ export function createAnimeDiscovery({loadHome, loadFeed, loadSearch, feedIds, n
         const raw=await loadHome();
         const all=await feed('all',1);
         const value=compose(raw,all);
-        // Do not cache an empty or failed snapshot as a valid catalogue.
-        if(value.sections.length)snapshot={at:now(),value};
+        // A preview-only Home must not cache a missing catalogue grid.
+        if(all.items.length)snapshot={at:now(),value};
         return value;
       });
       homePending=task;

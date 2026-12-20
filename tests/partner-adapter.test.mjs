@@ -25,10 +25,55 @@ test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=
  await buildPartnerModule(config,out);await assert.rejects(buildPartnerModule(config,out),/EEXIST/);
  const entries=execFileSync('unzip',['-Z1',out],{encoding:'utf8'}).trim().split('\n');assert.deepEqual(entries,[config.id+'/module.json',config.id+'/index.js']);
  const manifest=JSON.parse(execFileSync('unzip',['-p',out,entries[0]],{encoding:'utf8'}));assert.equal(manifest.contractVersion,4);assert.equal(manifest.config.capabilities.discovery_v1,true);
- const context=createContext({fetchv2:async()=>({ok:true,status:200,text:async()=>'',json:async()=>({schemaVersion:1,titles:[mk(1)]})})});
+ const context=createContext({fetchv2:async()=>({ok:true,status:200,text:async()=>'',json:async()=>({schemaVersion:1,titles:[mk(1)],discovery:[{id:'featured',title:'Featured',style:'hero',titleIds:['title-1']}]})})});
  assert.equal(runInContext('typeof URL',context),'undefined');runInContext(execFileSync('unzip',['-p',out,entries[1]],{encoding:'utf8'}),context);
- const home=await context.discoveryHome();const [ep]=await context.extractEpisodes(home.sections[0].items[0].href);assert.equal((await context.extractStreamUrl(ep.href,'sub')).url,cdn+'/test.m3u8');
+ const home=await context.discoveryHome();assert.equal(home.sections[0].style,'hero');assert.equal(home.sections[1].id,'catalogue');const [ep]=await context.extractEpisodes(home.sections[0].items[0].href);assert.equal((await context.extractStreamUrl(ep.href,'sub')).url,cdn+'/test.m3u8');
 });
 test('strict URL parser rejects ambiguous and non-HTTPS authorities',async()=>{for(const u of ['https://media.partner.invalid@other.invalid/test.m3u8','https://media.partner.invalid\\@other.invalid/test.m3u8','http://media.partner.invalid/test.m3u8','https://media.partner.invalid:443/test.m3u8','https://%6dedia.partner.invalid/test.m3u8']){const b=build();b.data.titles[0].episodes[0].audio.sub.url=u;await assert.rejects(b.adapter.discoveryHome(),/URL/);}});
 
 test('native JSON parse errors, redirects and oversized bodies fail closed',async()=>{await assert.rejects(build({json:async()=>{throw Error('EOF');}}).adapter.discoveryHome(),/JSON invalid/);await assert.rejects(build({json:async()=>null}).adapter.discoveryHome(),/schema/);await assert.rejects(build({finalUrlKnown:true,finalUrl:'https://other.invalid/catalog.json'}).adapter.discoveryHome(),/redirect/);await assert.rejects(build({bodyBytes:1048577}).adapter.discoveryHome(),/too large/);});
+
+test('editorial hero, trending and genre rows respect exact provider ordering and expose one-based feeds', async()=>{
+ const b=build(), ids=b.data.titles.map(t=>t.id).reverse();
+ b.data.discovery=[
+   {id:'featured',title:'Featured',style:'hero',titleIds:ids},
+   {id:'trending',title:'Trending',style:'top10',titleIds:ids},
+   {id:'adventure',title:'Adventure',style:'poster',titleIds:[ids[0],'missing',...ids]}
+ ];
+ const home=await b.adapter.discoveryHome();
+ assert.deepEqual(home.sections.map(s=>s.id),['featured','trending','adventure','catalogue']);
+ assert.equal(home.sections[0].items.length,8);
+ assert.equal(home.sections[0].items[0].title,'Anime 25');
+ assert.equal(home.sections[0].viewAll,undefined);
+ assert.equal(home.sections[1].items.length,10);
+ assert.deepEqual(home.sections[2].viewAll,{mode:'feed',feedId:'adventure'});
+ const first=await b.adapter.discoveryFeed('adventure',1), second=await b.adapter.discoveryFeed('adventure',2);
+ assert.deepEqual(first.items,home.sections[2].items);
+ assert.equal(first.hasMore,true);
+ assert.equal(second.hasMore,false);
+ assert.equal(second.items.length,5);
+ assert.equal(new Set([...first.items,...second.items].map(x=>x.href)).size,25);
+ await assert.rejects(b.adapter.discoveryFeed('featured',1),/Invalid feed/);
+});
+
+test('bad optional editorial data does not affect valid details, exact playback or plain catalogue', async()=>{
+ const b=build();
+ b.data.discovery=[
+   {id:'catalogue',title:'Counterfeit',style:'poster',titleIds:['title-25']},
+   {id:'g',title:'Not real',style:'unknown',titleIds:['title-1']},
+   {id:'empty',title:'Empty',style:'poster',titleIds:['unknown']},
+   null
+ ];
+ const [catalogue]= (await b.adapter.discoveryHome()).sections;
+ assert.equal(catalogue.title,'Catalogue');
+ const [ep]=await b.adapter.extractEpisodes(catalogue.items[0].href);
+ assert.equal((await b.adapter.extractStreamUrl(ep.href,'sub')).url,cdn+'/test.m3u8');
+});
+
+test('more than eleven valid editorial feeds cannot hide the complete catalogue',async()=>{
+ const b=build();
+ b.data.discovery=Array.from({length:20},(_,i)=>({id:'section-'+i,title:'Section '+i,style:'poster',titleIds:['title-1']}));
+ const home=await b.adapter.discoveryHome();
+ assert.equal(home.sections.length,12);
+ assert.equal(home.sections[11].id,'catalogue');
+});

@@ -30,7 +30,7 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
   const pageSize = 20;
   let cache, pending;
   async function getCatalogue(fresh = false) {
-    if(!fresh && cache && now() - cache.at < ttl) return cache.rows;
+    if(!fresh && cache && now() - cache.at < ttl) return cache.snapshot;
     if(pending) return pending;
     const task = (async()=>{
       const r = await fetcher(endpoint, {Accept:'application/json'}, 'GET', null, {followRedirects:true,maxBytesHint:limit});
@@ -63,7 +63,25 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
         if(!episodes.length)throw Error('No episodes');
         return {id,title:str(t.title),description:str(t.description,4000),image:t.image?url(t.image,art):'',episodes};
       });
-      cache={at:now(),rows};return rows;
+      // Optional editorial sections come from the approved JSON feed, never inferred
+      // from array order, timestamps, or media URLs. Bad optional data cannot break
+      // regular catalogue, search, or an exact episode selection.
+      const byId = new Map(rows.map(t=>[t.id,t]));
+      const seenFeeds = new Set(['catalogue']);
+      const feeds=[];
+      for(const f of Array.isArray(data.discovery) ? data.discovery.slice(0,40) : []){
+        if(feeds.length===11) break; // reserve one section for the catalogue
+        if(!f || typeof f.id!=='string' || !/^[a-z0-9][a-z0-9_-]{0,49}$/.test(f.id) ||
+            seenFeeds.has(f.id) || !['hero','poster','top10'].includes(f.style) ||
+            typeof f.title!=='string' || !f.title.trim() || f.title.length>80 ||
+            !Array.isArray(f.titleIds) || f.titleIds.length>500) continue;
+        const members=[...new Set(f.titleIds)].map(id=>byId.get(id)).filter(Boolean);
+        if(!members.length) continue;
+        seenFeeds.add(f.id);
+        feeds.push({id:f.id,title:f.title.trim(),style:f.style,members});
+      }
+      const snapshot={rows,feeds};
+      cache={at:now(),snapshot};return snapshot;
     })();
     pending=task;
     try{return await task;}finally{if(pending===task)pending=undefined;}
@@ -71,11 +89,27 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
   const card = t => ({id:ref(t.id),href:ref(t.id),title:t.title,image:t.image});
   const findTitle = (rows,r) => {const t=rows.find(x=>ref(x.id)===r);if(!t)throw Error('Unknown title reference');return t;};
   return {
-    async searchResults(q){q=String(q??'').trim().toLowerCase();return q?(await getCatalogue()).filter(t=>t.title.toLowerCase().includes(q)).slice(0,120).map(card):[];},
-    async extractDetails(r){const t=findTitle(await getCatalogue(),r);return {...card(t),description:t.description};},
-    async extractEpisodes(r){const t=findTitle(await getCatalogue(),r);return t.episodes.map(e=>({number:e.number,href:ref(t.id,e.id),title:e.title,subAvailable:!!e.audio.sub,dubAvailable:!!e.audio.dub}));},
-    async extractStreamUrl(r,lang='sub',fresh=false){if(!['sub','dub'].includes(lang))throw Error('Unsupported audio selection');for(const t of await getCatalogue(fresh===true)){const e=t.episodes.find(x=>ref(t.id,x.id)===r);if(e){if(!e.audio[lang])throw Error('Requested audio unavailable');return JSON.parse(JSON.stringify(e.audio[lang]));}}throw Error('Unknown episode reference');},
-    async discoveryHome(){const rows=await getCatalogue();return {sections:rows.length?[{id:'catalogue',title:'Catalogue',style:'row',items:rows.slice(0,pageSize).map(card)}]:[]};},
-    async discoveryFeed(feed,page){if(feed!=='catalogue'||!Number.isSafeInteger(page)||page<1||page>1_000_000)throw Error('Invalid feed request');const rows=await getCatalogue();return {items:rows.slice((page-1)*pageSize,page*pageSize).map(card),page,hasMore:page*pageSize<rows.length};}
+    async searchResults(q){q=String(q??'').trim().toLowerCase();return q?(await getCatalogue()).rows.filter(t=>t.title.toLowerCase().includes(q)).slice(0,120).map(card):[];},
+    async extractDetails(r){const t=findTitle((await getCatalogue()).rows,r);return {...card(t),description:t.description};},
+    async extractEpisodes(r){const t=findTitle((await getCatalogue()).rows,r);return t.episodes.map(e=>({number:e.number,href:ref(t.id,e.id),title:e.title,subAvailable:!!e.audio.sub,dubAvailable:!!e.audio.dub}));},
+    async extractStreamUrl(r,lang='sub',fresh=false){if(!['sub','dub'].includes(lang))throw Error('Unsupported audio selection');for(const t of (await getCatalogue(fresh===true)).rows){const e=t.episodes.find(x=>ref(t.id,x.id)===r);if(e){if(!e.audio[lang])throw Error('Requested audio unavailable');return JSON.parse(JSON.stringify(e.audio[lang]));}}throw Error('Unknown episode reference');},
+    async discoveryHome(){
+      const {rows,feeds}=await getCatalogue();
+      const sections=feeds.map(({id,title,style,members})=>{
+        const cap=style==='hero'?8:style==='top10'?10:pageSize;
+        return {id,title,style,items:members.slice(0,cap).map(card),
+          ...(style!=='hero'&&members.length>cap?{viewAll:{mode:'feed',feedId:id}}:{})};
+      });
+      if(rows.length) sections.push({id:'catalogue',title:'Catalogue',style:'row',items:rows.slice(0,pageSize).map(card),
+        ...(rows.length>pageSize?{viewAll:{mode:'feed',feedId:'catalogue'}}:{})});
+      return {sections};
+    },
+    async discoveryFeed(feed,page){
+      if(typeof feed!=='string'||!Number.isSafeInteger(page)||page<1||page>1_000_000) throw Error('Invalid feed request');
+      const {rows,feeds}=await getCatalogue();
+      const members=feed==='catalogue'?rows:feeds.find(f=>f.id===feed&&f.style!=='hero')?.members;
+      if(!members) throw Error('Invalid feed request');
+      return {items:members.slice((page-1)*pageSize,page*pageSize).map(card),page,hasMore:page*pageSize<members.length};
+    }
   };
 }
