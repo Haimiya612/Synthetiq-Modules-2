@@ -24,3 +24,10 @@ The source/test baseline for this batch was `fe8317bf4a2a050d109f56eb0da21d65cef
 - Use the newest commit and refs in the cumulative recovery manifest; the branch contains the handoff receipt follow-up beyond `9a2d5cc`. Preserve the primary checkout at `9a2d5cc` and its staged receipt until workspace storage is writable.
 - Persistent workspace storage was full. Restore from the latest self-contained bundle or make room only from verified disposable artifacts before integrating; do not overwrite any newer remote commit.
 - No source-module change or provider reclassification was made in this docs-only follow-up. Browser startup failed before navigation, and the previous 185/185 portable result remains the latest test evidence.
+
+## Current verification refresh
+
+- Latest portable suite on source checkpoint `342f8f59c8734c16533f997cb5504b8c8ff4975a`: `npm test` **PASS 185/185**, 0 skipped; `npm run check` **PASS**, intentional zero-module disabled catalogue.
+- Playback-bridge focused tests **PASS 11/11**. Partner/package focused regressions **PASS 28/28**; HLS `.mkv`/`.webm` path contradictions are already rejected by the current validator.
+- These are portable contract checks only. Player import, provider-native media playback, physical-device acceptance and module publication remain untested or blocked.
+- Resume at the latest recovery bundle/remote ref, not the storage-constrained primary checkout at `9a2d5cc`.
