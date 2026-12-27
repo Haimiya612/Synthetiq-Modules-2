@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "checkedAt": "2026-12-27T04:03:20Z",
+  "method": "single direct HTTP GET of the server-rendered FMHY directory listing; static HTML parsed with lxml, with links bounded by the Anime Streaming and Cartoon Streaming section anchors",
+  "request": {
+    "finalUrl": "https://fmhy.net/video#anime-streaming",
+    "httpStatus": 200,
+    "contentType": "text/html; charset=utf-8",
+    "downloadedBytes": 319196,
+    "responseDate": "Sun, 27 Dec 2026 04:03:20 GMT"
+  },
+  "listing": {
+    "anchorCountBetweenAnimeAndCartoonSections": 152,
+    "uniqueAddresses": 149,
+    "newNamedProviderAddresses": [],
+    "comparison": "Compared current named provider destinations against the archived 2026-12-20 direct-link inventory and the three already recorded current listing changes; no untracked named provider destination was found."
+  },
+  "providerHomepageChecks": "NOT PERFORMED; listing did not introduce an untracked named provider destination",
+  "renderedBrowser": "NOT TESTED; the Cloud Browser initialization previously failed before page navigation; this check used direct HTTP only",
+  "challengeAssessment": "NOT TESTED for provider homepages; this was a listing-only request",
+  "mediaRequests": "NOT PERFORMED",
+  "result": "No new named provider destination was identified. Existing three changed-address rows and all provider qualification dispositions remain unchanged."
+}

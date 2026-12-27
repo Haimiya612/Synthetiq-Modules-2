@@ -89,3 +89,9 @@ A documentation-only handoff receipt was committed and fast-forwarded from `9a2d
 ## Current portable verification refresh
 
 On source checkpoint `342f8f59c8734c16533f997cb5504b8c8ff4975a`, `npm test` passed **185/185** with zero skipped and `npm run check` passed (`Disabled catalog OK: 0 modules`). The dedicated playback-bridge tests passed **11/11** on the documentation-correction worktree. The HLS adapter path guard already rejects `.mkv` and `.webm`, with regressions for both formats; the focused partner/package suite passed **28/28**. No new provider was qualified, no native Player/device playback was tested, and provider status remains unchanged.
+
+## FMHY Anime Streaming listing refresh — 2026-12-27T04:03:20Z
+
+A single direct HTTPS GET returned HTTP 200 (319196 bytes, response Date `Sun, 27 Dec 2026 04:03:20 GMT`). Static HTML parsed with `lxml` contained 152 anchors and 149 distinct addresses between the Anime Streaming and Cartoon Streaming section anchors. Compared with the archived direct-link inventory and the three recorded changed-address rows, no untracked named provider destination appeared. The three prior changes remain unchanged. This is directory-listing evidence only: rendered-browser/provider-homepage checks and media requests were **NOT TESTED**. No provider status changed. [Receipt](catalog/intake/fmhy-direct-http-refresh-20261227T040320Z.json).
+
+Verification for the 2026-12-27 04:03 UTC listing receipt: the focused FMHY scope/receipt tests pass **5/5**, including a regression that ensures directory-only evidence cannot be treated as provider or playback qualification. The full portable suite passes **186/186**, zero skipped, and `npm run check` passes (`Disabled catalog OK: 0 modules`). The first full-suite attempt used the default `/tmp` on the full persistent overlay and failed five cases while creating temp directories; rerunning with `TMPDIR=/dev/shm` passed. No provider module was changed or reclassified.

@@ -152,3 +152,16 @@ A fresh request to the exact FMHY Anime Streaming URL returned HTTP 200. Parsing
 - Repository-wide Actions settings and webhooks were not separately verified. The repo metadata identifies visibility as public.
 - No application source changed; the last portable test results remain the previously recorded 185/185 pass, not rerun for these documentation-only updates.
 - Browser startup still fails before navigation. Provider dispositions remain unchanged. When the browser is available, inspect only changed/new FMHY Anime Streaming entries; otherwise continue deterministic adapter/bridge work without claiming provider or Player acceptance.
+
+## FMHY listing refresh — 2026-12-27T04:03:20Z
+
+- The current `ascendancy/sol-max` starting ref before this receipt is `8384975933c3c2ee8d035b26b8f422c515bca447`; verify the live branch before integrating any later local checkpoint.
+- Direct HTTP listing receipt: `catalog/intake/fmhy-direct-http-refresh-20261227T040320Z.json` (200, 319196 bytes; 152 anchors / 149 unique addresses). No untracked named provider destination appeared against the archived inventory and recorded changes. Provider homepages and media were not requested; rendered browser remains not tested. No status changed.
+- Section 19 of `OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md` is present in full after Sections 01–18. Continue using the self-contained recovery archive and exact refs in its manifest.
+
+## Verification and persistence update
+
+- Baseline before this receipt/test hardening: `8384975933c3c2ee8d035b26b8f422c515bca447` on `ascendancy/sol-max`; `main` remains recorded at `434c79b9ebc9b1825e1879485324e500bea4c8f7`. Compare the live branch before integrating.
+- Added a test that follows `PROVIDER_INVENTORY.latestDirectHttpRefresh` and rejects treating static directory HTTP as homepage, rendered-browser, challenge, or media/playback evidence. Focused FMHY tests **PASS 5/5**; full portable suite **PASS 186/186**, zero skipped; `npm run check` **PASS**; `git diff --check` **PASS**. The first full run could not create `/tmp` fixtures because the persistent overlay has 0 bytes free; setting `TMPDIR=/dev/shm` allowed the same complete suite to pass.
+- No module source, package, provider status or public catalogue changed. The new receipt is listing-only, no new named provider destination was found, and provider qualification remains unchanged.
+- Persistent workspace remains full. The complete checkout, Git objects, and current recovery archive are preserved in `/dev/shm`; refresh and verify the cumulative archive before delivery.

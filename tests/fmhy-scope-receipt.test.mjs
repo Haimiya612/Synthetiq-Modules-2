@@ -44,3 +44,17 @@ test('audits all inline links and never admits resource, auxiliary, or guessed h
   bad.rows[65].links[0].url='https://outside.invalid/';
   assert.throws(()=>auditDirectLinks(matrix,bad),/named destination/);
 });
+
+test('latest direct HTTP listing refresh cannot be mistaken for provider or playback qualification',()=>{
+  const inventory=catalog('PROVIDER_INVENTORY.json');
+  assert.match(inventory.latestDirectHttpRefresh,/^catalog\/intake\/fmhy-direct-http-refresh-.*\.json$/);
+  const receipt=catalog(inventory.latestDirectHttpRefresh.slice('catalog/'.length));
+  assert.equal(receipt.source,'https://fmhy.net/video#anime-streaming');
+  assert.equal(receipt.request.httpStatus,200);
+  assert.ok(receipt.listing.anchorCountBetweenAnimeAndCartoonSections>0);
+  assert.deepEqual(receipt.listing.newNamedProviderAddresses,[]);
+  assert.match(receipt.providerHomepageChecks,/^NOT PERFORMED/);
+  assert.match(receipt.renderedBrowser,/^NOT TESTED/);
+  assert.match(receipt.challengeAssessment,/^NOT TESTED/);
+  assert.equal(receipt.mediaRequests,'NOT PERFORMED');
+});
