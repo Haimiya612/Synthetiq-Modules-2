@@ -19,3 +19,9 @@
 ## Open gates
 
 Portable verification passed `npm test` (298/298, no skips) and `npm run check` (signed catalogue, 1 module). The provider ledger contains no new verified authorized native interface. Re:ANIME discovery-only beta.17 awaits Player import and physical testing; playback remains BLOCKED. Historical native diagnostic results apply only to their pinned packages and app revisions. See the [test matrix](MODULE_TEST_MATRIX.md) and [next action](NEXT_ACTION.md).
+
+## Remote continuity after the December 27 main update
+
+The live remote `main` moved from the local common base `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb` to `434c79b9ebc9b1825e1879485324e500bea4c8f7` with the explicit message “Retire Re:ANIME experiments and preserve reusable catalogue design.” The development branch had one unique commit, so its history was merged with the newer main commit on `ascendancy/sol-max`; the local `main` ref and remote `main` were not written. The upstream retirement is honored in the merged tree. Removed experiment code, bundles and prior receipts remain reachable in Git history. The branch-only beta.17 refresh overlay and its dependent test/smoke scripts were removed from the current tree because their source dependency was retired; the separately built beta.17 ZIP is preserved in the private recovery package and remains a discovery-only, unimported candidate.
+
+After resolving that integration, `npm test` passed 177/177 with no skips, `npm run check` reported the intentionally disabled catalogue with 0 modules, and `git diff --check` passed. This does not certify provider playback, Synthetiq Player import or physical-device behavior.

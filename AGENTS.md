@@ -3,12 +3,12 @@
 - Inspect the current branch, dirty files and live `main` before editing. Read [development progress](docs/DEVELOPMENT_PROGRESS.md), [next action](docs/NEXT_ACTION.md) and [provider status](catalog/PROVIDER_STATUS.json) in that order. Preserve existing work and the exact release baseline.
 - Use the [engineering playbook](docs/MODULE_DEVELOPMENT_PLAYBOOK.md), [module test matrix](docs/MODULE_TEST_MATRIX.md), [provider inventory](catalog/PROVIDER_INVENTORY.json), and [ecosystem knowledge base](docs/research/synthetiq-ecosystem/README.md). Consult the official guide and Prompt Builder for the applicable contract. Revisit settled evidence when its version, contract, or behavior changes.
 
-# Module publishing
+## Module publishing
 
 - Publish future approved modules only to the root `repository.json` on the `main` branch. The supported import URL is https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json.
 - Do not create, restore, populate, or distribute `experimental.json` or a separate experimental catalog. Draft work must not be published through an alternative feed.
 - Keep existing module IDs stable on updates and give changed package bytes a new version. Beta is a release track, not a separate feed.
-- For an authorized release, update the canonical catalog and its source together and verify package hashes and the Player import format. The existing approved catalogue stays in service until a successor release is authorized.
+- Update the canonical catalog and its source together, verify package hashes and the Player import format, and leave the feed empty and disabled until the next approved module is ready.
 - Do not republish packages removed by the reset without a new user request.
 
 ## All video modules — discovery and acceptance
@@ -28,5 +28,5 @@
 
 ## Verified iOS playback baseline
 
-- Preserve the accepted independent publisher key, signed catalogue and versioned bundle format for future releases. The diagnostic was accepted in Bundle 1 on Player 9.0.112+292 / iOS 27.0 and is retained in history. Current Bundle 23 lists Re:ANIME Discovery beta.15. Increment the bundle version for future publications.
+- Preserve the accepted independent publisher key and signed catalogue format for future releases. The empty disabled catalogue is intentional until a new approved release; signing configuration retains the last published Bundle 23 baseline. The December 27 cleanup retains only the beta.6 diagnostic ZIP for local QA. Older signed bundles and removed modules remain in Git history. Do not republish the diagnostic without owner approval. Increment the bundle version for future publications. The owner confirmed successful import of bundle 1 on Player 9.0.112+292 / iOS 27.0.
 - The diagnostic HLS route passed device acceptance; the direct DASH route failed native initialization with OSStatus -12847. Prefer verified HLS for iOS, test direct MP4 separately, and do not claim native DASH support without new evidence. For DASH-only providers, use only permitted compatible media delivery or supported app integration. Keep diagnostic results separate from provider playback verification.

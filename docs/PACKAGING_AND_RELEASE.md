@@ -9,7 +9,7 @@ A verified repository index is **not** a Player import or a playback receipt. Th
 | Target import/update | On the specified Player build and platform, import the intended managed feed or standalone package using a test profile. Name the route. Record displayed identity/version and whether updating an existing install preserved the intended entry and user data. |
 | Native playback on device | With permission for the specific title/episode/language and a supported direct media route, verify start, a later seek/playthrough, reopen, audio and captions on the target device. A browser embed, fixture, or import alone does not count. |
 
-Use `NOT TESTED` when no measurement ran and `BLOCKED` when a known requirement is missing. For Re:ANIME beta.15, report **discovery only; native playback unavailable**. Do not offer a substitute stream.
+Use `NOT TESTED` when no measurement ran and `BLOCKED` when a known requirement is missing. The December 27 cleanup leaves an intentionally disabled empty feed. Do not offer a substitute stream.
 
 ## Read-only release checks
 
@@ -32,7 +32,7 @@ Check each revision's own bytes and public catalog with `npm run check`. The two
 
 ## Verified baseline, not a new release
 
-At [2d1cb60](https://github.com/Haimiya612/Synthetiq-Modules-2/commit/2d1cb60a14c84d192f16f18a4c1649f5650cf042), bundle 23 lists only `reanime-v1`, version `0.1.0-beta.15`, identity number **985732**. The module ZIP contains `reanime-v1/module.json` and `reanime-v1/index.js`. The archived module ZIP and its loose copy have the same digest.
+Historical baseline (not the current working tree): at [2d1cb60](https://github.com/Haimiya612/Synthetiq-Modules-2/commit/2d1cb60a14c84d192f16f18a4c1649f5650cf042), bundle 23 lists only `reanime-v1`, version `0.1.0-beta.15`, identity number **985732**. The module ZIP contains `reanime-v1/module.json` and `reanime-v1/index.js`. The archived module ZIP and its loose copy have the same digest.
 
 | File | SHA-256 |
 | --- | --- |

@@ -265,7 +265,7 @@
         "asOf": "2026-12-13",
         "basis": "historical-intake",
         "sources": [
-          "catalog/reanime-cz-beta16-handoff-verification.json"
+          "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb/catalog/reanime-cz-beta16-handoff-verification.json"
         ]
       },
       "nativeEvidence": null
