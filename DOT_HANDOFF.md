@@ -218,3 +218,11 @@ The current catalog/PROVIDER_STATUS.json accounts for 69 exact provider/URL rows
 2. Reuse the official guide and existing 69-row ledger. Inspect only genuinely new/changed Anime Streaming entries when browser tooling is available. If a normal visit shows an interactive challenge or an unsupported/player-only route, stop that candidate and continue. Require attributable provider permission, exact metadata and authorized direct media before implementing a full playback module.
 3. While browser/rights gates are blocked, continue only reproducible Partner V4, package, bridge and owned-fixture work; keep evidence classes separate. Run TMPDIR=/dev/shm npm test, npm run check, syntax/package checks and focused regressions.
 4. The next recovery ZIP must contain a Git bundle of all refs/history and the complete source snapshot, both master/Luna directives, provider inventory/receipts, tests, current documentation, DOT_HANDOFF.md, restore instructions and SHA-256 sidecar. Verify ZIP CRC, member checksums, and a fresh restore to the exact final commit with clean status before delivery.
+
+
+## Final synchronization status before recovery refresh — 2026-12-27 04:46 UTC
+
+- The adapter implementation and test checkpoint is ee52db24aafc66b3efffb5ce36231f2f8d7f037b. Its handoff/docs checkpoint a0064eae59bfc1fbd80e983995ac0f15b64fec58 is also pushed to origin/ascendancy/sol-max. The recovery manifest included with this handoff is authoritative for the exact latestLocalCommit and all refs at package time.
+- The branch was read back at a0064eae59bfc1fbd80e983995ac0f15b64fec58; main remained at 434c79b9ebc9b1825e1879485324e500bea4c8f7. The worktree was clean before this documentation-only sync receipt. Neither change added workflow configuration. Current public GitHub workflow inventory and the exact push-run query returned zero. No build was started.
+- The full portable run remained 189/189 with zero skipped, and npm run check reported the intentional disabled zero-module catalogue. Provider statuses and actual Player/native test state did not change.
+- Refresh the cumulative ZIP after this receipt. Use the embedded repository bundle and RECOVERY_MANIFEST.json for exact restoration identity; independently clone/verify it, compare the source snapshot, and deliver the ZIP plus outer SHA-256 sidecar as a downloadable artifact.
