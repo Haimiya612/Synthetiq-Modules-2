@@ -76,3 +76,8 @@ The Retry-After implementation commit ee52db24aafc66b3efffb5ce36231f2f8d7f037b a
 - Playback bridge now fails closed for known declared-format/path mismatches (HLS with MP4/M4V path, MP4 with M3U/M3U8 path) and known segment/unsupported/HTML paths. Extensionless routes remain possible and still require the existing verifier.
 - Regression: focused playback/packaged/partner suites PASS 40/40; full suite PASS 189/189, 0 skipped; catalog check, adapter syntax, and diff checks PASS.
 - The previous exact repository tip was 2d425e210568196e67dbb1f0248ff4d9a4444cc2. The current final commit identity is recorded in RECOVERY_MANIFEST.json. Keep provider dispositions unchanged; no provider cleared the required rights and native-playback gates.
+
+
+## Documentation evidence alignment — 2026-12-27 05:01 UTC
+
+The current bridge test summary was added to docs/playback-bridge.md while preserving its historical 342f8f5 result as historical evidence. The latest source fix remains e58e44c4221c019c6b4dcbe720457e9b0fa7ce63; any documentation-only follow-up should preserve the 40/40 focused and 189/189 full portable results and continue marking native/provider acceptance untested or blocked.

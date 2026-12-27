@@ -8,6 +8,10 @@ A live integration requires an approved resolver interface, media origin list an
 
 Run: `node --test tests/playback-bridge.test.mjs tests/signed-playback-bridge.test.mjs`. The dedicated playback-bridge suite passed 11/11 after this documentation correction. The full portable suite passed 185/185 (0 skipped) and `npm run check` passed at source checkpoint `342f8f59c8734c16533f997cb5504b8c8ff4975a`; only documentation changed afterward. The preserved B04 loopback TLS/FFmpeg HLS and MP4 smoke result is synthetic media only. Real provider playback, Synthetiq Player import, native device verification and module publication remain NOT TESTED or BLOCKED as recorded in the evidence files.
 
+## Current regression checkpoint — 2026-12-27
+
+The V4 bridge now rejects known HLS/MP4 path mismatches and obvious segment, unsupported-video, manifest, and HTML suffixes before media verification; extensionless routes remain gated by the existing verifier. The focused playback-bridge, signed playback-bridge, packaged-route, and partner-adapter test set passed 40/40. The complete portable suite passed 189/189 with zero skipped, and the disabled catalogue check passed. The exact current revision is recorded in the recovery manifest and Dot handoff. These results validate local contracts only; they do not establish provider playback or native Player acceptance.
+
 ## Optional operator-issued signed delivery (B04)
 
 See [B04 signed native delivery compatibility](ascendancy-category-b04.md). Query-bearing URLs remain rejected unless the trusted route explicitly opts in with an origin/path scope and validity policy. Exact signed URLs are passed through unchanged; expiry and supported downstream access remain part of the operator contract. Local signed HLS/MP4 smoke verification is separate from native device and provider acceptance.
