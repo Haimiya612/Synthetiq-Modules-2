@@ -188,3 +188,33 @@ A direct static retrieval of the complete Synthetiq module guide and its linked 
 ## Current portable and synthetic verification update
 
 After the Re:ANIME package check, an owned generated fixture smoke passed MPEG-TS HLS, fMP4 HLS and MP4 EOF/seek plus WebVTT with FFmpeg 8.0; the evidence is in `catalog/media-playback-smoke-2026-12-27T042709Z.json`. A new regression test ensures these fixture checks cannot be called provider or native Player acceptance. Focused receipt tests pass 6/6 and the full portable suite passes 187/187 (zero skipped); `npm run check` passes. These checks do not qualify a provider or replace native Player/device tests.
+
+
+## Current continuation checkpoint — 2026-12-27 04:43 UTC
+
+### Repository identity and persistence
+
+- Repository: Haimiya612/Synthetiq-Modules-2; development branch: ascendancy/sol-max; production catalogue target remains main only after a separately approved release.
+- The local branch was at b8c747d05af3328a39cca6fc50e75bf2e4671182 before this change. Local commit ee52db24aafc66b3efffb5ce36231f2f8d7f037b was verified as a fast-forward and synchronized normally to origin/ascendancy/sol-max. Exact read-back matched ee52db24aafc66b3efffb5ce36231f2f8d7f037b. Remote main remained 434c79b9ebc9b1825e1879485324e500bea4c8f7.
+- Authenticated GitHub identity: Primary Haimiya612; repository metadata and collaborator endpoint both confirmed admin/push permission. The candidate changed no workflow/build configuration. GitHub’s workflow inventory returned zero, and the exact candidate’s push-event run query returned zero. Repository-wide Actions settings and webhook-list API access remain unavailable/403; no build was started.
+
+### Verified implementation
+
+- A concrete defect in src/video/partner-adapter.mjs allowed valid RFC 850 and asctime Retry-After dates to fall through to a 60-second default. This could permit a request before the server-declared deadline. The adapter now parses IMF-fixdate, RFC 850 and asctime forms, validates the calendar weekday/date, and applies RFC 850’s 50-year rule. It still makes no automatic retry; malformed dates use the bounded default.
+- Changed files in ee52db2: src/video/partner-adapter.mjs, tests/partner-adapter.test.mjs, docs/partner-adapter.md, docs/DEVELOPMENT_PROGRESS.md, and docs/NEXT_ACTION.md. Deterministic fake-clock cases cover all three date forms, the space-padded one-digit asctime day, incorrect weekday fallback, the existing seconds form, and explicit retry timing.
+- Verification on the exact source checkpoint: focused partner adapter tests PASS 28/28; complete npm test PASS 189/189, 0 skipped; npm run check PASS (intentional empty disabled catalogue); node --check src/video/partner-adapter.mjs PASS; git diff --check PASS. The full suite used TMPDIR=/dev/shm because /workspace has no free overlay space.
+
+### Provider inventory and unresolved gates
+
+The current catalog/PROVIDER_STATUS.json accounts for 69 exact provider/URL rows: 18 BLOCKED, 24 SKIPPED_PERMISSION_UNCLEAR, 20 SKIPPED_ACCESS_RESTRICTION, 5 SKIPPED_UNSUPPORTED, 1 SKIPPED_CLOUDFLARE, and 1 READY_FOR_DEVICE_TEST (Re:ANIME discovery/metadata only). No provider has cleared attributable rights, a supported interface, exact episode identity and authorized native HLS/MP4 playback together. Public repository.json remains intentionally empty/disabled. The existing diagnostic ZIP is retained privately; it is not an anime provider module.
+
+- PASS: deterministic portable contracts, local package/static checks and the generated-media FFmpeg smoke recorded in earlier receipts.
+- NOT TESTED: actual Synthetiq Player package import, provider playback, native Player/physical-device acceptance, rendered provider pages in the Cloud Browser. Direct FMHY HTML listing fetch is listing-only, not a browser/provider-media acceptance result.
+- BLOCKED: current provider-level authorized native playback; browser control launch failure; Re:ANIME playback. Do not claim these as passes or bypass provider challenges.
+
+### Continuation instructions
+
+1. Start from the exact latest remote branch revision after comparing git ls-remote; preserve any newer remote or local work. Never force-push or update main during development.
+2. Reuse the official guide and existing 69-row ledger. Inspect only genuinely new/changed Anime Streaming entries when browser tooling is available. If a normal visit shows an interactive challenge or an unsupported/player-only route, stop that candidate and continue. Require attributable provider permission, exact metadata and authorized direct media before implementing a full playback module.
+3. While browser/rights gates are blocked, continue only reproducible Partner V4, package, bridge and owned-fixture work; keep evidence classes separate. Run TMPDIR=/dev/shm npm test, npm run check, syntax/package checks and focused regressions.
+4. The next recovery ZIP must contain a Git bundle of all refs/history and the complete source snapshot, both master/Luna directives, provider inventory/receipts, tests, current documentation, DOT_HANDOFF.md, restore instructions and SHA-256 sidecar. Verify ZIP CRC, member checksums, and a fresh restore to the exact final commit with clean status before delivery.
