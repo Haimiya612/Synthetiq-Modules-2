@@ -34,5 +34,12 @@
   ],
   "scope": "Named Anime Streaming provider rows. Helpers, archival mirrors and the separately labeled Donghua inventory are preserved in archivalRows.",
   "latestListingRefresh": "catalog/intake/fmhy-browser-refresh-2026-12-27T020255Z.json",
-  "latestDirectHttpRefresh": "catalog/intake/fmhy-direct-http-refresh-20261227T040320Z.json"
+  "latestDirectHttpRefresh": "catalog/intake/fmhy-direct-http-refresh-20261227T040320Z.json",
+  "supplementalScreenshotIntake": {
+    "file": "catalog/intake/screenshot-provider-inventory-2026-12-27.json",
+    "distinctNames": 66,
+    "exactNormalizedMatchesToFmhyLedger": 19,
+    "unmatchedNamesAndAliases": 47,
+    "ownerAuthorizationClaim": "Retained as owner assertion; provider-controlled routes, contrary terms exceptions, and exact media rights still require evidence."
+  }
 }

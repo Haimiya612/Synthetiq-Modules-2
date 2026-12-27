@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Targeted first-party identity and operator-interface search. No episode media or third-party API was requested.",
+  "candidates": [
+    {
+      "provider": "Anikuro",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["Search found a user-generated Reddit post only; no provider-owned domain or operator documentation."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "Anibd",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable provider-owned domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "Animeyubi",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable provider-owned domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit if exact first-party identity and provider-controlled integration documentation are supplied or found."
+}

@@ -62,3 +62,44 @@ test('supplemental screenshot intake stays separate and cannot imply provider pl
   assert.equal(receipt.candidates.find(item => item.provider === 'Kuudere').validation.providerIdentity, 'BLOCKED');
   assert.equal(receipt.candidates.find(item => item.provider === 'Animetsu').validation.providerOwnedIntegration, 'NOT TESTED');
 });
+
+test('all screenshot names are deduplicated against the complete FMHY provider ledger', async () => {
+  const intake = await json('catalog/intake/screenshot-provider-inventory-2026-12-27.json');
+  const ledger = await json('catalog/PROVIDER_STATUS.json');
+  const inventory = await json('catalog/PROVIDER_INVENTORY.json');
+  const normalize = value => value.toLocaleLowerCase('en-US').replace(/[^a-z0-9]/g, '');
+  const names = intake.candidates.map(item => normalize(item.name));
+  const ledgerNames = new Map(ledger.providers.map(item => [normalize(item.provider), item.provider]));
+  const exactMatches = intake.candidates.filter(item => item.fmhyMatch !== null);
+  assert.equal(names.length, 66);
+  assert.equal(new Set(names).size, names.length);
+  assert.equal(intake.exactNormalizedMatches, 19);
+  assert.equal(intake.unmatchedNames, 47);
+  assert.deepEqual(inventory.supplementalScreenshotIntake, {
+    file: 'catalog/intake/screenshot-provider-inventory-2026-12-27.json',
+    distinctNames: 66,
+    exactNormalizedMatchesToFmhyLedger: 19,
+    unmatchedNamesAndAliases: 47,
+    ownerAuthorizationClaim: 'Retained as owner assertion; provider-controlled routes, contrary terms exceptions, and exact media rights still require evidence.'
+  });
+  assert.equal(exactMatches.length, intake.exactNormalizedMatches);
+  assert.ok(exactMatches.every(item => ledgerNames.get(normalize(item.name)) === item.fmhyMatch));
+  assert.ok(intake.candidates.every(item => item.status !== 'PASS_MODULE'));
+});
+
+test('screenshot provider follow-up evidence preserves unresolved ownership and playback gates', async () => {
+  const files = [
+    'catalog/intake/screenshot-anikoto-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-anikuro-anibd-animeyubi-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-animeyy-senshi-reassessment-2026-12-27.json'
+  ];
+  const receipts = await Promise.all(files.map(json));
+  const anikoto = receipts[0];
+  const providers = receipts.slice(1).flatMap(receipt => receipt.candidates);
+  assert.deepEqual([anikoto.provider, ...providers.map(item => item.provider)].sort(), ['Anibd', 'Anikoto', 'Anikuro', 'AnimeYY', 'Animeyubi', 'Senshi'].sort());
+  assert.ok(providers.every(item => item.module === undefined));
+  assert.ok(providers.every(item => item.nativePlayback === 'NOT TESTED'));
+  assert.ok(providers.every(item => item.providerPermission === 'NOT_ESTABLISHED'));
+  assert.equal(anikoto.providerPermission, 'NOT ESTABLISHED');
+  assert.equal(anikoto.nativePlayback, 'NOT TESTED');
+});

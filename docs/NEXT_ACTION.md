@@ -81,3 +81,11 @@ The Retry-After implementation commit ee52db24aafc66b3efffb5ce36231f2f8d7f037b a
 ## Documentation evidence alignment — 2026-12-27 05:01 UTC
 
 The current bridge test summary was added to docs/playback-bridge.md while preserving its historical 342f8f5 result as historical evidence. The latest source fix remains e58e44c4221c019c6b4dcbe720457e9b0fa7ce63; any documentation-only follow-up should preserve the 40/40 focused and 189/189 full portable results and continue marking native/provider acceptance untested or blocked.
+
+## Screenshot intake continuation — 2026-12-27T23:27Z
+
+- GitHub development branch is `46cd424b28cc9d3fce9cb452f9cbda0104d207eb`; `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`. This checkpoint adds screenshot intake evidence only.
+- Reconciled all 66 distinct screenshot names against the 69-row FMHY ledger: 19 exact normalized matches and 47 unmatched names/possible aliases. See `catalog/intake/screenshot-provider-inventory-2026-12-27.json`.
+- Targeted checks found no newly eligible provider. Anikoto surfaced as separate API/scraper/iframe products, not a provider-owned native route; AnimeYY/Senshi/AniKuro/Anibd/Animeyubi remain first-party identity/interface blocked; Kuudere redirects to Re:ANIME without identity proof; Animetsu lacks a provider-owned permitted native interface; AniWorld’s published terms conflict with automated extraction. Detailed receipts are in `catalog/intake/`.
+- Full suite now **192/192 PASS**, focused intake **6/6 PASS**, catalog check **PASS** with intentionally empty production catalog. No module or playback test passed. Obscura is unavailable; Firecrawl was used sparingly as a fallback.
+- Next: use an operator-controlled domain/documentation or other new evidence to resolve the 47 screenshot-only names and their possible aliases; immediately implement only a provider with attributable permission, supported Synthetiq contract mapping, exact episode identity and an authorized native HLS/MP4 path. Preserve the empty production catalog until all acceptance gates pass.

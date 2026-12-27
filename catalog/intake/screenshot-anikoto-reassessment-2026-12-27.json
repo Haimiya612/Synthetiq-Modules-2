@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "provider": "Anikoto",
+  "asOf": "2026-12-27",
+  "method": "Targeted web search for first-party domain, provider integration documentation, and native media interface. No episode media or restricted API route was requested.",
+  "searchJobId": "01a2b9d6-6e28-72b9-9cf2-78ec5a16f089",
+  "results": [
+    {
+      "url": "https://anikotoapi.site/",
+      "claim": "Free Anikoto Anime API with recent catalogue, series and episode data, and embed_url.sub/dub fields.",
+      "publishedGuidance": "Intended for server-side use; 60 requests per IP per 120 seconds; 429 rate limiting and possible 403 bans for heavy or abusive traffic.",
+      "finding": "The domain and documentation do not establish that this is controlled by the Anikoto provider. embed_url fields are not evidence of direct HLS/MP4 or native Synthetiq compatibility.",
+      "status": "BLOCKED_PROVIDER_OWNERSHIP_AND_NATIVE_FORMAT_UNVERIFIED"
+    },
+    {
+      "url": "https://anikoto.ddns.me/",
+      "claim": "Third-party Anikoto Scraper API; its docs describe scraping anikototv.to and embedding a streaming iframe.",
+      "finding": "This is a third-party scraper/proxy path, not provider-published integration authorization or a direct native media interface.",
+      "status": "INELIGIBLE_FOR_MODULE_INTEGRATION"
+    },
+    {
+      "url": "https://api.market/store/api-player-anime/aniwixi",
+      "claim": "Paid API-market listing with anime metadata, episodes, streaming-source and subtitle claims.",
+      "finding": "Third-party, paid service outside the self-contained provider-native integration constraints; no use or subscription attempted.",
+      "status": "INELIGIBLE_PAID_THIRD_PARTY_DEPENDENCY"
+    },
+    {
+      "url": "https://github.com/zainaqdas/anikoto-api",
+      "claim": "Public repository describes an Anikoto scraper and iframe embedding.",
+      "finding": "Third-party scraper documentation; it does not grant rights or establish direct native playback.",
+      "status": "REFERENCE_ONLY_NOT_AN_AUTHORIZED_INTEGRATION"
+    }
+  ],
+  "nativePlayback": "NOT TESTED",
+  "providerPermission": "NOT ESTABLISHED",
+  "module": null,
+  "nextAction": "Revisit only with operator-controlled integration documentation and an authorized exact-episode direct HLS/MP4 test route."
+}

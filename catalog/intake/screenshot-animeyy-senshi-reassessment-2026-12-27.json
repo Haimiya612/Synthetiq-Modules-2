@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Targeted first-party identity and operator-interface search. No episode media or third-party API was requested.",
+  "candidates": [
+    {
+      "provider": "AnimeYY",
+      "possibleDomain": "https://animeyy.com/",
+      "domainEvidence": "Search surfaced the domain only through a third-party reputation page; Firecrawl could not retrieve the root.",
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_ACCESS_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "Senshi",
+      "possibleDomain": "https://senshi.live/",
+      "domainEvidence": "Search surfaced this domain through a community post; Firecrawl could not retrieve the root.",
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_FIRST_PARTY_IDENTITY_ACCESS_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit if normal provider access and attributable operator integration documentation become available."
+}
