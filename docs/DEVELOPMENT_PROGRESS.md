@@ -73,3 +73,9 @@ Added deterministic cases for absent, empty, malformed and oversized `Retry-Afte
 ## Direct HTTP FMHY refresh — rendered browser unavailable
 
 A fresh direct HTTPS request to `https://fmhy.net/video#anime-streaming` returned HTTP 200 on 2026-12-27 at 02:32:37 UTC. Static HTML contained 152 anchors and 149 distinct addresses between Anime Streaming and Cartoon Streaming; comparison found no new named provider URL. This is listing-level HTTP evidence only: shared Cloud Browser initialization failed and the local Playwright browser exited before navigation. Provider-homepage challenges, rendered browser behavior and media playback were **NOT TESTED**. No provider status or access disposition changed. [Receipt](../catalog/intake/fmhy-direct-http-refresh-2026-12-27T023237Z.json).
+
+## Coalesced rate-limit regression — 2026-12-27
+
+Added deterministic coverage for three simultaneous adapter entry points encountering one in-flight HTTP 429 response. The callers share one transport request, all receive the rate-limit error, the response body remains unread, and no new request starts before the common `Retry-After` deadline. After the deadline, one explicit caller triggers one successful refresh. This supplements the existing single-caller delay, fallback, and retry-header cases; it does not change provider behavior or imply live-provider acceptance.
+
+Verification on the continuation checkout: partner/packaged-route/package-focused suite **PASS 29/29**; full portable suite **PASS 185/185**, 0 skipped; `npm run check` **PASS** with the intentional disabled empty catalogue; `git diff --check` **PASS**. No FMHY provider homepage or media was tested in this batch. The shared Cloud Browser failed before page navigation, and the direct HTTP listing receipt remains listing-only evidence.

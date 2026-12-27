@@ -149,6 +149,35 @@ test('missing or malformed Retry-After values use the bounded default without au
   }
 });
 
+test('coalesced 429 responses issue one request and share the provider retry deadline', async () => {
+  const start = Date.UTC(2026, 11, 20, 12);
+  let time = start, requests = 0, jsonReads = 0, resolveFirst;
+  const adapter = createPartnerAdapter({
+    catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => time,
+    fetcher: async () => {
+      requests++;
+      if (requests === 1) return new Promise(resolve => { resolveFirst = resolve; });
+      return { ok: true, status: 200, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+    }
+  });
+  const overlapping = [adapter.discoveryHome(), adapter.searchResults('Anime 1'), adapter.discoveryFeed('catalogue', 1)];
+  assert.equal(requests, 1, 'overlapping callers must share the same in-flight transport');
+  resolveFirst({ status: 429, headers: { 'Retry-After': '5' }, json: async () => { jsonReads++; return {}; } });
+  const results = await Promise.allSettled(overlapping);
+  assert.equal(results.length, 3);
+  assert.ok(results.every(result => result.status === 'rejected' && /429/.test(result.reason.message)));
+  assert.equal(requests, 1, 'a shared rate-limit failure must not trigger retries');
+  assert.equal(jsonReads, 0, 'a rate-limit response body must not be consumed');
+  await assert.rejects(adapter.discoveryHome(), /rate limited/);
+  assert.equal(requests, 1);
+  time += 4_999;
+  await assert.rejects(adapter.discoveryHome(), /rate limited/);
+  assert.equal(requests, 1, 'the provider deadline applies to every caller');
+  time++;
+  assert.equal((await adapter.discoveryHome()).sections[0].items[0].title, 'Anime 1');
+  assert.equal(requests, 2, 'one explicit request succeeds once the deadline expires');
+});
+
 test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=>{
  const {buildPartnerModule}=await import('../scripts/build-partner-module.mjs');
  const {mkdtemp,rm}=await import('node:fs/promises');const {tmpdir}=await import('node:os');const {join}=await import('node:path');const {execFileSync}=await import('node:child_process');const {createContext,runInContext}=await import('node:vm');

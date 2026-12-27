@@ -1,5 +1,17 @@
 # Next action
 
+## Current continuation — 2026-12-27
+
+The source/test baseline for this batch was `fe8317bf4a2a050d109f56eb0da21d65cef56f5b` on `ascendancy/sol-max`; remote `main` was `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The latest local/remote revision and full ref set are recorded in the recovery manifest generated for this continuation.
+
+1. A new Partner V4 regression covers concurrent Home, search, and feed calls sharing a single 429 response, confirms the error body is not read, blocks requests through the same five-second deadline, and permits one successful explicit refresh after expiry. Focused suite: **29/29**. Full portable suite: **185/185**. `npm run check`: **PASS**, intentionally disabled catalogue with 0 modules. No skipped tests.
+2. The public catalogue remains intentionally empty. The 69-row provider status ledger has no established authorized provider-native playback integration; Re:ANIME remains discovery-only and awaits actual Player/device acceptance. Do not change provider dispositions based on the directory listing or fixture results.
+3. The shared Cloud Browser is still blocked before navigation (`the gaas-browser node_repl sandbox cannot be disabled`). Local Playwright also failed before navigation in the previous batch. The direct HTTP FMHY refresh is at `catalog/intake/fmhy-direct-http-refresh-2026-12-27T023237Z.json` and reports only listing-level coverage. Do not promote it to rendered browser or provider playback evidence.
+4. When browser startup works, inspect only changed/new Anime Streaming entries; move on after ordinary-access challenges and do not probe media without a provider-attributable authorization and an authorized native fixture. If the browser remains unavailable, continue deterministic Partner V4/bridge contract coverage and documentation instead of spending effort repeating unchanged providers.
+5. Before any remote write, read the current branch tip and `main`, verify there is no automatic workflow/build trigger, and use only a normal fast-forward to `ascendancy/sol-max`. Do not modify `main`, publish the empty catalogue, run paid CI, or claim Player/device acceptance.
+
+## Historical notes
+
 1. Reconcile against live remote refs before every write. On 2026-12-27, remote `main` is `434c79b9ebc9b1825e1879485324e500bea4c8f7`; the latest source/test checkpoint is `165a1e1239347762ee6076e64f74656e8028ed82` on `ascendancy/sol-max`. The local `main` remains `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`; neither local nor remote `main` changed during this batch. Recheck the authenticated Primary account, exact target ref and automation state immediately before each push. Never force-push or overwrite an existing ref.
 2. Keep the Re:ANIME beta.17 discovery package separate from production. Remote `main` retired repository-hosted experiments; their code and packages remain in Git ancestry, and the beta.17 ZIP is retained in the private recovery archive. Player import is NOT TESTED and provider playback is BLOCKED. Do not republish it or restore retired files without new evidence and explicit release authorization.
 3. Keep provider intake anime-exclusive. The latest listing check at 2026-12-27 02:02 UTC returned 152 links and no new addresses or changes. The three changed-address rows remain previously screened; do not reopen unchanged sites. Revisit only when a provider publishes an attributable contract, permission and an authorized exact media fixture; do not retry unchanged challenges or tunnel failures.
