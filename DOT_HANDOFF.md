@@ -114,3 +114,10 @@ Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the a
 3. Revisit `READY_FOR_DEVICE_TEST` Re:ANIME only when the target Player is available and the owner explicitly requests import; keep discovery and playback results separate.
 4. Continue local synthetic HTTPS/HLS/MP4 checks for transport behavior and exact decoder receipts. Do not label them provider or Player acceptance.
 5. Update the inventory, this handoff, checkpoints and recovery archive after each meaningful batch. Keep the public catalogue disabled until an authorized, fully tested release is separately approved.
+
+## Continuation after retry-header coverage — 2026-12-27
+
+- Latest source/test commit: `165a1e1239347762ee6076e64f74656e8028ed82` on `ascendancy/sol-max`; previous remote tip `de047be0132aa11f66ac1491a949955a119295e5`. It was pushed normally and read back exactly. Remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`; GitHub returned zero push workflow runs.
+- Added deterministic `Retry-After` coverage for a missing header, an empty header map, a malformed date and an unsafe oversized delay. Each case verifies the default 60-second wait, no pre-deadline request and an explicit refresh after expiry. No provider request or media URL was used.
+- Verification: focused packaged-route/partner/package tests **PASS 27/27**; full `npm test` **PASS 183/183**; `npm run check` **PASS** (`Disabled catalog OK: 0 modules`); `git diff --check` **PASS**. No Apple Player, provider-native, signing or device test was run.
+- The current cumulative recovery ZIP remains the full base at `12680c58793c5361c1ff6fb3ae2a071ed7a8c761`. A new verified incremental companion extends it to this checkpoint. Preserve the full base and all prior recovery files.
