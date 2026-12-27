@@ -41,3 +41,7 @@ The current rendered FMHY Anime Streaming section was fetched again at 2026-12-2
 ## Client JSON consumption boundary
 
 The shared V4 adapter now has a regression that proves invalid HTTP status, dropped/zero/oversized bodies, and unexpected final URLs fail before JSON consumption. A valid response is decoded exactly once. Focused Partner V4 and packaging tests pass 24/24; the full portable suite passes 181/181 with no skips. This is bridge-contract testing only and does not establish Player import or native provider playback.
+
+## Verified local and remote checkpoint
+
+The Primary GitHub connection resolved to `Haimiya612` and reported admin/push permission for `Haimiya612/Synthetiq-Modules-2`. After checking that the development ref still pointed to `32e4e372da2e2a08d69e135a117a4823b138fa7e`, the response-consumption and FMHY refresh checkpoint `a183615ae6fe6286daf245d19d873f349160950c` was pushed as a normal fast-forward to `ascendancy/sol-max`. Read-back confirmed the exact SHA; remote `main` remained `434c79b9ebc9b1825e1879485324e500bea4c8f7`. GitHub reported no push or pull-request Actions runs for the new commit. The candidate and main trees contain no GitHub workflow, Codemagic or Bitrise trigger configuration.

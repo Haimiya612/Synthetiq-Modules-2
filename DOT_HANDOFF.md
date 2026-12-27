@@ -13,10 +13,9 @@ Continue the existing Synthetiq Modules 2 work without restarting, overwriting n
 - Session baseline at recovery: `a08eef8459b2de059b2a5bdf426581b429f20231` on `ascendancy/sol-max`.
 - First durable implementation/documentation checkpoint: `4a439540ff9c4c28785798de567d1305f6508225`.
 - Newer remote `main` commit reconciled into the development branch: `434c79b9ebc9b1825e1879485324e500bea4c8f7` (“Retire Re:ANIME experiments and preserve reusable catalogue design”). Merge commit: `8dc495da18fb99408130617c95ae67b01501d6bc`.
-- Latest source/verification checkpoint before writing this handoff: `493c46aef890c08e9e97040d14aef837a5d60f24`.
-- At that checkpoint, remote `refs/heads/ascendancy/sol-max` was verified at the same SHA; remote `main` was `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The local `main` branch remains at `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`; it was not changed. The handoff and recovery manifest record the exact later documentation/archive checkpoint SHA.
+- Latest source/test checkpoint: `a183615ae6fe6286daf245d19d873f349160950c` on `ascendancy/sol-max`; it was read back remotely at the exact same SHA. Remote `main` is `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The local `main` remains `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`; it was not changed. This handoff is a documentation-only follow-up; the exact final commit is available from `git rev-parse HEAD` and the recovery manifest.
 - The first handoff commit `51ba75bf607cdf3a78b62b4308f43b3f7bf38770` was a normal fast-forward update of the development branch. A later source/test follow-up rejects zero-byte body metadata, accepts exactly 1 MiB and adds a 23rd focused test; the exact resulting revision and verified remote ref are recorded in the recovery manifest.
-- Latest source/test checkpoint before this handoff refresh: `fdefc5993d117ff169b9abc7acc2392c13fdb2ee`. The package manifest records the exact final local and remote refs, including this handoff refresh commit.
+- Latest source/test checkpoint before this handoff refresh: `a183615ae6fe6286daf245d19d873f349160950c`. This commit is present on the remote development ref. The final docs-only commit and complete local/remote refs are recorded in the recovery manifest.
 - No PR was created or merged. No production catalogue was published.
 
 The remote main update was merged into the development branch only. Its intentional catalogue reset and retirement of repository-hosted Re:ANIME experiments are preserved. Removed packages, source and historical receipts remain accessible through Git ancestry. A branch-only beta.17 refresh overlay and dependent smoke/test scripts were removed from the current tree because their base experiment had been retired upstream. The separately generated beta.17 ZIP is retained privately in the recovery archive, not restored to the repository catalogue.
@@ -51,8 +50,8 @@ The Dec 27 browser receipt covers 66 provider addresses across 59 tracked names 
 
 ### Current local revision
 
-- `node --test tests/partner-adapter.test.mjs tests/module-packaging.test.mjs`: **PASS 23/23**.
-- Full `npm test`: **PASS 179/179**, 0 failures, 0 skipped.
+- `node --test tests/partner-adapter.test.mjs tests/module-packaging.test.mjs`: **PASS 24/24**. The latest test proves invalid HTTP/body/redirect boundaries are checked before JSON decoding and successful JSON is consumed exactly once.
+- Full `npm test`: **PASS 181/181**, 0 failures, 0 skipped.
 - `npm run check`: **PASS**; exact result is `Disabled catalog OK: 0 modules.` This is intentional and is not module delivery.
 - `git diff --check`: **PASS**.
 - Secret-pattern scan over the repository found no token/private-key patterns. Credentials are excluded from the archive.
@@ -75,7 +74,7 @@ The Dec 27 browser receipt covers 66 provider addresses across 59 tracked names 
 
 ## Remote synchronization status
 
-Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. The initial pushed SHA was `493c46aef890c08e9e97040d14aef837a5d60f24`, followed by handoff documentation at `51ba75bf607cdf3a78b62b4308f43b3f7bf38770` and the source/test checkpoint at `fdefc5993d117ff169b9abc7acc2392c13fdb2ee`. Both the remote development branch and unchanged remote `main` were read back. GitHub workflow, queued and in-progress run counts were zero after each push. The final handoff refresh and remote SHA at archive generation are in the recovery manifest. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication.
+Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. Earlier checkpoints were `493c46aef890c08e9e97040d14aef837a5d60f24`, `51ba75bf607cdf3a78b62b4308f43b3f7bf38770` and `fdefc5993d117ff169b9abc7acc2392c13fdb2ee`. The latest source/test checkpoint `a183615ae6fe6286daf245d19d873f349160950c` was pushed from the exact previous remote `32e4e372da2e2a08d69e135a117a4823b138fa7e`; read-back confirmed the target SHA and unchanged remote `main` `434c79b9ebc9b1825e1879485324e500bea4c8f7`. GitHub returned zero push and pull-request workflow runs for that commit. The Dec 27 listing-refresh receipt is `catalog/intake/fmhy-browser-refresh-2026-12-27T012906Z.json` (HTTP 200, 152 rendered links, no new addresses; three prior changes already screened). The latest local verification checkpoint and any later handoff-only commit are recorded in the recovery manifest at archive generation. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication.
 
 ## Exact restore and integration instructions
 
@@ -91,7 +90,13 @@ Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the a
    The checkout must be clean and match the manifest’s final revision. The source snapshot is included for independent inspection, but the Git bundle is authoritative for history and refs.
 3. Before reconciling, run `git fetch origin` and record `origin/main` and `origin/ascendancy/sol-max`. Compare those exact refs with the archive manifest. If the remote development ref is the same, continue. If the remote is a descendant, fast-forward the fresh checkout only when it is clean. If local is a descendant, preserve it and use a normal push only if authorized. If refs diverged, make a backup ref and inspect/merge; never reset, force-push, or overwrite newer work.
 4. Keep `main` untouched and do not merge a PR. Preserve the remote main cleanup and the disabled catalogue. Recheck automatic workflow state before any future remote write; the repository settings/API 403 limitation above means Dot should obtain owner-side settings evidence if a future action depends on administrative CI state.
-5. Run `npm test` and `npm run check` locally. Expected current result is 179 tests passing and an intentionally disabled empty catalogue. Do not interpret that as provider playback, package import or native certification.
+5. Run `npm test` and `npm run check` locally. Expected current result is 181 tests passing and an intentionally disabled empty catalogue. Do not interpret that as provider playback, package import or native certification.
+
+## Latest continuation update
+
+- New deterministic response-consumption coverage fails invalid status, dropped/empty/oversized payload, and unexpected redirect metadata before calling JSON; a valid response is decoded once. Focused suite is 24/24; full suite is 181/181.
+- Current FMHY Anime Streaming refresh receipt: `catalog/intake/fmhy-browser-refresh-2026-12-27T012906Z.json`; 152 rendered links and no new addresses or provider dispositions.
+- Section 19 of `OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md` is present after Sections 01–18. Preserve it and the original master directive verbatim.
 
 ## Next actionable tasks
 
