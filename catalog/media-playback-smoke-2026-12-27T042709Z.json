@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27T04:27:09Z",
+  "sourceRevision": "854007776c4882106d25addbec18cf15b36c5008",
+  "scope": "generated original media served over loopback HTTP; synthetic FFmpeg/FFprobe validation only, not a provider source, Synthetiq Player import, or native playback acceptance",
+  "command": "TMPDIR=/dev/shm python3 -B scripts/playback-smoke.py --decoder-dir /dev/shm/omniscience-playback/build",
+  "fixtureSha256": "f5e88129631ccc2dbfd6d28105471d84fffe7414e1f745486e1bf850fdaed930",
+  "tools": {
+    "fixtureGenerator": {
+      "path": "/usr/bin/ffmpeg",
+      "version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a"
+    },
+    "decoder": {
+      "path": "/dev/shm/omniscience-playback/build/ffmpeg",
+      "version": "ffmpeg version 8.0 Copyright (c) 2000-2025 the FFmpeg developers",
+      "sha256": "3237091e09486694cee9455fce91d3745626eb3beb481ff936a2abcdfbfbd280"
+    },
+    "probe": {
+      "path": "/dev/shm/omniscience-playback/build/ffprobe",
+      "version": "ffprobe version 8.0 Copyright (c) 2007-2025 the FFmpeg developers",
+      "sha256": "79fbe0566a1e78c4803ec8ab8a187df1aa585a8ae79b5da521f69105a29ab1e0"
+    }
+  },
+  "results": {
+    "hlsTs": {
+      "codecs": {
+        "video": "h264",
+        "audio": "aac"
+      },
+      "decodeToEof": {
+        "status": "PASS",
+        "videoFrames": 192,
+        "audioSamples": 385024
+      },
+      "seek5sDecode2s": {
+        "status": "PASS",
+        "videoFrames": 47,
+        "audioSamples": 96000
+      }
+    },
+    "hlsFmp4": {
+      "codecs": {
+        "video": "h264",
+        "audio": "aac"
+      },
+      "decodeToEof": {
+        "status": "PASS",
+        "videoFrames": 192,
+        "audioSamples": 385024
+      },
+      "seek5sDecode2s": {
+        "status": "PASS",
+        "videoFrames": 47,
+        "audioSamples": 96000
+      }
+    },
+    "mp4": {
+      "codecs": {
+        "video": "h264",
+        "audio": "aac"
+      },
+      "decodeToEof": {
+        "status": "PASS",
+        "videoFrames": 192,
+        "audioSamples": 384000
+      },
+      "seek5sDecode2s": {
+        "status": "PASS",
+        "videoFrames": 48,
+        "audioSamples": 96000
+      }
+    },
+    "webvtt": "PASS"
+  },
+  "providerMediaRequests": "NOT PERFORMED",
+  "playerImport": "NOT TESTED",
+  "nativeDevicePlayback": "NOT TESTED",
+  "physicalDeviceAcceptance": "NOT TESTED"
+}

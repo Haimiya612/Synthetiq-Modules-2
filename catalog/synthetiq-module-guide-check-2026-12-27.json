@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27T04:20:17Z",
+  "method": "direct HTTP GET of the official guide and its linked local text demonstration ZIP; static document evidence, not rendered UI",
+  "guide": {
+    "url": "https://www.synthetiq.uk/modules/guide.md",
+    "status": 200,
+    "bytes": 32840,
+    "sha256": "51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd",
+    "checkedPlayerSource": "V9.1 source 6fa31c5c",
+    "keyContracts": {
+      "ordinaryAdapter": "contract V3 baseline",
+      "discovery": "contract V4 when intentionally adopting supported discovery",
+      "permissions": "rights-cleared source owned, controlled, or explicitly permitted; public reachability is not a rights grant",
+      "excluded": "unauthorized distribution, access-control bypass, protected-media circumvention"
+    }
+  },
+  "modulePromptBuilder": {
+    "url": "https://www.synthetiq.uk/modules/",
+    "status": 200,
+    "bytes": 45997,
+    "moduleHandlerReferences": [
+      "discoveryHome",
+      "discoveryFeed",
+      "searchResults",
+      "extractDetails",
+      "extractEpisodes",
+      "extractStreamUrl",
+      "fetchv2"
+    ]
+  },
+  "textDemo": {
+    "url": "https://www.synthetiq.uk/modules/downloads/local-text-demo-1.0.1.zip",
+    "status": 200,
+    "bytes": 1892,
+    "sha256": "34f4393c9b83b920a5bd3a4d811f06a04779092077ba60c8d6399a3e81b9cd2a",
+    "identity": "docs-local-text-demo-v1",
+    "version": "1.0.1",
+    "contentType": "text",
+    "license": "MIT",
+    "videoOrAnimeImplementation": false
+  },
+  "limitations": [
+    "Guide and demo were fetched as static bytes, not visually reviewed in a rendered browser.",
+    "The text demo does not validate video, anime provider rights, Player import, or native playback."
+  ]
+}

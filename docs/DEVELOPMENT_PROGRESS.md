@@ -103,3 +103,11 @@ The documentation/test checkpoint `f69e89a683337d828ed82637abd56c2a6a0f6eec` was
 ## Official guide recheck — 2026-12-27 04:20 UTC
 
 Direct retrieval of `https://www.synthetiq.uk/modules/guide.md` returned HTTP 200, 32,840 bytes, SHA-256 `51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd`, identical to the existing pinned text. It confirms V3 for ordinary modules and V4 for deliberate discovery, separate from app version, and explicitly requires rights-cleared integrations. The official 1.0.1 text demo package (SHA-256 `34f4393c9b83b920a5bd3a4d811f06a04779092077ba60c8d6399a3e81b9cd2a`) is text-only; it is not a streaming implementation. No provider status or source code changed.
+
+## Synthetic playback smoke refresh — 2026-12-27T04:27:09Z
+
+The repository's owned generated-fixture smoke ran on source revision `854007776c4882106d25addbec18cf15b36c5008` with the system FFmpeg 7.1.5 fixture generator and retained FFmpeg/FFprobe 8.0 decoder. Loopback HLS-TS, fMP4 HLS, and MP4 passed EOF decode and a seek to five seconds; WebVTT passed. Fixture digest `f5e88129631ccc2dbfd6d28105471d84fffe7414e1f745486e1bf850fdaed930` and exact executable hashes are in [`media-playback-smoke-2026-12-27T042709Z.json`](../catalog/media-playback-smoke-2026-12-27T042709Z.json). This does not certify AVPlayer, Synthetiq Player import, provider media, or physical-device behavior.
+
+## Official module guide and example recheck — 2026-12-27
+
+The full official Markdown guide returned HTTP 200 and retained the exact prior SHA-256. Its current source note is V9.1 commit `6fa31c5c`; contract V3 is the baseline for ordinary adapters and V4 is optional discovery. The guide requires rights-cleared content and distinguishes package/static checks from Player import and native playback. The official text demo ZIP also returned HTTP 200, but is a text-only MIT example. Exact URLs, sizes, digests and limits: [`synthetiq-module-guide-check-2026-12-27.json`](../catalog/synthetiq-module-guide-check-2026-12-27.json).

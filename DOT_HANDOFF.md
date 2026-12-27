@@ -176,3 +176,15 @@ A fresh request to the exact FMHY Anime Streaming URL returned HTTP 200. Parsing
 - The original master directive is retained at `/workspace/OMNISCIENCE_ASCENDANCY.md` (SHA-256 `c260f1e850ac077b912517066bce582f31b3ba537580e84ebdd07a78732d450a`). The repository Luna resume file contains Sections 01–19 in order (SHA-256 `e80ce95db4a8f2904c18b9a4aa29670d961f017978a1a4a2483997015842dc04`). Both are included in the recovery archive.
 - Latest verification: FMHY receipt tests **5/5 PASS**, full portable suite **186/186 PASS, 0 skipped**, `npm run check` **PASS** (`Disabled catalog OK: 0 modules`), `git diff --check` **PASS**. No rendered browser, provider homepage, native Player import, or playback acceptance was performed.
 - Storage note: `/workspace` persistent overlay remains full. The latest source, Git objects and recovery archive are maintained under `/dev/shm`; the ZIP is self-contained and verified independently.
+
+## Synthetic media smoke — 2026-12-27T04:27:09Z
+
+On source `854007776c4882106d25addbec18cf15b36c5008`, `scripts/playback-smoke.py --decoder-dir /dev/shm/omniscience-playback/build` passed generated loopback HTTP MPEG-TS HLS, fragmented-MP4 HLS, MP4 EOF and seek assertions plus WebVTT. Full fixture digest and FFmpeg/FFprobe binary hashes are in `catalog/media-playback-smoke-2026-12-27T042709Z.json`. Provider media was not requested; AVPlayer/Player and physical-device acceptance remain NOT TESTED.
+
+## Official guide retrieval
+
+A direct static retrieval of the complete Synthetiq module guide and its linked 1.0.1 local text demo is recorded in `catalog/synthetiq-module-guide-check-2026-12-27.json`, including exact HTTP status, byte counts, SHA-256, V9.1 source commit and V3/V4 requirements. The guide requires rights-cleared integrations. The text demo is not a video or anime provider module.
+
+## Current portable and synthetic verification update
+
+After the Re:ANIME package check, an owned generated fixture smoke passed MPEG-TS HLS, fMP4 HLS and MP4 EOF/seek plus WebVTT with FFmpeg 8.0; the evidence is in `catalog/media-playback-smoke-2026-12-27T042709Z.json`. A new regression test ensures these fixture checks cannot be called provider or native Player acceptance. Focused receipt tests pass 6/6 and the full portable suite passes 187/187 (zero skipped); `npm run check` passes. These checks do not qualify a provider or replace native Player/device tests.

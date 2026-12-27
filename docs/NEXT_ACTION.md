@@ -2,13 +2,13 @@
 
 ## Authoritative current status — 2026-12-27
 
-- Exact current revision: `f982de3b8f5cfe5cabaec3cee4a67f8eb530380a` on `ascendancy/sol-max`; the live remote branch matches. Remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`.
-- Portable verification at this checkpoint: FMHY receipt tests **PASS 5/5**; `npm test` **PASS 186/186**, zero skipped; `npm run check` **PASS** (`Disabled catalog OK: 0 modules`); `git diff --check` **PASS**. The first complete-suite attempt could not allocate temporary directories under `/tmp` because persistent workspace storage is full; run with `TMPDIR=/dev/shm`.
+- The guide/media evidence batch ran on `854007776c4882106d25addbec18cf15b36c5008` on `ascendancy/sol-max`; the subsequent evidence/docs commit is its child. Use the recovery manifest for the exact current tip. Remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`.
+- Portable verification after this update: focused FMHY/media-evidence tests **PASS 6/6**; `npm test` **PASS 187/187**, zero skipped; `npm run check` **PASS** (`Disabled catalog OK: 0 modules`); `git diff --check` **PASS**. The first test assertion draft mismatched wording and was corrected; the full rerun passed. The first complete-suite attempt could not allocate temporary directories under `/tmp` because persistent workspace storage is full; run with `TMPDIR=/dev/shm`.
 - Current official Synthetiq guide was fetched directly at 2026-12-27 04:20 UTC (HTTP 200). Its Markdown SHA is unchanged from the 2026-12-20 copy. V3 is the baseline for ordinary adapters, V4 is optional discovery, and the guide requires rights-cleared sources and excludes unauthorized distribution or access-control workarounds.
 - FMHY direct listing receipt `catalog/intake/fmhy-direct-http-refresh-20261227T040320Z.json`: HTTP 200, 152 anchors, 149 distinct addresses, no untracked named provider destination. This was static listing evidence only; provider homepages/media and rendered-browser behavior were **NOT TESTED**.
 - Provider status ledger remains unchanged. No source passed both the rights/permission and authorized native-playback gates in this checkpoint. The retained Re:ANIME beta.17 package is discovery-only; its stream resolver deliberately rejects playback. Player import/native playback are **NOT TESTED**.
 - Cloud Browser initialization failed before navigation. Do not repeat the same unchanged browser-launch attempt until the runtime/browser state changes. Continue with local deterministic contract, package, and owned-fixture work while provider inspection is blocked.
-- GitHub account `Haimiya612` has push/admin permission. Repository workflow inventory and exact candidate run query returned 0; Actions settings and webhook-list APIs returned HTTP 403, so their settings are **NOT VERIFIED**. The `f982de3` checkpoint was pushed by normal fast-forward; no CI run or build started. Recheck account/refs before the next write.
+- GitHub account `Haimiya612` has push/admin permission. Repository workflow inventory and exact candidate run query returned 0; Actions settings and webhook-list APIs returned HTTP 403, so their settings are **NOT VERIFIED**. The `8540077` checkpoint was pushed by normal fast-forward; no CI run or build started. The recovery manifest records the latest follow-up commit. Recheck account/refs before the next write.
 - `/workspace` persistent overlay has 0 bytes available. Preserve source, refs, and recovery artifacts; use `/dev/shm` only as a workspace fallback and keep the verified cumulative recovery archive available for download.
 
 ## Next actionable sequence
@@ -43,3 +43,9 @@
 7. On the latest checkpoint, `tests/fmhy-scope-receipt.test.mjs` passes 5/5, the full portable suite passes 186/186 (0 skipped) and `npm run check` passes. These are portable/static results. The first run failed only because default `/tmp` could not allocate test temp directories on the full overlay; use `TMPDIR=/dev/shm` in this environment.
 
 8. The listing/test checkpoint is remotely persisted at `f69e89a683337d828ed82637abd56c2a6a0f6eec` on `ascendancy/sol-max`; `main` stayed unchanged. Verify the current remote tip before the next write. Actions has zero workflows/runs for that SHA; the settings and webhook APIs are 403, so do not claim those controls are disabled. The latest recovery archive should include the new receipt and all refs.
+
+9. Synthetic-only playback smoke on `854007776c4882106d25addbec18cf15b36c5008` passed for generated HLS-TS, fMP4 HLS, MP4 EOF/seek, and WebVTT with FFmpeg 8.0; see `catalog/media-playback-smoke-2026-12-27T042709Z.json`. Do not equate this local reference decoder check with Player/native/provider acceptance.
+
+10. The authoritative current module-guide retrieval and text-demo ZIP checksums are recorded in `catalog/synthetiq-module-guide-check-2026-12-27.json`. Keep its rights gate distinct from app/runtime capability; the official text demo is not a video module.
+
+11. The latest evidence-only follow-up records a synthetic FFmpeg 8.0 loopback smoke and current SDK guide retrieval. Its exact source revision and final repository tip are stated in the recovery archive manifest.
