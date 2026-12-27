@@ -99,9 +99,17 @@ Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the a
 - Current FMHY Anime Streaming refresh receipt: `catalog/intake/fmhy-browser-refresh-2026-12-27T020255Z.json`; HTTP 200, 152 rendered links and no new addresses or provider dispositions. The latest focused intake/scope run passed 6/6.
 - Section 19 of `OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md` is present after Sections 01–18. Preserve it and the original master directive verbatim.
 
+## Latest verified continuation — 2026-12-27
+
+- Exact source/test checkpoint: `e3ac2a30891c6bec4b3a74b8535b430f2730873d` on `ascendancy/sol-max`. Previous remote tip was `869a1e19f91628868ec049d86634d14f6027cf01`; normal push advanced only the development branch. Read-back confirmed `e3ac2a3`; remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`. GitHub Actions reported zero push runs for this checkpoint. The Primary account was verified as `Haimiya612` / `shadowghost0612@gmail.com` and the repository connector reported admin and push permission.
+- Hardened optional transport metadata in `src/video/partner-adapter.mjs` and `src/video/packaged-route.mjs`: supplied `bodyDropped` and `finalUrlKnown` must be booleans. Missing metadata remains compatible; an unknown/stale final URL is not treated as authoritative. Malformed values fail before JSON reads. Added focused regression cases and updated `docs/partner-adapter.md`.
+- Verification: focused packaged-route/partner/package tests **PASS 26/26**; full `npm test` **PASS 182/182**; `npm run check` **PASS** (`Disabled catalog OK: 0 modules`); `git diff --check` **PASS**. No Apple Player import, provider media, signing, or physical-device test was run.
+- The current FMHY Anime Streaming receipt remains `catalog/intake/fmhy-browser-refresh-2026-12-27T020255Z.json` (HTTP 200, 152 links, no new listing addresses or changes). `catalog/PROVIDER_STATUS.json` remains 69 rows, with no newly eligible integration. Re:ANIME remains discovery-only; Player import is **NOT TESTED**, provider playback **BLOCKED**. The production catalogue remains intentionally empty.
+- A refreshed self-contained archive still does not fit the remaining persistent storage. Preserve the verified cumulative base archive at checkpoint `12680c58793c5361c1ff6fb3ae2a071ed7a8c761` and the existing incremental companion to `869a1e19`. The next recovery increment should extend that base to the latest docs checkpoint and must be independently restored before delivery.
+
 ## Next actionable tasks
 
-1. Continue Partner V4 client-bridge testing for omitted, malformed and stale optional metadata; retain the exact 1 MiB boundary, fail-closed behavior and one-read JSON contract.
+1. Continue Partner V4 client-bridge testing around status/header edge cases and exact request-count behavior; retain the exact 1 MiB boundary, optional-metadata contract and one-read JSON behavior.
 2. Continue anime-only FMHY intake from new/changed listings. Start a provider module only after verifying a provider-attributable integration contract/permission, ordinary-access behavior, exact episode identity and an authorized native media path.
 3. Revisit `READY_FOR_DEVICE_TEST` Re:ANIME only when the target Player is available and the owner explicitly requests import; keep discovery and playback results separate.
 4. Continue local synthetic HTTPS/HLS/MP4 checks for transport behavior and exact decoder receipts. Do not label them provider or Player acceptance.
