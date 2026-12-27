@@ -49,3 +49,11 @@
 10. The authoritative current module-guide retrieval and text-demo ZIP checksums are recorded in `catalog/synthetiq-module-guide-check-2026-12-27.json`. Keep its rights gate distinct from app/runtime capability; the official text demo is not a video module.
 
 11. The latest evidence-only follow-up records a synthetic FFmpeg 8.0 loopback smoke and current SDK guide retrieval. Its exact source revision and final repository tip are stated in the recovery archive manifest.
+
+
+## Latest implementation continuation — 2026-12-27 04:41 UTC
+
+- A focused review reproduced incorrect early resume for valid RFC 850/asctime `Retry-After` values. `src/video/partner-adapter.mjs` now accepts IMF-fixdate, RFC 850, and asctime; validates weekdays and dates; and applies RFC 850's 50-year rule. Invalid values still receive the bounded 60-second default; no automatic retry was introduced.
+- Tests: partner adapter **28/28 PASS**; full suite **189/189 PASS**, 0 skipped; catalog check, JavaScript syntax check, and diff check **PASS**.
+- No source provider/module was made eligible. All 69 provider/URL ledger rows retain their existing dispositions; the public catalogue remains intentionally empty. Browser rendering, Synthetiq Player import, and provider/native playback are still **NOT TESTED/BLOCKED** as recorded in their receipts.
+- Continue with the next provable adapter/package/runtime defect or a materially changed provider contract. Do not retry unchanged browser startup or provider access challenges. Refresh the cumulative recovery archive at this verified checkpoint and reconcile the latest remote ref before the authorized development-branch synchronization.

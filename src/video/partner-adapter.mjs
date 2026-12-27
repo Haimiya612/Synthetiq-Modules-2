@@ -31,6 +31,51 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
   let cache, pending;
   let throttledUntil = -Infinity;
 
+  const shortWeekdays = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const longWeekdays = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function parseHTTPDate(value, referenceTime) {
+    if (typeof value !== 'string' || !Number.isFinite(referenceTime)) return null;
+    const makeDate = (year, monthName, day, clock, weekday) => {
+      const month = months.indexOf(monthName);
+      const match = /^(\d{2}):(\d{2}):(\d{2})$/.exec(clock);
+      if (month < 0 || !match || !Number.isInteger(year) || year < 0 || year > 9999) return null;
+      const hour = Number(match[1]), minute = Number(match[2]), second = Number(match[3]);
+      if (hour > 23 || minute > 59 || second > 59 || day < 1 || day > 31) return null;
+      const date = new Date(0);
+      date.setUTCHours(hour, minute, second, 0);
+      date.setUTCFullYear(year, month, day);
+      if (date.getUTCFullYear() !== year || date.getUTCMonth() !== month || date.getUTCDate() !== day || date.getUTCDay() !== weekday) return null;
+      return date.getTime();
+    };
+
+    let match = /^(Sun|Mon|Tue|Wed|Thu|Fri|Sat), (\d{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{4}) (\d{2}:\d{2}:\d{2}) GMT$/.exec(value);
+    if (match) return makeDate(Number(match[4]), match[3], Number(match[2]), match[5], shortWeekdays.indexOf(match[1]));
+
+    match = /^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday), (\d{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d{2}) (\d{2}:\d{2}:\d{2}) GMT$/.exec(value);
+    if (match) {
+      const reference = new Date(referenceTime);
+      const referenceYear = reference.getUTCFullYear();
+      if (!Number.isFinite(referenceYear)) return null;
+      let year = Math.floor(referenceYear / 100) * 100 + Number(match[4]);
+      const candidate = new Date(0);
+      const month = months.indexOf(match[3]);
+      const clock = /^(\d{2}):(\d{2}):(\d{2})$/.exec(match[5]);
+      if (month < 0 || !clock) return null;
+      candidate.setUTCHours(Number(clock[1]), Number(clock[2]), Number(clock[3]), 0);
+      candidate.setUTCFullYear(year, month, Number(match[2]));
+      if (!Number.isFinite(candidate.getTime())) return null;
+      const cutoff = new Date(referenceTime);
+      cutoff.setUTCFullYear(referenceYear + 50);
+      if (candidate.getTime() > cutoff.getTime()) year -= 100;
+      return makeDate(year, match[3], Number(match[2]), match[5], longWeekdays.indexOf(match[1]));
+    }
+
+    match = /^(Sun|Mon|Tue|Wed|Thu|Fri|Sat) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{2}| \d) (\d{2}:\d{2}:\d{2}) (\d{4})$/.exec(value);
+    if (match) return makeDate(Number(match[5]), match[2], Number(match[3].trim()), match[4], shortWeekdays.indexOf(match[1]));
+    return null;
+  }
+
   function retryDeadline(headers, time) {
     const header = Object.entries(headers || {}).find(([name]) => name.toLowerCase() === 'retry-after');
     const value = typeof header?.[1] === 'string' ? header[1].trim() : '';
@@ -38,8 +83,8 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
       const delay = Number(value) * 1000;
       if (Number.isSafeInteger(time + delay)) return time + delay;
     }
-    const date = Date.parse(value);
-    if (Number.isFinite(date) && new Date(date).toUTCString() === value) return Math.max(time, date);
+    const date = parseHTTPDate(value, time);
+    if (Number.isFinite(date)) return Math.max(time, date);
     return time + ttl;
   }
 

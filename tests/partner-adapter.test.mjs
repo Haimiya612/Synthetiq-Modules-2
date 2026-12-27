@@ -81,7 +81,13 @@ test('a reused episode identity, conflicting availability and obvious player pat
 
 test('honors seconds and HTTP-date Retry-After without network retries or losing valid cache', async () => {
   const start = Date.UTC(2026, 11, 20, 12);
-  for (const retryAfter of ['5', new Date(start + 5000).toUTCString()]) {
+  const retryAfterValues = [
+    '5',
+    new Date(start + 5000).toUTCString(),
+    'Sunday, 20-Dec-26 12:00:05 GMT',
+    'Sun Dec 20 12:00:05 2026'
+  ];
+  for (const retryAfter of retryAfterValues) {
     let time = start, requests = 0;
     const adapter = createPartnerAdapter({
       catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => time,
@@ -124,9 +130,56 @@ test('Retry-After zero or an elapsed HTTP date permits an immediate explicit ref
   }
 });
 
+test('RFC 850 two-digit HTTP dates use the 50-year rule and validate the weekday', async () => {
+  const start = Date.UTC(2026, 11, 20, 12);
+  for (const retryAfter of ['Tuesday, 01-Jan-80 00:00:00 GMT', 'Monday, 01-Jan-80 00:00:00 GMT']) {
+    let requests = 0;
+    const adapter = createPartnerAdapter({
+      catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => start,
+      fetcher: async () => {
+        requests++;
+        if (requests === 2) return { status: 429, headers: { 'Retry-After': retryAfter } };
+        return { status: 200, ok: true, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+      }
+    });
+    const [card] = await adapter.searchResults('Anime 1');
+    const [episode] = await adapter.extractEpisodes(card.href);
+    await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /429/);
+    if (retryAfter.startsWith('Tuesday')) {
+      assert.equal((await adapter.extractStreamUrl(episode.href, 'sub', true)).url, cdn + '/test.m3u8');
+      assert.equal(requests, 3, 'a date 46 years in the past must permit an immediate refresh');
+    } else {
+      await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /rate limited/);
+      assert.equal(requests, 2, 'a date with an incorrect weekday must use the bounded default');
+    }
+  }
+});
+
+test('asctime HTTP dates accept the required space-padded single-digit day', async () => {
+  const start = Date.UTC(2026, 11, 6, 12);
+  let time = start, requests = 0;
+  const adapter = createPartnerAdapter({
+    catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => time,
+    fetcher: async () => {
+      requests++;
+      if (requests === 2) return { status: 429, headers: { 'Retry-After': 'Sun Dec  6 12:00:05 2026' } };
+      return { status: 200, ok: true, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+    }
+  });
+  const [card] = await adapter.searchResults('Anime 1');
+  const [episode] = await adapter.extractEpisodes(card.href);
+  await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /429/);
+  time += 4999;
+  await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /rate limited/);
+  assert.equal(requests, 2);
+  time++;
+  assert.equal((await adapter.extractStreamUrl(episode.href, 'sub', true)).url, cdn + '/test.m3u8');
+  assert.equal(requests, 3);
+});
+
 test('missing or malformed Retry-After values use the bounded default without automatic retries', async () => {
   const start = Date.UTC(2026, 11, 20, 12);
-  for (const headers of [undefined, {}, { 'Retry-After': 'not-an-http-date' }, { 'Retry-After': '9999999999999999' }]) {
+  for (const headers of [undefined, {}, { 'Retry-After': 'not-an-http-date' }, { 'Retry-After': '9999999999999999' }, { 'Retry-After': 'Monday, 20 Dec 2026 12:00:05 GMT' }]) {
     let time = start, requests = 0;
     const adapter = createPartnerAdapter({
       catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => time,

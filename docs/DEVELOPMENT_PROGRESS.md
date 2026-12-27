@@ -111,3 +111,10 @@ The repository's owned generated-fixture smoke ran on source revision `854007776
 ## Official module guide and example recheck — 2026-12-27
 
 The full official Markdown guide returned HTTP 200 and retained the exact prior SHA-256. Its current source note is V9.1 commit `6fa31c5c`; contract V3 is the baseline for ordinary adapters and V4 is optional discovery. The guide requires rights-cleared content and distinguishes package/static checks from Player import and native playback. The official text demo ZIP also returned HTTP 200, but is a text-only MIT example. Exact URLs, sizes, digests and limits: [`synthetiq-module-guide-check-2026-12-27.json`](../catalog/synthetiq-module-guide-check-2026-12-27.json).
+
+
+## HTTP-date Retry-After compatibility — 2026-12-27 04:41 UTC
+
+The partner adapter previously accepted numeric delay-seconds and only the IMF-fixdate spelling. Valid RFC 850 and asctime dates fell through to the 60-second default, which could resume requests before the provider's stated deadline. The adapter now parses all three RFC 9110 HTTP-date forms, validates the calendar date and weekday, and applies the RFC 850 two-digit-year 50-year rule. Invalid dates retain the bounded default; retries remain caller-initiated. Added deterministic fake-clock coverage for all date forms, a space-padded single-digit asctime day, invalid weekday fallback, and unchanged numeric/zero behavior.
+
+Verification: partner adapter tests **PASS 28/28**; full portable suite **PASS 189/189**, zero skipped; `npm run check` **PASS** (intentional empty disabled catalogue); `node --check src/video/partner-adapter.mjs` **PASS**; `git diff --check` **PASS**. No provider status, module package, production catalogue, signing, or remote ref changed. This does not establish Player import, provider playback, or native acceptance.
