@@ -6,7 +6,7 @@ Each resolver must echo the exact title ID, episode ID, number and language and 
 
 A live integration requires an approved resolver interface, media origin list and real stream verifier. A browser playback/download button is not proof of authorization or a compatible native media URL. The verification callback must reject denied access rather than translate it to a failed compatibility check. HLS child playlists, segments and captions must be checked as part of approved media verification. The existing original-media FFmpeg controls remain separate evidence.
 
-Run: node --test tests/playback-bridge.test.mjs. Current verification: 10 isolated JS fixtures passed; full npm regression, real provider playback, native device verification and module publication were not performed.
+Run: `node --test tests/playback-bridge.test.mjs tests/signed-playback-bridge.test.mjs`. Current focused portable verification passes 11/11, and the complete repository suite passes 181/181 (0 failures, 0 skipped). The preserved B04 loopback TLS/FFmpeg HLS and MP4 smoke result is synthetic media only. Real provider playback, Synthetiq Player import, native device verification and module publication remain NOT TESTED or BLOCKED as recorded in the evidence files.
 
 ## Optional operator-issued signed delivery (B04)
 

@@ -45,3 +45,7 @@ The shared V4 adapter now has a regression that proves invalid HTTP status, drop
 ## Verified local and remote checkpoint
 
 The Primary GitHub connection resolved to `Haimiya612` and reported admin/push permission for `Haimiya612/Synthetiq-Modules-2`. After checking that the development ref still pointed to `32e4e372da2e2a08d69e135a117a4823b138fa7e`, the response-consumption and FMHY refresh checkpoint `a183615ae6fe6286daf245d19d873f349160950c` was pushed as a normal fast-forward to `ascendancy/sol-max`. Read-back confirmed the exact SHA; remote `main` remained `434c79b9ebc9b1825e1879485324e500bea4c8f7`. GitHub reported no push or pull-request Actions runs for the new commit. The candidate and main trees contain no GitHub workflow, Codemagic or Bitrise trigger configuration.
+
+## Playback bridge evidence alignment
+
+Corrected the bridge overview to cite the present focused playback suite (11/11) and repository suite (181/181). The B04 loopback TLS/FFmpeg result remains clearly labeled synthetic; provider playback and Player/device acceptance remain unverified.

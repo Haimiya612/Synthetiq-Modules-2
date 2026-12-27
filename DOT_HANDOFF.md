@@ -94,7 +94,7 @@ Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the a
 
 ## Latest continuation update
 
-- New deterministic response-consumption coverage fails invalid status, dropped/empty/oversized payload, and unexpected redirect metadata before calling JSON; a valid response is decoded once. Focused suite is 24/24; full suite is 181/181.
+- New deterministic response-consumption coverage fails invalid status, dropped/empty/oversized payload, and unexpected redirect metadata before calling JSON; a valid response is decoded once. Partner/package suite is 24/24; playback-bridge suite is 11/11; full suite is 181/181. `docs/playback-bridge.md` now distinguishes the synthetic B04 smoke from provider playback and native Player/device acceptance.
 - Current FMHY Anime Streaming refresh receipt: `catalog/intake/fmhy-browser-refresh-2026-12-27T012906Z.json`; 152 rendered links and no new addresses or provider dispositions.
 - Section 19 of `OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md` is present after Sections 01–18. Preserve it and the original master directive verbatim.
 
