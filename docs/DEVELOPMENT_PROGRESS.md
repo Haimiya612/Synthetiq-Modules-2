@@ -57,3 +57,7 @@ Independent review found that HLS and MP4 declarations rejected only a subset of
 ## Packaged manifest bridge validation
 
 Hardened the reusable packaged fixture route to require a numeric HTTP status and validate reported manifest size before JSON read, while retaining the bridge’s documented omitted-optional-metadata behavior and distinct 401/403 denial. Added regression checks for malformed statuses and body sizes, a stale-but-unknown final URL, the exact 65,536-byte limit and one-read behavior. The focused packaged-route/partner/package suite passed 25/25 and full `npm test` passed 181/181; `npm run check` passed with the intentionally disabled catalogue.
+
+## Repeat anime listing refresh
+
+The repository Playwright screen fetched FMHY’s current Anime Streaming section again at `2026-12-27T02:02:55.466Z`: HTTP 200, 152 rendered links, no new addresses or changed listings. The three known changed-address entries were carried forward with their prior dispositions and were not reopened. The focused listing/scope suite passed 6/6 and `npm run check` passed with the empty disabled catalogue. Receipt: `catalog/intake/fmhy-browser-refresh-2026-12-27T020255Z.json`.
