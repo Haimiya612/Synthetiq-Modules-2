@@ -29,3 +29,7 @@ Stream responses accept explicitly allowed HTTPS origins and HLS/MP4 formats. St
 Run `node --test tests/partner-adapter.test.mjs tests/module-packaging.test.mjs`, then the full repository `npm test` and `npm run check`. The fixture ZIP is generated in temporary storage and never published. Run the official static module tester, real provider transport and full media decode/seek, validate artwork and captions, then request the owner’s iOS acceptance. Preserve the existing signing identity, immutable bundles, main feed and diagnostic module. No remote CI.
 
 AnimeOnsen is still blocked at its authenticated catalogue and unverified compatible media delivery. Re:ANIME is a separate candidate; its public homepage describes third-party media hosting. No approved native playback interface has been established. This library supplies a concrete integration target rather than guessing either provider’s endpoints.
+
+## Packaged fixture transport boundaries
+
+The packaged fixture route requires a numeric 2xx status and rejects dropped, invalid, empty or oversized reported manifest bodies before reading JSON. Missing optional bridge body-size and unknown-final-URL metadata remains compatible. Exactly 65,536 reported bytes are accepted. HTTP 401/403 remains a distinct denied result. Current portable fixture coverage for the packaged route is included in `tests/packaged-route.test.mjs`; it is not Player or physical-device certification.
