@@ -1,0 +1,35 @@
+{
+  "source": "https://fmhy.net/video#anime-streaming",
+  "checkedAt": "2026-12-27T01:29:06.496Z",
+  "listingStatus": 200,
+  "renderedLinks": 152,
+  "trackedRows": 0,
+  "providers": [],
+  "listingChanges": [],
+  "previouslyScreened": [
+    {
+      "provider": "KickAssAnime",
+      "address": "https://kaa.al/",
+      "previous": {
+        "row": 21,
+        "address": "https://kaa.lt/"
+      },
+      "status": "BLOCKED"
+    },
+    {
+      "provider": "Lunar",
+      "address": "https://lunarx.cz/",
+      "previous": {
+        "row": 32,
+        "address": "https://lunarx.to/"
+      },
+      "status": "SKIPPED_PERMISSION_UNCLEAR"
+    },
+    {
+      "provider": "AnimeHeaven",
+      "address": "https://animeheaven.me/",
+      "previous": null,
+      "status": "SKIPPED_PERMISSION_UNCLEAR"
+    }
+  ]
+}

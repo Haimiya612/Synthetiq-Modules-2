@@ -18,7 +18,7 @@
 
 ## Open gates
 
-Portable verification passed `npm test` (298/298, no skips) and `npm run check` (signed catalogue, 1 module). The provider ledger contains no new verified authorized native interface. Re:ANIME discovery-only beta.17 awaits Player import and physical testing; playback remains BLOCKED. Historical native diagnostic results apply only to their pinned packages and app revisions. See the [test matrix](MODULE_TEST_MATRIX.md) and [next action](NEXT_ACTION.md).
+The original pre-retirement portable suite passed 298/298. After reconciling the newer main reset and subsequent adapter hardening, the current suite passed 181/181 and `npm run check` reported the intentionally disabled catalogue with 0 modules. The provider ledger contains no new verified authorized native interface. Re:ANIME discovery-only beta.17 awaits Player import and physical testing; playback remains BLOCKED. Historical native diagnostic results apply only to their pinned packages and app revisions. See the [test matrix](MODULE_TEST_MATRIX.md) and [next action](NEXT_ACTION.md).
 
 ## Remote continuity after the December 27 main update
 
@@ -33,3 +33,11 @@ The shared authorized partner adapter now rejects query-tokenized subtitle URLs 
 ## Reported catalogue-body boundaries
 
 The adapter now rejects an explicitly reported zero-byte catalogue body while retaining compatibility when the bridge omits optional `bodyBytes`. Exactly 1 MiB is accepted; larger responses still fail closed before JSON is read. Added deterministic tests for both boundary cases and the existing missing/invalid-size cases. Focused Partner V4/packaging verification passed 23/23; full `npm test` passed 179/179, 0 skipped. `npm run check` again confirmed the empty disabled catalogue.
+
+## Fresh anime listing refresh
+
+The current rendered FMHY Anime Streaming section was fetched again at 2026-12-27 01:29 UTC via the local Playwright screening harness after the Cloud Browser control again failed to initialize. FMHY returned HTTP 200 and 152 rendered links. No new provider addresses or listing changes were found; the three already tracked address changes were marked previously screened with their existing dispositions. The harness therefore did not reopen unchanged provider websites. Added a deterministic ledger test for this refresh; it passed 6/6 with the FMHY screening tests, and the full suite passed 180/180. [Listing refresh receipt](../catalog/intake/fmhy-browser-refresh-2026-12-27T012906Z.json).
+
+## Client JSON consumption boundary
+
+The shared V4 adapter now has a regression that proves invalid HTTP status, dropped/zero/oversized bodies, and unexpected final URLs fail before JSON consumption. A valid response is decoded exactly once. Focused Partner V4 and packaging tests pass 24/24; the full portable suite passes 181/181 with no skips. This is bridge-contract testing only and does not establish Player import or native provider playback.

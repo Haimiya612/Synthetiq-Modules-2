@@ -193,3 +193,23 @@ test('more than eleven valid editorial feeds cannot hide the complete catalogue'
  assert.equal(home.sections.length,12);
  assert.equal(home.sections[11].id,'catalogue');
 });
+
+test('validates response boundaries before JSON read and consumes valid JSON exactly once', async () => {
+  const invalidCases = [
+    { ok: false, status: 500 },
+    { bodyDropped: true },
+    { bodyBytes: 0 },
+    { bodyBytes: 1048577 },
+    { finalUrlKnown: true, finalUrl: 'https://other.invalid/catalog.json' }
+  ];
+  for (const patch of invalidCases) {
+    let jsonReads = 0;
+    const b = build({ ...patch, json: async () => { jsonReads++; return { schemaVersion: 1, titles: [mk(1)] }; } });
+    await assert.rejects(b.adapter.discoveryHome());
+    assert.equal(jsonReads, 0, 'invalid response metadata must fail before consuming JSON');
+  }
+  let jsonReads = 0;
+  const b = build({ json: async () => { jsonReads++; return { schemaVersion: 1, titles: [mk(1)] }; } });
+  assert.equal((await b.adapter.discoveryHome()).sections[0].items.length, 1);
+  assert.equal(jsonReads, 1, 'a successful response body is consumed exactly once');
+});

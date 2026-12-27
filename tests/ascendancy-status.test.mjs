@@ -36,3 +36,16 @@ test('current receipts cover the archived and newly discovered addresses without
   assert.equal(ready[0].validation.playerImport, 'NOT TESTED');
   assert.ok(ledger.providers.every(item => item.validation.nativePlayback === 'NOT TESTED'));
 });
+
+test('fresh anime listing refresh accounts for the current page and does not reopen unchanged providers', async () => {
+  const inventory = await json('catalog/PROVIDER_INVENTORY.json');
+  const receipt = await json(inventory.latestListingRefresh);
+  assert.equal(receipt.source, inventory.source);
+  assert.equal(receipt.listingStatus, 200);
+  assert.equal(receipt.renderedLinks, 152);
+  assert.equal(receipt.trackedRows, 0);
+  assert.deepEqual(receipt.providers, []);
+  assert.deepEqual(receipt.listingChanges, []);
+  assert.deepEqual(receipt.previouslyScreened.map(row => row.provider), ['KickAssAnime', 'Lunar', 'AnimeHeaven']);
+  assert.ok(receipt.previouslyScreened.every(row => row.status && row.previous !== undefined));
+});
