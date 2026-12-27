@@ -144,3 +144,11 @@ A fresh request to the exact FMHY Anime Streaming URL returned HTTP 200. Parsing
 - A normal fast-forward updated `ascendancy/sol-max` from `fe8317bf4a2a050d109f56eb0da21d65cef56f5b` to `9a2d5cc32fcd6c9afd265daff4bd0594b14f28cb`. The remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`.
 - GitHub's push-event workflow-run query for the exact new SHA returned zero runs. The candidate contains no workflow/build configuration paths. Repository-wide Actions settings and webhooks were not separately verified by the available connector.
 - Local HEAD matches the remote branch and the working tree is clean. Continue from `9a2d5cc32fcd6c9afd265daff4bd0594b14f28cb` without resetting or replacing newer work.
+
+## Latest sync and continuation status
+
+- After checkpoint `9a2d5cc32fcd6c9afd265daff4bd0594b14f28cb`, the handoff receipt was committed as a normal fast-forward at `bb48f32c694a492e10e76b2375e555f84ed736d1`. Only `DOT_HANDOFF.md` changed. GitHub returned zero push-event workflow runs for that commit; no workflow/build configuration paths were added. Remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`.
+- The persistent primary checkout could not create further Git objects because its overlay has zero free bytes. Its `9a2d5cc` checkout and staged handoff receipt are preserved; do not reset or copy it over the newer recovery branch. The current cumulative recovery ZIP contains the full bundle and records exact refs in `RECOVERY_MANIFEST.json`.
+- Repository-wide Actions settings and webhooks were not separately verified. The repo metadata identifies visibility as public.
+- No application source changed; the last portable test results remain the previously recorded 185/185 pass, not rerun for these documentation-only updates.
+- Browser startup still fails before navigation. Provider dispositions remain unchanged. When the browser is available, inspect only changed/new FMHY Anime Streaming entries; otherwise continue deterministic adapter/bridge work without claiming provider or Player acceptance.
