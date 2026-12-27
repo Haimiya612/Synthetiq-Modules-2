@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Three targeted public searches; one live scrape of the RamenFlix contact page. No media URLs, embed pages, third-party playback APIs, or protected routes were accessed.",
+  "candidates": [
+    {
+      "provider": "Rive Anime",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "evidenceUrls": ["https://github.com/topics/anime-api"],
+      "findings": ["The targeted search returned generic anime API listings and unrelated projects; it did not identify an attributable Rive Anime site or operator documentation."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "RamenFlix",
+      "firstPartyDomain": "https://ramenflix.com/",
+      "evidenceUrls": ["https://www.ramenflix.com/contact"],
+      "findings": [
+        "The public Contact page was readable and links to a GitHub project as the stated contact route.",
+        "The page describes the service as free SUB/DUB anime streaming and includes search-keyword references to Hianime, 9anime, and Aniwatch; this does not establish a license for the underlying episodes.",
+        "The contact page did not document provider-authorized module access, an integration API, or a direct native HLS/MP4 interface. No media or GitHub source code was fetched."
+      ],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_RIGHTS_AND_NATIVE_INTERFACE_UNVERIFIED"
+    },
+    {
+      "provider": "AniVibe",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "evidenceUrls": ["https://play.google.com/store/apps/details?id=com.earncashvideo.anivibe&hl=en_US"],
+      "findings": ["Search found a Play Store app listing but no attributable provider website, operator integration documentation, or website-native module interface."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit if a provider owner supplies a verified domain, content-rights basis, and supported integration/playback contract."
+}
