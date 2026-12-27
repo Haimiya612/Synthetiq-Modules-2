@@ -22,7 +22,7 @@ The same response may include `discovery: [{id,title,style,titleIds}]`. Only pro
 
 The runtime requests JSON with `followRedirects:true` and calls `response.json()` once, following the owner-confirmed Player diagnostic case 09. It requires a numeric 2xx status and rejects dropped bodies, invalid or excessive reported body sizes, invalid JSON, and a known final URL different from the configured endpoint. Some bridge revisions omit optional size or final URL metadata. The redirect check is post-request and the adapter is for anonymous catalogues. A 429 defers further requests until the supplied `Retry-After` delay-seconds (including zero) or UTC HTTP date; an elapsed date permits the next explicit refresh immediately. If no valid value is supplied, the default is 60 seconds. The adapter can serve a still-valid cache during this interval. A required refresh returns a rate-limit error without starting an automatic retry.
 
-Stream responses accept explicitly allowed HTTPS origins and HLS/MP4 formats. Stream URLs with query tokens require a separate authorized resolver. Verify the complete playlist and segment delivery chain separately before publication. Playback resolves the exact requested title, episode and audio language.
+Stream responses accept explicitly allowed HTTPS origins and HLS/MP4 formats. Stream and subtitle URLs with query tokens require a separate authorized resolver. Subtitle URLs must not point at known HTML, manifest, segment or video-media extensions. Verify the complete playlist and segment delivery chain separately before publication. Playback resolves the exact requested title, episode and audio language.
 
 ## Acceptance
 

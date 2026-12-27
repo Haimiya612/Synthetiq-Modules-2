@@ -116,6 +116,20 @@ test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=
 });
 test('strict URL parser rejects ambiguous and non-HTTPS authorities',async()=>{for(const u of ['https://media.partner.invalid@other.invalid/test.m3u8','https://media.partner.invalid\\@other.invalid/test.m3u8','http://media.partner.invalid/test.m3u8','https://media.partner.invalid:443/test.m3u8','https://%6dedia.partner.invalid/test.m3u8']){const b=build();b.data.titles[0].episodes[0].audio.sub.url=u;await assert.rejects(b.adapter.discoveryHome(),/URL/);}});
 
+test('subtitle URLs reject tokenized resolvers and media routes while retaining a direct caption', async () => {
+  for (const subtitleUrl of [cdn + '/en.vtt?token=x', cdn + '/episode.mp4', cdn + '/captions.m3u8']) {
+    const b = build();
+    b.data.titles[0].episodes[0].audio.sub.subtitles[0].url = subtitleUrl;
+    await assert.rejects(b.adapter.discoveryHome(), /subtitle|caption/i);
+  }
+  const b = build();
+  const [title] = await b.adapter.searchResults('Anime 1');
+  const [episode] = await b.adapter.extractEpisodes(title.href);
+  const stream = await b.adapter.extractStreamUrl(episode.href, 'sub');
+  assert.equal(stream.subtitles[0].url, cdn + '/en.vtt');
+  assert.equal(stream.subtitles[0].kind, 'subtitles');
+});
+
 test('native JSON parse errors, redirects and oversized bodies fail closed',async()=>{await assert.rejects(build({json:async()=>{throw Error('EOF');}}).adapter.discoveryHome(),/JSON invalid/);await assert.rejects(build({json:async()=>null}).adapter.discoveryHome(),/schema/);await assert.rejects(build({finalUrlKnown:true,finalUrl:'https://other.invalid/catalog.json'}).adapter.discoveryHome(),/redirect/);await assert.rejects(build({bodyBytes:1048577}).adapter.discoveryHome(),/too large/);});
 
 test('requires a valid numeric HTTP status and checks available body metadata before reading JSON', async () => {

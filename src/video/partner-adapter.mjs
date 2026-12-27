@@ -95,7 +95,15 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
                 (s.streamType === 'mp4' && path.endsWith('.m3u8')) ||
                 (s.streamType === 'hls' && path.endsWith('.mp4'))) throw Error('Media path contradicts the native format');
             if(!Array.isArray(s.subtitles)||s.subtitles.length>30)throw Error('Invalid subtitle list');
-            const subtitles=s.subtitles.map(c=>({url:url(c.url,media),label:str(c.label,80),lang:str(c.lang,32),kind:'subtitles',headers:{}}));
+            const subtitles=s.subtitles.map(c=>{
+              const captionUrl=url(c.url,media);
+              const parsedCaption=parse(captionUrl);
+              if(parsedCaption.search) throw Error('Expiring or tokenized subtitle URLs require a dedicated authorized resolver');
+              if(/\.(?:html?|mpd|m3u8|mp4|m4v|mov|mkv|webm|m4s|ts)$/.test(parsedCaption.path.toLowerCase())) {
+                throw Error('Subtitle route contradicts its caption role');
+              }
+              return {url:captionUrl,label:str(c.label,80),lang:str(c.lang,32),kind:'subtitles',headers:{}};
+            });
             audio[lang]={url:source,streamType:s.streamType,headers:{},subtitles,isLive:false};
           }
           const playable = Object.keys(audio).length > 0;
