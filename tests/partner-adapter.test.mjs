@@ -11,6 +11,22 @@ const build=(options={})=>{
 test('homepage and one-based pagination, stable references',async()=>{const {adapter:a}=build();const home=await a.discoveryHome();const p1=await a.discoveryFeed('catalogue',1);const p2=await a.discoveryFeed('catalogue',2);assert.equal(home.sections[0].items.length,20);assert.deepEqual(home.sections[0].items,p1.items);assert.equal(p1.hasMore,true);assert.equal(p2.items.length,5);assert.equal(p2.hasMore,false);assert.equal((await a.discoveryFeed('catalogue',3)).items.length,0);assert.equal(new Set([...p1.items,...p2.items].map(x=>x.id)).size,25);});
 test('full exact title, episode, HLS and subtitles chain',async()=>{const {adapter:a}=build();const [card]=await a.searchResults('Anime 12');assert.equal(card.id,card.href);assert.equal((await a.extractDetails(card.href)).description,'Original fixture 12');const [ep]=await a.extractEpisodes(card.href);assert.equal(ep.subAvailable,true);assert.equal(ep.dubAvailable,false);const s=await a.extractStreamUrl(ep.href,'sub');assert.equal(s.url,cdn+'/test.m3u8');assert.equal(s.streamType,'hls');assert.equal(s.isLive,false);assert.equal(s.subtitles[0].url,cdn+'/en.vtt');await assert.rejects(a.extractStreamUrl(ep.href,'dub'),/unavailable/);});
 test('request coalescing, TTL and explicit fresh playback',async()=>{const b=build(),a=b.adapter;await Promise.all([a.discoveryHome(),a.searchResults('anime'),a.discoveryFeed('catalogue',1)]);assert.equal(b.count(),1);const [c]=await a.searchResults('Anime 12');const [ep]=await a.extractEpisodes(c.href);await a.extractStreamUrl(ep.href,'sub',true);assert.equal(b.count(),2);b.advance(60001);await a.discoveryHome();assert.equal(b.count(),3);});
+
+test('a failed in-flight catalogue request clears state for an explicit later retry', async () => {
+  let requests = 0;
+  const adapter = createPartnerAdapter({
+    catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => 0,
+    fetcher: async () => {
+      requests++;
+      if (requests === 1) throw Error('temporary transport failure');
+      return { ok: true, status: 200, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+    }
+  });
+  await assert.rejects(adapter.discoveryHome(), /temporary transport failure/);
+  assert.equal(requests, 1, 'a transport exception does not trigger an automatic retry');
+  assert.equal((await adapter.discoveryHome()).sections[0].items[0].title, 'Anime 1');
+  assert.equal(requests, 2, 'a later explicit request can recover after pending state is cleared');
+});
 test('empty search and invalid refs or feed rejected',async()=>{const {adapter:a}=build();assert.deepEqual(await a.searchResults(''),[]);await assert.rejects(a.extractDetails(origin+'/#bad'),/Unknown/);await assert.rejects(a.extractStreamUrl('https://unrelated.invalid/ep'),/Unknown/);await assert.rejects(a.discoveryFeed('catalogue',0),/Invalid/);await assert.rejects(a.discoveryFeed('other',1),/Invalid/);});
 test('401 stops without retries; dropped body fails',async()=>{const b=build({ok:false,status:401});await assert.rejects(b.adapter.discoveryHome(),/HTTP 401/);assert.equal(b.count(),1);await assert.rejects(build({bodyDropped:true}).adapter.discoveryHome(),/too large/);});
 test('reject DASH, unapproved media origins and credential-bearing URLs',async()=>{for(const patch of [{streamType:'dash'},{url:'https://other.invalid/a.m3u8'},{url:'https://x:y@media.partner.invalid/a.m3u8'},{url:cdn+'/a.m3u8?token=x'}]){const b=build();Object.assign(b.data.titles[0].episodes[0].audio.sub,patch);await assert.rejects(b.adapter.discoveryHome(),/Unsupported|Unexpected|tokenized/);}});

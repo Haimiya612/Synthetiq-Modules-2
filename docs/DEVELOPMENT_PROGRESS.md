@@ -69,3 +69,7 @@ Partner catalogue and packaged manifest readers now reject supplied `bodyDropped
 ## Retry-After default and retry-count coverage
 
 Added deterministic cases for absent, empty, malformed and oversized `Retry-After` values. Each case uses the documented 60-second default, makes no request before the deadline, and resumes only on an explicit refresh after the deadline. Partner/package tests passed 26/26; packaged-route/partner/package tests passed 27/27; the full portable suite passed 183/183; `npm run check` passed with the intentionally disabled empty catalogue. Source/test checkpoint `165a1e1239347762ee6076e64f74656e8028ed82` was pushed as a normal fast-forward; remote `main` stayed unchanged and the push workflow run list was empty.
+
+## Direct HTTP FMHY refresh — rendered browser unavailable
+
+A fresh direct HTTPS request to `https://fmhy.net/video#anime-streaming` returned HTTP 200 on 2026-12-27 at 02:32:37 UTC. Static HTML contained 152 anchors and 149 distinct addresses between Anime Streaming and Cartoon Streaming; comparison found no new named provider URL. This is listing-level HTTP evidence only: shared Cloud Browser initialization failed and the local Playwright browser exited before navigation. Provider-homepage challenges, rendered browser behavior and media playback were **NOT TESTED**. No provider status or access disposition changed. [Receipt](../catalog/intake/fmhy-direct-http-refresh-2026-12-27T023237Z.json).

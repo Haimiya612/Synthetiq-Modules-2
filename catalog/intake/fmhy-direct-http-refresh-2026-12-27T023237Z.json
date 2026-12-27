@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "checkedAt": "2026-12-27T02:32:37Z",
+  "method": "direct HTTP fetch of the server-rendered listing; static HTML parsed with lxml",
+  "request": {
+    "finalUrl": "https://fmhy.net/video#anime-streaming",
+    "httpStatus": 200,
+    "contentType": "text/html; charset=utf-8",
+    "downloadedBytes": 318829
+  },
+  "listing": {
+    "anchorCountBetweenAnimeAndCartoonSections": 152,
+    "uniqueAddresses": 149,
+    "newNamedProviderAddresses": []
+  },
+  "providerHomepageChecks": "NOT PERFORMED; no new named provider addresses were found",
+  "renderedBrowser": "NOT TESTED; shared Cloud Browser initialization failed and the local Playwright launch closed before page navigation",
+  "challengeAssessment": "NOT TESTED for provider homepages; this was a listing-only request",
+  "mediaRequests": "NOT PERFORMED",
+  "result": "No new named provider URL or listing change was identified; existing qualification dispositions remain unchanged."
+}

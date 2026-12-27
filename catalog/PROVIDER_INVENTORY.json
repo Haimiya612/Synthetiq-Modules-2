@@ -33,5 +33,6 @@
     }
   ],
   "scope": "Named Anime Streaming provider rows. Helpers, archival mirrors and the separately labeled Donghua inventory are preserved in archivalRows.",
-  "latestListingRefresh": "catalog/intake/fmhy-browser-refresh-2026-12-27T020255Z.json"
+  "latestListingRefresh": "catalog/intake/fmhy-browser-refresh-2026-12-27T020255Z.json",
+  "latestDirectHttpRefresh": "catalog/intake/fmhy-direct-http-refresh-2026-12-27T023237Z.json"
 }
