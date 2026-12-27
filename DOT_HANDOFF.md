@@ -226,3 +226,10 @@ The current catalog/PROVIDER_STATUS.json accounts for 69 exact provider/URL rows
 - The branch was read back at a0064eae59bfc1fbd80e983995ac0f15b64fec58; main remained at 434c79b9ebc9b1825e1879485324e500bea4c8f7. The worktree was clean before this documentation-only sync receipt. Neither change added workflow configuration. Current public GitHub workflow inventory and the exact push-run query returned zero. No build was started.
 - The full portable run remained 189/189 with zero skipped, and npm run check reported the intentional disabled zero-module catalogue. Provider statuses and actual Player/native test state did not change.
 - Refresh the cumulative ZIP after this receipt. Use the embedded repository bundle and RECOVERY_MANIFEST.json for exact restoration identity; independently clone/verify it, compare the source snapshot, and deliver the ZIP plus outer SHA-256 sidecar as a downloadable artifact.
+
+
+## Playback bridge continuation — 2026-12-27 04:54 UTC
+
+- Starting revision for this follow-on is 2d425e210568196e67dbb1f0248ff4d9a4444cc2 on ascendancy/sol-max. The bridge now rejects known path/container mismatches and obvious segment, unsupported-video, manifest, or HTML routes before invoking verification; extensionless HLS/MP4 URLs remain subject to the existing verifier. Files changed are src/video/playback-bridge.mjs and tests/playback-bridge.test.mjs, with this handoff and development notes updated.
+- Focused playback-bridge, signed-playback-bridge, packaged-route, and partner-adapter tests passed 40/40. The complete portable suite passed 189/189 with zero skipped; npm run check and JavaScript syntax/diff checks passed. These do not establish native Player or real-provider playback.
+- The exact latest checkout and refs for this package are stored in RECOVERY_MANIFEST.json. Use that manifest rather than an older handoff paragraph when restoring. Preserve the empty disabled public catalogue, current provider ledger, history, main, and all prior recovery files. No provider status or release state changed.

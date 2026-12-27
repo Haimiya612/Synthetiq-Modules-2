@@ -69,3 +69,10 @@
 ## Handoff synchronization complete — 2026-12-27 04:46 UTC
 
 The Retry-After implementation commit ee52db24aafc66b3efffb5ce36231f2f8d7f037b and its handoff commit a0064eae59bfc1fbd80e983995ac0f15b64fec58 have both been synchronized to ascendancy/sol-max. Remote main is unchanged. Current public workflow inventory and exact-SHA push-run list are zero; no build was started. Refresh and independently restore the full cumulative recovery archive next. The archive manifest will record the final exact tip after this receipt.
+
+
+## Runtime continuation — 2026-12-27 04:54 UTC
+
+- Playback bridge now fails closed for known declared-format/path mismatches (HLS with MP4/M4V path, MP4 with M3U/M3U8 path) and known segment/unsupported/HTML paths. Extensionless routes remain possible and still require the existing verifier.
+- Regression: focused playback/packaged/partner suites PASS 40/40; full suite PASS 189/189, 0 skipped; catalog check, adapter syntax, and diff checks PASS.
+- The previous exact repository tip was 2d425e210568196e67dbb1f0248ff4d9a4444cc2. The current final commit identity is recorded in RECOVERY_MANIFEST.json. Keep provider dispositions unchanged; no provider cleared the required rights and native-playback gates.

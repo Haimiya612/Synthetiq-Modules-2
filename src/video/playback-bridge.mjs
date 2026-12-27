@@ -51,7 +51,11 @@ export function createPlaybackBridge({primary,fallback,verify,now=Date.now}){
       // These formats cannot be assumed native on the tested iOS Player.
       if(c.streamType==='mkv'||c.streamType==='dash')continue;
       const media=url(c.url,route,c.expiresAtMs);
-      if(/\.(?:mkv|mpd|html?)$/i.test(media.split('?',1)[0]))throw Error('Media URL contradicts format');
+      const path=media.split('?',1)[0];
+      const unsupportedPath=/\.(?:mkv|mpd|html?|m4s|ts|webm|mov|avi|ogv|flv|wmv)$/i.test(path);
+      const contradictoryContainer=(c.streamType==='hls'&&/\.(?:mp4|m4v)$/i.test(path))||
+        (c.streamType==='mp4'&&/\.(?:m3u8|m3u)$/i.test(path));
+      if(unsupportedPath||contradictoryContainer)throw Error('Media URL contradicts format');
       if(!Array.isArray(c.subtitles)||c.subtitles.length>30)throw Error('Invalid captions');
       const subtitles=c.subtitles.map(t=>{
         if(!t||typeof t.label!=='string'||!t.label.trim()||t.label.length>80||typeof t.lang!=='string'||!t.lang.trim()||t.lang.length>32)throw Error('Invalid caption metadata');
