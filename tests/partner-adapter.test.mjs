@@ -108,6 +108,31 @@ test('Retry-After zero or an elapsed HTTP date permits an immediate explicit ref
   }
 });
 
+test('missing or malformed Retry-After values use the bounded default without automatic retries', async () => {
+  const start = Date.UTC(2026, 11, 20, 12);
+  for (const headers of [undefined, {}, { 'Retry-After': 'not-an-http-date' }, { 'Retry-After': '9999999999999999' }]) {
+    let time = start, requests = 0;
+    const adapter = createPartnerAdapter({
+      catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => time,
+      fetcher: async () => {
+        requests++;
+        if (requests === 2) return { status: 429, headers };
+        return { ok: true, status: 200, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+      }
+    });
+    const [card] = await adapter.searchResults('Anime 1');
+    const [episode] = await adapter.extractEpisodes(card.href);
+    await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /429/);
+    assert.equal(requests, 2);
+    time += 59_999;
+    await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /rate limited/);
+    assert.equal(requests, 2, 'the adapter must not retry automatically or before the default deadline');
+    time++;
+    assert.equal((await adapter.extractStreamUrl(episode.href, 'sub', true)).url, cdn + '/test.m3u8');
+    assert.equal(requests, 3);
+  }
+});
+
 test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=>{
  const {buildPartnerModule}=await import('../scripts/build-partner-module.mjs');
  const {mkdtemp,rm}=await import('node:fs/promises');const {tmpdir}=await import('node:os');const {join}=await import('node:path');const {execFileSync}=await import('node:child_process');const {createContext,runInContext}=await import('node:vm');
