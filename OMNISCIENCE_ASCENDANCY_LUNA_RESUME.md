@@ -414,3 +414,225 @@ GitHub authentication failures must not halt otherwise actionable development.
 Save this section in OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md, replacing any previous Section 19 while preserving Sections 01–18.
 
 Apply immediately and continue the existing goal without restarting development.
+
+
+> Continuity note: At this verified remote revision the existing resume file contains Sections 01–19. This update preserves those bytes and appends the owner-supplied Section 28. Sections 20–27 were not present in the inspected repository copy and are not reconstructed or claimed as persisted here; their previously approved conversation directives remain active.
+
+28. PROGRESSIVE MODULE PRODUCTION INITIATIVE
+
+28.1 — Workspace recovery and preservation
+
+Before resuming development:
+
+* Restore the existing Cloud workspace.
+* Verify the last confirmed HEAD: a362f58602693af6180a9fb90a5d6e5cb1758a32.
+* Inspect staged, unstaged and untracked changes.
+* Reconcile local and remote repository states.
+* Preserve all recoverable work.
+* Create and verify an updated cumulative recovery ZIP.
+* Update the existing private recovery Page.
+* Synchronize verified changes with GitHub.
+
+Do not overwrite newer work or restore the older d9c17b0 archive unnecessarily.
+
+Preserve all existing implementations, tests, documentation, investigation records and Git history.
+
+28.2 — Obscura-first browser environment
+
+After recovering the workspace, verify that Obscura remains installed and operational at:
+
+/workspace/obscura/obscura
+
+Use Obscura as the default headless browser across the principal agent and all relevant subagents, following Section 26.
+
+* Use obscura fetch for supported page retrieval and screenshots.
+* Connect Playwright to Obscura over CDP for scripted interactions.
+* Reuse the existing installation.
+* Maintain isolated browser sessions where appropriate.
+* Retain Chrome only as a justified compatibility or authenticated-session fallback.
+
+Continue the comprehensive anime provider reassessment established in Section 27, including FMHY, screenshot candidates and existing provider records.
+
+28.3 — Gradual transition to module development
+
+The existing infrastructure has reached a sufficiently mature stage to begin prioritizing actual module implementations.
+
+Gradually transition from broad provider investigation and generic infrastructure development toward concrete provider-specific module development.
+
+Prioritize existing partially implemented modules and eligible providers closest to functional completion before expanding the investigation backlog.
+
+Reconsult and apply the official Synthetiq Module Guide, Prompt Builder and current module contract.
+
+Follow the website-native scraping architecture established in Section 24.9.
+
+Do not wait until every provider has been investigated before implementing eligible modules.
+
+28.4 — Incremental module implementation
+
+Develop each eligible module progressively:
+
+1. Provider-specific home catalogue and collections.
+2. Trending, popular and recently updated anime.
+3. Search functionality.
+4. Anime metadata, descriptions and artwork.
+5. Genres, categories and pagination.
+6. Seasons and episode organization.
+7. Episode titles and thumbnails.
+8. SUB/DUB availability and language selection.
+9. Supported subtitle tracks.
+10. native HLS/MP4 playback.
+11. Error handling and recovery.
+12. Functional validation.
+13. Module packaging and publication.
+
+Obtain supported information directly from the respective provider’s website through permitted interfaces.
+
+Avoid unnecessary external APIs, proxy services and centralized extraction dependencies.
+
+Preserve useful partial implementations and resume them when remaining requirements become actionable.
+
+Clearly distinguish experimental, incomplete and production-ready modules.
+
+28.5 — Resource allocation
+
+Once the workspace is recovered and actionable providers are identified, progressively target the following allocation:
+
+* 60% — Provider-specific module implementation.
+* 20% — Provider discovery and technical reassessment.
+* 15% — Functional validation, packaging and publication.
+* 5% — Infrastructure and maintenance.
+
+Treat these percentages as flexible planning targets, not rigid quotas.
+
+The principal agent must autonomously adjust allocations according to actionable opportunities, technical complexity, available usage and actual development progress.
+
+28.6 — Infrastructure freeze
+
+Avoid further generic infrastructure expansion unless a concrete module implementation requires it.
+
+Reuse the existing validated architecture and the previously reported 267/267 passing portable tests.
+
+Add tests and infrastructure improvements when they directly support module functionality, reliability, compatibility or regression prevention.
+
+Do not repeatedly rebuild existing capabilities, repeat unchanged investigations or manufacture unnecessary engineering work.
+
+28.7 — Functional validation and publication
+
+Validate each completed module against the official Synthetiq module contract and actual Synthetiq Player runtime wherever available.
+
+Verify:
+
+* Module import and initialization.
+* Catalogue and search functionality.
+* Metadata and artwork.
+* Seasons and episode resolution.
+* Language and subtitle selection.
+* Authorized native playback.
+* Error handling and recovery.
+* Package integrity.
+* Repository catalogue compatibility.
+* Regression prevention.
+
+Clearly distinguish actual application testing from standalone tests and synthetic media validation.
+
+Use PASS, FAIL, NOT TESTED and BLOCKED classifications supported by evidence.
+
+Publish verified modules incrementally rather than accumulating unpublished implementations.
+
+Follow the GitHub publication authority established in Section 21, including versioning, module packages, catalogue updates, commits, pushes and releases.
+
+28.8 — Deliverable-oriented execution
+
+Measure progress primarily through:
+
+* Provider-specific implementations.
+* Working catalogue and search functionality.
+* Functional episode resolution.
+* Verified authorized native playback.
+* Successful Synthetiq Player imports.
+* Installable module packages.
+* Published GitHub releases.
+
+Increasing the automated test count, expanding infrastructure or accumulating investigation records alone does not satisfy the primary project objective.
+
+A functional catalogue without verified native playback must not be represented as a completed streaming module.
+
+28.9 — Usage and recovery management
+
+Maintain recoverable Git checkpoints and cumulative recovery archives throughout development.
+
+Preserve the latest work before approaching usage exhaustion.
+
+If usage becomes critically low:
+
+* Stop starting new investigations.
+* Complete or safely checkpoint active implementations.
+* Preserve staged, unstaged and untracked work.
+* Synchronize verified commits where possible.
+* Generate and verify the latest cumulative recovery ZIP.
+* Update the private recovery Page.
+* Record exact continuation instructions.
+* Report unresolved blockers and incomplete implementations.
+
+Do not claim that the latest work has been backed up unless the corresponding archive or remote revision has been verified.
+
+Maintain zero additional financial commitments.
+
+28.10 — Execution configuration
+
+Preserve the established configuration:
+
+* Principal agent: GPT-6 Luna Max.
+* Subagents: GPT-6 Luna with autonomous reasoning allocation.
+* Concurrency: Up to six subagents.
+* Execution speed: Fast 1.5× exclusively.
+* Primary headless browser: Obscura.
+* Module architecture: Website-native and provider-specific.
+* Technical specification: Official Synthetiq Module Guide.
+* Publication strategy: Incremental verified GitHub releases.
+* Execution strategy: Continuous, autonomous and evidence-driven.
+* Financial commitments: None.
+
+28.11 — Immediate execution and continuity
+
+Append Section 28 to OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md, preserving Sections 01–27.
+
+Replace any previous version of Section 28 with this consolidated version.
+
+Resume the existing goal after safely recovering the workspace.
+
+Maintain the comprehensive anime provider reassessment, but progressively redirect development resources toward actual module implementations.
+
+Continue autonomously without awaiting further confirmation unless a genuine blocker requires user intervention.
+
+Rationale: The project has established a substantial technical foundation. Development must now progressively convert that foundation into functional, installable and published anime modules while utilizing Obscura, preserving existing progress and avoiding unnecessary infrastructure expansion.
+
+28.12 — Mandatory final delivery
+
+At the end of the development session, provide a complete, downloadable archive named modules.zip.
+
+The archive must contain:
+
+* All existing functional modules.
+* All newly developed and verified modules.
+* Complete module source files.
+* Installable module packages in the official Synthetiq format.
+* All required manifests and configuration files.
+* Updated repository.json.
+* Required assets and runtime dependencies.
+* Correct directory structure and catalogue references.
+* Installation and GitHub deployment instructions.
+* Complete changelog.
+* Module compatibility and validation report.
+
+The archive must be self-contained, correctly structured and ready for integration into Synthetiq Modules 2 without requiring manual reconstruction or missing files.
+
+Validate archive integrity, module contracts, package contents, dependencies and catalogue references before delivery.
+
+Keep incomplete and experimental modules separate from the production catalogue.
+
+Provide an actual downloadable ZIP attachment, not merely a local filesystem path or a written description.
+
+Maintain the cumulative development recovery ZIP separately.
+
+Rationale: Ensure that all completed module development can be downloaded, installed, integrated and published without depending on the continued availability of the Codex workspace.
