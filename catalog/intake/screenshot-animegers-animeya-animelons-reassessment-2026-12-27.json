@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Combined public web search. No provider media was accessed.",
+  "candidates": [
+    {
+      "provider": "Animegers",
+      "findings": ["Search surfaced https://github.com/animegers/vex, a third-party multi-provider scraper. Its README says it accepts only providers that self-host content and prohibits scraping third-party sites. It mentions a Cloudflare challenge on AnimePahe and a possible bypass; that path was not pursued.", "A RapidAPI anime-streaming listing is a third-party paid service and was not used."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "INELIGIBLE_THIRD_PARTY_SCRAPER_REFERENCE"
+    },
+    {
+      "provider": "Animeya",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable first-party domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "Animelons",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable first-party domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Do not reuse the third-party scraper or paid API; revisit only with operator-controlled integration evidence."
+}

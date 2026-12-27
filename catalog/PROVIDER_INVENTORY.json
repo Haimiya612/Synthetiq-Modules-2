@@ -40,6 +40,10 @@
     "distinctNames": 66,
     "exactNormalizedMatchesToFmhyLedger": 19,
     "unmatchedNamesAndAliases": 47,
+    "assessedUnmatchedNames": 29,
+    "newUninvestigatedNames": 14,
+    "possibleAliasesPendingConfirmation": 2,
+    "scopeReviewNames": 2,
     "ownerAuthorizationClaim": "Retained as owner assertion; provider-controlled routes, contrary terms exceptions, and exact media rights still require evidence."
   }
 }

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Combined public search for provider-owned domains and operator integration documentation. No episode media or third-party scraping API was requested.",
+  "candidates": [
+    {
+      "provider": "Anime Realms",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["Search found a community Reddit post describing a streaming site, but no first-party domain or operator documentation."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "AnimeHub",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable provider-owned domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "FireAnime",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable provider-owned domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit only when a clear provider identity and operator-controlled integration interface are established."
+}

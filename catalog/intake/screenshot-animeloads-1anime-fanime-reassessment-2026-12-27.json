@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Targeted public search. No homepage or episode media was requested for Anime-Loads after its robots signal; no third-party proxy was used.",
+  "candidates": [
+    {
+      "provider": "Anime-Loads",
+      "possibleDomain": "https://animeloads.net/",
+      "domainEvidence": "Search result describes free anime and movie streaming; exact operator identity was not independently confirmed.",
+      "robotsEvidence": "Search/retrieval exposed robots.txt allowing general paths but disallowing GPTBot and setting use=reference. No homepage was fetched.",
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_ROBOTS_SIGNAL_AND_NATIVE_INTERFACE_UNVERIFIED"
+    },
+    {
+      "provider": "1Anime",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["Combined search returned no attributable provider website or operator integration documentation."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "Fanime",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["Combined search returned no attributable provider website or operator integration documentation."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit only with confirmed first-party identity and provider-authorized native media documentation; do not retry Anime-Loads while its current robots signal remains unchanged."
+}

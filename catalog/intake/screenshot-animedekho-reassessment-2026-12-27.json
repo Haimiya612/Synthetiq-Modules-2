@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Public search plus one live first-party-domain fetch attempt. No media URLs were requested.",
+  "candidates": [
+    {
+      "provider": "AnimeDekho",
+      "possibleDomain": "https://animedekho.co/",
+      "evidenceUrls": [
+        "https://www.similarweb.com/website/animedekho.co/",
+        "https://play.google.com/store/apps/details?id=com.animedekho.animetvshowsappnew&hl=en_US",
+        "https://github.com/adityaxpique/AnimeDekho"
+      ],
+      "findings": [
+        "Live Firecrawl fetch of animedekho.co failed with SCRAPE_DNS_RESOLUTION_ERROR; this does not establish whether the provider is offline or whether the candidate domain is the correct one.",
+        "The Google Play listing describes Anime Dekho as an independent information/discovery app and says it does not host, stream, play, or provide full-episode downloads.",
+        "A separate GitHub project named AnimeDekho describes itself as a third-party app using GoGoAnime; it is not an operator-owned integration contract."
+      ],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_DOMAIN_AND_OPERATOR_INTERFACE_UNVERIFIED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit only with a verified provider-owned domain and attributable operator documentation for an authorized integration path."
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Targeted public-site identity check. No media URLs or access-control challenges were accessed. Direct requests blocked at the environment tunnel are not treated as provider evidence.",
+  "candidates": [
+    {
+      "provider": "Anitaro",
+      "possibleDomain": "https://anitaro.com/",
+      "findings": ["Firecrawl reported DNS_RESOLUTION_ERROR. Direct request was blocked at the outbound environment tunnel, which is not evidence about the provider itself."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_DOMAIN_UNAVAILABLE"
+    },
+    {
+      "provider": "Animovitch",
+      "possibleDomain": "https://animovitch.com/",
+      "findings": ["Firecrawl reported DNS_RESOLUTION_ERROR. Direct request was blocked at the outbound environment tunnel, which is not evidence about the provider itself."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_DOMAIN_UNAVAILABLE"
+    },
+    {
+      "provider": "Kayoanimetv",
+      "possibleDomain": "https://kayoanimetv.com/",
+      "findings": ["A live fetch returned HTTP 200 with only a minimal 'hello.' heading and no provider details or links."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_NO_PROVIDER_CATALOGUE_SURFACE"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit only if an exact provider-owned domain, operator integration documentation, or other first-party evidence becomes available."
+}

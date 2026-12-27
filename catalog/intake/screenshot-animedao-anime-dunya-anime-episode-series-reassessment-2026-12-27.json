@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Combined public search for provider-owned pages and integration documents. No episode media or paid/third-party API was used.",
+  "candidates": [
+    {
+      "provider": "AnimeDao",
+      "possibleDomain": "https://animedao.baby/",
+      "findings": ["Search surfaced a public page advertising anime streaming and catalogue content, but did not establish the operator or a provider-owned integration contract."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_PERMISSION_AND_NATIVE_INTERFACE_UNVERIFIED"
+    },
+    {
+      "provider": "Anime-Dunya",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable provider-owned domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "AnimeEpisodeSeries",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable provider-owned domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "relatedFalseMatch": {
+    "url": "https://play.google.com/store/apps/details?id=com.animedaoai.animedao&hl=en_US",
+    "finding": "The similarly named app says it is unaffiliated and contains fictional AI-generated stories rather than real anime; excluded from provider matching."
+  },
+  "module": null,
+  "nextAction": "Revisit AnimeDao only with operator-controlled permission and exact native-media evidence; resolve exact identity for the other names first."
+}

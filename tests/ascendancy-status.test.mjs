@@ -80,6 +80,10 @@ test('all screenshot names are deduplicated against the complete FMHY provider l
     distinctNames: 66,
     exactNormalizedMatchesToFmhyLedger: 19,
     unmatchedNamesAndAliases: 47,
+    assessedUnmatchedNames: 29,
+    newUninvestigatedNames: 14,
+    possibleAliasesPendingConfirmation: 2,
+    scopeReviewNames: 2,
     ownerAuthorizationClaim: 'Retained as owner assertion; provider-controlled routes, contrary terms exceptions, and exact media rights still require evidence.'
   });
   assert.equal(exactMatches.length, intake.exactNormalizedMatches);
@@ -91,12 +95,19 @@ test('screenshot provider follow-up evidence preserves unresolved ownership and 
   const files = [
     'catalog/intake/screenshot-anikoto-reassessment-2026-12-27.json',
     'catalog/intake/screenshot-anikuro-anibd-animeyubi-reassessment-2026-12-27.json',
-    'catalog/intake/screenshot-animeyy-senshi-reassessment-2026-12-27.json'
+    'catalog/intake/screenshot-animeyy-senshi-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-anime-realms-animehub-fireanime-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-animeloads-1anime-fanime-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-animedao-anime-dunya-anime-episode-series-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-animegers-animeya-animelons-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-aniversehd-voxani-streamx-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-anitaro-animovitch-kayoanimetv-reassessment-2026-12-27.json',
+    'catalog/intake/screenshot-animedekho-reassessment-2026-12-27.json'
   ];
   const receipts = await Promise.all(files.map(json));
   const anikoto = receipts[0];
   const providers = receipts.slice(1).flatMap(receipt => receipt.candidates);
-  assert.deepEqual([anikoto.provider, ...providers.map(item => item.provider)].sort(), ['Anibd', 'Anikoto', 'Anikuro', 'AnimeYY', 'Animeyubi', 'Senshi'].sort());
+  assert.deepEqual([anikoto.provider, ...providers.map(item => item.provider)].sort(), ['1Anime', 'Anibd', 'Anikoto', 'Anikuro', 'Anime-Loads', 'Anime Realms', 'Anime-Dunya', 'AnimeDao', 'AnimeDekho', 'AnimeEpisodeSeries', 'Animegers', 'AnimeHub', 'AnimeYY', 'Animeya', 'Animeyubi', 'Animelons', 'AniverseHD', 'Anitaro', 'Animovitch', 'Fanime', 'FireAnime', 'Kayoanimetv', 'Senshi', 'StreamX', 'VoxAni'].sort());
   assert.ok(providers.every(item => item.module === undefined));
   assert.ok(providers.every(item => item.nativePlayback === 'NOT TESTED'));
   assert.ok(providers.every(item => item.providerPermission === 'NOT_ESTABLISHED'));

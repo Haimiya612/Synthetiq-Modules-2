@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "method": "Combined public web search. No episode media or third-party API was accessed.",
+  "candidates": [
+    {
+      "provider": "VoxAni",
+      "possibleDomain": "https://www.voxani.live/",
+      "findings": ["Search found a visible anime catalogue. Operator permission, a provider-owned integration contract, and direct native HLS/MP4 remain unverified."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_PERMISSION_AND_NATIVE_INTERFACE_UNVERIFIED"
+    },
+    {
+      "provider": "AniverseHD",
+      "possibleDomain": "https://aniverse.sbs/",
+      "findings": ["A community Reddit post described a project, and this domain surfaced separately; their identity match was not confirmed."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    },
+    {
+      "provider": "StreamX",
+      "firstPartyDomain": "NOT_RESOLVED",
+      "findings": ["No attributable anime-provider domain or operator integration documentation surfaced."],
+      "providerPermission": "NOT_ESTABLISHED",
+      "nativePlayback": "NOT TESTED",
+      "status": "BLOCKED_IDENTITY_AND_INTERFACE_UNRESOLVED"
+    }
+  ],
+  "module": null,
+  "nextAction": "Revisit only with exact provider identity and operator-controlled native integration evidence."
+}
