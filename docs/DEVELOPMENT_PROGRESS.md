@@ -99,3 +99,7 @@ Verification for the 2026-12-27 04:03 UTC listing receipt: the focused FMHY scop
 ## Remote checkpoint — 2026-12-27T04:08:51Z
 
 The documentation/test checkpoint `f69e89a683337d828ed82637abd56c2a6a0f6eec` was pushed as a normal fast-forward from `8384975933c3c2ee8d035b26b8f422c515bca447` to `ascendancy/sol-max`. `main` remained `434c79b9ebc9b1825e1879485324e500bea4c8f7`; the exact-SHA GitHub Actions run query returned zero. Workflow inventory was empty. Actions permissions and hooks APIs returned 403, so those settings were not verified. No build was started.
+
+## Official guide recheck — 2026-12-27 04:20 UTC
+
+Direct retrieval of `https://www.synthetiq.uk/modules/guide.md` returned HTTP 200, 32,840 bytes, SHA-256 `51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd`, identical to the existing pinned text. It confirms V3 for ordinary modules and V4 for deliberate discovery, separate from app version, and explicitly requires rights-cleared integrations. The official 1.0.1 text demo package (SHA-256 `34f4393c9b83b920a5bd3a4d811f06a04779092077ba60c8d6399a3e81b9cd2a`) is text-only; it is not a streaming implementation. No provider status or source code changed.

@@ -1,14 +1,22 @@
 # Next action
 
-## Current continuation — 2026-12-27
+## Authoritative current status — 2026-12-27
 
-The source/test baseline for this batch was `fe8317bf4a2a050d109f56eb0da21d65cef56f5b` on `ascendancy/sol-max`; remote `main` was `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The latest local/remote revision and full ref set are recorded in the recovery manifest generated for this continuation.
+- Exact current revision: `f982de3b8f5cfe5cabaec3cee4a67f8eb530380a` on `ascendancy/sol-max`; the live remote branch matches. Remote `main` remains `434c79b9ebc9b1825e1879485324e500bea4c8f7`.
+- Portable verification at this checkpoint: FMHY receipt tests **PASS 5/5**; `npm test` **PASS 186/186**, zero skipped; `npm run check` **PASS** (`Disabled catalog OK: 0 modules`); `git diff --check` **PASS**. The first complete-suite attempt could not allocate temporary directories under `/tmp` because persistent workspace storage is full; run with `TMPDIR=/dev/shm`.
+- Current official Synthetiq guide was fetched directly at 2026-12-27 04:20 UTC (HTTP 200). Its Markdown SHA is unchanged from the 2026-12-20 copy. V3 is the baseline for ordinary adapters, V4 is optional discovery, and the guide requires rights-cleared sources and excludes unauthorized distribution or access-control workarounds.
+- FMHY direct listing receipt `catalog/intake/fmhy-direct-http-refresh-20261227T040320Z.json`: HTTP 200, 152 anchors, 149 distinct addresses, no untracked named provider destination. This was static listing evidence only; provider homepages/media and rendered-browser behavior were **NOT TESTED**.
+- Provider status ledger remains unchanged. No source passed both the rights/permission and authorized native-playback gates in this checkpoint. The retained Re:ANIME beta.17 package is discovery-only; its stream resolver deliberately rejects playback. Player import/native playback are **NOT TESTED**.
+- Cloud Browser initialization failed before navigation. Do not repeat the same unchanged browser-launch attempt until the runtime/browser state changes. Continue with local deterministic contract, package, and owned-fixture work while provider inspection is blocked.
+- GitHub account `Haimiya612` has push/admin permission. Repository workflow inventory and exact candidate run query returned 0; Actions settings and webhook-list APIs returned HTTP 403, so their settings are **NOT VERIFIED**. The `f982de3` checkpoint was pushed by normal fast-forward; no CI run or build started. Recheck account/refs before the next write.
+- `/workspace` persistent overlay has 0 bytes available. Preserve source, refs, and recovery artifacts; use `/dev/shm` only as a workspace fallback and keep the verified cumulative recovery archive available for download.
 
-1. A new Partner V4 regression covers concurrent Home, search, and feed calls sharing a single 429 response, confirms the error body is not read, blocks requests through the same five-second deadline, and permits one successful explicit refresh after expiry. Focused suite: **29/29**. Full portable suite: **185/185**. `npm run check`: **PASS**, intentionally disabled catalogue with 0 modules. No skipped tests.
-2. The public catalogue remains intentionally empty. The 69-row provider status ledger has no established authorized provider-native playback integration; Re:ANIME remains discovery-only and awaits actual Player/device acceptance. Do not change provider dispositions based on the directory listing or fixture results.
-3. The shared Cloud Browser is still blocked before navigation (`the gaas-browser node_repl sandbox cannot be disabled`). A fresh bounded `node scripts/screen-fmhy-anime.mjs --changes` attempt also failed at Playwright launch (`Target page, context or browser has been closed`), before listing or provider navigation. The direct HTTP FMHY refresh is at `catalog/intake/fmhy-direct-http-refresh-2026-12-27T023237Z.json` and reports only listing-level coverage. Do not promote it to rendered browser or provider playback evidence.
-4. When browser startup works, inspect only changed/new Anime Streaming entries; move on after ordinary-access challenges and do not probe media without a provider-attributable authorization and an authorized native fixture. If the browser remains unavailable, continue deterministic Partner V4/bridge contract coverage and documentation instead of spending effort repeating unchanged providers.
-5. Before any remote write, read the current branch tip and `main`, verify there is no automatic workflow/build trigger, and use only a normal fast-forward to `ascendancy/sol-max`. GitHub returned 0 workflows and 0 queued/in-progress runs, but the Actions permissions and repository webhooks endpoints returned HTTP 403; the current local checkpoint remains unsynchronized until any required owner-side automation evidence is available. Do not modify `main`, publish the empty catalogue, run paid CI, or claim Player/device acceptance.
+## Next actionable sequence
+
+1. When browser initialization works, inspect only changed/new entries in FMHY’s Anime Streaming section. If an ordinary page presents an interactive access challenge, stop that candidate and move on; do not use a scraper to evade it.
+2. Before implementing a provider, require its own attributable permission/rights evidence, a supported interface, exact title/episode identity, and an authorized direct HLS/MP4 fixture. Record separate static, runtime, native Player, and physical-device results.
+3. Keep the public production catalogue empty and do not release/sign a package until all applicable gates pass. Re:ANIME beta.17 remains separate from production.
+4. If the browser remains unavailable, continue deterministic tests and existing module/runtime defects that can be proven locally. Do not claim a provider is playable from a directory entry, a fixture, or a successful HTTP response alone.
 
 ## Historical notes
 
