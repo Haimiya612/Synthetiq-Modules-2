@@ -33,3 +33,5 @@ The source/test baseline for this batch was `fe8317bf4a2a050d109f56eb0da21d65cef
 - Resume at the latest recovery bundle/remote ref, not the storage-constrained primary checkout at `9a2d5cc`.
 
 7. On the latest checkpoint, `tests/fmhy-scope-receipt.test.mjs` passes 5/5, the full portable suite passes 186/186 (0 skipped) and `npm run check` passes. These are portable/static results. The first run failed only because default `/tmp` could not allocate test temp directories on the full overlay; use `TMPDIR=/dev/shm` in this environment.
+
+8. The listing/test checkpoint is remotely persisted at `f69e89a683337d828ed82637abd56c2a6a0f6eec` on `ascendancy/sol-max`; `main` stayed unchanged. Verify the current remote tip before the next write. Actions has zero workflows/runs for that SHA; the settings and webhook APIs are 403, so do not claim those controls are disabled. The latest recovery archive should include the new receipt and all refs.

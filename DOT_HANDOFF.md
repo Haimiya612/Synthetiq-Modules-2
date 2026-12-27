@@ -165,3 +165,14 @@ A fresh request to the exact FMHY Anime Streaming URL returned HTTP 200. Parsing
 - Added a test that follows `PROVIDER_INVENTORY.latestDirectHttpRefresh` and rejects treating static directory HTTP as homepage, rendered-browser, challenge, or media/playback evidence. Focused FMHY tests **PASS 5/5**; full portable suite **PASS 186/186**, zero skipped; `npm run check` **PASS**; `git diff --check` **PASS**. The first full run could not create `/tmp` fixtures because the persistent overlay has 0 bytes free; setting `TMPDIR=/dev/shm` allowed the same complete suite to pass.
 - No module source, package, provider status or public catalogue changed. The new receipt is listing-only, no new named provider destination was found, and provider qualification remains unchanged.
 - Persistent workspace remains full. The complete checkout, Git objects, and current recovery archive are preserved in `/dev/shm`; refresh and verify the cumulative archive before delivery.
+
+
+## Remote persistence receipt — 2026-12-27T04:08:51Z
+
+- Authenticated GitHub account: `Haimiya612`; target `Haimiya612/Synthetiq-Modules-2` is public and the account has `push=true`, `admin=true`.
+- The first updated local checkpoint `/dev/shm/synthetiq-handoff-commit` was fast-forwarded to `origin/ascendancy/sol-max` as `f69e89a683337d828ed82637abd56c2a6a0f6eec`; starting remote tip was `8384975933c3c2ee8d035b26b8f422c515bca447`. Remote `main` stayed `434c79b9ebc9b1825e1879485324e500bea4c8f7`.
+- Post-push `ls-remote` confirmed the exact branch and main SHAs. GitHub Actions workflow inventory returned zero workflows and the exact-SHA workflow-run query returned zero runs. The repository Actions-permissions and webhook-list APIs returned HTTP 403; settings and hooks are therefore **NOT VERIFIED**. No `.github/workflows`, `codemagic.yaml`, or Bitrise YAML files are present in the candidate. No build was started by this session.
+- No production source, module package, signing key, or public catalogue was changed. The update adds the listing receipt, evidence test, and handoff documentation only.
+- The original master directive is retained at `/workspace/OMNISCIENCE_ASCENDANCY.md` (SHA-256 `c260f1e850ac077b912517066bce582f31b3ba537580e84ebdd07a78732d450a`). The repository Luna resume file contains Sections 01–19 in order (SHA-256 `e80ce95db4a8f2904c18b9a4aa29670d961f017978a1a4a2483997015842dc04`). Both are included in the recovery archive.
+- Latest verification: FMHY receipt tests **5/5 PASS**, full portable suite **186/186 PASS, 0 skipped**, `npm run check` **PASS** (`Disabled catalog OK: 0 modules`), `git diff --check` **PASS**. No rendered browser, provider homepage, native Player import, or playback acceptance was performed.
+- Storage note: `/workspace` persistent overlay remains full. The latest source, Git objects and recovery archive are maintained under `/dev/shm`; the ZIP is self-contained and verified independently.
