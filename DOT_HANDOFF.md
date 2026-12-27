@@ -16,6 +16,7 @@ Continue the existing Synthetiq Modules 2 work without restarting, overwriting n
 - Latest source/verification checkpoint before writing this handoff: `493c46aef890c08e9e97040d14aef837a5d60f24`.
 - At that checkpoint, remote `refs/heads/ascendancy/sol-max` was verified at the same SHA; remote `main` was `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The local `main` branch remains at `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`; it was not changed. The handoff and recovery manifest record the exact later documentation/archive checkpoint SHA.
 - The first handoff commit `51ba75bf607cdf3a78b62b4308f43b3f7bf38770` was a normal fast-forward update of the development branch. A later source/test follow-up rejects zero-byte body metadata, accepts exactly 1 MiB and adds a 23rd focused test; the exact resulting revision and verified remote ref are recorded in the recovery manifest.
+- Latest source/test checkpoint before this handoff refresh: `fdefc5993d117ff169b9abc7acc2392c13fdb2ee`. The package manifest records the exact final local and remote refs, including this handoff refresh commit.
 - No PR was created or merged. No production catalogue was published.
 
 The remote main update was merged into the development branch only. Its intentional catalogue reset and retirement of repository-hosted Re:ANIME experiments are preserved. Removed packages, source and historical receipts remain accessible through Git ancestry. A branch-only beta.17 refresh overlay and dependent smoke/test scripts were removed from the current tree because their base experiment had been retired upstream. The separately generated beta.17 ZIP is retained privately in the recovery archive, not restored to the repository catalogue.
@@ -74,7 +75,7 @@ The Dec 27 browser receipt covers 66 provider addresses across 59 tracked names 
 
 ## Remote synchronization status
 
-Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. The initial pushed SHA was `493c46aef890c08e9e97040d14aef837a5d60f24`, followed by the handoff documentation checkpoint `51ba75bf607cdf3a78b62b4308f43b3f7bf38770`; both the remote branch and unchanged remote `main` were read back. GitHub workflow, queued and in-progress run counts were zero after each push. The final source/documentation checkpoint and remote SHA at archive generation are in the recovery manifest. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication.
+Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. The initial pushed SHA was `493c46aef890c08e9e97040d14aef837a5d60f24`, followed by handoff documentation at `51ba75bf607cdf3a78b62b4308f43b3f7bf38770` and the source/test checkpoint at `fdefc5993d117ff169b9abc7acc2392c13fdb2ee`. Both the remote development branch and unchanged remote `main` were read back. GitHub workflow, queued and in-progress run counts were zero after each push. The final handoff refresh and remote SHA at archive generation are in the recovery manifest. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication.
 
 ## Exact restore and integration instructions
 
