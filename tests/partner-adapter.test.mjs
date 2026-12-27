@@ -155,6 +155,25 @@ test('requires a valid numeric HTTP status and checks available body metadata be
   assert.equal((await legacy.adapter.discoveryHome()).sections[0].items.length, 20);
 });
 
+test('optional transport flags accept omission but reject malformed types before JSON read', async () => {
+  for (const patch of [
+    { bodyDropped: 'false' },
+    { bodyDropped: null },
+    { finalUrlKnown: 'false' },
+    { finalUrlKnown: 0 },
+    { finalUrlKnown: null }
+  ]) {
+    let jsonReads = 0;
+    const b = build({ ...patch, json: async () => { jsonReads++; return { schemaVersion: 1, titles: [mk(1)] }; } });
+    await assert.rejects(b.adapter.discoveryHome(), /metadata/);
+    assert.equal(jsonReads, 0, 'malformed optional metadata must fail before consuming JSON');
+  }
+  const omitted = build({ bodyDropped: undefined, bodyBytes: undefined, finalUrlKnown: undefined, finalUrl: 'https://stale.invalid/catalog.json' });
+  assert.equal((await omitted.adapter.discoveryHome()).sections[0].items.length, 20);
+  const known = build({ finalUrlKnown: true, finalUrl: origin + '/catalog.json' });
+  assert.equal((await known.adapter.discoveryHome()).sections[0].items.length, 20);
+});
+
 test('editorial hero, trending and genre rows respect exact provider ordering and expose one-based feeds', async()=>{
  const b=build(), ids=b.data.titles.map(t=>t.id).reverse();
  b.data.discovery=[

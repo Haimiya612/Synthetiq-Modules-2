@@ -17,11 +17,12 @@ async function run(create,bridge){
  await check('denied, redirects and malformed response fail closed',async()=>{eq((await make(manifest,{status:403,ok:false}).route.resolve(id)).status,'denied');await rejects(()=>make(manifest,{finalUrlKnown:true,finalUrl:'https://other.example/manifest.json'}).route.resolve(id),/transport/);await rejects(()=>make(manifest,{json:async()=>{throw Error('Unexpected EOF');}}).route.resolve(id),/JSON invalid/);});
  await check('native JSON only, body-drop and oversized responses rejected',async()=>{for(const patch of [{bodyDropped:true},{bodyBytes:65537}])await rejects(()=>make(manifest,patch).route.resolve(id),/transport/);await rejects(()=>make(manifest,{json:async()=>null}).route.resolve(id),/identity mismatch/);});
  await check('strict status and reported body bounds fail before JSON; optional bridge metadata stays compatible',async()=>{
-  const invalid=[{status:undefined},{status:'200'},{status:200.5},{ok:'true'},{bodyBytes:0},{bodyBytes:-1},{bodyBytes:NaN},{bodyBytes:'1024'},{bodyBytes:65537},{finalUrlKnown:true,finalUrl:'https://other.example/manifest.json'}];
+  const invalid=[{status:undefined},{status:'200'},{status:200.5},{ok:'true'},{bodyBytes:0},{bodyBytes:-1},{bodyBytes:NaN},{bodyBytes:'1024'},{bodyBytes:65537},{bodyDropped:'false'},{bodyDropped:null},{finalUrlKnown:'false'},{finalUrlKnown:0},{finalUrlKnown:null},{finalUrlKnown:true,finalUrl:'https://other.example/manifest.json'}];
   for(const patch of invalid){let reads=0;await rejects(()=>make(manifest,{json:async()=>{reads++;return manifest;},...patch}).route.resolve(id),/transport/);eq(reads,0);}
   let reads=0;const exact=make(manifest,{bodyBytes:65536,finalUrlKnown:false,finalUrl:'https://stale.example/manifest.json',json:async()=>{reads++;return manifest;}});
   eq((await exact.route.resolve(id)).status,'available');eq(reads,1);
-  const legacy=make(manifest,{bodyBytes:undefined,finalUrlKnown:false});eq((await legacy.route.resolve(id)).status,'available');
+  const legacy=make(manifest,{bodyDropped:undefined,bodyBytes:undefined,finalUrlKnown:undefined,finalUrl:'https://stale.example/manifest.json'});eq((await legacy.route.resolve(id)).status,'available');
+  eq((await make(manifest,{finalUrlKnown:true,finalUrl:origin+'/fixture/sub/manifest.json'}).route.resolve(id)).status,'available');
  });
  await check('invalid asset configuration rejected',async()=>{for(const directory of ['/../bad','//host','/a?token=x'])await rejects(async()=>create({assetOrigin:origin,assets:[{...id,directory,audioLanguage:'jpn'}],fetcher:async()=>{}}),/Invalid/);});
  return checks;

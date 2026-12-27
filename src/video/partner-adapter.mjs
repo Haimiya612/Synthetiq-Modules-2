@@ -56,14 +56,20 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
     if (time < throttledUntil) throw Error('Provider is rate limited; try again later');
     const task = (async()=>{
       const r = await fetcher(endpoint, {Accept:'application/json'}, 'GET', null, {followRedirects:true,maxBytesHint:limit});
-      if(r?.finalUrlKnown && r.finalUrl!==endpoint) throw Error('Unexpected catalogue redirect');
+      if (r && r.bodyDropped !== undefined && typeof r.bodyDropped !== 'boolean') {
+        throw Error('Invalid catalogue body metadata');
+      }
+      if (r && r.finalUrlKnown !== undefined && typeof r.finalUrlKnown !== 'boolean') {
+        throw Error('Invalid catalogue final URL metadata');
+      }
+      if(r?.finalUrlKnown === true && r.finalUrl!==endpoint) throw Error('Unexpected catalogue redirect');
       if (r?.status === 429) {
         throttledUntil = retryDeadline(r.headers, now());
         throw Error('Provider HTTP 429; try again later');
       }
       const status = Number.isInteger(r?.status) ? r.status : 0;
       if (r?.ok !== true || status < 200 || status >= 300) throw Error('Provider HTTP ' + status);
-      if (r.bodyDropped || r.bodyBytes > limit) throw Error('Catalogue too large');
+      if (r.bodyDropped === true || r.bodyBytes > limit) throw Error('Catalogue too large');
       if (r.bodyBytes !== undefined && (!Number.isSafeInteger(r.bodyBytes) || r.bodyBytes <= 0)) {
         throw Error('Invalid catalogue body size');
       }

@@ -20,9 +20,11 @@ export function createPackagedRoute({assetOrigin,assets,fetcher}){
     const r=await fetcher(root+'manifest.json',{Accept:'application/json'},'GET',null,{followRedirects:true,maxBytesHint:65536});
     const status=Number.isInteger(r?.status)?r.status:0;
     if(status===401||status===403)return {...id,status:'denied'};
-    if(r?.ok!==true||status<200||status>=300||r.bodyDropped||
+    if((r&&r.bodyDropped!==undefined&&typeof r.bodyDropped!=='boolean')||
+       (r&&r.finalUrlKnown!==undefined&&typeof r.finalUrlKnown!=='boolean')||
+       r?.ok!==true||status<200||status>=300||r.bodyDropped===true||
        (r.bodyBytes!==undefined&&(!Number.isSafeInteger(r.bodyBytes)||r.bodyBytes<=0||r.bodyBytes>65536))||
-       (r.finalUrlKnown&&r.finalUrl!==root+'manifest.json'))throw Error('Asset manifest transport failed');
+       (r.finalUrlKnown===true&&r.finalUrl!==root+'manifest.json'))throw Error('Asset manifest transport failed');
     // Native device case 09 passed this reader; case 10 returned empty text.
     let m;try{m=await r.json();}catch{throw Error('Asset manifest JSON invalid');}
     if(!m||typeof m!=='object'||Array.isArray(m)||m.schemaVersion!==1||Object.keys(id).some(k=>m[k]!==id[k])||m.audioLanguage!==a.audioLanguage)throw Error('Asset identity mismatch');
