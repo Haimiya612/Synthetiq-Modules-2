@@ -2,29 +2,7 @@
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
-  "enabled": true,
-  "modules": [
-    {
-      "moduleId": "reanime-v1",
-      "name": "Re:ANIME · Discovery Beta",
-      "moduleFamilyId": "reanime-v1",
-      "moduleIdentity": "REANIME-VID-985732",
-      "moduleIdentityNumber": 985732,
-      "contentType": "video",
-      "version": "0.1.0-beta.15",
-      "packageFile": "reanime-0.1.0-beta.15.zip",
-      "presentation": {
-        "category": "Anime",
-        "purpose": "Provider-backed anime catalogue, expandable genre discovery, and episode metadata; native playback unavailable.",
-        "language": "English",
-        "recommended": false
-      },
-      "changelog": [
-        "Read explicit public episode listings with stable metadata-only identities. Preserve native playback fail-closed behavior and do not claim SUB/DUB streams. Add short-lived Home snapshot and wider unique-artwork previews, preserve the native poster grid."
-      ],
-      "minAppVersion": "9.0.112",
-      "publishedAtMs": 1797107155044
-    }
-  ],
-  "publishedAtMs": 1797729412766
+  "enabled": false,
+  "modules": [],
+  "publishedAtMs": 1798332591812
 }

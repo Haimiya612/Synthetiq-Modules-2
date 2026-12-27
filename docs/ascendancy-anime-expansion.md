@@ -1,6 +1,6 @@
 # ASCENDANCY — Anime expansion intake
 
-The owner paused Re:ANIME playback development after the FlixCloud input remained unresolved. Retain the Re:ANIME development source, metadata-only beta.15, diagnostic beta.6 and Bundle 22 unchanged. Do not remove historical evidence or replace its unavailable media with a fixture.
+The owner paused Re:ANIME playback development after the FlixCloud input remained unresolved. The December 27 cleanup supersedes the earlier retention instruction: provider-specific work is archived in Git history at 7158f67. Keep the reusable design and diagnostic beta.6; do not replace unavailable media with a fixture.
 
 ## Inventory
 
@@ -10,7 +10,7 @@ The 2026-12-13 live FMHY Anime Streaming section contains 71 directory rows: 58 
 
 - src/video/playback-bridge.mjs: exact episode identity, approved origin checks, HLS/MP4 selection and caller-supplied media verification.
 - src/video/packaged-route.mjs and src/video/partner-adapter.mjs: native JSON request mode, manifest and catalogue validation. The diagnostic case 09 passed on the owner's device; updated general-purpose adapters are not device-accepted yet.
-- src/anime/reanime-cz-*.mjs: reusable scheduling, bounded request handling, stable reference, artwork, genre paging and Home continuity patterns. Provider-specific HTML selectors and routes are not universally reusable.
+- [Catalogue design](CATALOGUE_DESIGN.md) and src/anime/shared-home.mjs: provider-independent Home continuity, stable cards, genre feeds and honest pagination.
 - scripts/package-media.py and staged delivery tools: supported lossless packaging of authorized local H.264/AAC inputs; not a general MKV or DASH player.
 - Existing publisher signing, package contracts and device controls remain the release baseline.
 

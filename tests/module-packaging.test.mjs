@@ -5,7 +5,7 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { storedZip } from '../scripts/build-reanime-catalogue.mjs';
+import { storedZip } from '../scripts/stored-zip.mjs';
 
 test('partner CLI emits identical immutable ZIPs under different time zones', async t => {
   const dir = await mkdtemp(join(tmpdir(), 'partner-zip-qa-'));

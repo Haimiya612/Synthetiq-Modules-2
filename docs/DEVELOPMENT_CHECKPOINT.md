@@ -1,3 +1,9 @@
+# December 27 cleanup checkpoint
+
+Owner requested a clean active checkout: Re:ANIME module packages, provider-specific source/build/tests/receipts and all retired bundle ZIPs removed from the current tree. Historical work and signed Bundle 23 remain available at [7158f67](https://github.com/Haimiya612/Synthetiq-Modules-2/tree/7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb). The canonical feed is disabled and empty; the public signing configuration remains pinned to the last release. Keep one exact diagnostic beta.6 ZIP for local QA, and use [CATALOGUE_DESIGN.md](CATALOGUE_DESIGN.md) and shared-home for future providers. Historical screenshots, receipts and intake below refer to their recorded revisions, not current live entries. No new provider or native acceptance is claimed.
+
+---
+
 # ASCENDANCY development checkpoint — 2026-12-20
 
 ## Baseline and boundaries

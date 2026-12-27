@@ -2,47 +2,7 @@
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
-  "enabled": true,
-  "publishedAtMs": 1797729412766,
-  "publicKeyJwk": {
-    "kty": "EC",
-    "x": "Y55LJskYQpErWcLwthkpYNSK_t-0xJ2ZjWzpCFrRkPs",
-    "y": "aN0WB07_HyLgFsw6iXeKWO_RBRUfDMU7RJXKV7ML4Ns",
-    "crv": "P-256"
-  },
-  "bundle": {
-    "version": 23,
-    "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-23.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-23.zip",
-    "sha256": "138820411c28ad9774b9fcda0090e4bd8161e432857ed376f806867d0d797533",
-    "signature": "Z2F1MTJhYiK1pmcX/OTe2fkr5Ax9tqTZ6Kt1ZNv8QUcoPoBU1uk5BVa9HmpBl+1qdIstdqQGi/Mq7qnOf118FA=="
-  },
-  "modules": [
-    {
-      "moduleId": "reanime-v1",
-      "name": "Re:ANIME · Discovery Beta",
-      "moduleFamilyId": "reanime-v1",
-      "moduleIdentity": "REANIME-VID-985732",
-      "moduleIdentityNumber": 985732,
-      "contentType": "video",
-      "version": "0.1.0-beta.15",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.15.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/reanime-0.1.0-beta.15.zip",
-      "sha256": "31a7ca03890baad39617894896b3de858946336e16c02fe4cf7db46809723b2c",
-      "publishedAtMs": 1797107155044,
-      "presentation": {
-        "category": "Anime",
-        "purpose": "Provider-backed anime catalogue, expandable genre discovery, and episode metadata; native playback unavailable.",
-        "language": "English",
-        "recommended": false
-      },
-      "changelog": [
-        "Read explicit public episode listings with stable metadata-only identities. Preserve native playback fail-closed behavior and do not claim SUB/DUB streams. Add short-lived Home snapshot and wider unique-artwork previews, preserve the native poster grid."
-      ],
-      "signature": "cKaLu4eDZmMjWFiegIWp1mncvDyKBz/CvxWadqhWXAhQYoEC4w90d7GWQEQqOmbwBcjQMHRvTSg6RbfYUq9aKQ=="
-    }
-  ],
-  "signature": "nb3FktB5LfWUIbygRCHYsWMj97MQpmj+SyPGK97vxat1hAL78bQax3eO8brVhjXrHu9prw1MzsSoIuzSEHvWJg=="
+  "enabled": false,
+  "publishedAtMs": 1798332591812,
+  "modules": []
 }
