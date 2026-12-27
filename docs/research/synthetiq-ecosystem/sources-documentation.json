@@ -1,0 +1,872 @@
+[
+  {
+    "url": "https://synthetiq.uk/modules/",
+    "type": "html",
+    "version": "Player V9/V9.1, guide source 6fa31c5c",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "fc04a0a5022e4954541f822f17604d055c7a4043de0980d42def692e5a7f255c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All 12 section links resolve. Player V9/V9.1 guide. HTML matches archived copy.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/",
+    "type": "html",
+    "version": "iOS 2.5.55 (65), Android 2.5.55-dev (20555)",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "0bf1b8e80da501ec77fddff1bb09123e267e40cc96ea2b8c403a3e1d20d07dc5",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All nine section links resolve. Books repository schema 1 and contract 1.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/",
+    "type": "html",
+    "version": "content-module/3, host 18",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "6cba8606cc0194685f956368150c6fa587005dbbe82ad6f63052739875be52f8",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All nine section links resolve. Downloads declarative v3 and host 18 example.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/",
+    "type": "html",
+    "version": "1.0.11 (12)",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "e23d031cd08255a35ecec6ec7008ab42b4980b1b7fe13203a1dfaed111a2c897",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All six section links resolve. AniGo JSON source and clip catalogue 2.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/",
+    "type": "html",
+    "version": "2.1.36 release / 2.1.37 development",
+    "retrievedAt": "2026-12-26T19:15:23Z",
+    "sha256": "5a60deb35d6e0a55fbe47902442766170eb75627c30d765694eacbc5f61281c5",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All 14 section links resolve. Aroki declarative video connector schema 1.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/",
+    "type": "html",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "69210889ad6598baed25413ca08afdcc80e8df5a22e519f11fa73d8227f3d2e3",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Guide brand target. It serves the public app shell with linked CSS and JS.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/_guide/guide.css",
+    "type": "css",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:23Z",
+    "sha256": "c10844237ebebe9068c0ed177c0e0131527443034f6d9b4ceeaebf984fb20790",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Shared guide shell styling. No external import or map reference.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/_guide/guide.js",
+    "type": "javascript",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:23Z",
+    "sha256": "5df988d8aacdd0200afda51338ddbe0ca3f7747f00eb8fdb5e24d82b6e732b9e",
+    "status": "ANALYZED",
+    "finding": "HTTP 200. Shared local navigation, search, focus and copy controls. No map declaration or map response header.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/player-guide-20261204.css",
+    "type": "css",
+    "version": "20261204",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "81907982464fa2f1f793293d941507e9fe8cf7ffd9782d79b355d9dca6aea56e",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Player reading preferences and responsive Prompt Builder styling. No external import or map reference.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/player-guide-20261204.js",
+    "type": "javascript",
+    "version": "20261204",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "293744c1cfd5b05297cf3a0f85afcbacce1715b1744bbcdc56e8a9221274cc02",
+    "status": "ANALYZED",
+    "finding": "HTTP 200. Player reading controls and Prompt Builder entry. No map declaration or map response header.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/_guide/synthetiq-logo-black-wordmark-512w.png",
+    "type": "image",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "4851ba8c418f784958c3197f8ff47826c3e2563fee3c2d9cb6c5843e0328cc85",
+    "status": "RETRIEVED",
+    "finding": "HTTP 200. Wordmark shared by all five guide HTML pages.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/guide.md",
+    "type": "markdown",
+    "version": "Player V9/V9.1, guide source 6fa31c5c",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Complete Markdown reviewed. Its digest matches the archived copy. CC0 applies specifically to the new video fixture code and synthetic instructions.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/local-text-demo-1.0.1.zip",
+    "type": "zip archive",
+    "version": "1.0.1",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "34f4393c9b83b920a5bd3a4d811f06a04779092077ba60c8d6399a3e81b9cd2a",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Two entries match separate public files. Archive CRC and exact official helper reproduction passed.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/README.md",
+    "type": "markdown",
+    "version": "1.0.1",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "a1abf5ef3611f7cd594df424cec5478b64fea6a1077048515ee7ef66cc115b43",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. V3 text demo instructions and prior static validation at 83a9d7a48343b507c8fbe69e8bc6f868b5babc48.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/agent-prompt.md",
+    "type": "markdown",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "a6850bc0f06f5199b521944c08085b4757cb8eee9488c21b8e46467029f46e0a",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Standalone Player prompt with video, image, text and compatibility music options.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/LICENSE",
+    "type": "license",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "9bd580870e14b7b7a65f724f44e8aaf892eb32e64f79965e8d3f99fcf7f8e911",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/tools/package_example.py",
+    "type": "python source utility",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "f913b2d65e3d0021eb94f6f25825457ccc54891d0ec4e680fc921bd0c89daf8c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Reviewed packaging-only helper reproduced the exact official two-entry ZIP.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/tools/test_example.cjs",
+    "type": "javascript test utility",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "541d575aaa46d5fa5f2ef9010f973a132c77efa80a1dc13ab09d8c2b224d6bb0",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Reviewed official harness passed its 23 assertions, zero requests.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/local-text-demo/module.json",
+    "type": "json",
+    "version": "1.0.1",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "d4286585e94408dc98d44066da394584dd0a78ccc4696b031173e935fec29182",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Player V3 manifest. Exact separately served and packaged bytes matched.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/local-text-demo/index.js",
+    "type": "javascript",
+    "version": "1.0.1",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "181ad4cc021b516af4c288475efe8000d7c1ff67a16e410e27270b55a084a573",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Reviewed MIT text handlers. Syntax and 23-assertion local harness passed with zero network requests.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc8216",
+    "type": "html",
+    "version": "RFC 8216",
+    "retrievedAt": "2026-12-26T19:15:25Z",
+    "sha256": "202ab816799e7b31ff96e5d2fee728cb038de7023cb59ff9b7bc596b7350ad4c",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Linked HLS reference. Reviewed TS, fMP4 and EXT-X-MAP provisions.",
+    "license": null
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc6585",
+    "type": "html",
+    "version": "RFC 6585",
+    "retrievedAt": "2026-12-26T19:15:25Z",
+    "sha256": "03ceffde55fd1b6fba2105bb4bb287b4912720dad5cfbb59e52c1f1110281388",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Linked section 4 defines HTTP 429 and optional Retry-After.",
+    "license": null
+  },
+  {
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "type": "html",
+    "version": "1.0 Universal",
+    "retrievedAt": "2026-12-26T19:15:25Z",
+    "sha256": "4b4d86b412bb3ce57a35cc025ed999a2c6ee03f6ad9abdb46326cabd1e9a3295",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Creative Commons CC0 1.0 deed cited for original guide fixtures.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/synthetiq-module-tester",
+    "type": "html",
+    "version": "b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "b0733d35fa48c5a5602769fa4bd62bd386ab8075c9abe15397a44e4b89f5dfdb",
+    "status": "ANALYZED",
+    "finding": "HTTP 200. Guide-linked public tester main resolved to b4686e8c592a1e73eb0c940f4cc7730bf745dac3 in GitHub page metadata.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/apple-touch-icon.png",
+    "type": "image",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "481bd87b95e495c93d2ca3a7389463b22be7c8c8ee1308cb468fb7c831238892",
+    "status": "OUT_OF_SCOPE",
+    "finding": "HTTP 200. General site branding identified from the guide brand target.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/assets/account-google-public-20261124-05b508c6d1fb/index-BY7-0ZJF.css",
+    "type": "css",
+    "version": "account-google-public-20261124-05b508c6d1fb",
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "5b89f304af67ab5ca9283f38c7a098a4f3922858237a0fb46f149ca59943a368",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Public site shell styles, no additional guide document links.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/assets/account-google-public-20261124-05b508c6d1fb/index-Bx9dt9iJ.js",
+    "type": "javascript",
+    "version": "account-google-public-20261124-05b508c6d1fb",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "c07a2e1dba4497aa6fc9dcd1496ca5562f2dacfb92d375c7e67087226ef11368",
+    "status": "ANALYZED",
+    "finding": "HTTP 200. Public app shell scanned for docs routes. It links the same five guides. Shionami references invitation, account and device QA routes.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/AI_PROMPT.md",
+    "type": "markdown",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "948213d7c2a005b02c326266e54973a78ee804d296754eef683c21274053789a",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Copy-ready Books authoring brief for loose-file catalogue and contract 1.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/LICENSE",
+    "type": "license",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "f430f30b29f8427fd7f506854c33566dce5b4529b100815f04b42b996117518a",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/README.md",
+    "type": "markdown",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "61b1c44c0b8f3243a0c359dcc3dab10c34e2e1a3465cd57d8e56305f22718ee1",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Lantern Keeper fixture README. Its linked directory returns 403 but listed source files work.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/VerifyAndroid.java",
+    "type": "java source utility",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "a29a1aec45a00c90c8a3f6f3504e099598935ba31a685aff114b4637c5fd9580",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Wrapper imports the actual Books Android decoder. Native run requires app source/classes and was not performed.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/index.js",
+    "type": "javascript",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "cb210272fc81f71341b13a3132f9853a09b8d48cf8e7998ffa5fc748f098bb5b",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/make-example.mjs",
+    "type": "javascript source utility",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "fcae9f67bf65e3ac2a116dd0c9485f1303578885415675a2ff5498e5f6877bf3",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Reviewed fixture generator reproduced the loose repository byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/repository/LICENSE",
+    "type": "license",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:46Z",
+    "sha256": "f430f30b29f8427fd7f506854c33566dce5b4529b100815f04b42b996117518a",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/repository/index.json",
+    "type": "json",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "038820e56d38c97063dc2529ad78cbfd1838a3c0731c60e61078950226635327",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Repository schema 1 fixture. Manifest and icon digests matched served bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/repository/modules/lantern-keeper/icon.png",
+    "type": "image",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "b0b613fdeead672af2a3f6981f87262c1d0ba3f0c283dbcf188704d3fbbbc0d1",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/repository/modules/lantern-keeper/index.js",
+    "type": "javascript",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "cb210272fc81f71341b13a3132f9853a09b8d48cf8e7998ffa5fc748f098bb5b",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/repository/modules/lantern-keeper/manifest.json",
+    "type": "json",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "24728df70c39e421bab5db6a3f0af94f5f775e46d94bacaf5fe07bec1f4f41aa",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Books contract 1 fixture. Entry and icon descriptors matched served bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/test-example.mjs",
+    "type": "javascript source utility",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "59512ff7e073d1d301cfd3ec2da388a75b727b40f6dd71e46beeb5b5a41de0aa",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Reviewed official harness passed all four descriptor, search, handler and negative-case checks.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/starter-files.zip",
+    "type": "zip archive",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "4e8905aa7b0348f047402fa6f3a145c8dce1f669d126a3a7bc71eb4f50a68814",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All eleven entries match separately served files, with archive CRCs and member paths checked.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/favicon-64.png",
+    "type": "image",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "78081dc88780109827770964491a9d5b7c274855646f9abd04b3da1561c7f2ad",
+    "status": "OUT_OF_SCOPE",
+    "finding": "HTTP 200. General site branding identified from the guide brand target.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/favicon.svg",
+    "type": "image",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "90ad6c4c4a5462edf473d3539601cb185f208e1c0fe845efffdce87362af0635",
+    "status": "OUT_OF_SCOPE",
+    "finding": "HTTP 200. General site branding identified from the guide brand target.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/example/LICENSE.txt",
+    "type": "license",
+    "version": "1.0.11 (12) fixture",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "8a2576ff641b01a6ec51ea0ee49608081f3ca413fe292e9fe08aa0ac354b6864",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "ISC-style (fixture notice)"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/example/catalogue.json",
+    "type": "json",
+    "version": "1.0.11 (12) fixture",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "47447d74eb492a8b6f48fa210b71f5292560496c670dac87262fba4e07309be0",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Schema 2 fixture contains one episode and two measured clip windows. Matches ZIP member.",
+    "license": "ISC-style (fixture notice)"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/example/clock.mp4",
+    "type": "video fixture",
+    "version": "1.0.11 (12) fixture",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "60fe906b9104e3d261c1856f5342910c3a769131acd2cd25609ca64dfc056aa5",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Four-second silent H.264 sample fully decoded with FFmpeg. Matches ZIP member.",
+    "license": "ISC-style (fixture notice)"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/example/module.json",
+    "type": "json",
+    "version": "1.0.11 (12) fixture",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "58fc9bbfdf29a4a37ac4c94ab2639c760c19432000507cd1aad7968721ae2ba7",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. AniGo 1.0.11 fixture manifest parsed and matched ZIP bytes.",
+    "license": "ISC-style (fixture notice)"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/example/resolve-900001-1-1.json",
+    "type": "json",
+    "version": "1.0.11 (12) fixture",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "e470f45a9dd485bc83fc151f6206c75518f3964b69f2bc4d1ab6255b29d341a4",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Resolver response supplies a final MP4 URL using a reserved hostname. Matches ZIP member.",
+    "license": "ISC-style (fixture notice)"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/starter-files.zip",
+    "type": "zip archive",
+    "version": "1.0.11 (12) fixture",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "a98758bc1eba9b03ed3d4a67d4ba48556e37762481876240c627a79ab5a70ae8",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All five entries match separate public files, with archive CRCs and member paths checked.",
+    "license": "ISC-style (fixture notice)"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/AI_PROMPT.md",
+    "type": "markdown",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:47Z",
+    "sha256": "1e1daa622b9fbef012090f866b675d011032a3df666d97d9125560628911fb46",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Copy-ready connector instructions target released 2.1.36. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/FORMAT_REFERENCE.md",
+    "type": "markdown",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "474abb035535e3e63db2d6e60fd80d8c9b7177cafabc3a6ef07bf6d6fbc4f49c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Text specification for common schema 1 fields and bounded mappings. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/LICENSE",
+    "type": "license",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "a997efd175dfcdb60eb4edc9c214c9ca36d2b30bf03d807263e74928cbadde04",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/README.md",
+    "type": "markdown",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "0b13ef32fbe488dfd1aa0c1879c280d2d4889b2ec19617218c71c8cf03e59e12",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public authoring bundle orientation and link to complete GUIDE.md. Matched manifest digest.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/VALIDATION.md",
+    "type": "markdown",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "b3a808bfa427eb041f30adc3d5d5391b58e7565033b54a39df8897c59466b440",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Attributes maintainer native checks separately from HTTPS and physical-device tests. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/LICENSE",
+    "type": "license",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "7f944255d9bba331a9087ce33767d71f2cfaa94fc78927f25f0ffe7303422790",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/README.md",
+    "type": "markdown",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "5016d377bc8d0ce7fe46b476d2586cc0b1bfa637212cfadb88308d443506ab4a",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Owned Colour Study fixture documentation and provenance. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/build_collection.py",
+    "type": "python source utility",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "b29edec25d65b7e9e7a1e3dabdfb1eb7dae0f519eaa60a0dad9a7df5f72f2ef2",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Reviewed unsigned collection helper used by five reproduced local packaging tests. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/connector.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "7fd51f15cae2428c85d5d9c1273d3646812c868b2f9e6405e3bdaf79ed9f145e",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Original schema 1 example defines five declarative operations. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/ready-collection/connectors/owned-colour-study.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "7fd51f15cae2428c85d5d9c1273d3646812c868b2f9e6405e3bdaf79ed9f145e",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/ready-collection/index-unsigned.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "44f2862391b2448813aa46c94fd56a28ff762a440d3b5c76ec0eb344a561970b",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Explicit unsigned index descriptor matched connector bytes. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/site/episodes/colour-1/streams.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "368ea29b4ce9bb2910974e12ed68a78508bee665407a1bfd11e0f8eda332e669",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/site/media/colour-study.mp4",
+    "type": "video fixture",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "c106e0f72650b3390297657d7fe1143623bcdd6289eb74375b8963ee0caedd3b",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Four-second H.264/AAC original sample fully decoded with FFmpeg. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/site/search.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "51e5a52834e9e20ef1bf09e7c1d6c3a7bc0049316f3790b3c1a4c676f16e5c9f",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/site/subtitles/colour-study.vtt",
+    "type": "caption fixture",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "dd943cf6360ecec2b661a8cd14de67ffa633bb75608990528202447dff448986",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/site/titles/colour-study.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "a115f795db572583d4cfb91227558200021811a1f99fd9c553ceab79ec6abc2c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/site/titles/colour-study/episodes.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "ee923a85d1c2d3490da67ca3d99910823db4a961c6d2ea67d04ec176b03fbc4c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/example/test_packaging.py",
+    "type": "python source utility",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "9a65bd39cafd69ab2f559146facb3fc18e51f948c21eb57cc17b86eb34a42171",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All five packaging-only Python tests passed. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/manifest.json",
+    "type": "json",
+    "version": "2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "410408b2667aefe10330f985ad1bc84497d52625e7a25ecea23e74c1453a2b28",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Author-guide bundle manifest. All 22 lengths and digests matched public files. Its published flag is false.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/navigation.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "4ac563bdc2a0e75857fcdeb085ea64ff1f3cdf45d07cf81c502ccb967d1bb589",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Guide section metadata points to GUIDE.md and the extract-only kit. Matched manifest digest.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/owned-content-example.zip",
+    "type": "zip archive",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "e6cd4816a1171eced663a2a94e045102ef89b33f01614a58e12ed657f59f1de4",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All 19 entries match separate public files and guide manifest checks passed. Extractable authoring kit.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/version-matrix.json",
+    "type": "json",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "10f333cbe5c38ffa7a864b71ed04db7413723d6b26b2a6bf70f1aa4f7e660938",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Source-derived 2.1.36 and 2.1.37-dev feature floors. Matched manifest and ZIP bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/LICENSE.txt",
+    "type": "license",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "bf7a2947dcfecdc6538b5ed9c1be86ff4871c73687015b2aff11471873469ea1",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. License notice for the indicated original guide or fixture scope.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/README.md",
+    "type": "markdown",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "a6cd7ae147389b70c80601e7993c73c18efd30490c55b1b98fad87805b02d79e",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Motion Grid authoring and low-level media inspection commands.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/api/search.json",
+    "type": "json",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "aeee15fed759ca6c83f0d1b76e03499834bdd72ffd56b2ad6c569637393acb35",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/api/title/101.json",
+    "type": "json",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "b770075055bb82edad53548b3b4b224d1df58c7b9aef2698f8877b994050e389",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/api/video/101/1.json",
+    "type": "json",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "09a977e07acbcb1b9ad77798ffbba6c7797dfe9e604a843e08373c7130e6a834",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/catalogue.json",
+    "type": "json",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "103394e37816b47bb41ec88bdd57443c3e76fcca0fe6686ca2d50de6b0f21a8d",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Catalogue fixture digest matched exact v3 definition bytes.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/media/motion-grid.en.vtt",
+    "type": "caption fixture",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "33604fcde59f303e6b9c78b7759e656d775e6b76ee286a34ed4e9ec4c3ef40eb",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Public fixture file matched its separately downloaded ZIP member byte for byte.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/media/motion-grid.mp4",
+    "type": "video fixture",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "0be5433e13ae544465d704070ef378b34f20ab5ffa47f1d69c0fa7cfa6cc45d2",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Two-second H.264/AAC original sample fully decoded with FFmpeg. Matches ZIP member.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/modules/motion-grid.smod.json",
+    "type": "json",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "28d2eebbb1883efd232c591275c3f12eefe1934ad2d293f347dc308394034486",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Host-18 v3 definition parsed and matched served catalogue digest and ZIP member.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/starter-files.zip",
+    "type": "zip archive",
+    "version": "Motion Grid 1.0.0, host 18",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "d5503bc29c997c1ac78d6fe1b00f7c0c19f224791c0b2ada249a582d7205b7df",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. All nine entries match the separate public files, with archive CRCs and member paths checked.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/GUIDE.md",
+    "type": "markdown",
+    "version": "author guide 2026-11-26.1",
+    "retrievedAt": "2026-12-26T19:16:23Z",
+    "sha256": "0ef829823af07a465267fb776cd080781e76e5b8243184e5ee86aaa073b9407c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200. Complete Aroki Markdown reached through README and navigation metadata. It matched the bundle manifest hash.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/example/repository/",
+    "type": "html",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:16:34Z",
+    "sha256": null,
+    "status": "BLOCKED",
+    "finding": "HTTP 403. Linked folder returned HTTP 403 (nginx Forbidden). Direct listed files and starter ZIP returned 200.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/robots.txt",
+    "type": "text",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:18:03Z",
+    "sha256": "f3c8a496b781e04df856bdc4c6dad81376c113f7972126df5092368ad9c11d16",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Public crawler metadata links /sitemap.xml.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/sitemap.xml",
+    "type": "xml",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:18:13Z",
+    "sha256": "b2865f1bb227017d035d65e9a04781c98eac41d9d52f6696c5af166e690a0cc4",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. No guide routes in sitemap. Relevant product, app-help and Aroki landing routes reviewed.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/products",
+    "type": "html",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:18:18Z",
+    "sha256": "69210889ad6598baed25413ca08afdcc80e8df5a22e519f11fa73d8227f3d2e3",
+    "status": "ANALYZED",
+    "finding": "HTTP 200. The public app shell bundle links the five known guides from product data.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/app-help",
+    "type": "html",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:18:18Z",
+    "sha256": "69210889ad6598baed25413ca08afdcc80e8df5a22e519f11fa73d8227f3d2e3",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Public app shell. Its help links point to the existing Player and Books documentation.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/aroki",
+    "type": "html",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:18:18Z",
+    "sha256": "69210889ad6598baed25413ca08afdcc80e8df5a22e519f11fa73d8227f3d2e3",
+    "status": "REVIEWED",
+    "finding": "HTTP 200. Public Aroki marketing shell. The product documentation URL is /modules/aroki/.",
+    "license": null
+  }
+]

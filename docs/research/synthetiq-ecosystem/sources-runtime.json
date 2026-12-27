@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://synthetiq.uk/modules/",
+    "type": "official-html",
+    "version": "V9/V9.1 guide citing 6fa31c5c",
+    "retrievedAt": "2026-12-26",
+    "sha256": "fc04a0a5022e4954541f822f17604d055c7a4043de0980d42def692e5a7f255c",
+    "status": "retrieved",
+    "finding": "Published Player handler, discovery, network, authoring and validation documentation. The native source revision is cited without a direct source link.",
+    "license": "MIT for newly authored guide"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/guide.md",
+    "type": "official-markdown",
+    "version": "V9/V9.1 guide citing 6fa31c5c",
+    "retrievedAt": "2026-12-26",
+    "sha256": "51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd",
+    "status": "retrieved",
+    "finding": "Manifest V2–V4, JSON-compatible handlers, discovery limits, one-based feed paging and fetchv2. The bridge has an independent 25-second deadline in the reviewed revision.",
+    "license": "MIT for guide prose. CC0 1.0 declaration for fixture code and synthetic test pattern instructions"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/LICENSE",
+    "type": "official-license",
+    "version": "2026",
+    "retrievedAt": "2026-12-26",
+    "sha256": "9bd580870e14b7b7a65f724f44e8aaf892eb32e64f79965e8d3f99fcf7f8e911",
+    "status": "retrieved",
+    "finding": "MIT scope is the newly authored guide, original example and public helper scripts. Player application source, SDKs and third-party material are excluded.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/local-text-demo/index.js",
+    "type": "official-example",
+    "version": "1.0.1",
+    "retrievedAt": "2026-12-26",
+    "sha256": "181ad4cc021b516af4c288475efe8000d7c1ff67a16e410e27270b55a084a573",
+    "status": "retrieved",
+    "finding": "Local Player text example uses zero-based search, stable references and no network.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/local-text-demo/module.json",
+    "type": "official-example",
+    "version": "1.0.1",
+    "retrievedAt": "2026-12-26",
+    "sha256": "d4286585e94408dc98d44066da394584dd0a78ccc4696b031173e935fec29182",
+    "status": "retrieved",
+    "finding": "Strict contract V3 text manifest uses the local entry and explicitly sets caps.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/tools/test_example.cjs",
+    "type": "official-test-helper",
+    "version": null,
+    "retrievedAt": "2026-12-26",
+    "sha256": "541d575aaa46d5fa5f2ef9010f973a132c77efa80a1dc13ab09d8c2b224d6bb0",
+    "status": "local-test-pass",
+    "finding": "Reviewed helper passed 23 assertions in Node 24.22.3 with zero network requests. App/device tests were not run.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/",
+    "type": "official-html",
+    "version": null,
+    "retrievedAt": "2026-12-26",
+    "sha256": "0bf1b8e80da501ec77fddff1bb09123e267e40cc96ea2b8c403a3e1d20d07dc5",
+    "status": "retrieved",
+    "finding": "Standalone Books uses one-based object-envelope search and its own HTTPS host and network limits despite sharing the fetchv2 name.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/",
+    "type": "official-html",
+    "version": "V3 example target host 18",
+    "retrievedAt": "2026-12-26",
+    "sha256": "6cba8606cc0194685f956368150c6fa587005dbbe82ad6f63052739875be52f8",
+    "status": "retrieved",
+    "finding": "Declarative .smod.json request interpreter with GET/POST on declared HTTPS origins and its own paged discovery and bounds.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/",
+    "type": "official-html",
+    "version": null,
+    "retrievedAt": "2026-12-26",
+    "sha256": "e23d031cd08255a35ecec6ec7008ab42b4980b1b7fe13203a1dfaed111a2c897",
+    "status": "retrieved",
+    "finding": "Hosted JSON manifest, catalogue and parameterized resolver. No Player JS networking or paging contract in the linked guide.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/",
+    "type": "official-html",
+    "version": null,
+    "retrievedAt": "2026-12-26",
+    "sha256": "5a60deb35d6e0a55fbe47902442766170eb75627c30d765694eacbc5f61281c5",
+    "status": "retrieved",
+    "finding": "Declarative connector with app-owned host allowlisting, redirects, retries, cookies, concurrency and response caps.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/LICENSE",
+    "type": "official-license",
+    "version": "2026",
+    "retrievedAt": "2026-12-26",
+    "sha256": "a997efd175dfcdb60eb4edc9c214c9ca36d2b30bf03d807263e74928cbadde04",
+    "status": "retrieved",
+    "finding": "MIT license for original Aroki guide material.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/bridge-follow-redirects-verification.json",
+    "type": "historical-project-receipt",
+    "version": "Player 9.0.112+292 / diagnostic 0.1.0-beta.6",
+    "retrievedAt": "2026-12-26",
+    "sha256": "d3394a8a985eece6d0e80fc354f3f78266e3db57e7fd32e04e835616857635d0",
+    "status": "local-source-reviewed",
+    "finding": "Historical device report says followRedirects:true plus json() worked on case 09. text() in case 10 stayed empty with HTTP 200 and 1,240 reported bytes.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/reanime-native-probe-verification.json",
+    "type": "historical-project-receipt",
+    "version": "Re:ANIME 0.1.0-beta.5/6",
+    "retrievedAt": "2026-12-26",
+    "sha256": "eb87decb3a1fbe2193d0f071324e69f7123e0eacaacd2dbb140764eb253d3956",
+    "status": "local-source-reviewed",
+    "finding": "History records timers unavailable and zero HTTP result for beta.5. Native I/O cancellation was not provided by the module.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/reanime-live-discovery-verification.json",
+    "type": "historical-project-receipt",
+    "version": "Re:ANIME 0.1.0-beta.6/7",
+    "retrievedAt": "2026-12-26",
+    "sha256": "2c1dcf2943f15482915156244ab12ace163e1b7b2a13a7d20d77d94abceeee0d",
+    "status": "local-source-reviewed",
+    "finding": "Historical manual beta.6 Home showed actual catalogue cards. Beta.7 native automatic Home, search, details and playback were unverified in this receipt.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/reanime-transport-verification.json",
+    "type": "historical-project-receipt",
+    "version": "Re:ANIME 0.1.0-beta.2/3",
+    "retrievedAt": "2026-12-26",
+    "sha256": "e91e538950320b3896969c01685b9496b6e80b4e2a0fe3b39f08bd03d503f1bd",
+    "status": "local-source-reviewed",
+    "finding": "History records status 200 / 6,592 bytes / text/html with MISSING_MAIN and limited runtime global observations.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/shared-home.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "a782bc58df4b9c9a7d8eab19a59bea7b3831770e2792f71e7c57d29d81b20551",
+    "status": "local-source-reviewed",
+    "finding": "Bounded preview/cache and exact-repeat guard. Controlled partial overlap passed.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/offset-feed.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "4a55a2a4d76685d778a4e8b80427cd8fe058262b1c54cd7ffdf08596017aebef",
+    "status": "local-source-reviewed",
+    "finding": "Validates echoed offset, exact total and expected window size with finite Player page inputs.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-discovery-transport.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "fcd09caef002466109daac994e3a7180a7478bd25cdddba0e5eca1b01120121e",
+    "status": "local-source-reviewed",
+    "finding": "Historical guarded transport has a timer-dependent stop and no native cancellation.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-live-discovery-runtime.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "a780526b10bd637eb8f1adc66b86f5feb0cc9307081906e5767893ee3d81971f",
+    "status": "local-source-reviewed",
+    "finding": "Later historical runtime works without mandatory timer globals and admits one in-flight request per context.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-cz-native-catalogue.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "ad577c1939f37395d8b722bcf9d3e7a3486c29d722b562538b9e43fa015ee32f",
+    "status": "local-source-reviewed",
+    "finding": "Parses current provider metadata, total and row count for requested offsets and genres.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-cz-catalogue-pagination.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "781bb58870ee91a9a7b7dbcb3d190a8aaec6cf22d2f6d6c6b4c9008da34a8f61",
+    "status": "local-source-reviewed",
+    "finding": "Current candidate guards partial overlaps, total change and late responses. No provider revision/offset echo or explicit bound for accepted state.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/tests/reanime-cz-discovery-refresh.test.mjs",
+    "type": "project-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "05bf540ebf5c5eda3300f34c13b507953120e001911cf85642b57801ec5907dd",
+    "status": "local-source-reviewed",
+    "finding": "Candidate tests exercised overlap, unchanged package identity, exhaustion, concurrency, retries and stale results using fixtures.",
+    "license": null
+  },
+  {
+    "url": "workspace:/workspace/work/Synthetiq-Ascendancy/src/video/partner-adapter.mjs",
+    "type": "project-worktree-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231 + local changes",
+    "retrievedAt": "2026-12-26",
+    "sha256": "e460923f204b0ce07bb9ce3758a08d5f43f66ca3fdd8e5c8142664ab0bb970d6",
+    "status": "local-source-reviewed",
+    "finding": "Worktree uses a reported-byte check, 60-second cache and redirect-follow JSON reader. Synthetic missing status, byte count and unknown final URL were accepted.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Kinetiq-iOS/blob/c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97/Kinetiq/Features/Modules/ModuleRuntime.swift",
+    "type": "companion-source",
+    "version": "c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97",
+    "retrievedAt": "2026-12-26",
+    "sha256": "f69144c3b9acc7cd4ae12c4f1fd9be841975f7b5dd6a8192ff002ee182afdc89",
+    "status": "local-source-reviewed",
+    "finding": "JavaScriptCore runtime bootstrap, ephemeral URLSession, native gate, Kinetiq-specific fetchv2 adapter and separate handler deadlines.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Kinetiq-iOS/blob/c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97/Kinetiq/Features/Modules/ModuleDiscoverySupport.swift",
+    "type": "companion-source",
+    "version": "c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97",
+    "retrievedAt": "2026-12-26",
+    "sha256": "5b60e714210228e9889ca99e487313c3d608165936f56e6db809608e6bb9ebab",
+    "status": "local-source-reviewed",
+    "finding": "Kinetiq discovery decoder shapes, mode:feed, caps and normalized one-based feed numbers.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Kinetiq-iOS/blob/c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97/Kinetiq/Features/Modules/ModuleDiscoveryViews.swift",
+    "type": "companion-source",
+    "version": "c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97",
+    "retrievedAt": "2026-12-26",
+    "sha256": "eaf716d5fd8e223b0fb13ac452777e35c72883f23654abf3724842484d34c01b",
+    "status": "local-source-reviewed",
+    "finding": "Views invoke discovery handlers, deduplicate results and stop at 20 pages.",
+    "license": null
+  }
+]

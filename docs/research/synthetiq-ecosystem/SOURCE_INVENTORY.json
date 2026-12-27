@@ -1,0 +1,5144 @@
+{
+  "schemaVersion": 1,
+  "tracks": [
+    {
+      "file": "sources-contract.json",
+      "records": 23,
+      "sha256": "8e7acef1a4f857e643ef6bdd14e76e1178e7069c454229c73747a03ee9e24c24"
+    },
+    {
+      "file": "sources-documentation.json",
+      "records": 87,
+      "sha256": "df76db2f84f60262a75e1543d49d526796556b22e54f73cc3d111a95d984911e"
+    },
+    {
+      "file": "sources-playback.json",
+      "records": 36,
+      "sha256": "231e77cfa4b3771854ffb53cec927f7b84c798968c21958f1047db86c2ea253c"
+    },
+    {
+      "file": "sources-project.json",
+      "records": 36,
+      "sha256": "d00cc06c345bf031c117550cbc402288fcff3e25abf4c5f3108041531c6806b8"
+    },
+    {
+      "file": "sources-repository.json",
+      "records": 325,
+      "sha256": "73747084618638accac5b91494e25df8b1bcec2508cf8cc3ca2290b709aef4fb"
+    },
+    {
+      "file": "sources-runtime.json",
+      "records": 26,
+      "sha256": "1b832a1e3ce2d48125a56ef85adc33c3bdea7d3bfe64f096325e2ce8ca99763d"
+    }
+  ],
+  "uniqueResourceCount": 488,
+  "observationCount": 533,
+  "resources": [
+    {
+      "url": "/dev/shm/omniscience-playback/bridge-targeted.tap",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 31,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/dev/shm/omniscience-playback/ffmpeg-7.1.5.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 27,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/dev/shm/omniscience-playback/inline-guide/guide-ffmpeg-7.1.5.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 30,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/dev/shm/omniscience-playback/inline-guide/guide-vm.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 29,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/dev/shm/omniscience-playback/inline-guide/tester.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 28,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/dev/shm/omniscience-playback/motion-grid.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 32,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/artifacts/genesis-v3-private/Archive-Classics-0.1.0-beta.2.zip",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 10,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/artifacts/synthetiq-ascendancy/reanime-0.1.0-beta.17.zip",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 4,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-Modules/docs/CONTENT_PRIORITY.md",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 17,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-Modules/live-forge/evidence/Blender-beta.2-Live-Receipt.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 15,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-Modules/live-forge/evidence/NASA-Live-Receipt.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 16,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-Modules/reference/prism-metadata-v1/manifest.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 14,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-Modules/repository.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 13,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Core/Media/Titan01LSourceContinuity.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 30,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Downloads/KinetiqOfflineDownloads.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 29,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Home/KinetiqReadingModuleRuntime.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 26,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Library/ExternalSubtitleSupport.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 27,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleDiscoverySupport.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 24,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleDiscoveryViews.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 25,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModulePackageManager.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 21,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleRuntime.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 23,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleSourcesView.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 22,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/NativeHLSSubtitleBridge.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 28,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/KinetiqTests/ModuleDiscoveryContractTests.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 31,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/KinetiqTests/OfflineDownloadContractTests.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 32,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/docs/codex/BUILD29_REMEDIATION.md",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 33,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/docs/codex/evidence/build29-successor/NATIVE_PREFLIGHT.log",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 35,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-R02/docs/codex/evidence/build29-successor/PORTABLE.log",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 34,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Kinetiq-iOS/Kinetiq/Features/Modules/ModuleRuntime.swift",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 19,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Ascendancy/bundles/Synthetiq-Modules-2-Bundle-23.zip",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 2,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Ascendancy/catalog/bridge-follow-redirects-verification.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 7,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Ascendancy/catalog/player-format-diagnostic-device-acceptance.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 6,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Ascendancy/catalog/reanime-discovery-beta17-verification.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 5,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Ascendancy/modules/reanime-0.1.0-beta.15.zip",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 3,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Modules-2/docs/ARCHIVE-CLASSICS.md",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 9,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "/workspace/work/Synthetiq-Modules-2/repository.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 8,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "catalog/bridge-follow-redirects-verification.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 23,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "catalog/bridge-native-json-integration-verification.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 24,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "catalog/player-format-diagnostic-device-acceptance.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 21,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "catalog/reanime-delivery-origin-verification.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 26,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "catalog/reanime-playback-format-controls.json",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 25,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "docs/ascendancy-owned-playback-control.md",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 15,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "docs/bridge-dynamic-response-acceptance.md",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 22,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 21,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 23,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources/git/trees/24f1bfa6999606951a2b10d53592303ade210a2d?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 22,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 24,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AROKI-Connectors",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 25,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AROKI-Connectors/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 27,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AROKI-Connectors/git/trees/76687ddcc02d6256f231725e38b236e9eebe0107?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 26,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AROKI-Connectors/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 28,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AnyGo-Sources",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 33,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AnyGo-Sources/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 35,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AnyGo-Sources/git/trees/30e9bac2cba6213504563a7cc62bc644e6e5eca7?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 34,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/AnyGo-Sources/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 36,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Module-Testing-PL",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 13,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Module-Testing-PL/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 15,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Module-Testing-PL/git/trees/47bd370e930b8c87dc47f7399195c1ecb432787e?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 14,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Module-Testing-PL/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 16,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 37,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 39,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public/git/trees/874d23b245f6b79c62da93dab84c2d4e04237d06?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 38,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 40,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Synthetiq-Modules",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 9,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Synthetiq-Modules/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 11,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Synthetiq-Modules/git/trees/b333ff1d3900cc1acdb4aad32455e64a96e4184e?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 10,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Synthetiq-Modules/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 12,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 17,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 19,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4/git/trees/b5ea0371abfe37adbb95028c5857b9dfc88d1809?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 18,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 20,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-AR",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 29,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-AR/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 31,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-AR/git/trees/199d1847b5b73337f6822006f2e49f2bf2cc4b48?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 30,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/Testing-Modules-AR/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 32,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/synthetiq-module-tester",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 41,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/synthetiq-module-tester/commits?per_page=5",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 43,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/synthetiq-module-tester/git/trees/b4686e8c592a1e73eb0c940f4cc7730bf745dac3?recursive=1",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 42,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/kas021/synthetiq-module-tester/releases?per_page=3",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 44,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/140fd653aed8cad774f991ba083e2d01e86420c7",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 33,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 22,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://ffmpeg.org/pipermail/ffmpeg-cvslog/2025-August/149746.html",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 35,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://ffmpeg.org/pipermail/ffmpeg-devel/2024-November/335634.html",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 34,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Kinetiq-iOS/blob/c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97/Kinetiq/Features/Modules/ModuleDiscoverySupport.swift",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 24,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Kinetiq-iOS/blob/c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97/Kinetiq/Features/Modules/ModuleDiscoveryViews.swift",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 25,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Kinetiq-iOS/blob/c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97/Kinetiq/Features/Modules/ModuleRuntime.swift",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 23,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Kinetiq-iOS/tree/main",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 18,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Kinetiq-iOS/tree/renaissance/r02-creative",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 20,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/bridge-follow-redirects-verification.json",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 11,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/reanime-live-discovery-verification.json",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 13,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/reanime-native-probe-verification.json",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 12,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/catalog/reanime-transport-verification.json",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 14,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/offset-feed.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 16,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-cz-catalogue-pagination.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 20,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-cz-native-catalogue.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 19,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-discovery-transport.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 17,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/reanime-live-discovery-runtime.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 18,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/src/anime/shared-home.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 15,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Haimiya612/Synthetiq-Modules-2/blob/a08eef8459b2de059b2a5bdf426581b429f20231/tests/reanime-cz-discovery-refresh.test.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 21,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Synthetiq-HQ/synthetiq-manga-sources",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 3,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/AROKI-Connectors",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 4,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/AnyGo-Sources",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 6,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Module-Testing-PL",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 1,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Shionami-Modules-Public",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 7,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Synthetiq-Modules",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 0,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.12/Synthetiq-Anime-1.0.5-beta.12.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 320,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Testing-Modules-1-2-3-4",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 2,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Testing-Modules-1-2-3-4/releases/download/bundle-4/Testing-Modules-1-2-3-4-Bundle-4.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 323,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Testing-Modules-1-2-3-4/releases/download/module-franime-hermes-v1-v1.0.0-beta.3/FRAnimeHermes-1.0.0-beta.3.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 322,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Testing-Modules-1-2-3-4/releases/download/module-franime-v1-v1.0.0-beta.5/FRAnimeCodex-1.0.0-beta.5.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 321,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/Testing-Modules-AR",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 5,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/synthetiq-module-tester",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 23,
+          "status": "ANALYZED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 8,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/synthetiq-module-tester/blob/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/bin/synthetiq-module-tester.js",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 11,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kas021/synthetiq-module-tester/blob/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/lib/inspect.js",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 12,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/e8051e01cf502c3b9b4ac025197d5e0bc6165a00/catalog/unified.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 12,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/e8051e01cf502c3b9b4ac025197d5e0bc6165a00/repository.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 11,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json",
+      "observations": [
+        {
+          "track": "sources-project.json",
+          "record": 1,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/.github/workflows/module-validation.yml",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 91,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/MODULE_CERTIFICATION.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 88,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 82,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/AUTHORING.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 84,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/FORMAT.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 83,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/OPEN_SOURCE_MODULES.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 87,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/SECURITY.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 86,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/TESTING.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 85,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/index.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 89,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/anarchist-library/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 264,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/anime-sama/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 253,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/aniverse/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 254,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/aquamanga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 241,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/asura-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 221,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/atsu/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 194,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/attack-on-titan/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 220,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/audioaz/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 100,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/azora-manga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 290,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/baka-tsuki/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 286,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/beginning-after-the-end/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 202,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/black-clover/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 200,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/bleach/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 318,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/blue-lock/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 224,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/bookaudiobooks/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 269,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/books-owned-pi-qa/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 193,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/ccel/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 266,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/chikari/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 234,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/classicshorts/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 280,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/colorizedmanga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 235,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/comicfury/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 212,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/comicgrowl/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 210,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/dbmultiverse/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 211,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/demonicscans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 239,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/dreamscan/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 312,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/dynasty-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 244,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/fanfox/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 260,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/flame-comics/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 294,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/freeclassicaudiobooks/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 149,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/freeclassicaudiobooks/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 101,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/fulllengthaudiobooks/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 268,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/gachiakuta/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 204,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/goldenaudiobooks/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 232,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/grabber-zone/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 208,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/gutenberg/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 261,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/haikyuu/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 205,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/hayalistic/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 299,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/hot-audiobooks/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 233,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/ichi-the-witch/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 222,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/in-manga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 304,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/inkora/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 237,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-magazines/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 267,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-open-texts/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 98,
+          "status": "BLOCKED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-open-texts/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 97,
+          "status": "BLOCKED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-publications/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 197,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/fixtures/expected.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 148,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/icon.png",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 147,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 146,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 145,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/juinjutsu/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 297,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/jujutsu-kaisen/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 319,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/kagurabachi/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 201,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/kingdom/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 226,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/komikcast/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 310,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lagoon-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 316,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/leercapitulo/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 311,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lelmanga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 301,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/librivox/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 231,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lightnovelheaven/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 284,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/livius/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 282,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lnori/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 213,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/madara-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 315,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/magus-manga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 314,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manga-scantrad/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 292,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaball/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 219,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaberri/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 255,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangacherri/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 251,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaclub/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 308,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangade/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 257,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangadex-es/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 236,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangadoom/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 259,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangafire/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 196,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangafreak/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 248,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangahere/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 274,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangak/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 256,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangakatana/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 198,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangamikan/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 249,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangapill/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 252,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaread/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 240,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangarw/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 303,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangasushi/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 242,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaswan/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 307,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangatown/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 250,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaverse/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 295,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaworld/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 216,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manhuabuddy/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 258,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manhuapan/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 309,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manhuaplus/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 243,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mgeko/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 247,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mgread/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 199,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelcool/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 270,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelfire/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 214,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelfrance/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 227,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelneko-light/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 229,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelneko-web/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 228,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/oceanofpdf/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 230,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/one-punch-man/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 225,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/onepiece-manga-online/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 218,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/onma/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 289,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/openlibrary/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 276,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/openmanga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 298,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/oriyami/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 246,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/poseidon-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 215,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/presidency-project/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 279,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/pulpmags/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 277,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/readmanga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 245,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/readnovelfull/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 271,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/sakamoto-days/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 223,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/scan-vf/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 287,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/scp-wiki/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 272,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/snafu/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 207,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/solo-leveling/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 203,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/sushiscan/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 275,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/synthetiq-manga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 195,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/tcb-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 288,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/team-x/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 296,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/thunder-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 313,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/toonary/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 306,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/tortuga-ceviri/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 291,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/tritinia-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 317,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/trmanga/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 302,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/truyenqq/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 305,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/unglueit/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 263,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/vortex-scans/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 293,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wanderers-library/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 281,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/webton/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 300,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/webtoons/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 273,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/weeb-central/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 206,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/weebcentral/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 150,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/weebcentral/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 99,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wikibooks/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 265,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wikiquote/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 278,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wikisource/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 262,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wuxiadreams/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 285,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wuxiaworld/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 283,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/xcomic/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 238,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/xkcd/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 209,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/yskcomics/manifest.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 217,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/package.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 90,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/finalize-hashes.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 93,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/module-certifier-mcp.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 153,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/module-tester.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 151,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/source-certifier.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 95,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/source-contract-audit.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 94,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/validate.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 92,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/verify-repository.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 152,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/tests/chapter-ownership.test.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 155,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/tests/modules.test.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 154,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/tests/source-test-policy.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 96,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/.github/workflows/publish-artwork.yml",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 108,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/.github/workflows/publish-connector.yml",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 107,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/.github/workflows/validate-connector.yml",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 106,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 102,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/artwork.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 104,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anikage/releases/11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 179,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anikoto/releases/8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 178,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anime-sama-expansion/releases/8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 185,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/animegg/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 180,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/animeunity-it/releases/14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 190,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/animeworld-it/releases/6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 188,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anipm/releases/49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 186,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/aniworld-expansion/releases/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 184,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/kickassanime/releases/b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 187,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/onepace/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 105,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/onepace/releases/2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 159,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/synthetiq-anime-direct/releases/71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 160,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/synthetiq-anime-testing/releases/b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 183,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/synthetiq-one/releases/1541c90971a4923959d6fa052fa17d68e6f9dcbcc0ef7a0f4b5606ef5d251a5f/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 182,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/toontales/releases/ee95132cb0c1f1c67e50f20a0a8dcdb56c79065cf184867877ca10f819e4eb01/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 189,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/update-flow-test/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 181,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/docs/WINDOWS_CONNECTOR_WORKFLOW.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 109,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/index.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 103,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/scripts/check_minimum_raise.py",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 157,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/scripts/test_check_minimum_raise.py",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 110,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/scripts/validate-unsigned-connector.py",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 156,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/tests/anikage/SubtitleCheck.swift",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 158,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AnyGo-Packs/75160641873baf5185fd3bb42695fc98fac77727/source/clip-db.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 324,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 118,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/index.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 119,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/sources/synthetiq-one.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 120,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/tests/catalogue.test.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 121,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/DUAL_VERSION_MODULE_MAINTENANCE_20261111.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 66,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 57,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/SHA256SUMS",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 141,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/beta-261/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 59,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/beta-261/repository.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 60,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/catalogue.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 140,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/docs/V9_IMPORT_COMPATIBILITY_20261018.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 176,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/modules/Fallback-Test-AniPM-1.0.0-beta.1.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 139,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 58,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/scripts/dual_module_package.test.cjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 65,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/scripts/v9_compatibility.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 64,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/scripts/verify_repository.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 63,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/sources/qa-fallback-anipm-v1/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 68,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/sources/qa-fallback-anipm-v1/module.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 67,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/v9/live/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 61,
+          "status": "BLOCKED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/v9/live/repository.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 62,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 122,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/anime/morevna/1.0.0.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 173,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/experimental/reader/1.0.0.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 174,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/fonts/LICENSES.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 175,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/index.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 129,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/preferences.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 130,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/examples.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 128,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/importable-49.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 126,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/importable-50.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 127,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/importable.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 125,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/updates-62.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 124,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/updates.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 123,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/aroki.anikage.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 162,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/aroki.flux.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 167,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/aroki.kaa.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 170,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.atsu.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 168,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.mangakatana.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 164,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.mw.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 169,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.synmanga.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 163,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.webtoon.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 165,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.weebcentral.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 166,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/player.anime.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 171,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/player.justanime.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 172,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/99c6382d8d7d4b28d07f71981b0aa56986a85cb7/README.md",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 21,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/99c6382d8d7d4b28d07f71981b0aa56986a85cb7/registry/updates.json",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 22,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/main/registry/updates.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 45,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/.github/workflows/publish.yml",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 50,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 46,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/SHA256SUMS",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 49,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/catalogue.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 48,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/docs/MODULE_QUALITY_CHECKLIST.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 53,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/modules/Synthetiq-Anime-1.0.5-beta.12.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 138,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/repository.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 47,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/scripts/build_repository.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 52,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/scripts/public_release_guard.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 51,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/sources/weebcentral-v2/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 177,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/sources/weebcentral-v2/module.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 54,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/v9/live/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 55,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/v9/live/repository.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 56,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/.github/workflows/publish.yml",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 73,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 69,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/SHA256SUMS",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 72,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/bundles/Testing-Modules-1-2-3-4-Bundle-4.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 142,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/catalogue.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 71,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/dist/FRAnimeCodex-1.0.0-beta.5.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 143,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 75,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/module.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 74,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/test-report.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 76,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/dist/FRAnimeHermes-1.0.0-beta.3.zip",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 144,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/index.js",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 78,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/module.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 77,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/test-report.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 79,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/repository.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 70,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/scripts/build_bundle.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 80,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/scripts/build_repository.mjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 81,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/LICENSE",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 112,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 111,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/anime-sama-expansion/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 192,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/aniworld-expansion/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 114,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/synthetiq-anime-direct/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 161,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/synthetiq-anime-testing/connector.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 191,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/docs/discovery-and-restoration-2026-09-13.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 117,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/index.json",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 113,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/tests/DiscoveryProbe.swift",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 116,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/tests/collection.test.cjs",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 115,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/LICENSE",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 17,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 132,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/README.md",
+      "observations": [
+        {
+          "track": "sources-repository.json",
+          "record": 131,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/bin/synthetiq-module-tester.js",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 16,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 135,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/lib/inspect.js",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 15,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 136,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/package-lock.json",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 19,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 134,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/package.json",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 18,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 133,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/test/inspect.test.js",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 20,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-repository.json",
+          "record": 137,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 5,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/app-help",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 85,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/apple-touch-icon.png",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 24,
+          "status": "OUT_OF_SCOPE"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/aroki",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 86,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/assets/account-google-public-20261124-05b508c6d1fb/index-BY7-0ZJF.css",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 25,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/assets/account-google-public-20261124-05b508c6d1fb/index-Bx9dt9iJ.js",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 26,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 9,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 1,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 6,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/AI_PROMPT.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 27,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/LICENSE",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 28,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/README.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 29,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/VerifyAndroid.java",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 30,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/index.js",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 31,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/make-example.mjs",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 32,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/repository/",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 81,
+          "status": "BLOCKED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/repository/LICENSE",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 33,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/repository/index.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 34,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/repository/modules/lantern-keeper/icon.png",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 35,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/repository/modules/lantern-keeper/index.js",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 36,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/repository/modules/lantern-keeper/manifest.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 37,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/example/test-example.mjs",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 38,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/books/docs/starter-files.zip",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 39,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/favicon-64.png",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 40,
+          "status": "OUT_OF_SCOPE"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/favicon.svg",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 41,
+          "status": "OUT_OF_SCOPE"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 1,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 0,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 0,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/LICENSE",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 4,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 15,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 2,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/_guide/guide.css",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 6,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/_guide/guide.js",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 7,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/_guide/synthetiq-logo-black-wordmark-512w.png",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 10,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/agent-prompt.md",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 3,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 14,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 11,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 3,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 8,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/example/LICENSE.txt",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 42,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/example/catalogue.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 43,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/example/clock.mp4",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 44,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/example/module.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 45,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/example/resolve-900001-1-1.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 46,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/anigo/starter-files.zip",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 47,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 4,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 9,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/AI_PROMPT.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 48,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/FORMAT_REFERENCE.md",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 12,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 49,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/GUIDE.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 80,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/LICENSE",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 14,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 50,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 10,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/README.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 51,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/VALIDATION.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 52,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/LICENSE",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 53,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/README.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 54,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/build_collection.py",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 55,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/connector.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 56,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/ready-collection/connectors/owned-colour-study.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 57,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/ready-collection/index-unsigned.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 58,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/site/episodes/colour-1/streams.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 59,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/site/media/colour-study.mp4",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 60,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/site/search.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 61,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/site/subtitles/colour-study.vtt",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 62,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/site/titles/colour-study.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 63,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/site/titles/colour-study/episodes.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 64,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/example/test_packaging.py",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 65,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/manifest.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 66,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/navigation.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 67,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/owned-content-example.zip",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 68,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/aroki/version-matrix.json",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 13,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 69,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 10,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 2,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 1,
+          "status": "ANALYZED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 7,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/LICENSE.txt",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 70,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 8,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/README.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 71,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 2,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/api/search.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 72,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/api/title/101.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 73,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/api/video/101/1.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 74,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 5,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/catalogue.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 75,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 4,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/media/motion-grid.en.vtt",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 76,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 7,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/media/motion-grid.mp4",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 77,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 6,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/example/modules/motion-grid.smod.json",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 78,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 3,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/local-text-demo-1.0.1.zip",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 5,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 12,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/downloads/starter-files.zip",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 79,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 9,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/example/README.md",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 13,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/example/local-text-demo/index.js",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 7,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 19,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 3,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/example/local-text-demo/module.json",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 6,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 18,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 4,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/guide.md",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 0,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 11,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 0,
+          "status": "ANALYZED"
+        },
+        {
+          "track": "sources-project.json",
+          "record": 0,
+          "status": "RETRIEVED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 1,
+          "status": "RETRIEVED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/player-guide-20261204.css",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 8,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/player-guide-20261204.js",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 2,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 9,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/tools/package_example.py",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 16,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/modules/tools/test_example.cjs",
+      "observations": [
+        {
+          "track": "sources-contract.json",
+          "record": 8,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-documentation.json",
+          "record": 17,
+          "status": "VERIFIED"
+        },
+        {
+          "track": "sources-runtime.json",
+          "record": 5,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/products",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 84,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/robots.txt",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 82,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://synthetiq.uk/sitemap.xml",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 83,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6585",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 21,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8216",
+      "observations": [
+        {
+          "track": "sources-documentation.json",
+          "record": 20,
+          "status": "REVIEWED"
+        },
+        {
+          "track": "sources-playback.json",
+          "record": 10,
+          "status": "REVIEWED"
+        }
+      ]
+    },
+    {
+      "url": "scripts/package-media.py",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 16,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "scripts/playback-smoke.py",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 13,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "scripts/test-playback-smoke.py",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 14,
+          "status": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "url": "scripts/test-serve-packaged.py",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 17,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "scripts/test-staged-origin.py",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 18,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "src/video/packaged-route.mjs",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 19,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "src/video/playback-bridge.mjs",
+      "observations": [
+        {
+          "track": "sources-playback.json",
+          "record": 20,
+          "status": "ANALYZED"
+        }
+      ]
+    },
+    {
+      "url": "workspace:/workspace/work/Synthetiq-Ascendancy/src/video/partner-adapter.mjs",
+      "observations": [
+        {
+          "track": "sources-runtime.json",
+          "record": 22,
+          "status": "REVIEWED"
+        }
+      ]
+    }
+  ]
+}

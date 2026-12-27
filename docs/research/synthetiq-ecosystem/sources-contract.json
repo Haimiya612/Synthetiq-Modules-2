@@ -1,0 +1,232 @@
+[
+  {
+    "url": "https://synthetiq.uk/modules/guide.md",
+    "type": "guide_markdown",
+    "version": "Player V9/V9.1 documentation, source 6fa31c5c",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Complete 361-line guide. Strict V2 and V3/V4 fields, four Player content types, required handlers, optional capabilities, and original V3 HLS fixture. No standalone Player schema or exact app source linked.",
+    "license": "MIT for newly authored guide. CC0-1.0 for the new example code and synthetic test pattern instructions"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/",
+    "type": "guide_html",
+    "version": "Player V9/V9.1 documentation, source 6fa31c5c",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "fc04a0a5022e4954541f822f17604d055c7a4043de0980d42def692e5a7f255c",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Live builder markup lists video, image, text and live. Browser execution produced all four prompts. Zero requests were triggered by inputs after the page loaded.",
+    "license": "MIT for newly authored guide"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/player-guide-20261204.js",
+    "type": "prompt_builder_javascript",
+    "version": "20261204 asset name",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "293744c1cfd5b05297cf3a0f85afcbacce1715b1744bbcdc56e8a9221274cc02",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Lines 18–68 define the options, URL checking and prompt assembly. Lines 71–88 register dynamic updates and clipboard fallback. Exact source was inspected and the live UI verified.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/agent-prompt.md",
+    "type": "authored_prompt_markdown",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "a6850bc0f06f5199b521944c08085b4757cb8eee9488c21b8e46467029f46e0a",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Separate downloadable brief lists music rather than a Live TV selector, and explicitly supplies V3/V4, identity and release-track instructions.",
+    "license": "MIT under public guide scope"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/LICENSE",
+    "type": "license",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "9bd580870e14b7b7a65f724f44e8aaf892eb32e64f79965e8d3f99fcf7f8e911",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Scoped MIT grant for the guide, original example and public helper scripts, excluding Player source, SDKs and third-party material.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/local-text-demo-1.0.1.zip",
+    "type": "official_example_zip",
+    "version": "1.0.1 / Player contract 3",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "34f4393c9b83b920a5bd3a4d811f06a04779092077ba60c8d6399a3e81b9cd2a",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "CRC and pinned tester PASS. Archive contains only the text demo entry and manifest. Both members match separately served bytes.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/local-text-demo/module.json",
+    "type": "example_manifest",
+    "version": "1.0.1 / Player contract 3",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "d4286585e94408dc98d44066da394584dd0a78ccc4696b031173e935fec29182",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Exact V3 text manifest instance with all strict fields, identity data, beta track and caps. Example URL is an identity namespace.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/example/local-text-demo/index.js",
+    "type": "example_entry_javascript",
+    "version": "1.0.1 / Player contract 3",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "181ad4cc021b516af4c288475efe8000d7c1ff67a16e410e27270b55a084a573",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Four individual globalThis text handlers. Zero-based page index 1 returns an empty array, invalid references throw, and the fixed chapter text makes zero requests.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/tools/test_example.cjs",
+    "type": "example_runtime_test",
+    "version": "Player text demo 1.0.1",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "541d575aaa46d5fa5f2ef9010f973a132c77efa80a1dc13ab09d8c2b224d6bb0",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Reviewed and run on Node v24.22.3. Public script reported 23 assertions, zero requests, appRuntime NOT_RUN and deviceAcceptance NOT_RUN.",
+    "license": "MIT under public helper script scope"
+  },
+  {
+    "url": "https://synthetiq.uk/books/docs/",
+    "type": "family_guide_html",
+    "version": "Books contract 1 / iOS 2.5.55 (65) / Android 2.5.55-dev (20555)",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "0bf1b8e80da501ec77fddff1bb09123e267e40cc96ea2b8c403a3e1d20d07dc5",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Loose repository files with a schema-1 index, one-based object-enveloped search, globalThis.SynthetiqModule, and four content-specific handler sets.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/",
+    "type": "family_guide_html",
+    "version": "synthetiq-downloads/content-module/3 / Motion Grid host 18",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "6cba8606cc0194685f956368150c6fa587005dbbe82ad6f63052739875be52f8",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Declarative .smod.json modules and catalogue, typed references, operation capabilities and host-side media admission.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/anigo/",
+    "type": "family_guide_html",
+    "version": "AniGo 1.0.11 (12) / catalogue schema 2",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "e23d031cd08255a35ecec6ec7008ab42b4980b1b7fe13203a1dfaed111a2c897",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Remote source manifest, measured clip catalogue and JSON URL resolver. Install the manifest URL in Media settings.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/FORMAT_REFERENCE.md",
+    "type": "family_format_markdown",
+    "version": "Aroki schema 1",
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "474abb035535e3e63db2d6e60fd80d8c9b7177cafabc3a6ef07bf6d6fbc4f49c",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Closed vocabulary, configurable request/response field mapping and signed or explicit unsigned collection envelopes. The reference explicitly disclaims stand-alone JSON Schema status.",
+    "license": "MIT under Aroki guide scope"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/version-matrix.json",
+    "type": "feature_version_matrix",
+    "version": "Aroki iOS 2.1.36 / dev 2.1.37",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "10f333cbe5c38ffa7a864b71ed04db7413723d6b26b2a6bf70f1aa4f7e660938",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Source-derived recognized connector feature floors are distinct from per-feature execution and device evidence.",
+    "license": "MIT under Aroki navigation and evidence metadata scope"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/aroki/LICENSE",
+    "type": "license",
+    "version": null,
+    "retrievedAt": "2026-12-26T19:15:48Z",
+    "sha256": "a997efd175dfcdb60eb4edc9c214c9ca36d2b30bf03d807263e74928cbadde04",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Scoped MIT terms for newly authored Aroki guide, prompt and navigation or evidence metadata.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/lib/inspect.js",
+    "type": "inspector_source",
+    "version": "0.1.0 / b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:21:03Z",
+    "sha256": "96a0746ae2c68598af53acf18c93cf68621e9899f387e29b1f33d733ab7f3355",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Static ZIP and regex export checks. V2 rejection, permissive unchecked strict fields and missing optional gates, and incorrect music handler map confirmed with harmless fixtures.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/bin/synthetiq-module-tester.js",
+    "type": "inspector_cli",
+    "version": "0.1.0 / b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:21:03Z",
+    "sha256": "eeaf01cce4c486cbc0b5be163ccacd23153cb225ecfd15e1a806d1bcc1fd970d",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "CLI accepts ZIP plus --json. Uses status for exit code and leaves playback unverified.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/LICENSE",
+    "type": "license",
+    "version": "0.1.0 / b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:21:03Z",
+    "sha256": "e373acd213638187aff36203ab56016a015338bc9b1acde2da35f155675900ce",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "MIT license for the pinned public inspector.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/package.json",
+    "type": "inspector_package",
+    "version": "0.1.0 / b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:21:24Z",
+    "sha256": "5e457f4bc8be509925b2c55b7b732dbcbdb30cf78a0669669720081601fb3be2",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Inspector v0.1.0 declares CommonJS, MIT license and an adm-zip dependency.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/package-lock.json",
+    "type": "inspector_dependency_lock",
+    "version": "0.1.0 / b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:21:24Z",
+    "sha256": "fa5b63f67a00635d7ad6046186f74b4d41f637d8e34f86cec2a292fd29c6a462",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Resolved adm-zip 0.6.0. Pinned package tested with Node v24.22.3.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/test/inspect.test.js",
+    "type": "inspector_regression_source",
+    "version": "0.1.0 / b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:21:24Z",
+    "sha256": "7fbee89e45f69b3ae0313a70ca0609139f8c34e8c811c92a5e1bf107d4f80158",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Three published tests PASS. Valid-video test uses a minimal manifest without guide-required V3 identity fields and caps.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/99c6382d8d7d4b28d07f71981b0aa56986a85cb7/README.md",
+    "type": "profile_authoring_readme",
+    "version": "99c6382d8d7d4b28d07f71981b0aa56986a85cb7",
+    "retrievedAt": "2026-12-26T19:21:24Z",
+    "sha256": "a7de33dc779107f4e12bbb17762765b9a8745bf819a20f4aaf6682c07ff7b64b",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Build 39+ manual import, build 40+ Add modules flow, and connection data checked against native supported profiles.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/99c6382d8d7d4b28d07f71981b0aa56986a85cb7/registry/updates.json",
+    "type": "profile_registry",
+    "version": "99c6382d8d7d4b28d07f71981b0aa56986a85cb7",
+    "retrievedAt": "2026-12-26T19:21:24Z",
+    "sha256": "39fcdd0f78a20e103d9b004d769c9be26e8fd0c79316918b10d20db9a7ef9e91",
+    "status": "HTTP_200_REVIEWED",
+    "finding": "Exact pinned updates envelope with shionami/connections-1 and native engine profile versions.",
+    "license": null
+  }
+]

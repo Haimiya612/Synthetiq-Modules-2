@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27T00:47:42Z",
+  "sourceRevision": "a08eef8459b2de059b2a5bdf426581b429f20231",
+  "scope": "local original/synthetic fixture media only; not a provider source, Synthetiq Player import, or native playback acceptance",
+  "decoder": {
+    "version": "FFmpeg 8.0",
+    "builtWithTLS": true,
+    "upstreamSourceArchiveNamedRevision": "140fd653aed8cad774f991ba083e2d01e86420c7",
+    "sourceArchiveGitMetadata": "NOT AVAILABLE; extracted directory has no .git metadata",
+    "sourceArchiveSha256": "5c4a9e51e706b8deba835f02ea70e1e1101187f601adae72b36ec2b17b6f15be",
+    "ffmpegSha256": "f244ab9814ab078b36ded33e1991d9df6a37e4cf625e291fc049920d500f7d99"
+  },
+  "results": {
+    "packageFixture": "PASS",
+    "servePackagedOverVerifiedTLS": "PASS",
+    "stagedNginxOriginOverVerifiedTLS": "PASS",
+    "rangeHeadAndConcurrentRanges": "PASS",
+    "manifestAndAssetHashes": "PASS",
+    "captionAndRoutes": "PASS",
+    "corruptionAndExternalPlaylistRejection": "PASS",
+    "decodeEOF": {
+      "status": "PASS",
+      "frames": 192,
+      "audioSamples": 385024
+    },
+    "seek5SecondsDecode2Seconds": {
+      "status": "PASS",
+      "frames": 48,
+      "audioSamples": 96000
+    },
+    "languages": [
+      "sub",
+      "dub"
+    ],
+    "formats": [
+      "mp4",
+      "fmp4-hls"
+    ],
+    "failures": []
+  },
+  "limitations": [
+    "The media consists of locally generated fixtures, not a provider-authorized title or episode.",
+    "FFmpeg decoding does not prove Synthetiq Player import, native AVPlayer support, or device acceptance.",
+    "No provider media URLs were requested."
+  ],
+  "sourceBaseRevision": "a08eef8459b2de059b2a5bdf426581b429f20231",
+  "worktreeStateAtTest": "dirty; the exact candidate package SHA or named local test scripts identify tested bytes"
+}

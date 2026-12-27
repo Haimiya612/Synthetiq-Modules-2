@@ -1,0 +1,392 @@
+[
+  {
+    "url": "https://synthetiq.uk/modules/guide.md",
+    "type": "official-player-guide-markdown",
+    "version": "Player V9/V9.1; cited source 6fa31c5c",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd",
+    "status": "ANALYZED",
+    "finding": "Complete Markdown documents structured HLS/MP4 output, independent playback and caption headers, TS and fMP4 init maps, range handling, expiry and separate acceptance stages.",
+    "license": "CC0-1.0 applies to inline original fixture example code and synthetic test instructions"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/",
+    "type": "official-downloads-guide-html",
+    "version": "v3; fixture host 18",
+    "retrievedAt": "2026-12-26T19:15:24Z",
+    "sha256": "6cba8606cc0194685f956368150c6fa587005dbbe82ad6f63052739875be52f8",
+    "status": "ANALYZED",
+    "finding": "Data-only HTTPS .smod.json definitions, file/VOD HLS admission, catalogue version and hash, origin/time/size/alternative constraints and separate native download/transfer tests.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/README.md",
+    "type": "official-downloads-fixture-documentation",
+    "version": "Motion Grid 1.0.0; host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "a6cd7ae147389b70c80601e7993c73c18efd30490c55b1b98fad87805b02d79e",
+    "status": "REVIEWED",
+    "finding": "2-second H.264/AAC and VTT source; maintainer attributes local shared-interpreter checks to bounded loopback and leaves native transfer and offline playback open.",
+    "license": null
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/modules/motion-grid.smod.json",
+    "type": "official-downloads-v3-fixture",
+    "version": "Motion Grid 1.0.0; host 18",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "28d2eebbb1883efd232c591275c3f12eefe1934ad2d293f347dc308394034486",
+    "status": "VERIFIED",
+    "finding": "One MP4 alternative, SUB-specific VTT mapping, episode identity match, exact definition hash agrees with catalogue.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/catalogue.json",
+    "type": "official-downloads-catalogue-fixture",
+    "version": "Motion Grid 1.0.0; host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "103394e37816b47bb41ec88bdd57443c3e76fcca0fe6686ca2d50de6b0f21a8d",
+    "status": "VERIFIED",
+    "finding": "Catalogue module entry and exact SHA-256 confirmed over loopback HTTP.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/api/video/101/1.json",
+    "type": "official-downloads-resolver-fixture",
+    "version": "Motion Grid 1.0.0; host 18",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "09a977e07acbcb1b9ad77798ffbba6c7797dfe9e604a843e08373c7130e6a834",
+    "status": "REVIEWED",
+    "finding": "Synthetic resolution supplies the episode number and same-origin direct file and English caption paths.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/media/motion-grid.mp4",
+    "type": "official-original-downloads-media",
+    "version": "Motion Grid 1.0.0",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "0be5433e13ae544465d704070ef378b34f20ab5ffa47f1d69c0fa7cfa6cc45d2",
+    "status": "VERIFIED",
+    "finding": "49,642 bytes with documented hash; H.264/AAC two-second Motion Grid verified as a full loopback transfer and EOF decode.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/media/motion-grid.en.vtt",
+    "type": "official-original-webvtt",
+    "version": "Motion Grid 1.0.0",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "33604fcde59f303e6b9c78b7759e656d775e6b76ee286a34ed4e9ec4c3ef40eb",
+    "status": "VERIFIED",
+    "finding": "Local transfer, exact SHA-256 and full caption parse confirmed the documented original 0–2 second cue; physical native rendering untested.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/example/LICENSE.txt",
+    "type": "official-downloads-fixture-license",
+    "version": "CC0-1.0",
+    "retrievedAt": "2026-12-26T19:15:49Z",
+    "sha256": "bf7a2947dcfecdc6538b5ed9c1be86ff4871c73687015b2aff11471873469ea1",
+    "status": "REVIEWED",
+    "finding": "CC0 covers definition, catalogue, synthetic responses, generated media and caption. It leaves the app, validators, dependencies and marks outside the dedication.",
+    "license": "CC0-1.0"
+  },
+  {
+    "url": "https://synthetiq.uk/modules/downloads/starter-files.zip",
+    "type": "official-downloads-fixture-source-zip",
+    "version": "Motion Grid 1.0.0",
+    "retrievedAt": "2026-12-26T19:15:50Z",
+    "sha256": "d5503bc29c997c1ac78d6fe1b00f7c0c19f224791c0b2ada249a582d7205b7df",
+    "status": "VERIFIED",
+    "finding": "Archive CRC and safe member paths; separate resource hashes match. Executable Player ZIP semantics do not apply.",
+    "license": "CC0-1.0 for Motion Grid materials as stated in the bundled licence"
+  },
+  {
+    "url": "https://www.rfc-editor.org/rfc/rfc8216",
+    "type": "hls-standard",
+    "version": "RFC 8216, August 2017",
+    "retrievedAt": "2026-12-26T19:15:25Z",
+    "sha256": "202ab816799e7b31ff96e5d2fee728cb038de7023cb59ff9b7bc596b7350ad4c",
+    "status": "REVIEWED",
+    "finding": "HLS playlist references, byte ranges, media and initialization data, and portable contract for playlists and renditions.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/synthetiq-module-tester/blob/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/bin/synthetiq-module-tester.js",
+    "type": "official-static-tester-source",
+    "version": "b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26",
+    "sha256": "eeaf01cce4c486cbc0b5be163ccacd23153cb225ecfd15e1a806d1bcc1fd970d",
+    "status": "VERIFIED",
+    "finding": "Inspected locally and used to validate the inline Player HLS example ZIP; runtime, native playback and device evidence are explicitly outside its static scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://github.com/kas021/synthetiq-module-tester/blob/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/lib/inspect.js",
+    "type": "official-static-tester-source",
+    "version": "b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26",
+    "sha256": "96a0746ae2c68598af53acf18c93cf68621e9899f387e29b1f33d733ab7f3355",
+    "status": "VERIFIED",
+    "finding": "Inspected locally and used to validate the inline Player HLS example ZIP; runtime, native playback and device evidence are explicitly outside its static scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "scripts/playback-smoke.py",
+    "type": "owned-reference-fixture-gate-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "d8e3a1eecbc2bef92167639778dac3183af06f80a848e5b4eee90a2c0b512ba8",
+    "status": "VERIFIED",
+    "finding": "Original TS/fMP4/MP4 and VTT loopback control with exact playback frame hashes and PCM sample-window counts.",
+    "license": null
+  },
+  {
+    "url": "scripts/test-playback-smoke.py",
+    "type": "owned-fixture-unit-tests",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "612882423c1d0bce51ec7ccb894cdadce4dad71b9144df632b003fdb3477a383",
+    "status": "VERIFIED",
+    "finding": "Unit tests exercise full-sequence validation, empty/short decode output and wrong seek moments.",
+    "license": null
+  },
+  {
+    "url": "docs/ascendancy-owned-playback-control.md",
+    "type": "historical-ffmpeg-comparison-receipt",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "2f184a3de9b20a53b16aed8794278df8a52b11b36dcfd49b09a1b8585f1a09d3",
+    "status": "REVIEWED",
+    "finding": "Matched fixture comparison: FFmpeg 7.1.6 fMP4 seek zero samples/frames; pinned n8.0 exact input seek passed, and removing the MOV reset reproduced zero output.",
+    "license": null
+  },
+  {
+    "url": "scripts/package-media.py",
+    "type": "owned-local-packager-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "230c2855620a0e8bea84939192752d968e270586defd713efe480551e44b3bff",
+    "status": "ANALYZED",
+    "finding": "Operator-approved files only; one H.264/yuv420p and selected AAC audio; stream-hash-preserving remux to MP4 and fMP4 HLS and optional text WebVTT conversion.",
+    "license": null
+  },
+  {
+    "url": "scripts/test-serve-packaged.py",
+    "type": "historical-owned-loopback-tls-harness",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "37beb443b45f52534868c181c6a1e981866a1e97ec0c50e5d00cd356c48abbe1",
+    "status": "ANALYZED",
+    "finding": "Historical harness probes real loopback TLS, authorized files and bytes, and ranges/HEAD. It judged FFmpeg seeks by process status alone at this revision.",
+    "license": null
+  },
+  {
+    "url": "scripts/test-staged-origin.py",
+    "type": "historical-owned-nginx-harness",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "89706de304a1545045e43f791d24be4257a72bf2c20fd0771ff1569f268384e6",
+    "status": "ANALYZED",
+    "finding": "Historical trusted TLS/origin lock and negative-path tests. MP4/fMP4 seek evidence at this revision checks process exit status.",
+    "license": null
+  },
+  {
+    "url": "src/video/packaged-route.mjs",
+    "type": "owned-packaged-route-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "6e6c8330d2866752e490d3c7dc6e5b04e65437ae9c28991d3575b49c908db5e2",
+    "status": "ANALYZED",
+    "finding": "Native JSON reader plus followRedirects; matches exact title, episode, episode number and audio variant; manifest identity/shape checks run before injected media verification.",
+    "license": null
+  },
+  {
+    "url": "src/video/playback-bridge.mjs",
+    "type": "owned-playback-bridge-source",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "285bd398841a10dd1caa956fdddfe929b4fa4acb36963765c70faf3d8f6fe290",
+    "status": "ANALYZED",
+    "finding": "Approved routes and exact media/caption identity; injected format and authorization verifier required; no fallback after denial or mismatched identity.",
+    "license": null
+  },
+  {
+    "url": "catalog/player-format-diagnostic-device-acceptance.json",
+    "type": "owner-reported-native-device-receipt",
+    "version": "Player 9.0.112+292; iOS 27.0 (24A5380h); diagnostic 0.1.0-beta.1; revision ed9f3714818a92c4ec48ba3398339c1fa6fcbb49",
+    "retrievedAt": "2026-12-26",
+    "sha256": "0f4a52bf15071e95eb32cdd8bd53cdd54b3920d2df10167ff632c76288fbc253",
+    "status": "REVIEWED",
+    "finding": "Diagnostic beta.1, bundle 1: import, install, HLS, seek and audio passed; direct DASH startup fails OSStatus -12847; MP4 not tested.",
+    "license": null
+  },
+  {
+    "url": "docs/bridge-dynamic-response-acceptance.md",
+    "type": "owner-reported-native-device-follow-up",
+    "version": "Player 9.0.112+292; diagnostic 0.1.0-beta.3; bundle 19",
+    "retrievedAt": "2026-12-26",
+    "sha256": "8ea4401e47a118b2840fa35b8558ac5d87a7631319cd60abb2ab0617e1ecc8ad",
+    "status": "REVIEWED",
+    "finding": "Owner reported the generated HLS/MP4 controls working in beta.3, cases 03/04. Exact EOF/seek/track rendering remains open.",
+    "license": null
+  },
+  {
+    "url": "catalog/bridge-json-mime-verification.json",
+    "type": "owner-reported-native-json-mime-receipt",
+    "version": "Player 9.0.112+292; diagnostic 0.1.0-beta.5; bundle 21",
+    "retrievedAt": "2026-12-26",
+    "sha256": "06fd4c453fd061941b35deb81515322192bcc72c9d80c7873b959c3ab2dd90e5",
+    "status": "REVIEWED",
+    "finding": "Beta.5 isolated application/json delivery; the owner still observed native JSON failure and empty text before startup.",
+    "license": null
+  },
+  {
+    "url": "catalog/bridge-follow-redirects-verification.json",
+    "type": "owner-reported-native-json-device-receipt",
+    "version": "Player 9.0.112+292; iOS 27.0 (24A5380h); diagnostic 0.1.0-beta.6; revision 42d51b5ea4cf0b7143e64908586ad93c06203dcf",
+    "retrievedAt": "2026-12-26",
+    "sha256": "d3394a8a985eece6d0e80fc354f3f78266e3db57e7fd32e04e835616857635d0",
+    "status": "REVIEWED",
+    "finding": "Owned HLS via response.json and followRedirects true passed case 09. Case 10 text path failed with BRIDGE_QA_TEXT_EMPTY before native startup. Beta.5 MIME change did not resolve failures.",
+    "license": null
+  },
+  {
+    "url": "catalog/bridge-native-json-integration-verification.json",
+    "type": "owned-source-only-integration-receipt",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "de1b2448368973a5b8a0050539b344c1f223afd846dbea9757601b99252fb0eb",
+    "status": "REVIEWED",
+    "finding": "Post-diagnostic development adapter uses native JSON and followRedirects. Historical receipt records fixture passes and marks the updated adapter device/TLS retest unavailable.",
+    "license": null
+  },
+  {
+    "url": "catalog/reanime-playback-format-controls.json",
+    "type": "historical-owned-playback-receipt",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "f7ac4b526c7e49580edcac43e53858f2a7e015e577ce18ed6b316e66766c610a",
+    "status": "REVIEWED",
+    "finding": "Early exit-only seek verdicts cannot establish correct nonzero frame and audio samples; stricter fresh stock test returns zero fMP4 samples.",
+    "license": null
+  },
+  {
+    "url": "catalog/reanime-delivery-origin-verification.json",
+    "type": "historical-owned-delivery-tls-receipt",
+    "version": "a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "5aa270e15651994a890b01441670d6a0356bee1206dc9ee413b45ee2d8ca0ce1",
+    "status": "REVIEWED",
+    "finding": "Trusted loopback origin, served asset hashes and ranges verified; historical seek assertions used decoder exit status alone. Public HTTPS and iOS are untested by this receipt.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/ffmpeg-7.1.5.json",
+    "type": "local-generated-fixture-decoder-receipt",
+    "version": "FFmpeg 7.1.5-0+deb13u1",
+    "retrievedAt": "2026-12-26",
+    "sha256": "0e5bc9a59b8ff7dcde37e7203a0767959f2334d528b86944789aa25e183f7fdd",
+    "status": "VERIFIED",
+    "finding": "8-second fixture exact digest f5e88129…; all EOF and WebVTT PASS; TS/MP4 seek PASS; fMP4 input seek FAIL, zero frames and PCM samples.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/inline-guide/tester.json",
+    "type": "local-official-inline-zip-static-receipt",
+    "version": "official tester b4686e8c; Node 24.22.3",
+    "retrievedAt": "2026-12-26",
+    "sha256": "baacaa57bef97848f60fdfdd072f27e2532ed5af9701339f35968850be1ec33c",
+    "status": "VERIFIED",
+    "finding": "Inline Player HLS fixture ZIP passed CONTRACT_ONLY and retained PLAYBACK_UNVERIFIED; exact private ZIP hash b3361ae1… .",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/inline-guide/guide-vm.json",
+    "type": "local-official-inline-runtime-simulation-receipt",
+    "version": "Node 24.22.3",
+    "retrievedAt": "2026-12-26",
+    "sha256": "47e22301ab0ddb379629f74a7f27dddedcfd77b03378e676d9be496af7dac3fb",
+    "status": "VERIFIED",
+    "finding": "Exact inline guide source resolved both approved routes and exercised six rejection paths under mocked fetchv2.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/inline-guide/guide-ffmpeg-7.1.5.json",
+    "type": "local-official-inline-media-receipt",
+    "version": "FFmpeg 7.1.5-0+deb13u1",
+    "retrievedAt": "2026-12-26",
+    "sha256": "a3b0e1de9d0dd05e63435012fba60315a277a688032dc27492fd7a73293fed8d",
+    "status": "VERIFIED",
+    "finding": "Independent 12-second generated guide TS/fMP4 fixtures both decoded 288 frames to EOF; TS seek passed; fMP4 seek produced zero frames and samples.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/inline-guide/guide-ffmpeg-n8.0.json",
+    "type": "local-official-inline-pinned-decoder-receipt",
+    "version": "FFmpeg n8.0 / 140fd653aed8cad774f991ba083e2d01e86420c7",
+    "retrievedAt": "2026-12-26",
+    "sha256": "bfd7792ee49bfa010f614a7ad19245e2e25cbb717d6bdad8c10e0bbebfdeb60d",
+    "status": "VERIFIED",
+    "finding": "Both generated 12-second guide clips passed EOF at 288 frames / 577536 samples and input seek at 47 frames / 96000 samples on the same files as the system decoder.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/ffmpeg-n8.0.json",
+    "type": "local-pinned-ffmpeg-decoder-receipt",
+    "version": "FFmpeg n8.0 / 140fd653aed8cad774f991ba083e2d01e86420c7",
+    "retrievedAt": "2026-12-26",
+    "sha256": "6ce5f16fc2bd074816937d24845684b362e2be0dea4284b434c0c7c8f0b498cb",
+    "status": "VERIFIED",
+    "finding": "Rebuilt from pinned upstream commit, checked 8-second route EOF, exact frame/audio seek window and WebVTT against same generated fixture bytes as the stock decoder comparison.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/bridge-targeted.tap",
+    "type": "local-bridge-targeted-regression-receipt",
+    "version": "Node 24.22.3",
+    "retrievedAt": "2026-12-26",
+    "sha256": "42f62068be4e8d16bce5717207c350915217205b1cc8997de727b72184f23fc9",
+    "status": "VERIFIED",
+    "finding": "Fifteen checks across packaged route, playback bridge, signed delivery boundaries and external-only native separation passed.",
+    "license": null
+  },
+  {
+    "url": "/dev/shm/omniscience-playback/motion-grid.json",
+    "type": "local-official-downloads-media-receipt",
+    "version": "FFmpeg 7.1.5-0+deb13u1",
+    "retrievedAt": "2026-12-26",
+    "sha256": "971602f37a42b5ca43d0c3bd5a9dc50b9310fc393fc0006fb3eaa7479dd239e3",
+    "status": "VERIFIED",
+    "finding": "Verified full loopback MP4/definition/caption transfer, exact declared hashes, 48 unique decoded frames and 0–2 second WebVTT cue. Downloads app and interpreter not exercised.",
+    "license": null
+  },
+  {
+    "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/140fd653aed8cad774f991ba083e2d01e86420c7",
+    "type": "upstream-reference-decoder-source-archive",
+    "version": "n8.0 / 140fd653aed8cad774f991ba083e2d01e86420c7",
+    "retrievedAt": "2026-12-26",
+    "sha256": "5c4a9e51e706b8deba835f02ea70e1e1101187f601adae72b36ec2b17b6f15be",
+    "status": "VERIFIED",
+    "finding": "Pinned FFmpeg source used for the local original-media comparison. Enabled decoder subset uses the default LGPL configuration.",
+    "license": "LGPL-2.1-or-later for this configure profile"
+  },
+  {
+    "url": "https://ffmpeg.org/pipermail/ffmpeg-devel/2024-November/335634.html",
+    "type": "upstream-patch-rationale",
+    "version": null,
+    "retrievedAt": "2026-12-26",
+    "sha256": "9db5b8cff113e3c04eef69269a75dc69132841b88be19e5e6f6e08f5689c5eeb",
+    "status": "REVIEWED",
+    "finding": "MOV demuxer resets state after reads return to position zero, covering HLS-initiated fragmented MP4 seek.",
+    "license": null
+  },
+  {
+    "url": "https://ffmpeg.org/pipermail/ffmpeg-cvslog/2025-August/149746.html",
+    "type": "upstream-commit-log",
+    "version": null,
+    "retrievedAt": "2026-12-26",
+    "sha256": "3d733ecfc3ad016e03860ac3e1aeb43a817f660fd6174f7bf6dc36d28e97a4b6",
+    "status": "REVIEWED",
+    "finding": "n8.0 chronology includes the seek reset fix.",
+    "license": null
+  }
+]

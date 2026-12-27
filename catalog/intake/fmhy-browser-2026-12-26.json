@@ -1,0 +1,1324 @@
+{
+  "source": "https://fmhy.net/video#anime-streaming",
+  "checkedAt": "2026-12-26T18:35:07.668Z",
+  "listingStatus": 200,
+  "renderedLinks": 152,
+  "trackedRows": 59,
+  "providers": [
+    {
+      "row": 6,
+      "provider": "animepahe",
+      "address": "https://animepahe.pw/",
+      "observation": {
+        "status": 403,
+        "title": "Attention Required! | Cloudflare",
+        "challenge": true,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 7,
+      "provider": "Aniyan",
+      "address": "https://aniyan.to/",
+      "observation": {
+        "status": 200,
+        "title": "Aniyan - Watch Anime Online Free, Stream Anime in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 7,
+      "provider": "Anisuge",
+      "address": "https://animesuge.cz/",
+      "observation": {
+        "status": 200,
+        "title": "AnimeSuge – Watch Anime Online Free in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 8,
+      "provider": "Re:ANIME",
+      "address": "https://reanime.cz/",
+      "observation": {
+        "error": "TIMEOUT"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 8,
+      "provider": "AniDream",
+      "address": "https://anidream.to/",
+      "observation": {
+        "error": "TIMEOUT"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 9,
+      "provider": "Miruro",
+      "address": "https://miruro.to/",
+      "observation": {
+        "error": "TIMEOUT"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 9,
+      "provider": "AniVault",
+      "address": "https://anivault.moe/",
+      "observation": {
+        "status": 200,
+        "title": "Anivault — Official domains",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 10,
+      "provider": "Gotaku",
+      "address": "https://gotaku.to/",
+      "observation": {
+        "status": 200,
+        "title": "Gotaku — Watch Anime Online for FREE in SUB & DUB",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "About",
+            "address": "https://gotaku.to/about"
+          },
+          {
+            "label": "Terms",
+            "address": "https://gotaku.to/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The native integration remains on the owner’s existing hold.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 11,
+      "provider": "MKissa",
+      "address": "https://mkissa.to/",
+      "observation": {
+        "status": 200,
+        "title": "MKissa — M.Kissa",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 11,
+      "provider": "All Manga",
+      "address": "https://allmanga.to/",
+      "access": "NOT TESTED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "matchingLabels": [],
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 12,
+      "provider": "Ani.pm",
+      "address": "https://anipm.pk/",
+      "observation": {
+        "status": 200,
+        "title": "ani.pm — watch anime free, subbed & dubbed, in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The documented integration returns an external player page.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 13,
+      "provider": "AnimeX",
+      "address": "https://animex.one/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Anime Online for Free with English Subbed & Dubbed - AnimeX",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of use",
+            "address": "https://animex.one/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 14,
+      "provider": "AniLight",
+      "address": "https://anilight.live/",
+      "observation": {
+        "status": 200,
+        "title": "AniLight — Discover & Watch Anime Faster",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 15,
+      "provider": "NekoWatch",
+      "address": "https://nekowatch.xyz/",
+      "observation": {
+        "status": 200,
+        "title": "NekoWatch — Discover Anime",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 16,
+      "provider": "Anidap",
+      "address": "https://anidap.lol/",
+      "observation": {
+        "error": "TIMEOUT"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 17,
+      "provider": "AniXo",
+      "address": "https://anixo.live/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Free Anime Online, Stream Subbed & Dubbed HD - AniXo",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of Service",
+            "address": "https://anixo.live/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The documented integration returns an external player page.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 18,
+      "provider": "Anistream",
+      "address": "https://anistream.one/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Anime Online for Free with English Subtitles and Dubbed - Anistream",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of use",
+            "address": "https://anistream.one/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 19,
+      "provider": "WeebTube",
+      "address": "https://weebtube.cc/",
+      "observation": {
+        "status": 403,
+        "title": "",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The public page returned HTTP 403.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 19,
+      "provider": "JJBA.lol",
+      "address": "https://jjba.lol/",
+      "observation": {
+        "status": 403,
+        "title": "",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The public page returned HTTP 403.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 20,
+      "provider": "JustAnime",
+      "address": "https://justanime.to/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Anime Online for Free with English Sub/Dub in HD · JustAnime",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "About",
+            "address": "https://justanime.to/about"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 21,
+      "provider": "KickAssAnime",
+      "address": "https://kaa.lt/",
+      "access": "NOT TESTED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "matchingLabels": [
+        "https://kaa.al/"
+      ],
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 22,
+      "provider": "Anime Nexus",
+      "address": "https://anime.nexus/",
+      "observation": {
+        "status": 200,
+        "title": "Anime Nexus: Watch Popular & High Quality Anime Online Free",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of Service",
+            "address": "https://anime.nexus/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 23,
+      "provider": "Zanix",
+      "address": "https://zanix.tr/",
+      "observation": {
+        "status": 403,
+        "title": "Attention Required! | Cloudflare",
+        "challenge": true,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 24,
+      "provider": "Kuroko",
+      "address": "https://kuroko.cc/",
+      "observation": {
+        "status": 200,
+        "title": "Kuroko.cc — Watch Anime",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Developers",
+            "address": "https://kuroko.cc/developers"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The documented integration returns an external player page.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 25,
+      "provider": "anv",
+      "address": "https://anv.to/",
+      "observation": {
+        "status": 200,
+        "title": "anv - Watch Anime Online, Sub & Dub",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 26,
+      "provider": "MeguAnimes",
+      "address": "https://meguanime.com/",
+      "observation": {
+        "status": 200,
+        "title": "MeguAnimes — Watch Anime Free",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "About",
+            "address": "https://meguanime.com/about"
+          },
+          {
+            "label": "Terms",
+            "address": "https://meguanime.com/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 27,
+      "provider": "animeY",
+      "address": "https://animey.to/",
+      "observation": {
+        "status": 200,
+        "title": "animeY",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 28,
+      "provider": "AniZone",
+      "address": "https://anizone.to/",
+      "observation": {
+        "status": 200,
+        "title": "Home — AniZone",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 29,
+      "provider": "HinataTV",
+      "address": "https://hinatatv.site/",
+      "observation": {
+        "status": 200,
+        "title": "HinataTV · Watch Anime & Track New Episodes",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 30,
+      "provider": "Aniraku",
+      "address": "https://www.aniraku.tech/",
+      "observation": {
+        "status": 200,
+        "title": "Aniraku — Free Anime Streaming | Watch Sub & Dub Online",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": [
+          {
+            "label": "About",
+            "address": "https://www.aniraku.tech/about"
+          },
+          {
+            "label": "Terms",
+            "address": "https://www.aniraku.tech/terms"
+          },
+          {
+            "label": "License",
+            "address": "https://www.aniraku.tech/license"
+          }
+        ]
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 31,
+      "provider": "bAnime",
+      "address": "https://banime.top/",
+      "observation": {
+        "status": 200,
+        "title": "bAnime — stream anime in the dark",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 32,
+      "provider": "Lunar",
+      "address": "https://lunarx.to/",
+      "access": "NOT TESTED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "matchingLabels": [],
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 33,
+      "provider": "AniSnatch",
+      "address": "https://anisnatch.cz/",
+      "observation": {
+        "status": 200,
+        "title": "AniSnatch - Watch Anime Online Free · Stream Sub & Dub in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 34,
+      "provider": "AnimeStream",
+      "address": "https://anime.uniquestream.net/",
+      "observation": {
+        "status": 200,
+        "title": "AnimeStream: Your #1 Anime Streaming Source",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "About",
+            "address": "https://anime.uniquestream.net/about"
+          },
+          {
+            "label": "Terms",
+            "address": "https://anime.uniquestream.net/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 35,
+      "provider": "AniGato",
+      "address": "https://anigato.lol/",
+      "observation": {
+        "status": 200,
+        "redirectedHost": "about:"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The listing redirected to a different hostname. Operator identity needs review.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 36,
+      "provider": "Anikage",
+      "address": "https://anikage.cc/",
+      "observation": {
+        "status": 200,
+        "title": "Anikage - Watch Anime Online Free in HD, Sub and Dub",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 37,
+      "provider": "YumeZone",
+      "address": "https://yumezone.live/",
+      "observation": {
+        "status": 200,
+        "title": "YumeZone - Watch Anime Online Free in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 38,
+      "provider": "AniChan",
+      "address": "https://anichan.to/",
+      "observation": {
+        "status": 403,
+        "title": "Attention Required! | Cloudflare",
+        "challenge": true,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 39,
+      "provider": "AnimoTVSlash",
+      "address": "https://animotvslash.org/",
+      "observation": {
+        "status": 200,
+        "title": "ANIMOTVSLASH - Watch Anime Online Free in HD (Sub & Dub)",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "terms",
+            "address": "https://animotvslash.org/terms-of-service/"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 40,
+      "provider": "Itasha",
+      "address": "https://itasha.live/",
+      "observation": {
+        "status": 200,
+        "title": "Itasha — watch free anime online in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of Use",
+            "address": "https://itasha.live/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 41,
+      "provider": "Yenime",
+      "address": "https://yenime.net/",
+      "observation": {
+        "status": 200,
+        "title": "Yenime",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The documented integration returns an external player page.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 42,
+      "provider": "animeTVplus",
+      "address": "https://animetvplus.xyz/",
+      "observation": {
+        "status": 200,
+        "title": "animeTVplus — Watch Anime Online in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of Use",
+            "address": "https://animetvplus.xyz/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 42,
+      "provider": "AniHost",
+      "address": "https://anihosts.xyz/",
+      "observation": {
+        "status": 200,
+        "title": "Home · AniHost",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 43,
+      "provider": "2Dhive",
+      "address": "https://2dhive.com/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Free Anime Online in HD – Sub & Dub | 2Dhive",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms",
+            "address": "https://2dhive.com/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 44,
+      "provider": "Anikura",
+      "address": "https://anikura.club/",
+      "observation": {
+        "error": "ERR_HTTP_RESPONSE_CODE_FAILURE"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 45,
+      "provider": "AnimeParadise",
+      "address": "https://www.animeparadise.moe/",
+      "access": "NOT TESTED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "matchingLabels": [],
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 46,
+      "provider": "Anify",
+      "address": "https://anify.to/",
+      "observation": {
+        "status": 200,
+        "title": "Anify",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 47,
+      "provider": "Tsukuyomi",
+      "address": "https://tsukuyomi.tv/",
+      "observation": {
+        "status": 200,
+        "title": "Tsukuyomi — Watch Anime Online And Free",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 48,
+      "provider": "Kyren",
+      "address": "https://kyren.moe/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Free Anime Online | Sub & Dub Streaming",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of Service",
+            "address": "https://kyren.moe/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 49,
+      "provider": "WatchAnimeX",
+      "address": "https://watchanimez.me/",
+      "observation": {
+        "status": 200,
+        "title": "WatchAnimeX — Watch Anime Online Free in HD | SUB & DUB",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 50,
+      "provider": "KOIanime",
+      "address": "https://koianime.lol/",
+      "observation": {
+        "error": "TIMEOUT"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 51,
+      "provider": "Shonen",
+      "address": "https://shonen.to/",
+      "observation": {
+        "status": 200,
+        "title": "shonen.to | Watch anime online free in HD",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "About",
+            "address": "https://shonen.to/about"
+          },
+          {
+            "label": "Terms",
+            "address": "https://shonen.to/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The documented integration returns an external player page.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 52,
+      "provider": "Way2Movies Anime",
+      "address": "https://anime.way2movies.vip/",
+      "observation": {
+        "status": 403,
+        "title": "",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The public page returned HTTP 403.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 53,
+      "provider": "Tatakai",
+      "address": "https://tatakai.me/browse",
+      "observation": {
+        "status": 200,
+        "title": "Tatakai — The Otaku Community for Anime & Manga Fans",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The page did not render a usable public surface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 54,
+      "provider": "Aniclover",
+      "address": "https://aniclover.cc/",
+      "observation": {
+        "status": 200,
+        "title": "Aniclover - Watch Anime & Read Manga",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 55,
+      "provider": "AnimeDex",
+      "address": "https://animedex.fun/",
+      "observation": {
+        "status": 200,
+        "title": "AnimeDex — Watch Anime Free",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms",
+            "address": "https://animedex.fun/terms"
+          },
+          {
+            "label": "About",
+            "address": "https://animedex.fun/about"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 56,
+      "provider": "Enma",
+      "address": "https://www.enma.lol/",
+      "observation": {
+        "status": 200,
+        "title": "Enma - Watch Free Anime Online | Best HiAnime & AniWatch Alternative",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 57,
+      "provider": "Pahenime",
+      "address": "https://pahenime.com/",
+      "observation": {
+        "status": 200,
+        "title": "Pahenime - your favorite anime streaming site",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 58,
+      "provider": "AnimeOnsen",
+      "address": "https://animeonsen.xyz/",
+      "observation": {
+        "status": 403,
+        "title": "Just a moment...",
+        "challenge": true,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "INELIGIBLE",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 59,
+      "provider": "Yomi",
+      "address": "https://yomi.to/",
+      "observation": {
+        "status": 404,
+        "title": "",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": false,
+        "publicDocs": []
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The public page returned HTTP 404.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 59,
+      "provider": "sakusaku",
+      "address": "https://sakusaku.to/",
+      "observation": {
+        "error": "TIMEOUT"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 60,
+      "provider": "AniHQ",
+      "address": "https://anihq.cc/",
+      "observation": {
+        "status": 200,
+        "title": "AniHQ | Watch Anime Online Free in HD – English Sub & Dub",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 61,
+      "provider": "KoToTV",
+      "address": "https://kototv.to/",
+      "observation": {
+        "status": 200,
+        "title": "Watch Anime Online in HD — Free Streaming — Koto",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms of Service",
+            "address": "https://kototv.to/terms"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 62,
+      "provider": "Zenbu",
+      "address": "https://zen-bu.cc/",
+      "observation": {
+        "status": 200,
+        "title": "Zenbu 全部",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": [
+          {
+            "label": "Terms",
+            "address": "https://zen-bu.cc/tos"
+          }
+        ]
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 63,
+      "provider": "Kawaii Anime",
+      "address": "https://kawaiianime.cc/",
+      "observation": {
+        "status": 200,
+        "title": "كواي أنمي - Kawaii Anime | مشاهدة الأنمي المترجم بالعربية",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "row": 64,
+      "provider": "9anime",
+      "address": "https://9animstv.to/",
+      "observation": {
+        "status": 200,
+        "title": "9anime - Watch Anime online with DUB and SUB for FREE",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The native integration remains on the owner’s existing hold.",
+      "nativePlayback": "NOT TESTED"
+    }
+  ],
+  "listingChangesCheckedAt": "2026-12-26T19:19:32.667Z",
+  "listingChanges": [
+    {
+      "provider": "KickAssAnime",
+      "address": "https://kaa.al/",
+      "previous": {
+        "row": 21,
+        "address": "https://kaa.lt/"
+      },
+      "observation": {
+        "error": "ERR_TUNNEL_CONNECTION_FAILED"
+      },
+      "access": "BLOCKED",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "The ordinary browser visit did not complete.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "provider": "Lunar",
+      "address": "https://lunarx.cz/",
+      "previous": {
+        "row": 32,
+        "address": "https://lunarx.to/"
+      },
+      "observation": {
+        "status": 200,
+        "title": "Lunar",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "provider": "AnimeHeaven",
+      "address": "https://animeheaven.me/",
+      "previous": null,
+      "observation": {
+        "status": 200,
+        "title": "Subbed Anime Schedule | AnimeHeaven.Me",
+        "challenge": false,
+        "requiresLogin": false,
+        "reachable": true,
+        "publicDocs": []
+      },
+      "access": "PASS",
+      "result": "BLOCKED",
+      "action": "NEXT",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "nativePlayback": "NOT TESTED"
+    }
+  ],
+  "termsCheckedAt": "2026-12-26T19:16:04.087Z",
+  "termsFindings": {
+    "Itasha": {
+      "url": "https://itasha.live/terms",
+      "finding": "Terms obtained in Chromium. They prohibit data scraping and reverse engineering the search tools and describe third-party hosting."
+    },
+    "KoToTV": {
+      "url": "https://kototv.to/terms",
+      "finding": "Terms obtained in Chromium. They allow personal viewing, restrict redistribution and describe third-party embeds."
+    }
+  }
+}

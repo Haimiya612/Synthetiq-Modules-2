@@ -1,0 +1,9 @@
+# Engineering priorities
+
+| Priority | User impact | Work and evidence gate | Complexity and regression risk |
+| --- | --- | --- | --- |
+| 1 | Trustworthy installation and browsing | Verify the private Re:ANIME beta.17 package in the target Player. Capture update behavior, exact title identity, multi-page browsing, retry and recovery. Use the existing [device checklist](../../MODULE_TEST_MATRIX.md). | Low implementation complexity. Medium data risk if a test replaces an owner's production installation. Use a test profile. |
+| 2 | Actual anime playback | Implement the next listed provider that has an authorized integration and an exact approved HLS/MP4 sample. Validate the whole playback and download path, including real track selection and unavailable episodes. | Provider-specific complexity. High risk from identity mismatch, access scope or transport assumptions. Use the [development playbook](../../MODULE_DEVELOPMENT_PLAYBOOK.md). |
+| 3 | Reliable catalogues during service changes | Prefer provider cursor/revision capabilities. Adopt existing exact overlap checks where only fixed windows exist. Reuse bounded queues and separate freshness from transient rate limits. | Medium. Test late responses, independent feeds, exhaustion, redirects and 429 recovery with exact data. |
+| 4 | Playback, captions and offline confidence | Lock verified reference decoders for strict local format smoke and exercise separate native Player paths. Compare EOF, seeks, metadata flags, download retry and captions on the installed Player. | Medium to high. Keep reference decoder results distinct from the native target. |
+| 5 | Synthetiq and Kinetiq interoperability | Use the [Kinetiq gap analysis](KINETIQ_GAP_ANALYSIS.md) to scope app-layer changes independently of module fixes. Preserve existing source identities and user data. | High for app changes. Stage compatible fixture tests, data migrations and device acceptance before production changes. |

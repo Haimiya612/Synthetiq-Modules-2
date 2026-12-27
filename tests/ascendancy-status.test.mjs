@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { test } from 'node:test';
+import { pendingScoutWork } from '../scripts/provider-queue.mjs';
+
+const json = file => readFile(new URL('../' + file, import.meta.url), 'utf8').then(JSON.parse);
+
+test('keeps historically assessed providers out of fresh scouting and preserves distinct aliases', async () => {
+  const ledger = await json('catalog/PROVIDER_STATUS.json');
+  const jobs = [
+    { row: 6, names: ['animepahe'] },
+    { row: 8, names: ['Re:ANIME', 'AniDream', 'Unscreened'], action: 'await-external-contract' },
+    { row: 21, names: ['KickAssAnime'] }
+  ];
+  assert.deepEqual(pendingScoutWork(jobs, ledger), [{ ...jobs[1], names: ['Unscreened'] }]);
+  assert.throws(() => pendingScoutWork(jobs, { ...ledger, providers: [...ledger.providers, ledger.providers[0]] }), /ambiguous status/);
+});
+
+test('current receipts cover the archived and newly discovered addresses without certifying native playback', async () => {
+  const inventory = await json('catalog/PROVIDER_INVENTORY.json');
+  const [ledger, receipt, candidate] = await Promise.all([
+    json(inventory.statusLedger), json(inventory.browserReceipt), json('catalog/reanime-discovery-beta17-verification.json')
+  ]);
+  const observed = [...receipt.providers, ...receipt.listingChanges];
+  const identity = record => record.provider + ' ' + (record.url ?? record.address);
+  assert.deepEqual(ledger.providers.map(identity), observed.map(identity));
+  assert.equal(ledger.providers.length, new Set(ledger.providers.map(identity)).size);
+  assert.equal(receipt.trackedRows, inventory.trackedAnimeRows);
+  assert.equal(receipt.providers.length, inventory.originalAnimeProviderAddresses);
+  assert.equal(ledger.providers.find(item => item.provider === 'Itasha').status, 'SKIPPED_ACCESS_RESTRICTION');
+  assert.equal(ledger.providers.find(item => item.provider === 'AnimeHeaven').status, 'SKIPPED_PERMISSION_UNCLEAR');
+  const ready = ledger.providers.filter(item => item.status === 'READY_FOR_DEVICE_TEST');
+  assert.equal(ready.length, 1);
+  assert.equal(ready[0].module.version, candidate.version);
+  assert.equal(ready[0].module.scope, 'discovery-only');
+  assert.equal(ready[0].validation.playerImport, 'NOT TESTED');
+  assert.ok(ledger.providers.every(item => item.validation.nativePlayback === 'NOT TESTED'));
+});

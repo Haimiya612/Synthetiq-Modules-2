@@ -1,0 +1,124 @@
+{
+  "module": "reanime-v1",
+  "version": "0.1.0-beta.17",
+  "targetPlayer": "9.0.112+292 on iOS",
+  "checkedAt": "2026-12-26T18:34:40.975Z",
+  "transport": "sandboxed Chromium",
+  "stages": {
+    "package": "PASS",
+    "home": "PASS",
+    "pagination": "PASS",
+    "search": "PASS",
+    "details": "PASS",
+    "episodes": "PASS"
+  },
+  "requests": [
+    {
+      "route": "/home",
+      "status": 200
+    },
+    {
+      "route": "/search",
+      "status": 200
+    },
+    {
+      "route": "/search",
+      "status": 200
+    },
+    {
+      "route": "/search",
+      "status": 200
+    },
+    {
+      "route": "/anime/:title",
+      "status": 200
+    },
+    {
+      "route": "/watch/:title",
+      "status": 200
+    }
+  ],
+  "playerImport": "NOT TESTED",
+  "providerPlayback": "BLOCKED",
+  "sha256": "047ac45ead2eb75b6b41cc9caf664a36908b018b2f453211884986ca7731fbd4",
+  "homeSections": [
+    {
+      "id": "featured",
+      "items": 8
+    },
+    {
+      "id": "latest",
+      "items": 3
+    },
+    {
+      "id": "new",
+      "items": 5
+    },
+    {
+      "id": "upcoming",
+      "items": 4
+    },
+    {
+      "id": "trending",
+      "items": 5
+    },
+    {
+      "id": "genre-romance",
+      "items": 6
+    },
+    {
+      "id": "genre-action",
+      "items": 5
+    },
+    {
+      "id": "genre-comedy",
+      "items": 5
+    },
+    {
+      "id": "genre-fantasy",
+      "items": 5
+    },
+    {
+      "id": "all-anime",
+      "items": 24
+    }
+  ],
+  "secondPageCards": 24,
+  "searchCards": 24,
+  "episodes": 25,
+  "sourceRevision": "a08eef8459b2de059b2a5bdf426581b429f20231",
+  "publishedBaseline": "7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb",
+  "staticTesterRevision": "b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+  "staticTester": {
+    "tool": "synthetiq-module-tester",
+    "evidenceLevel": "CONTRACT_ONLY",
+    "status": "PASS",
+    "playback": "PLAYBACK_UNVERIFIED",
+    "zipPath": "/dev/shm/synthetiq-solmax.6E2tC6/delivery/reanime-0.1.0-beta.17.zip",
+    "module": {
+      "id": "reanime-v1",
+      "name": "Re:ANIME · Discovery Beta",
+      "contentType": "video",
+      "contractVersion": 4,
+      "releaseTrack": "beta"
+    },
+    "exports": [
+      "searchResults",
+      "extractDetails",
+      "extractEpisodes",
+      "extractStreamUrl"
+    ],
+    "errors": [],
+    "warnings": [
+      {
+        "level": "warning",
+        "code": "CONTRACT_ONLY",
+        "message": "This tool does not execute module code, make network requests, import into Flutter, or prove playback."
+      }
+    ]
+  },
+  "authorizationScope": "Discovery and episode metadata only",
+  "immutableRelease": true,
+  "syntheticMediaScope": "generated media over loopback HTTP; not native-device or provider playback",
+  "downloadAcceptance": "NOT TESTED"
+}

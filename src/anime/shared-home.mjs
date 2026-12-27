@@ -33,12 +33,15 @@ export function createAnimeDiscovery({loadHome, loadFeed, loadSearch, feedIds, n
       if(!p||p.page!==page||typeof p.hasMore!=='boolean')throw Error('Invalid provider page');
       const items=cards(p.items,50);
       if(!items.length&&p.hasMore)throw Error('Empty nonterminal page');
-      const sig=JSON.stringify(items.map(c=>c.id).sort());
-      if(items.length&&[...pages].some(([key,v])=>key!==k&&key.startsWith(id+':')&&fresh(v.at)&&v.sig===sig))throw Error('Repeated provider page');
+      const identities = new Set(items.map(item => item.id));
+      for (const [otherKey, other] of pages) {
+        if (otherKey === k || !otherKey.startsWith(id + ':') || !fresh(other.at)) continue;
+        if (other.value.items.some(item => identities.has(item.id))) throw Error('Repeated title across provider pages');
+      }
       const value={items,page,hasMore:p.hasMore};
       pages.delete(k);
       // Do not hide a newly populated catalogue behind a cached empty first page.
-      if(id!=='all'||page!==1||items.length)pages.set(k,{at:now(),sig,value});
+      if(id!=='all'||page!==1||items.length)pages.set(k,{at:now(),value});
       while(pages.size>16)pages.delete(pages.keys().next().value);
       return value;
     });

@@ -1,0 +1,1594 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "counts": {
+    "BLOCKED": 18,
+    "READY_FOR_DEVICE_TEST": 1,
+    "SKIPPED_ACCESS_RESTRICTION": 20,
+    "SKIPPED_CLOUDFLARE": 1,
+    "SKIPPED_PERMISSION_UNCLEAR": 24,
+    "SKIPPED_UNSUPPORTED": 5
+  },
+  "providers": [
+    {
+      "row": 6,
+      "provider": "animepahe",
+      "url": "https://animepahe.pw/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Skip the interactive challenge. Revisit only when a permitted access path is documented."
+    },
+    {
+      "row": 7,
+      "provider": "Aniyan",
+      "url": "https://aniyan.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 7,
+      "provider": "Anisuge",
+      "url": "https://animesuge.cz/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 8,
+      "provider": "Re:ANIME",
+      "url": "https://reanime.cz/",
+      "listingMirrors": [
+        "https://reanime.wtf/"
+      ],
+      "date": "2026-12-27",
+      "status": "READY_FOR_DEVICE_TEST",
+      "reason": "Discovery and episode metadata passed fresh catalogue requests. Native integration remains on hold.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/reanime-discovery-beta17-verification.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-2",
+          "confidence": "verified-listed",
+          "id": "reanime-v1",
+          "version": "0.1.0-beta.15"
+        }
+      ],
+      "module": {
+        "id": "reanime-v1",
+        "version": "0.1.0-beta.17",
+        "files": [
+          "src/anime/reanime-cz-catalogue-pagination.mjs",
+          "scripts/build-reanime-cz-discovery-refresh.mjs"
+        ],
+        "scope": "discovery-only"
+      },
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED",
+        "publicCatalogue": "PASS",
+        "playerImport": "NOT TESTED",
+        "providerPlayback": "BLOCKED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Run the exact unsigned discovery-only beta.17 device checklist when a test Player is available."
+    },
+    {
+      "row": 8,
+      "provider": "AniDream",
+      "url": "https://anidream.to/",
+      "listingMirrors": [
+        "https://reanime.wtf/"
+      ],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Historical first-party restriction applies to this exact named provider.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anidream.to/forums/shiroko-is-now-anidream-dd8e2293",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 9,
+      "provider": "Miruro",
+      "url": "https://miruro.to/",
+      "listingMirrors": [
+        "https://miruro.cx/"
+      ],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The ordinary browser visit did not complete.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-1",
+          "confidence": "verified-listed",
+          "id": "miruro-v3",
+          "version": "4.1.3-beta.8"
+        }
+      ],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 9,
+      "provider": "AniVault",
+      "url": "https://anivault.moe/",
+      "listingMirrors": [
+        "https://miruro.cx/"
+      ],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 10,
+      "provider": "Gotaku",
+      "url": "https://gotaku.to/",
+      "listingMirrors": [
+        "https://gotaku.ch",
+        "https://gotaku.li"
+      ],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The native integration remains on the owner’s existing hold.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Preserve the hold and await new authorized scope."
+    },
+    {
+      "row": 11,
+      "provider": "MKissa",
+      "url": "https://mkissa.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Historical first-party restriction applies to this exact named provider.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://mkissa.to/abouts/teoservice",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 11,
+      "provider": "All Manga",
+      "url": "https://allmanga.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "NOT TESTED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Use the current listing-change receipt for a matching label. Preserve the former address as history."
+    },
+    {
+      "row": 12,
+      "provider": "Ani.pm",
+      "url": "https://anipm.pk/",
+      "listingMirrors": [
+        "https://ani.nz/",
+        "https://ani.vg/",
+        "https://anipm.tv/",
+        "https://ani.pm/"
+      ],
+      "date": "2026-12-27",
+      "status": "SKIPPED_UNSUPPORTED",
+      "reason": "Documented external browser embed. A package-name overlap also warrants independent identity review; no native grant inferred.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://ani.nz/developers",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-1",
+          "confidence": "verified-listed",
+          "id": "anipm-v1",
+          "version": "0.1.0-beta.11"
+        }
+      ],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 13,
+      "provider": "AnimeX",
+      "url": "https://animex.one/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Published terms restrict automated access and redistribution; an integration exception is not established.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://animex.one/terms",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 14,
+      "provider": "AniLight",
+      "url": "https://anilight.live/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 15,
+      "provider": "NekoWatch",
+      "url": "https://nekowatch.xyz/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "HTTP 200, but the ordinary browser screen had no usable visible surface; a generic AI Search endpoint does not document catalogue or playback integration.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json",
+        "catalog/intake/fmhy-qualification-documents-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 16,
+      "provider": "Anidap",
+      "url": "https://anidap.lol/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The ordinary browser visit did not complete.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 17,
+      "provider": "AniXo",
+      "url": "https://anixo.live/",
+      "listingMirrors": [
+        "https://anixo.cfd/"
+      ],
+      "date": "2026-12-27",
+      "status": "SKIPPED_UNSUPPORTED",
+      "reason": "Documented external iframe integration for title and episode; does not authorize direct media playback.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anixo.buzz/#docs",
+        "https://anixo.live/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 18,
+      "provider": "Anistream",
+      "url": "https://anistream.one/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Anistream terms scope ordinary use to personal and non-commercial use and restrict scraping and stream redistribution; its changelog describes incoming embeds in its own browser player. No allowed native interface found.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anistream.one/terms",
+        "https://anistream.one/changelog",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 19,
+      "provider": "WeebTube",
+      "url": "https://weebtube.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The public page returned HTTP 403.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 19,
+      "provider": "JJBA.lol",
+      "url": "https://jjba.lol/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The public page returned HTTP 403.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 20,
+      "provider": "JustAnime",
+      "url": "https://justanime.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-1",
+          "confidence": "verified-listed",
+          "id": "justanime-v1",
+          "version": "1.0.2"
+        }
+      ],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 21,
+      "provider": "KickAssAnime",
+      "url": "https://kaa.lt/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-1",
+          "confidence": "verified-listed",
+          "id": "kickassanime-v3",
+          "version": "4.2.1"
+        },
+        {
+          "collection": "shionami",
+          "confidence": "verified-listed",
+          "id": "aroki.kaa",
+          "version": "1.0.1"
+        }
+      ],
+      "module": null,
+      "validation": {
+        "browserAccess": "NOT TESTED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Use the current listing-change receipt for a matching label. Preserve the former address as history."
+    },
+    {
+      "row": 22,
+      "provider": "Anime Nexus",
+      "url": "https://anime.nexus/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Access restriction reported; no conclusion about availability or private contracts.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anime.nexus/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 23,
+      "provider": "Zanix",
+      "url": "https://zanix.tr/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Skip the interactive challenge. Revisit only when a permitted access path is documented."
+    },
+    {
+      "row": 24,
+      "provider": "Kuroko",
+      "url": "https://kuroko.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_UNSUPPORTED",
+      "reason": "First-party developer guide documents an iframe integration under its terms. A signed browser session is not an external native media grant.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://kuroko.cc/developers",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 25,
+      "provider": "anv",
+      "url": "https://anv.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The page did not render a usable public surface.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 26,
+      "provider": "MeguAnimes",
+      "url": "https://meguanime.com/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 27,
+      "provider": "animeY",
+      "url": "https://animey.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 28,
+      "provider": "AniZone",
+      "url": "https://anizone.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 29,
+      "provider": "HinataTV",
+      "url": "https://hinatatv.site/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 30,
+      "provider": "Aniraku",
+      "url": "https://www.aniraku.tech/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The page did not render a usable public surface.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 31,
+      "provider": "bAnime",
+      "url": "https://banime.top/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 32,
+      "provider": "Lunar",
+      "url": "https://lunarx.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Prior catalogue review reported an extension-block notice and login challenge; no supported integration established.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://lunarx.to/login",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "NOT TESTED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Use the current listing-change receipt for a matching label. Preserve the former address as history."
+    },
+    {
+      "row": 33,
+      "provider": "AniSnatch",
+      "url": "https://anisnatch.cz/",
+      "listingMirrors": [
+        "https://anisnatch.site/"
+      ],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The page did not render a usable public surface.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 34,
+      "provider": "AnimeStream",
+      "url": "https://anime.uniquestream.net/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "AnimeStream terms allow personal viewing but restrict unauthorized scraping, private API use, mirroring and redistribution. No separate supported external native interface found.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anime.uniquestream.net/terms/",
+        "https://anime.uniquestream.net/about",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 35,
+      "provider": "AniGato",
+      "url": "https://anigato.lol/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The listing redirected to a different hostname. Operator identity needs review.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 36,
+      "provider": "Anikage",
+      "url": "https://anikage.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-1",
+          "confidence": "verified-listed",
+          "id": "anikage-v1",
+          "version": "1.1.3"
+        },
+        {
+          "collection": "shionami",
+          "confidence": "verified-listed",
+          "id": "aroki.anikage",
+          "version": "1.0.1"
+        }
+      ],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 37,
+      "provider": "YumeZone",
+      "url": "https://yumezone.live/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The legal page limits ordinary use to personal browser use and the FAQ identifies third-party delivery. No external integration grant was shown. This grades the restricted ordinary-use route, not a provider outage or any future direct agreement.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://yumezone.live/legal",
+        "https://yumezone.live/faq",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 38,
+      "provider": "AniChan",
+      "url": "https://anichan.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anichan.to/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Skip the interactive challenge. Revisit only when a permitted access path is documented."
+    },
+    {
+      "row": 39,
+      "provider": "AnimoTVSlash",
+      "url": "https://animotvslash.org/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Terms prohibit scraping and the app page documents the operator’s own app, not third-party integration. No ordinary approved extraction route was verified. The restriction is scoped to that use, not to the provider’s ability to play video.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://animotvslash.org/terms-of-service/",
+        "https://animotvslash.org/app/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 40,
+      "provider": "Itasha",
+      "url": "https://itasha.live/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Terms obtained in Chromium. They prohibit data scraping and reverse engineering the search tools and describe third-party hosting.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://itasha.live/terms",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 41,
+      "provider": "Yenime",
+      "url": "https://yenime.net/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_UNSUPPORTED",
+      "reason": "Published player API documents an external iframe, not a native stream response.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://api.yenime.net/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 42,
+      "provider": "animeTVplus",
+      "url": "https://animetvplus.xyz/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 42,
+      "provider": "AniHost",
+      "url": "https://anihosts.xyz/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 43,
+      "provider": "2Dhive",
+      "url": "https://2dhive.com/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 44,
+      "provider": "Anikura",
+      "url": "https://anikura.club/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The native integration remains on the owner’s existing hold.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Preserve the hold and await new authorized scope."
+    },
+    {
+      "row": 45,
+      "provider": "AnimeParadise",
+      "url": "https://www.animeparadise.moe/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The exact tracked URL is missing from the rendered FMHY section.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "NOT TESTED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Use the current listing-change receipt for a matching label. Preserve the former address as history."
+    },
+    {
+      "row": 46,
+      "provider": "Anify",
+      "url": "https://anify.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 47,
+      "provider": "Tsukuyomi",
+      "url": "https://tsukuyomi.tv/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "Homepage is reachable, but no provider integration contract or permission was found; the separately documented Anikoto API requires a server intermediary and does not establish a Tsukuyomi grant.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json",
+        "catalog/intake/fmhy-qualification-documents-2026-12-27.json",
+        "https://anikotoapi.site/"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only if the operator documents an authorized integration and a supported server-free native media path."
+    },
+    {
+      "row": 48,
+      "provider": "Kyren",
+      "url": "https://kyren.moe/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Section 5 restricts republishing or framing Kyren and its data. Third parties host media; an English title toggle does not verify English audio. Restriction applies to that use, not a provider outage.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://kyren.moe/terms",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 49,
+      "provider": "WatchAnimeX",
+      "url": "https://watchanimez.me/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The page did not render a usable public surface.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 50,
+      "provider": "KOIanime",
+      "url": "https://koianime.lol/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Prior browser review encountered an upstream failure and sample catalogue. No genuine live Home qualified; not a current outage claim.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://koianime.lol/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 51,
+      "provider": "Shonen",
+      "url": "https://shonen.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_UNSUPPORTED",
+      "reason": "Operator documents a website iframe with an allowed parent origin and episode/language selection. It returns player HTML only and requires necessary rights. The separately licensed ID-only dataset does not grant artwork, catalogue or media rights.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://shonen.to/embed-info",
+        "https://shonen.to/embed/openapi.json",
+        "https://shonen.to/about",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 52,
+      "provider": "Way2Movies Anime",
+      "url": "https://anime.way2movies.vip/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "The public page returned HTTP 403.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://anime.way2movies.vip/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 53,
+      "provider": "Tatakai",
+      "url": "https://tatakai.me/browse",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The page did not render a usable public surface.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 54,
+      "provider": "Aniclover",
+      "url": "https://aniclover.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "Homepage states video is supplied by non-affiliated third parties; no documented authorized integration interface was found.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json",
+        "catalog/intake/fmhy-qualification-documents-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only if an authorized, documented native integration is provided."
+    },
+    {
+      "row": 55,
+      "provider": "AnimeDex",
+      "url": "https://animedex.fun/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Terms limit ordinary use to personal use and restrict extraction for redistribution. No exception for this integration was established. The similarly named older software project is not verified as the current operator’s integration interface.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://animedex.fun/terms",
+        "https://animedex.fun/about",
+        "https://animedex.fun/security",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 56,
+      "provider": "Enma",
+      "url": "https://www.enma.lol/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 57,
+      "provider": "Pahenime",
+      "url": "https://pahenime.com/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 58,
+      "provider": "AnimeOnsen",
+      "url": "https://animeonsen.xyz/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_CLOUDFLARE",
+      "reason": "The ordinary browser visit requires an interactive challenge.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/animeonsen-verification.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Skip the interactive challenge. Revisit only when a permitted access path is documented."
+    },
+    {
+      "row": 59,
+      "provider": "Yomi",
+      "url": "https://yomi.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The public page returned HTTP 404.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 59,
+      "provider": "sakusaku",
+      "url": "https://sakusaku.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The ordinary browser visit did not complete.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 60,
+      "provider": "AniHQ",
+      "url": "https://anihq.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 61,
+      "provider": "KoToTV",
+      "url": "https://kototv.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_ACCESS_RESTRICTION",
+      "reason": "Terms obtained in Chromium. They allow personal viewing, restrict redistribution and describe third-party embeds.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://kototv.to/terms",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [
+        {
+          "collection": "modules-1",
+          "confidence": "possible-name-only",
+          "id": "anikoto",
+          "version": "5.0.6-beta.4"
+        }
+      ],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 62,
+      "provider": "Zenbu",
+      "url": "https://zen-bu.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 63,
+      "provider": "Kawaii Anime",
+      "url": "https://kawaiianime.cc/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": 64,
+      "provider": "9anime",
+      "url": "https://9animstv.to/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "The native integration remains on the owner’s existing hold.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Preserve the hold and await new authorized scope."
+    },
+    {
+      "row": null,
+      "provider": "KickAssAnime",
+      "url": "https://kaa.al/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "BLOCKED",
+      "reason": "Fresh browser attempt ended with ERR_TUNNEL_CONNECTION_FAILED; provider availability and public integration documentation remain unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://fmhy.net/video#anime-streaming",
+        "catalog/intake/fmhy-browser-2026-12-27.json",
+        "catalog/intake/fmhy-qualification-documents-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "BLOCKED",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": null,
+      "provider": "Lunar",
+      "url": "https://lunarx.cz/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "https://fmhy.net/video#anime-streaming",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    },
+    {
+      "row": null,
+      "provider": "AnimeHeaven",
+      "url": "https://animeheaven.me/",
+      "listingMirrors": [],
+      "date": "2026-12-27",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "reason": "A permitted direct HLS or MP4 interface and cleared episode are still unverified.",
+      "evidence": [
+        "catalog/intake/fmhy-browser-2026-12-26.json",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "coverage": [],
+      "module": null,
+      "validation": {
+        "browserAccess": "PASS",
+        "nativePlayback": "NOT TESTED"
+      },
+      "assignedWorkstream": "lead/browser-screen",
+      "nextAction": "Revisit only with a changed listing, supported interface or operator evidence."
+    }
+  ]
+}

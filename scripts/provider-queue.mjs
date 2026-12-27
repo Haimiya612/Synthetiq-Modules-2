@@ -96,16 +96,41 @@ export function planProviderWork(matrix, packets = []) {
   return work.sort((a,b) => a.row-b.row);
 }
 
+export function pendingScoutWork(order, ledger) {
+  if (ledger?.schemaVersion !== 1 || ledger.source !== scope || !Array.isArray(ledger.providers)) {
+    throw Error('Expected the FMHY Anime Streaming status ledger');
+  }
+  const pending = new Set(['PENDING', 'SCREENING']);
+  const byListing = new Map();
+  for (const entry of ledger.providers) {
+    if (entry.row === null) continue;
+    const key = JSON.stringify([entry.row, entry.provider]);
+    if (!Number.isSafeInteger(entry.row) || entry.row < 1 || typeof entry.provider !== 'string' ||
+        !entry.provider || !Object.hasOwn(ledger.counts ?? {}, entry.status) || byListing.has(key)) {
+      throw Error('Invalid or ambiguous status for FMHY row: ' + entry.row);
+    }
+    byListing.set(key, entry.status);
+  }
+  return order.map(job => ({ ...job, names: job.names.filter(name => {
+    const status = byListing.get(JSON.stringify([job.row, name]));
+    return status === undefined || pending.has(status);
+  }) })).filter(job => job.names.length > 0);
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   try {
-    if (process.argv.length > 5) throw Error('Usage: node scripts/provider-queue.mjs [matrix.json] [local-leads.json] [coverage.json]');
+    if (process.argv.length > 6) throw Error('Usage: node scripts/provider-queue.mjs [matrix.json] [local-leads.json] [coverage.json] [status.json]');
     const path = process.argv[2] ?? new URL('../catalog/ascendancy-provider-matrix.json', import.meta.url);
     const packets = process.argv[3] ? JSON.parse(await readFile(process.argv[3], 'utf8')) : [];
     const coveragePath = process.argv[4] ?? new URL('../catalog/ascendancy-upstream-coverage.json', import.meta.url);
     const routed = planProviderWork(JSON.parse(await readFile(path, 'utf8')), packets);
     const jobs = overlayProviderCoverage(routed, JSON.parse(await readFile(coveragePath, 'utf8')));
     const counts = Object.fromEntries([...Object.values(routes), 'engineering-review', 'hold-owner-paused'].map(a => [a, jobs.filter(j => j.action === a).length]));
-    console.log(JSON.stringify({ counts, scoutOrder: prioritizeScoutWork(jobs), jobs }, null, 2));
+    const scoutOrder = prioritizeScoutWork(jobs);
+    const statusPath = process.argv[5] ?? (!process.argv[2] ? new URL('../catalog/PROVIDER_STATUS.json', import.meta.url) : null);
+    const ledger = statusPath ? JSON.parse(await readFile(statusPath, 'utf8')) : null;
+    const nextScoutOrder = ledger ? pendingScoutWork(scoutOrder, ledger) : scoutOrder;
+    console.log(JSON.stringify({ counts, scoutOrder, nextScoutOrder, jobs }, null, 2));
   } catch (e) {
     console.error('Provider queue failed:', e.message);
     process.exitCode = 1;

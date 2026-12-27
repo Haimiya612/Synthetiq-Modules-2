@@ -29,14 +29,44 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
   const ref = (id, ep) => origin + '/#partner-title=' + key(id) + (ep === undefined ? '' : '&episode=' + key(ep));
   const pageSize = 20;
   let cache, pending;
+  let throttledUntil = -Infinity;
+
+  function retryDeadline(headers, time) {
+    const header = Object.entries(headers || {}).find(([name]) => name.toLowerCase() === 'retry-after');
+    const value = typeof header?.[1] === 'string' ? header[1].trim() : '';
+    if (/^\d+$/.test(value)) {
+      const delay = Number(value) * 1000;
+      if (Number.isSafeInteger(time + delay)) return time + delay;
+    }
+    const date = Date.parse(value);
+    if (Number.isFinite(date) && new Date(date).toUTCString() === value) return Math.max(time, date);
+    return time + ttl;
+  }
+
+  function episodeOrder(episode) {
+    if (episode.season === 0) return Infinity;
+    return episode.season ?? 1;
+  }
+
   async function getCatalogue(fresh = false) {
-    if(!fresh && cache && now() - cache.at < ttl) return cache.snapshot;
+    const time = now();
+    const age = cache ? time - cache.at : -1;
+    if (!fresh && cache && age >= 0 && age < ttl) return cache.snapshot;
     if(pending) return pending;
+    if (time < throttledUntil) throw Error('Provider is rate limited; try again later');
     const task = (async()=>{
       const r = await fetcher(endpoint, {Accept:'application/json'}, 'GET', null, {followRedirects:true,maxBytesHint:limit});
-      if(!r?.ok || r.status < 200 || r.status >= 300) throw Error('Provider HTTP '+(r?.status??0));
-      if(r.finalUrlKnown && r.finalUrl!==endpoint) throw Error('Unexpected catalogue redirect');
-      if(r.bodyDropped || r.bodyBytes > limit) throw Error('Catalogue too large');
+      if(r?.finalUrlKnown && r.finalUrl!==endpoint) throw Error('Unexpected catalogue redirect');
+      if (r?.status === 429) {
+        throttledUntil = retryDeadline(r.headers, now());
+        throw Error('Provider HTTP 429; try again later');
+      }
+      const status = Number.isInteger(r?.status) ? r.status : 0;
+      if (r?.ok !== true || status < 200 || status >= 300) throw Error('Provider HTTP ' + status);
+      if (r.bodyDropped || r.bodyBytes > limit) throw Error('Catalogue too large');
+      if (r.bodyBytes !== undefined && (!Number.isSafeInteger(r.bodyBytes) || r.bodyBytes < 0)) {
+        throw Error('Invalid catalogue body size');
+      }
       let data;try{data=await r.json();}catch{throw Error('Provider JSON invalid');}
       if(!data||typeof data!=='object'||Array.isArray(data)||data.schemaVersion !== 1 || !Array.isArray(data.titles) || data.titles.length > 500) throw Error('Invalid provider catalogue schema');
       const ids = new Set();
@@ -46,21 +76,36 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
         const epIds=new Set(), numbers=new Set();
         const episodes=t.episodes.map(e=>{
           const eid=key(e.id); if(epIds.has(eid))throw Error('Duplicate episode ID'); epIds.add(eid);
-          if(!Number.isSafeInteger(e.number)||e.number<1||numbers.has(e.number))throw Error('Invalid episode number'); numbers.add(e.number);
+          const season = e.season;
+          if (season !== undefined && (!Number.isSafeInteger(season) || season < 0)) throw Error('Invalid episode season');
+          const slot = String(season ?? 1) + ':' + String(e.number);
+          if (!Number.isFinite(e.number) || e.number <= 0 || e.number > Number.MAX_SAFE_INTEGER || numbers.has(slot)) {
+            throw Error('Invalid or duplicate episode number');
+          }
+          numbers.add(slot);
           if(!e.audio || typeof e.audio!=='object' || Array.isArray(e.audio) || Object.keys(e.audio).some(k=>k!=='sub'&&k!=='dub'))throw Error('Invalid audio declaration');
           const audio={};
           for(const [lang,s] of Object.entries(e.audio)){
             if(!s || !['hls','mp4'].includes(s.streamType)) throw Error('Unsupported native media format');
             const source=url(s.url,media);
-            if(parse(source).search) throw Error('Expiring or tokenized URLs require a dedicated authorized resolver');
+            const parsedSource = parse(source);
+            if(parsedSource.search) throw Error('Expiring or tokenized URLs require a dedicated authorized resolver');
+            const path = parsedSource.path.toLowerCase();
+            if (/\.(?:html?|mpd|m4s|ts)$/.test(path) ||
+                (s.streamType === 'mp4' && path.endsWith('.m3u8')) ||
+                (s.streamType === 'hls' && path.endsWith('.mp4'))) throw Error('Media path contradicts the native format');
             if(!Array.isArray(s.subtitles)||s.subtitles.length>30)throw Error('Invalid subtitle list');
             const subtitles=s.subtitles.map(c=>({url:url(c.url,media),label:str(c.label,80),lang:str(c.lang,32),kind:'subtitles',headers:{}}));
             audio[lang]={url:source,streamType:s.streamType,headers:{},subtitles,isLive:false};
           }
-          if(!Object.keys(audio).length)throw Error('No supported audio route');
-          return {id:eid,number:e.number,title:str(e.title),audio};
-        }).sort((a,b)=>a.number-b.number);
-        if(!episodes.length)throw Error('No episodes');
+          const playable = Object.keys(audio).length > 0;
+          if (e.availability !== undefined && e.availability !== 'available' && e.availability !== 'unavailable') {
+            throw Error('Invalid episode availability');
+          }
+          const expectedPlayable = e.availability !== 'unavailable';
+          if (playable !== expectedPlayable) throw Error('Episode availability conflicts with audio routes');
+          return {id:eid,number:e.number,season,title:str(e.title),audio};
+        }).sort((a,b)=>episodeOrder(a)-episodeOrder(b)||a.number-b.number);
         return {id,title:str(t.title),description:str(t.description,4000),image:t.image?url(t.image,art):'',episodes};
       });
       // Optional editorial sections come from the approved JSON feed, never inferred
@@ -88,10 +133,15 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
   }
   const card = t => ({id:ref(t.id),href:ref(t.id),title:t.title,image:t.image});
   const findTitle = (rows,r) => {const t=rows.find(x=>ref(x.id)===r);if(!t)throw Error('Unknown title reference');return t;};
+  function episodeCard(title, episode) {
+    const label = episode.season === 0 ? 'Special · ' : episode.season === undefined ? '' : 'Season ' + episode.season + ' · ';
+    return { number: episode.number, href: ref(title.id, episode.id), title: label + episode.title,
+      subAvailable: Boolean(episode.audio.sub), dubAvailable: Boolean(episode.audio.dub) };
+  }
   return {
     async searchResults(q){q=String(q??'').trim().toLowerCase();return q?(await getCatalogue()).rows.filter(t=>t.title.toLowerCase().includes(q)).slice(0,120).map(card):[];},
     async extractDetails(r){const t=findTitle((await getCatalogue()).rows,r);return {...card(t),description:t.description};},
-    async extractEpisodes(r){const t=findTitle((await getCatalogue()).rows,r);return t.episodes.map(e=>({number:e.number,href:ref(t.id,e.id),title:e.title,subAvailable:!!e.audio.sub,dubAvailable:!!e.audio.dub}));},
+    async extractEpisodes(r){const t=findTitle((await getCatalogue()).rows,r);return t.episodes.map(e=>episodeCard(t,e));},
     async extractStreamUrl(r,lang='sub',fresh=false){if(!['sub','dub'].includes(lang))throw Error('Unsupported audio selection');for(const t of (await getCatalogue(fresh===true)).rows){const e=t.episodes.find(x=>ref(t.id,x.id)===r);if(e){if(!e.audio[lang])throw Error('Requested audio unavailable');return JSON.parse(JSON.stringify(e.audio[lang]));}}throw Error('Unknown episode reference');},
     async discoveryHome(){
       const {rows,feeds}=await getCatalogue();

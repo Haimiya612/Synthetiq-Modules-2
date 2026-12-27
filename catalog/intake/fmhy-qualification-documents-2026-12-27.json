@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "checkedAt": "2026-12-27T00:47:42Z",
+  "browserMethod": "ordinary public-page inspection only; Cloud Browser control failed to initialize, so repository Playwright Chromium was used for browser screening; no media URLs requested",
+  "candidates": [
+    {
+      "provider": "NekoWatch",
+      "address": "https://nekowatch.xyz/",
+      "status": "BLOCKED",
+      "observed": [
+        "The repository browser screen returned HTTP 200 without a challenge, but the rendered document had no usable visible text surface.",
+        "A direct page response exposed a generic Cloudflare AI Search agent endpoint and links for browse/schedule/trending/statistics; no provider Terms, Developer, or API contract was found."
+      ],
+      "sources": [
+        "https://nekowatch.xyz/",
+        "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+      ],
+      "inference": "The AI Search endpoint is not evidence of an authorized episode catalogue or native playback interface.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "provider": "KickAssAnime",
+      "address": "https://kaa.al/",
+      "status": "BLOCKED",
+      "observed": [
+        "The fresh browser attempt ended with ERR_TUNNEL_CONNECTION_FAILED.",
+        "The former listed address https://kaa.lt/ is no longer present in the current rendered FMHY Anime Streaming section."
+      ],
+      "sources": [
+        "https://kaa.al/",
+        "https://kaa.lt/",
+        "catalog/intake/fmhy-browser-2026-12-27.json"
+      ],
+      "inference": "The access path does not establish a provider outage or Cloudflare challenge; availability and any supported public interface remain unverified.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "provider": "Tsukuyomi",
+      "address": "https://tsukuyomi.tv/",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "observed": [
+        "The public homepage returned HTTP 200 without a challenge.",
+        "No Terms, Privacy, Developer, or API integration contract was located on the homepage.",
+        "The page preconnects to https://anikotoapi.site and has application API routes, but no documentation ties the API to an authorized Tsukuyomi integration."
+      ],
+      "sources": [
+        "https://tsukuyomi.tv/",
+        "https://anikotoapi.site/"
+      ],
+      "apiCaveat": "Anikoto's public documentation describes /recent-anime and /series/{id}; it also says not to call it directly from production front-end JavaScript and to use one's own server. It supplies no redistribution permission or Tsukuyomi integration authorization.",
+      "nativePlayback": "NOT TESTED"
+    },
+    {
+      "provider": "Aniclover",
+      "address": "https://aniclover.cc/",
+      "status": "SKIPPED_PERMISSION_UNCLEAR",
+      "observed": [
+        "The public homepage returned HTTP 200 without a challenge.",
+        "The footer says: Aniclover does not host any files. All videos are provided by non-affiliated third parties.",
+        "No Terms, Privacy, Developer, or documented module integration interface was located."
+      ],
+      "sources": [
+        "https://aniclover.cc/"
+      ],
+      "inference": "The public availability of the index does not establish authorization for its third-party media or an eligible native module interface.",
+      "nativePlayback": "NOT TESTED"
+    }
+  ]
+}

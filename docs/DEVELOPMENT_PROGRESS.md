@@ -1,0 +1,21 @@
+# OMNISCIENCE × ASCENDANCY progress
+
+## Custody and scope
+
+- Reconciled the current local `ascendancy/sol-max` worktree from `a08eef8459b2de059b2a5bdf426581b429f20231`. The preserved starting changes covered browser-first FMHY screening, the live discovery harness, and the partner adapter. The canonical remote `main` and its signed catalogue were verified at `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`. Production serves Bundle 23 with Re:ANIME discovery `0.1.0-beta.15`.
+- The saved 33-section owner directive at `/workspace/OMNISCIENCE_ASCENDANCY.md` matched its original hash `c260f1e850ac077b912517066bce582f31b3ba537580e84ebdd07a78732d450a` before execution. Six investigation tracks ran in two waves on the available three worker slots. Exact evidence is indexed in the [ecosystem knowledge base](research/synthetiq-ecosystem/README.md).
+- Both Kinetiq repositories were inspected for compatibility. Their distinct local and remote revisions are recorded in the [compatibility matrix](research/synthetiq-ecosystem/COMPATIBILITY_MATRIX.md).
+
+## Implemented and verified
+
+| Work | Evidence |
+| --- | --- |
+| Re:ANIME discovery beta.17 | Per-feed snapshots reject duplicate/overlapping pages, changed totals and stale responses while allowing an exact corrected retry and real exhaustion. The beta.17 package SHA remained `047ac45e…31fbd4`. Fresh sandboxed Chromium requests on Dec 27 returned six 200 responses across Home, three searches, title details and watch metadata; 10 Home sections, 24 cards on page 2 and 25 episodes were observed. Player import is NOT TESTED; provider playback is BLOCKED. [Dec 27 receipt](../catalog/reanime-discovery-beta17-verification-2026-12-27.json) |
+| Partner catalogue V4 | Added season-aware identities, explicit unavailable episodes, strict status/body metadata, rejection of obvious stream-path contradictions and `Retry-After` semantics including zero. Fixture/package regression tests cover these contracts. [Contract](partner-adapter.md) |
+| Shared Home | Reproduced partial page overlap and reject it within the bounded fresh cache. Different feeds retain independent state; a corrected page can retry. [Source](../src/anime/shared-home.mjs) |
+| FMHY browser intake | The Dec 27 rendered Anime Streaming section returned HTTP 200 with 152 links. Browser-screened 66 exact provider addresses across 59 tracked rows, plus the 3 current listing changes. Four pages showed an explicit interactive challenge. KAA’s new domain failed with a tunnel error; Lunar and AnimeHeaven loaded but exposed no documented native integration. Follow-up found no eligible contract for NekoWatch, Tsukuyomi or Aniclover. Cloud Browser control failed to initialize, so repository Playwright Chromium was used; no media requests were made. [Full receipt](../catalog/intake/fmhy-browser-2026-12-27.json) · [Qualification details](../catalog/intake/fmhy-qualification-documents-2026-12-27.json) |
+| Media evidence | Package, certificate-verified HTTPS serving, and staged Nginx-origin smokes all passed with local generated fixtures and FFmpeg 8.0 built with TLS. Both Sub/Dub MP4 and fMP4 HLS decoded to EOF (192 frames, 385,024 audio samples) and after a 5-second seek (48 frames, 96,000 samples). This does not certify Synthetiq Player or any provider stream. [Receipt](../catalog/media-playback-preflight-2026-12-27.json) |
+
+## Open gates
+
+Portable verification passed `npm test` (298/298, no skips) and `npm run check` (signed catalogue, 1 module). The provider ledger contains no new verified authorized native interface. Re:ANIME discovery-only beta.17 awaits Player import and physical testing; playback remains BLOCKED. Historical native diagnostic results apply only to their pinned packages and app revisions. See the [test matrix](MODULE_TEST_MATRIX.md) and [next action](NEXT_ACTION.md).

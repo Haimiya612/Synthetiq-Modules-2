@@ -1,0 +1,3252 @@
+[
+  {
+    "url": "https://github.com/kas021/Synthetiq-Modules",
+    "type": "repository",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 517 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Module-Testing-PL",
+    "type": "repository",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Testing-Modules-1-2-3-4",
+    "type": "repository",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 8 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Synthetiq-HQ/synthetiq-manga-sources",
+    "type": "repository",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/AROKI-Connectors",
+    "type": "repository",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Testing-Modules-AR",
+    "type": "repository",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://github.com/kas021/AnyGo-Sources",
+    "type": "repository",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Shionami-Modules-Public",
+    "type": "repository",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/synthetiq-module-tester",
+    "type": "repository",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": null,
+    "status": "VERIFIED",
+    "finding": "Public default branch HEAD corroborated by git ls-remote, pinned Git tree and GitHub commit history. 0 remote tags. Review scope and role in REPOSITORY_ANALYSIS.md.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Synthetiq-Modules",
+    "type": "GitHub repository metadata",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "aedcce204e7d93c556c279ed231da2ee5ffeea6232cc853ed49c0dd0b858c318",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Synthetiq-Modules/git/trees/b333ff1d3900cc1acdb4aad32455e64a96e4184e?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "785f63a6350c21d92f9796d893b34c8c1c97bfb21ac4dae9f87fd0a083760bc4",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 733 paths, 708 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Synthetiq-Modules/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "c7be28da92dd010528b1be15f0642d99c2437818b25f5332d5b69a01a1db04e1",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD b333ff1d3900 (2026-12-26).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Synthetiq-Modules/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": "2d999a052dedb577a560afce8a598df2c794976985342d395fd3f19c568ea7f5",
+    "status": "REVIEWED",
+    "finding": "Newest requested public release page lists module-synthetiq-anime-v1-v1.0.5-beta.12, module-poseidon-scans-v1-v1.0.2, module-mangatown-v1-v0.1.0-beta.3.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Module-Testing-PL",
+    "type": "GitHub repository metadata",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "06b686a21c63e71b36071a1afa1f779531e8a59215f4e05ef7bcf5bec4186ec2",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Module-Testing-PL/git/trees/47bd370e930b8c87dc47f7399195c1ecb432787e?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4a4874bf451e887e53e3028c818f79b0684f6e74f36f3f83583287398d900725",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 572 paths, 535 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Module-Testing-PL/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": "d982556f936a003b50ab6fc3f9445097481823e085021444f61f7596082a5977",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD 47bd370e930b (2026-12-07).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Module-Testing-PL/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4",
+    "type": "GitHub repository metadata",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "43e99e4a719ddad00057b02248952a31f847faa617e03196c0d6d0521cf1012c",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4/git/trees/b5ea0371abfe37adbb95028c5857b9dfc88d1809?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": "20f25f844052199170f6529933070fd199af814c9b92ea2e06df38c8a17962dd",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 64 paths, 49 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:22:58Z",
+    "sha256": "a034b7ff037113312a4e3a4e9cbf879e2508174297d7f6120c0b639b811d1839",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD b5ea0371abfe (2026-09-17).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-1-2-3-4/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "0a5603738171d0e596a551009a95a558c16806ac1a030897b160e76fb11c9f18",
+    "status": "REVIEWED",
+    "finding": "Newest requested public release page lists module-franime-v1-v1.0.0-beta.5, module-franime-v1-v1.0.0-beta.4, module-franime-v1-v1.0.0-beta.3.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources",
+    "type": "GitHub repository metadata",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "ffd5c124fe37b9d9d2718d8c266a63f06ed622c4480d51f80ef3a52cb3a10a98",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources/git/trees/24f1bfa6999606951a2b10d53592303ade210a2d?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "13aca514d8fa14e1c3a38f7d7524aab6160bb6dc6efa9bd77d8550dfe0307026",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 1798 paths, 1532 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "55f147b8dbeb53a8834652f74d459642649b65d0b9d3d5cb52a462d27f9ce2ca",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD 24f1bfa69996 (2026-12-26).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/Synthetiq-HQ/synthetiq-manga-sources/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AROKI-Connectors",
+    "type": "GitHub repository metadata",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "daeb68227df8f56073dabb25eb4d3f4d69b2c81ca38fd6cbfcbcd6c481d0f19b",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AROKI-Connectors/git/trees/76687ddcc02d6256f231725e38b236e9eebe0107?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "e944264098dc62075ca18d22af0010efacf9d84875bfd453cf594bb41d1dedfb",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 253 paths, 160 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AROKI-Connectors/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "006b3627cf8cca527f766edff184a3c955ab1739aad6170a3368ffa58300864d",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD 76687ddcc02d (2026-12-22).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AROKI-Connectors/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-AR",
+    "type": "GitHub repository metadata",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "ac149113ebc533c997fdbd4c5859e68407b91bb03806caf3415ae6172993bdbb",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-AR/git/trees/199d1847b5b73337f6822006f2e49f2bf2cc4b48?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "795fd6da440d853ac6bfd3c66bc0cd82a454500b00ad479145cc60423ee77f4a",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 25 paths, 16 files. See report for review scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-AR/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "2e2881ef6aefaa12d66abd8ace42c838fe37b95cf19879e63d54dfe4c63e1ff2",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD 199d1847b5b7 (2026-09-13).",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Testing-Modules-AR/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AnyGo-Sources",
+    "type": "GitHub repository metadata",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "0e03382c15c922e87382f03e8da8c025f60a48845b5a9a15f9b2c0a16da07c44",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AnyGo-Sources/git/trees/30e9bac2cba6213504563a7cc62bc644e6e5eca7?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "e3796ddcc7e41951f27f0a345d79da9a4910e6d3117e226add887e75e58b0394",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 6 paths, 4 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AnyGo-Sources/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "c296f8cee02a810a91fb5bc2378b24a2bd71163db4271baea8c5e69bbd351857",
+    "status": "VERIFIED",
+    "finding": "2 recent commits reviewed. HEAD 30e9bac2cba6 (2026-09-09).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/AnyGo-Sources/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public",
+    "type": "GitHub repository metadata",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "05ded1d5d3402f95846a8659c976b78b75e5025d953d60cc2a00d8b8ea06edef",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public/git/trees/874d23b245f6b79c62da93dab84c2d4e04237d06?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "68d9304d9d00d17b32c04756ded797531a32bd0fe0fb185e064fa7f78ec7d78c",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 45 paths, 37 files. See report for review scope.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "368eb88523737e9879bb268158cf170c83f7c925fcd01d2a9ae80c3af9d12db8",
+    "status": "VERIFIED",
+    "finding": "5 recent commits reviewed. HEAD 874d23b245f6 (2026-12-25).",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/Shionami-Modules-Public/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": null
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/synthetiq-module-tester",
+    "type": "GitHub repository metadata",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "5b3c11f87692241789995be4b2f4204ec3c4fd1fef4741acb12bf371c89acdbe",
+    "status": "REVIEWED",
+    "finding": "Public GitHub metadata, including default branch, last push, repository role and license detection, inspected against the pinned tree.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/synthetiq-module-tester/git/trees/b4686e8c592a1e73eb0c940f4cc7730bf745dac3?recursive=1",
+    "type": "GitHub recursive tree",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "41709b91f7f261ff08005f6004c576523fa63e231740cab4f9cf31834e76c983",
+    "status": "VERIFIED",
+    "finding": "Complete pinned recursive tree has 11 paths, 8 files. See report for review scope.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/synthetiq-module-tester/commits?per_page=5",
+    "type": "GitHub commit history",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "ff74c492b87fe8b3b63409208499daa1eca426262c05a957ff621c52816d1061",
+    "status": "VERIFIED",
+    "finding": "3 recent commits reviewed. HEAD b4686e8c592a (2026-07-25).",
+    "license": "MIT"
+  },
+  {
+    "url": "https://api.github.com/repos/kas021/synthetiq-module-tester/releases?per_page=3",
+    "type": "GitHub release listing",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "REVIEWED",
+    "finding": "Latest public GitHub Releases listing was empty.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/main/registry/updates.json",
+    "type": "registry JSON",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:22:59Z",
+    "sha256": "1e96e1b3bf84a151039a38b4c24b8d181f5e12259a7eb0e8b4e98c05f1f0074c",
+    "status": "VERIFIED",
+    "finding": "Exact requested URL responds HTTP 200. Identical to pinned updates.json. Schema shionami/connections-1, nine legacy connections, three overlapping beta profiles, eleven file-based sources. All source sizes and digests and preferences digest verified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/README.md",
+    "type": "documentation",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "0c94af5fa56661e04942a1d8fe8eb5976cd47a13de01d6d06d5edfbd966205d7",
+    "status": "ANALYZED",
+    "finding": "Declares a binary-only signed catalogue and describes bundle 84. Historical README counts differ from the current index, and three current source subdirectories are public.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/repository.json",
+    "type": "JSON artifact",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "83cf925bd63c412fc038636a189456aefb705d10bf88a0b0035d2864cbc71f70",
+    "status": "VERIFIED",
+    "finding": "Signed schema-1 root catalogue at bundle 196. 93 signed descriptors with declared app floor 9.0.112. Exact new Synthetiq Anime artifact verified. Signature fields inspected. Native trust not tested.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/catalogue.json",
+    "type": "JSON artifact",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "f6a0dab1afad401b81d959b692a423c797d027e77654651705e2aad504a77a75",
+    "status": "REVIEWED",
+    "finding": "Authoring input used by the public index builder.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/SHA256SUMS",
+    "type": "repository artifact",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "07b4af5a2f3f66420d9f4ad4e8384f41a1f8d0baefc06bbfa4d61865fecea961",
+    "status": "REVIEWED",
+    "finding": "Repository checksums for published and historical packages.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/.github/workflows/publish.yml",
+    "type": "workflow YAML",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "1a6c2ba0b8737741b6f3b3cd9763df49767a29eae93a9f36d2ebc6dce27963bc",
+    "status": "ANALYZED",
+    "finding": "Main push and manual signed publication. Rejects changed immutable packages and invokes relevant release checks.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/scripts/public_release_guard.mjs",
+    "type": "JavaScript source",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "19d619e9e94b7231c56b998e33cd7b76f54ccbdd68ebcd68defe75d073d494d7",
+    "status": "REVIEWED",
+    "finding": "Public package readback checks size and SHA-256 before index publication.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/scripts/build_repository.mjs",
+    "type": "JavaScript source",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "f7ef36b5eae8a0c776f299d5630f36d9a818a76cc968d9f737ed154191b160b7",
+    "status": "REVIEWED",
+    "finding": "Repository authoring metadata to release index builder. CI owns signing/publication.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/docs/MODULE_QUALITY_CHECKLIST.md",
+    "type": "documentation",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "14fa106df9a9ac807842721b811acf3b6e72a188bd883e8481407e7bee4c8e54",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/sources/weebcentral-v2/module.json",
+    "type": "JSON artifact",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "6024a96e18316379fca993322250b5b59caa0ad699fe51945103260190533adb",
+    "status": "ANALYZED",
+    "finding": "Public WeebCentral 4.1.13 image-module V4 manifest matches indexed version.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/v9/live/README.md",
+    "type": "documentation",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "e80ae75b8c0561d2ba0bc368ed27020bb6bca51598ca1a3d44ded0eb09484f13",
+    "status": "REVIEWED",
+    "finding": "Separate V9 Live feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/v9/live/repository.json",
+    "type": "JSON artifact",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "10995f2a69c6289bf895453c86e3c8581f7c3a84abc316059b47cc61c7423e87",
+    "status": "ANALYZED",
+    "finding": "Signed V9 Live repository and bundle 1, three video rows, import floor 9.0.112.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/README.md",
+    "type": "documentation",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "1bebe4d0135f3096a489f4af6c350397637ff3a614f7cfde1a860b319bf81404",
+    "status": "ANALYZED",
+    "finding": "Opt-in unsigned testing mirror, historical bundle 149 and 40-row rollback wording. The current indexes supersede both counts and the old three-candidate metadata.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/repository.json",
+    "type": "JSON artifact",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "e62038a281660d02c85eb35b2f43c46e7421101eae2a17f8e57f276a9aa9aab0",
+    "status": "VERIFIED",
+    "finding": "Unsigned root bundle 166, 46 rows, 23 module signature fields, application floor 9.0.0. Thirteen rows share exact version and SHA-256 with current production. Another 24 identities differ in version and bytes.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/beta-261/README.md",
+    "type": "documentation",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "7637dd732bee8366b2eea9d8b2b524eefe8e0d5a8eecfec36fc8863da4666a4f",
+    "status": "REVIEWED",
+    "finding": "Retained compatibility snapshot documentation.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/beta-261/repository.json",
+    "type": "JSON artifact",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:51Z",
+    "sha256": "dd1506f3567a2c63d9fe834c2f2fb06a6be3c1e2be930ca70aa59c2ba4e38d41",
+    "status": "ANALYZED",
+    "finding": "Unsigned frozen bundle 141, 39 rows, bundle app floor 9.0.55.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/v9/live/README.md",
+    "type": "documentation",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": null,
+    "status": "BLOCKED",
+    "finding": "Pinned URL responded HTTP 404. The recursive tree contains the live index and builder, no README at this path.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/v9/live/repository.json",
+    "type": "JSON artifact",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "9b9c3b83a8d1d8060a072db7c4a0c225c09f5ae2d8c3507f90b7affe28a12561",
+    "status": "ANALYZED",
+    "finding": "Separate signed V9 Live catalogue with three video rows and app floor 9.0.112.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/scripts/verify_repository.mjs",
+    "type": "JavaScript source",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "b966deeed7a184fe4d4c5878dafbebb7315ec3a727334219669ee35b7d74c34b",
+    "status": "REVIEWED",
+    "finding": "Root index verification gate includes minimum app compatibility checks.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/scripts/v9_compatibility.mjs",
+    "type": "JavaScript source",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "6558eae8ff0a6f80cb5462c731927cdefc90721660210b9543a42ae7ca978a92",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/scripts/dual_module_package.test.cjs",
+    "type": "JavaScript source",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "b453374c1ffbdc8563e6ccf47eea2a46a5a3489d0a2aeca44754ba3de1de15bf",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/DUAL_VERSION_MODULE_MAINTENANCE_20261111.md",
+    "type": "documentation",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "cdfd05873fd4e5f16319a034134639eac86af8820512657f16f45cd09a8aab43",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/sources/qa-fallback-anipm-v1/module.json",
+    "type": "JSON artifact",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "c4e6e871851c7ec7987854052abd821f3c3ecab3dcc74f4b6fa5cd40c03fbc26",
+    "status": "ANALYZED",
+    "finding": "V4 beta fixture for intentional source failure. Static manifest validity does not indicate playable content.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/sources/qa-fallback-anipm-v1/index.js",
+    "type": "JavaScript source",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "3cb983450b59fe97f1b18b93415cc84cc2eba00213e6c91ccb85edae247cb83d",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/README.md",
+    "type": "documentation",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "a8100704a46178b8762b0e9905bfa526ee41cbecbf4af2523d3fe7c2d0ff47a7",
+    "status": "ANALYZED",
+    "finding": "Community testing, flat ZIP requirement, install paragraph refers to bundle 3 while rows and current index identify bundle 4.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/repository.json",
+    "type": "JSON artifact",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "6c5c7ca53f8423bb7126afe790757b193b0eb1cffd98bf6f8650d829a12cea52",
+    "status": "VERIFIED",
+    "finding": "Unsigned bundle 4 and two V4 FRAnime beta rows with declared app floor 8.0.0. Indexed outer and nested ZIP hashes verified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/catalogue.json",
+    "type": "JSON artifact",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "bf73939e466449c7fb1cec7db8c753865f8e2805283479c49fac6be8a293b79f",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/SHA256SUMS",
+    "type": "repository artifact",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "cf4a08b1b00b08694ffd7f337b538608bfd8fe19f17b439466ef4b8284b78b23",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/.github/workflows/publish.yml",
+    "type": "workflow YAML",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "18f5ae98155d7a143c8a32b90d941aead9773fd6cb3f33be63d2bae4174da31e",
+    "status": "ANALYZED",
+    "finding": "Main push/manual GitHub Release publisher with an immutability guard.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/module.json",
+    "type": "JSON artifact",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "c822b34184fecf15172e5a12ce3246848a16955afbc83872b9c795ab06397eb5",
+    "status": "VERIFIED",
+    "finding": "Named FRAnime V4 community beta. Editable manifest and JS match ZIP byte-for-byte, and ZIP digest matches indexed release asset. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/index.js",
+    "type": "JavaScript source",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "31003a0ff66a1be0bc6cf65e4d6fd64d0ddd9d9914813a2a6aab54f22818d39e",
+    "status": "VERIFIED",
+    "finding": "Named FRAnime V4 community beta. Editable manifest and JS match ZIP byte-for-byte, and ZIP digest matches indexed release asset. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/test-report.md",
+    "type": "documentation",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "c11332f565ec16e91a6e34f705ae14c892a0ea0307161ccf5bd86b1931585482",
+    "status": "REVIEWED",
+    "finding": "Published FRAnime beta evidence report includes static and runtime checks and residual native verification limits.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/module.json",
+    "type": "JSON artifact",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "cb7443feb063af7a373015da8096dab4e18da88598fbf5176005a0258fbb64d8",
+    "status": "VERIFIED",
+    "finding": "Named FRAnime V4 community beta. Editable manifest and JS match ZIP byte-for-byte, and ZIP digest matches indexed release asset. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/index.js",
+    "type": "JavaScript source",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "60ed305be80901929cdc47051f2f7d541309710073c2321de893c8c0ba076900",
+    "status": "VERIFIED",
+    "finding": "Named FRAnime V4 community beta. Editable manifest and JS match ZIP byte-for-byte, and ZIP digest matches indexed release asset. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/test-report.md",
+    "type": "documentation",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "666d10666f9933e191d4ac6a8e93bcda4087e7b38d2ed2909688f383895b0aa7",
+    "status": "REVIEWED",
+    "finding": "Published FRAnime beta evidence report includes static and runtime checks and residual native verification limits.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/scripts/build_bundle.mjs",
+    "type": "JavaScript source",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "0e21ab6795ee326ebf7ac42356fe016a721235eab49f7b7df9e4b5792f96215a",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/scripts/build_repository.mjs",
+    "type": "JavaScript source",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "08b5ca464d990a9142272a09a00abc8f8ad9474bddb00388e14a8f3c49518b0e",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/README.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "ee1212e1da83b335530ac102ddbe43149716ef919ba1c2f6f43110dc0fc1a1cf",
+    "status": "ANALYZED",
+    "finding": "Public Books/Manga loose-source repository, with deterministic validation, module report and separate live tools.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/FORMAT.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "4af30b0c798585e5d7b4ebde78fc4f6ec803d17b43e0c95511c3ad7ce8a8857a",
+    "status": "ANALYZED",
+    "finding": "Pinned contract-1 loose-file format covers images, text and publications and uses {items,hasMore}. It omits the implemented audio type.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/AUTHORING.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "8c3c5bdd46913c1727e46a0535acb4783b235847ace5149bd1bcebbbc8a09023",
+    "status": "REVIEWED",
+    "finding": "Authoring workflow for manifests, fixture behavior and exact hashes.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/TESTING.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "f248cb28eb2f1bdd10031f84e6514be1609b5a956232632cfeda6db483e797fa",
+    "status": "ANALYZED",
+    "finding": "Contract, fixture, live Node and native iOS evidence are separately reported. Documents bounded certifier.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/SECURITY.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "75ecdcbaca399600a8a04a236c42980980a114499f2172ad340e7f893793bd91",
+    "status": "REVIEWED",
+    "finding": "Books host policies, runtime bounds and author safety requirements.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/docs/OPEN_SOURCE_MODULES.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "e83637ee26efb682341a1b019251c4ff9c7e2a926cbce57f1d4b82be8f8d785d",
+    "status": "ANALYZED",
+    "finding": "Public loose-source quick-start. Example comment uses hasNextPage while pinned FORMAT and current public guide specify hasMore.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/MODULE_CERTIFICATION.md",
+    "type": "documentation",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "aaa217a05031016d1a3475fab027631b3654764d254f8b442263a7a851465d62",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/index.json",
+    "type": "JSON artifact",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "4a6615b8827a41ec2aeef7052c92feb29f031115b275547a0499f6b745d91de6",
+    "status": "VERIFIED",
+    "finding": "Schema 1, 131 module manifest digests, Git blob IDs and manifest/index field sets verified. 127 active and four retired entries.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/package.json",
+    "type": "JSON artifact",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "ed2e372f4a7f9b581edd040c50e37d8fd1a6cc94343d351371f954cb130ef52e",
+    "status": "ANALYZED",
+    "finding": "Node package v1.0.0 has deterministic, live and certifier commands. Does not declare a reuse license.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/.github/workflows/module-validation.yml",
+    "type": "workflow YAML",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "ee48733f1976de2be732c810143ee998b2e383511f723c6bb33b1b12d14e91a3",
+    "status": "ANALYZED",
+    "finding": "Read-only CI for selected pull request and main changes, with deterministic checks and fixture reports.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/validate.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "66be5f1265545852bc3ad5e6915c95a142762afeaf094637eb6f2d6fdce84a1e",
+    "status": "ANALYZED",
+    "finding": "Validates hashes, ZIP exclusion, PNG and path safety, module contracts, and declared audio requiring extractChapters and extractAudio.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/finalize-hashes.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "73e8d06605d31faff55c03799e189e44896b2f004365b3684d35209ebbbe8d8d",
+    "status": "REVIEWED",
+    "finding": "Finalizes entry and icon hashes in manifest, then manifest and icon descriptors in index.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/source-contract-audit.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "a6ad4074360e8e1d9a16ffae8c49b0953c4f43c4fc4794403840634e37fc4ee2",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/source-certifier.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "89fccec3e93cf61af33f069f496d73e82ca021bd03ae6105bc87d01ddc5752ea",
+    "status": "REVIEWED",
+    "finding": "Separates fixture, live and native certification modes.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/tests/source-test-policy.json",
+    "type": "JSON artifact",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "5e787cce995fc9777d0419f86304dc749b86f586188bc2dd6355b9d6d64e927b",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-open-texts/manifest.json",
+    "type": "JSON artifact",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": null,
+    "status": "BLOCKED",
+    "finding": "Guessed slug returned 404. The pinned tree separates Internet Archive providers, and the valid Internet Archive module uses modules/internet-archive/manifest.json.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-open-texts/index.js",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": null,
+    "status": "BLOCKED",
+    "finding": "Guessed slug returned 404. Use the actual indexed modules/internet-archive/index.js path for the verified sample.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/weebcentral/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e02e2ce490edf5146cebb39c0405025f69b708fde34720cd594ae0d4781e343e",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for weebcentral-v2 matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/audioaz/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "0d180e2def8b00fee978dc3a06409393733a21aec8fbe4efe6c7b7a7baffbb74",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for audioaz matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/freeclassicaudiobooks/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "9872c601e467a24023a1919184f8a2cf0ac361e048fba19330826f6825fe56b6",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for freeclassicaudiobooks matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/README.md",
+    "type": "documentation",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "3045a9c2bae79617a78ae998c338ce49e94471573a8275db6de39bc368c208c4",
+    "status": "ANALYZED",
+    "finding": "Describes declarative-only connector runtime boundary, independent repository/manifest verification, fixture and retirements. Some visible names and versions are historical.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/index.json",
+    "type": "JSON artifact",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "0b371f1c15d92f0b0825c6c0a62cca8ef0557d3f6de5eef3e1900cc6172db881",
+    "status": "VERIFIED",
+    "finding": "Schema-1 signed stable index. All 15 manifest digests, Git blob IDs and matching index metadata checked. Two retired connectors and one update fixture.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/artwork.json",
+    "type": "JSON artifact",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:52Z",
+    "sha256": "4aa348e8b13abd9a1cde694b1d264e084b7f27418e3fba485954dce52d4e1b4a",
+    "status": "REVIEWED",
+    "finding": "Optional cosmetic sidecar. Kept separate from connector execution contract.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/onepace/connector.json",
+    "type": "JSON artifact",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "97c91e3f297dfdf3c39bed23209da241149eabfe98f12d52b23ea69a01fa4238",
+    "status": "ANALYZED",
+    "finding": "Unversioned working copy declares 2.2.1 and floor 0.1.0. Signed index points to a different content-addressed 2.2.2 artifact with floor 2.2.0.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/.github/workflows/validate-connector.yml",
+    "type": "workflow YAML",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "3c8cf28437f569750b9de00970ae038f81d68c9fea9ab44663b26465e50e355a",
+    "status": "ANALYZED",
+    "finding": "Manual public structural preflight through the Python validator.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/.github/workflows/publish-connector.yml",
+    "type": "workflow YAML",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "e0803322d614de28ddff2b03cc1a84d47e6b54e0659ab7ef5bd0ae8f793022c7",
+    "status": "ANALYZED",
+    "finding": "Protected macOS workflow with nonpublic native validator checkout. Source fixtures and version-floor checks are public.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/.github/workflows/publish-artwork.yml",
+    "type": "workflow YAML",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "fb82840af2d7542b6ead53874470124c33fee4c0af8fa807a89b410e4b570654",
+    "status": "ANALYZED",
+    "finding": "Manual protected cosmetic artwork publication with native verification.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/docs/WINDOWS_CONNECTOR_WORKFLOW.md",
+    "type": "documentation",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "ebde6b795143c11cdab13c3dd2604262e85a189b6a9693abc7c97e07497e7a94",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/scripts/test_check_minimum_raise.py",
+    "type": "Python source",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "01147a5abbac97d5d83bda389aed085edb541c61abadfc93a9bcb6bfafe1ff79",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/README.md",
+    "type": "documentation",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "53e271d19ac8e15ae1678b01eb67106bdc58c93fe3219564620bee676310a431",
+    "status": "ANALYZED",
+    "finding": "Unsigned opt-in MIT code collection, earlier testing results and feature-specific limitations. Test suggestions do not establish current native acceptance.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/LICENSE",
+    "type": "license notice",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "ba55e473be7dfe1057dba735c097ecfea50194c19cd545d5f2eb25172bff276a",
+    "status": "VERIFIED",
+    "finding": "MIT for repository source. README limits license scope. Third-party assets, provider data and media excluded.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/index.json",
+    "type": "JSON artifact",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "96ae78894174477d78cefdcae812a34566db041b33966489b964e6ecd7b2af55",
+    "status": "VERIFIED",
+    "finding": "Schema-1 unsigned test index. All four manifest digests, Git blob IDs and matching index metadata checked.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/aniworld-expansion/connector.json",
+    "type": "connector manifest",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e3d3297bc5a40a80b0e32ba4e4edb02b6326e239bdc9c02917241f541055acd9",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for aniworld-expansion matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/tests/collection.test.cjs",
+    "type": "JavaScript source",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "6500ee40577f296dbccfc5df807ca9f620ddf1aabc1f1a2eee6cfd99a582dd00",
+    "status": "REVIEWED",
+    "finding": "Local test for exact connector artifacts and catalogue consistency.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/tests/DiscoveryProbe.swift",
+    "type": "Swift source",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "21cf2795b6e8328c4d20b782ac308daf269c21b5a2bae22f93f5739b587cec3c",
+    "status": "REVIEWED",
+    "finding": "Native-shaped public discovery probe. It was not executed in this investigation.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/docs/discovery-and-restoration-2026-09-13.md",
+    "type": "documentation",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "8321483d8a73450e4a7bcd408a8775a69b6f748e0ba974f9ff698f0022e7c2e7",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/README.md",
+    "type": "documentation",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "ea972b08dfc0cd5c17f0918c0bf18c29f0c1aa549c2e39e92a7f7d7a6945b92d",
+    "status": "ANALYZED",
+    "finding": "Opt-in direct manifest import and schema-2 catalogue move to AnyGo-Packs, with receiver/runtime behavior distinct from Player.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/index.json",
+    "type": "JSON artifact",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "fc26d6f779d2930a3853de2e2b0b2d577ce1701410b8813ef10d1100c48fd440",
+    "status": "ANALYZED",
+    "finding": "One source-directory row points at the raw Synthetiq ONE manifest.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/sources/synthetiq-one.json",
+    "type": "JSON artifact",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "e525f180e339ff187b25f40c9071e6a217668fe86cbbcf83438530eb0d8d375b",
+    "status": "ANALYZED",
+    "finding": "Declarative AnyGo source v1.0.1, minimum 1.0.0. Catalogue, resolution shape, response headers and artwork are separate. No resolver response or media requested.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AnyGo-Sources/30e9bac2cba6213504563a7cc62bc644e6e5eca7/tests/catalogue.test.mjs",
+    "type": "JavaScript source",
+    "version": "main@30e9bac2cba6213504563a7cc62bc644e6e5eca7",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "4689c43d3bcc95a23a12c8da0302bf7e541f4fbcc649be55b2d132cc3835ae95",
+    "status": "ANALYZED",
+    "finding": "Checks catalogue HTTP delivery, byte limit, schema 2, valid MAL joins and clip windows. Source inspected without executing this test.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/README.md",
+    "type": "documentation",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "236d442cd29f1a4a8456a4b68998c249b50805e7158ec08781fb091a289e519c",
+    "status": "ANALYZED",
+    "finding": "Explains import at builds 39/40 and eleven sources in connection file. Current file has an independent set of four legacy rows plus eleven newer file-based entries.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/updates.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "1e96e1b3bf84a151039a38b4c24b8d181f5e12259a7eb0e8b4e98c05f1f0074c",
+    "status": "VERIFIED",
+    "finding": "Pinned copy of the exact requested file. All 11 v2.0.0 source files and preferences verified against descriptors.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/updates-62.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "d0d395ae1dfbed99dde4c06b86de4e27abd9d763eeef0ed0336fe631cff89c13",
+    "status": "ANALYZED",
+    "finding": "Build-62-and-later channel adds profiles to 11 legacy rows. Also 11 file-based descriptors at current ref.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/importable.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "d571c8b2c9d1fc468ad6a1324a824aba4af7f4254b44733cd161ebafd1e49586",
+    "status": "ANALYZED",
+    "finding": "Four legacy and eleven file-based rows. Current descriptors list Synthetiq Anime and JustAnime stable on this feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/importable-49.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "9cda5212b5caec2f4e33de9d39a6ac4f6e2028330ca398686f644f7f423e3f0a",
+    "status": "ANALYZED",
+    "finding": "Build-49 import feed with five legacy and eleven file-based rows.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/importable-50.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "f4d652f2b0d212cc3c0c4b1ab2e0381b902117186f26535df5fdb12cd3b9a2b9",
+    "status": "ANALYZED",
+    "finding": "Build-50 import feed with nine legacy and eleven file-based rows.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/registry/examples.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "843fca43e992854c04a67c45cde4eb31b9d74317cbbda9bfd6e0246ade284878",
+    "status": "ANALYZED",
+    "finding": "Separate shionami/registry-1 sample registry for Morevna and Pepper & Carrot. Excluded from main install.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/index.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "457a9892cf379de3d591243119f5ae5897d897db668336e3cd8bfdbb278ac66c",
+    "status": "ANALYZED",
+    "finding": "Root import file has four legacy and eleven file-based entries. Explicit registry/updates.json remains the requested update source.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/preferences.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "600f8b835ec2b9cee81d874091722a4bb1cb4b4077cda40ab4254c03969d72be",
+    "status": "VERIFIED",
+    "finding": "Preferences schema shionami/preferences-1 and exact advertised digest verified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/README.md",
+    "type": "documentation",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "8499772cb22c23f43b93d151a2d79bf97969222326d7e8a01e51fcef729e9d6d",
+    "status": "ANALYZED",
+    "finding": "Guide-linked local static tester. Distinguishes CONTRACT_ONLY and PLAYBACK_UNVERIFIED.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/LICENSE",
+    "type": "license notice",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "e373acd213638187aff36203ab56016a015338bc9b1acde2da35f155675900ce",
+    "status": "VERIFIED",
+    "finding": "MIT text for the tester.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/package.json",
+    "type": "JSON artifact",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "5e457f4bc8be509925b2c55b7b732dbcbdb30cf78a0669669720081601fb3be2",
+    "status": "ANALYZED",
+    "finding": "Tester v0.1.0, single runtime dependency adm-zip, Node built-in test runner.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/package-lock.json",
+    "type": "JSON artifact",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "fa5b63f67a00635d7ad6046186f74b4d41f637d8e34f86cec2a292fd29c6a462",
+    "status": "ANALYZED",
+    "finding": "Dependency lock pins adm-zip to 0.6.0. Checked local installed version.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/bin/synthetiq-module-tester.js",
+    "type": "JavaScript source",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "eeaf01cce4c486cbc0b5be163ccacd23153cb225ecfd15e1a806d1bcc1fd970d",
+    "status": "VERIFIED",
+    "finding": "Reviewed CLI source and locally ran four exact package samples. All PASS with CONTRACT_ONLY and PLAYBACK_UNVERIFIED.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/lib/inspect.js",
+    "type": "JavaScript source",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "96a0746ae2c68598af53acf18c93cf68621e9899f387e29b1f33d733ab7f3355",
+    "status": "ANALYZED",
+    "finding": "Checks archive structure and release track, compiles JavaScript with vm.Script, and checks for base export patterns. The inspector does not verify SHA-256 or enforce the full V4 discovery contract.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/synthetiq-module-tester/b4686e8c592a1e73eb0c940f4cc7730bf745dac3/test/inspect.test.js",
+    "type": "JavaScript source",
+    "version": "main@b4686e8c592a1e73eb0c940f4cc7730bf745dac3",
+    "retrievedAt": "2026-12-26T19:23:53Z",
+    "sha256": "7fbee89e45f69b3ae0313a70ca0609139f8c34e8c811c92a5e1bf107d4f80158",
+    "status": "VERIFIED",
+    "finding": "Pinned upstream inspector unit suite ran locally under Node v24.22.3. All three tests passed.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/modules/Synthetiq-Anime-1.0.5-beta.12.zip",
+    "type": "module ZIP",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:24:32Z",
+    "sha256": "4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb",
+    "status": "VERIFIED",
+    "finding": "Checked-in ZIP matches signed index SHA-256 and exact release asset. Flat module.json and index.js, V4, six exports, CRC and syntax passed. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/modules/Fallback-Test-AniPM-1.0.0-beta.1.zip",
+    "type": "module ZIP",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "fc2408262bfefe4daa17115068135f5d6278c0e4ed7ca53f8ac9d022b91e4d24",
+    "status": "VERIFIED",
+    "finding": "Matches indexed SHA-256. Flat manifest/entry, CRC and syntax passed. Official tester CONTRACT_ONLY PASS for intentional failure fixture. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/catalogue.json",
+    "type": "JSON artifact",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "21555fa10fe1ec4d62a6b4e8f3569da32d3b60f3af19fe4e28c162e099c8a096",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/SHA256SUMS",
+    "type": "repository artifact",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:24:32Z",
+    "sha256": "56be085e68d6a10b2046401fa3d0692b86540a26314146eed99c64dafbbc437a",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/bundles/Testing-Modules-1-2-3-4-Bundle-4.zip",
+    "type": "module ZIP",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "8465c30e4099dda5293ed09f2a43e4d8d49eb6faa77be670e391a8bf0a151c7c",
+    "status": "VERIFIED",
+    "finding": "Outer ZIP CRC and SHA-256, two nested ZIP SHA-256 values, release asset and archived snapshot agree.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeCodexBeta5/dist/FRAnimeCodex-1.0.0-beta.5.zip",
+    "type": "module ZIP",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "8e9dbcdb653e26a8403c040355bc4a8b473d8319d172245b40c739e053d93913",
+    "status": "VERIFIED",
+    "finding": "Named FRAnime V4 community beta. Editable manifest and JS match ZIP byte-for-byte, and ZIP digest matches indexed release asset. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-1-2-3-4/b5ea0371abfe37adbb95028c5857b9dfc88d1809/modules/FranimeHermesBeta3/dist/FRAnimeHermes-1.0.0-beta.3.zip",
+    "type": "module ZIP",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "22de7e30f1b4a6709bf55445b031a0cf57b90dd64373f333c81e6715ea185b5d",
+    "status": "VERIFIED",
+    "finding": "Named FRAnime V4 community beta. Editable manifest and JS match ZIP byte-for-byte, and ZIP digest matches indexed release asset. Official tester CONTRACT_ONLY PASS. Playback unverified.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "fa54c1f2aba337de9e2d34169d10934d02edf521003387e9c42c5e3cede9f075",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for internet-archive matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/index.js",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:32Z",
+    "sha256": "09faf8cb97da482f404d0164ab28f619b5541ed0a2082e8f6efb442eb73b13be",
+    "status": "VERIFIED",
+    "finding": "Matches hashed manifest entry at 1.2.1. Static JavaScript syntax checked.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/icon.png",
+    "type": "PNG icon",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "8c5ddb7fba27a8d7b46a727f41e8c7bb14cbb6542a1bca8b35660c6caadff3a9",
+    "status": "VERIFIED",
+    "finding": "Matches hashed manifest and index icon descriptor for the verified example.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive/fixtures/expected.json",
+    "type": "JSON artifact",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:32Z",
+    "sha256": "afb42398224e44878e08955053e67318b858fe0f786ee292bb679ad9e56bf181",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/freeclassicaudiobooks/index.js",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:32Z",
+    "sha256": "06aef6259cc1b9025db3f7c0df0a93fccbb4d7dbf0937e101b3b2985e1796395",
+    "status": "VERIFIED",
+    "finding": "Matches hashed manifest entry at 0.1.0. Static JavaScript syntax checked.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/weebcentral/index.js",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "a01c570dbb5469ca1f5ec6255e690324f525a87242104433594ec8a71662fb4b",
+    "status": "VERIFIED",
+    "finding": "Matches hashed manifest entry at Books version 4.1.7. Static JavaScript syntax checked.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/module-tester.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:32Z",
+    "sha256": "1bab4bf62cb691b59df677c5034d16a79d473a7ecbd35daed22757cb044b84b2",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/verify-repository.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "98236796444d7dd6cfbceb6c6d08df3b58946a0cc952f7b983f12b5b2e8eeca1",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/scripts/module-certifier-mcp.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "6dae875da178f3940ad86063f8c55075516f59afdd57937acdd3e457a64374ef",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/tests/modules.test.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "771907c2fba12ff44fc8da41bc7162d6cb91bd78093756e5d54633c3ae7cc8a8",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/tests/chapter-ownership.test.mjs",
+    "type": "JavaScript source",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "70b04675f90138702b0e936eae12eb7f7ad8e905e58b6ebb3fbc92e3466adcf2",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/scripts/validate-unsigned-connector.py",
+    "type": "Python source",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "71be1d5183abd841b8a527eae633d98f817d7dfd9f43f0ebe1973057fa3633fd",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/scripts/check_minimum_raise.py",
+    "type": "Python source",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "da66540bed381cf698082b76c8c00d9d1988e9c19f2c96089cf0a33ffe340c3d",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/tests/anikage/SubtitleCheck.swift",
+    "type": "Swift source",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:24:33Z",
+    "sha256": "c742576257f3020b77690b3a7ea0ccd18b2eb07e6c6557be2764edd39049d598",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/onepace/releases/2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "2bd4c494f91d9ebba4fe28e6a73334c134c761a1fb866e1e97530c82db07b8e9",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for onepace matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/synthetiq-anime-direct/releases/71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "71db638ec3b050502c2c7728d33fc17c98319e530a728ff41c2f77c3e4bb1981",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for synthetiq-anime-direct matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/synthetiq-anime-direct/connector.json",
+    "type": "connector manifest",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "37cdf859a5683844f686b8773083cd036124807a93fc8c956e5f955f54ee9664",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for synthetiq-anime-direct matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/aroki.anikage.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:51Z",
+    "sha256": "6ac5ccf0434492d4bb564b636a594e6e7f4300a92d8312a277ddfe298db70b30",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.synmanga.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "7d14d227344855154ebac0de879425ebb1a5f50c4c4e30f4e56ab8abe4e46aee",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.mangakatana.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "5b54c033de356ca1a02c65a69a8d6caff06fd43e91de73598bed5b229a7ae834",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.webtoon.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "2997b97ebf5b36988b20ecda8b75cc43f4f5517716540d0880a4924efe475fed",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.weebcentral.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "c3cbcdc4770be0cb24764ce42e4ebf2c24dd6ee67ab2bf458ece458a496ff5fc",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/aroki.flux.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "8e21c8f417c50fea327cf47ac059cb61a7b9f5a69c6ab5af5fd254a2e104b748",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.atsu.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "d49e4b81397defea3a109fd26f6d40cd9801a53dd44f5ccc531891d138c8f941",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/books.mw.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "0d1135368f931568f896181fe5a267eb1404a1644ddbe5af42a33194e807b8e6",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/aroki.kaa.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "c4908e2185d53401216a8ba2716c3d9b9ad627b17b7240b8cd47a873e4cca1e3",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/player.anime.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "f1f626ba8dbf4c8e2f9e2fcd3e41ca8b6cf0e3ad5c733607bc68571bb71f953b",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/sources/player.justanime.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "bea609e7478d50d1042f404401859972e443c90ec26985f0704f372107e27647",
+    "status": "VERIFIED",
+    "finding": "Version 2.0.0 of shionami/source-1 source descriptor. Checked SHA-256, byte length, ID, version, kind, name and format against the exact updates feed.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/anime/morevna/1.0.0.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "237d826c6dd950745e12728f6086c26ce4d1020ead9a4c02721070a04c655a18",
+    "status": "REVIEWED",
+    "finding": "Separate example linked from the sample registry. No media was fetched.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/experimental/reader/1.0.0.json",
+    "type": "JSON artifact",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:24:52Z",
+    "sha256": "1216d7b26434772daff0a4f2cb336c8b120feb0018615f4cce4c0b14e3dfdd19",
+    "status": "REVIEWED",
+    "finding": "Separate example linked from the sample registry. No media was fetched.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Shionami-Modules-Public/874d23b245f6b79c62da93dab84c2d4e04237d06/fonts/LICENSES.md",
+    "type": "license notice",
+    "version": "main@874d23b245f6b79c62da93dab84c2d4e04237d06",
+    "retrievedAt": "2026-12-26T19:27:34Z",
+    "sha256": "39c3758e1565405d4d15fbe9857be6a7a9086958644e7f4274c0ffb7f5e10ffb",
+    "status": "ANALYZED",
+    "finding": "Font-only SIL OFL 1.1 notice. Does not license source manifests.",
+    "license": "OFL-1.1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/47bd370e930b8c87dc47f7399195c1ecb432787e/docs/V9_IMPORT_COMPATIBILITY_20261018.md",
+    "type": "documentation",
+    "version": "main@47bd370e930b8c87dc47f7399195c1ecb432787e",
+    "retrievedAt": "2026-12-26T19:27:34Z",
+    "sha256": "735a523a33fe65b8aef2319d76e00d1d5b450d3ca4936bf760cc7efab0aee755",
+    "status": "RETRIEVED",
+    "finding": "Historical V9 import compatibility notes. Current root and isolated live floors are recorded separately.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/b333ff1d3900cc1acdb4aad32455e64a96e4184e/sources/weebcentral-v2/index.js",
+    "type": "JavaScript source",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:27:34Z",
+    "sha256": "11d00475116c9ffb24e0defacd489a3b6b96bcc900f995ceb9dcb17445bc842a",
+    "status": "RETRIEVED",
+    "finding": "Retrieved from the pinned public tree. Included in the repository source inventory.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anikoto/releases/8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anikoto matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anikage/releases/11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "11efcc77ff1e85383b55d776f9aaf9580554ba3c7b96d8fbd3c7eea4fe6406cd",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anikage matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/animegg/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for animegg matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/update-flow-test/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d5147401029b3bbd1bcdc5e7b50c3cc074ea66952eeaf5eca3f565fffbc1a5d6",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for update-flow-test matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/synthetiq-one/releases/1541c90971a4923959d6fa052fa17d68e6f9dcbcc0ef7a0f4b5606ef5d251a5f/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1541c90971a4923959d6fa052fa17d68e6f9dcbcc0ef7a0f4b5606ef5d251a5f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for synthetiq-one matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/synthetiq-anime-testing/releases/b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for synthetiq-anime-testing matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/aniworld-expansion/releases/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for aniworld-expansion matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anime-sama-expansion/releases/8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "8b7abb4d33fffe2bb56d65a87eaf2a9b8cb1d5c684c1e42c54ccdcdc35b123fb",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anime-sama-expansion matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/anipm/releases/49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "49ee962133d6963439c75a896a49c28b6acad1a4c4aaa0ecec332b8a5c88245d",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anipm matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/kickassanime/releases/b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "b60bfe636218d73ca8ebdde8ee7eb04b90f6db9fc51a6fdfcce232dd7a894f36",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for kickassanime matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/animeworld-it/releases/6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "6243175e3fb6bbf035278c6580e2880b6a55726f8826800677c3c84a2ca332e4",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for animeworld-it matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/toontales/releases/ee95132cb0c1f1c67e50f20a0a8dcdb56c79065cf184867877ca10f819e4eb01/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "ee95132cb0c1f1c67e50f20a0a8dcdb56c79065cf184867877ca10f819e4eb01",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for toontales matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/76687ddcc02d6256f231725e38b236e9eebe0107/connectors/animeunity-it/releases/14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49/connector.json",
+    "type": "connector manifest",
+    "version": "main@76687ddcc02d6256f231725e38b236e9eebe0107",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for animeunity-it matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/synthetiq-anime-testing/connector.json",
+    "type": "connector manifest",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "f83d4fb3a28b69f275e388b62c4816c74c93bfce5eee5ea2f3163b175b1a8fed",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for synthetiq-anime-testing matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/Testing-Modules-AR/199d1847b5b73337f6822006f2e49f2bf2cc4b48/connectors/anime-sama-expansion/connector.json",
+    "type": "connector manifest",
+    "version": "main@199d1847b5b73337f6822006f2e49f2bf2cc4b48",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "995842eca4677a6fc33fdc52c9ed8ebc9c85bb43102a8f59a5e0e85e4001f544",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anime-sama-expansion matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": "MIT"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/books-owned-pi-qa/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "712d35419b1af269d765ee3f9d7a4c0800efbd5462499031f255033aa5851cb8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for books-owned-pi-qa-v1 matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/atsu/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "03778a66d369330289478dc19c4e11e2aaed9a2ef9645bc5a05cdad2ba667742",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for atsu matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/synthetiq-manga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "6bdc69b70b1bc5d4a8a6ea8bc3ad7ea162f6f3f24391628bc4ab560e844fd89f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for synthetiq-manga-v1 matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangafire/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "458f256dfb2dbab8849b1c525388ed1a8cb021ec3989e26b93e186ae0669d7d4",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangafire-v2 matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-publications/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "3e973601703790fbd90bf63b10bd2d1fefb3f0ddb3d21746eabcb8700afe5b4d",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for internet-archive-publications matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangakatana/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "3dca242b3a2c0f383cd2bd28980f35e5c4c876f63e9b18cd4ab9934b465e65ec",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangakatana matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mgread/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "83aff4cef726ab7a36072680aa8e1a74e8e690029410e8226d9db1745e46ee71",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mgread matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/black-clover/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "7fb8e85221ca9f8850fd3b4e3bcf7d2a754e6ea25903c0a6eafb489553f084a6",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for black-clover matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/kagurabachi/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "30bee7107d51bccb3650469376542414e9151ffe6f35878dfee54cb4b1f184b8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for kagurabachi matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/beginning-after-the-end/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1dc0c14dc7ef67b12093cc40694947e6a1a905ee891a16469a79d62093fd694c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for beginning-after-the-end matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/solo-leveling/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "540f68e7935458617ae68345012330e7c774779c80e0b30b9cd2b8b96fdbfe28",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for solo-leveling matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/gachiakuta/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "0ed9aad265a3d5af4c29b15f4dc3723bcff80130e199a796244e28b5f4c26922",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for gachiakuta matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/haikyuu/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "ff93ecd8555bd782c6185e251674be0a8fafb770a1ac1a5556edc44e320a0870",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for haikyuu matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/weeb-central/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "f75979146256ae87d899e686a03fb27b48e0e982ac8177ed6e59d0e95e854790",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for weeb-central matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/snafu/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "279d46155ab83421d3660c7973427ff956d2ad27c7efc0ad92e92f9769fcd3f5",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for snafu matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/grabber-zone/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "16848a49f665325a02f9e7dc71faddfba7969fffa9384d8dc77c3d53d4db96c2",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for grabber-zone matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/xkcd/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "176b85959d49d57a48d8379280a39f7b0e63ebd0b66387f6bf733b0da64a888c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for xkcd matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/comicgrowl/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "03f467e8cbeacd8530f01c9cfdb1fddf256b3fbaf8395bdb74d24f99d6b3fe4b",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for comicgrowl matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/dbmultiverse/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "28b77e7d7a8e2f1d5a0d43a2166fdcd36114b5c799960f9908e06b4df5841058",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for dbmultiverse matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/comicfury/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1d61ff35c917aca17009966c68d622669d9d4e1c792c8a724c793f0670a8e06c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for comicfury matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lnori/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "71af6a78c4f33c8eaebdf8660a27d5f3e7dbd7bad4c7c2ef21a4d38d794e49b0",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for lnori matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelfire/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "af458e168437d11b3e6af4ef4ed40d4105f5f4e01e6be7fa3af35b73790d7557",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for novelfire matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/poseidon-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "3d434722e60d007aa9084326e66fda88b09a0f271f0ebfea9e4e9c86519edfc6",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for poseidon-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaworld/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "11c82da3bd727a5c7a7452aa7dfb37d59452da14ce1b38f0d681c6ed093fae14",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaworld matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/yskcomics/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d0a74638df5a67fce1e3306c85f04ba71b4ac7aca98dadeeb501f1794a9e8f5d",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for yskcomics matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/onepiece-manga-online/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d7cbfd92ffec35941b40cb1178a8544855cc7717113caef04b815ac67fc3e41c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for onepiece-manga-online matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaball/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "a34a9895795ae5b96164108aaca7a4cf1f525b7991c2b814595cf9a26f074acd",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaball matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/attack-on-titan/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "17cbec8cd9dccc935e5adaa80ec7bcff2f20086b33431ca6e6578f3f67f89e4d",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for attack-on-titan matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/asura-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "a66282c830f53dde24c747932efc0996d4d5f6afa3b90c7ddc190483c95f170e",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for asura-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/ichi-the-witch/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "88658c448ce2e67ce61dd827042d8d479d23668d75a6c6c88ed1b1235b6c3e99",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for ichi-the-witch matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/sakamoto-days/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "5aa822272e3bacb93e22dd56aa5e21f7f5c82738f99609e3b78c3361ffebc7a2",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for sakamoto-days matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/blue-lock/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "c949642ff827c2825a67b4973392804f381fbe81ba2e9a283fe0ea675e41a84c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for blue-lock matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/one-punch-man/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "dae5d92eafac9edbe66fd692a3ca7c0915f9664ba19c584fac71db91b05e8587",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for one-punch-man matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/kingdom/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "2c49a4f356de4643a3cf6bfb84b77f86ebc2df0f4e0d46f174a812f65197372c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for kingdom matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelfrance/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e14c8e2de9edac84fd854eeb09dd654da34d4845aa19d5a490755f248011e127",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for novelfrance matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelneko-web/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "7585a7e12cc043df5768252b35f85498d50dc072e94be9bca24b194a2dfadbcb",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for novelneko-web matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelneko-light/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "45e0e1f91aeed6e16946113e1c0b9c40e7c5508540c1e91207af8e4d0aa460f4",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for novelneko-light matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/oceanofpdf/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "76bcd7381b44b8f5888e6bf6b837d2fe2319fdba93afe394316002d24cee7533",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for oceanofpdf matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/librivox/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "f97db2ee5d0d8a13c06edb2a56a0209ad50c429cff46484c30acb3bcc72da126",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for librivox matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/goldenaudiobooks/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "4458e40ee284a3acbb2ab3dacedaf36f15a249750dcfc5b8f3c07f3a9d59ed31",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for goldenaudiobooks matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/hot-audiobooks/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "a9b0570fde2988179e502421c6a029b671f568812a5fb73ac17d67b1a7436dcf",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for hot-audiobooks matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/chikari/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e6a7126ce55e33d5837656613f99549b628bf8c156d3572d7c1df9e4e757fc0a",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for chikari matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/colorizedmanga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "644e35a05b849bd0b1c87eb255151821db7634fe0fbf480f7bf8262a78103907",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for colorizedmanga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangadex-es/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "f6161be76896499a6eb9c2fe56443eaf5c69acb6051dbb53df9cffe91b7065c1",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangadex-es matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/inkora/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "b62aba1d1fb8752f93f9daa8f7230a8cf5cb59275deb0275a15ce7f3b23ce6fb",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for inkora matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/xcomic/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "18f9274c014c4539407ce30d9beccfd28361d0fee10042464b716cc8fa7b1519",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for xcomic matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/demonicscans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "312c18300ad14a7ac81209f61f2b0cb04d5c99b178aafd2ecef8ae5f5668fe2e",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for demonicscans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaread/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "c05164509f572e999562018b5244836bd61470f58da1ed7e5fa0cd8088ded225",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaread matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/aquamanga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "6728f3450392fa39fac9ede5e4c51e53bbe12a8507117b720487c0fcc2cfa812",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for aquamanga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangasushi/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "626225a041a88476bfaef01bb986e37f7f421d5aca718b2540e511d0094207a8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangasushi matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manhuaplus/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "46d22f9898df37a7aa2978e6c27cfb2befffece4c094f9bbde1bda55044cd45f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for manhuaplus matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/dynasty-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "75062b0acc53234fb68d7c53ab685fca1aba20befe7e7f43e875e2f4c65f9a0b",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for dynasty-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/readmanga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "7f3aa4d10bd79f1e1fcb43276c2e5c0f3122ce7eccd7c52b5aefd83b3d076f5f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for readmanga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/oriyami/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "aaac5db5a6f7d5244a10c0b649d1789dc8d15877b555e118e96e0f21d87eda05",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for oriyami matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mgeko/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "806ec2a662c7cd3728819026d82b7e9674a5f25b07d3dd94acd21c867804fef1",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mgeko matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangafreak/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d26bbc60c75501804ecf253497b1754d77a4250ac87dd71a37c51032a76f1695",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangafreak matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangamikan/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "7b41019273a22df4babc5b48c90dce5ad818bfcd36199fff4393296f21f781d1",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangamikan matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangatown/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "15af7eb5a3b4ecb6a16158ec15b554188b904cad2203513938c96cc4791e4d27",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangatown matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangacherri/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d316e86cba7d6537f6685b63e962e2dbb98a16603b7238543af01148138d3a99",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangacherri matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangapill/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "b9702a7d6fa5f07f4fd952bfc29333c2afe3386b31b309f935c2fccf1b708ced",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangapill matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/anime-sama/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "cb9f611b168c7682113ef1216e00fd4a8ece13de261a2a785a068c9fdb0a8555",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anime-sama matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/aniverse/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "cd3bc1a0749442669649e26fa693bd94745f317f20c28a9bfef4a33a61a4d03b",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for aniverse matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaberri/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e40ccb5c8137712583cd1c811ae82939938f2cf4bda5d3b3b03d30a066601d71",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaberri matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangak/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1cde39d573c9a3f844b21a41e717e4cc3136cfebeb28a3d667b70f58f914c4dc",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangak matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangade/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "f63106c9836556b05b8bffdec9c4072b9289f02f6c0f657fae5b8963501570cd",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangade matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manhuabuddy/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "b46854c4830cdd4a3d962d017433e32b959e9c055276809293dc7c5f5603759c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for manhuabuddy matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangadoom/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "5315c6b17ca06b7e73f583049ee23b4f5c24d5d51ef1c967cc932782af3a1333",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangadoom matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/fanfox/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "200881eda5d3d397bf40b7b5f06bcfb236e1216a39ff51a7d2215728c9350285",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for fanfox matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/gutenberg/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "96b9a8de9cd9384bd2c0558b7f72235a8d7191460c68ab24a8487a2f6f66b38d",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for gutenberg matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wikisource/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e5f13e512d202d146ce10034b7b0164a031ccecae80d02045c59bf5173f5af36",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for wikisource matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/unglueit/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "a7493c8abe828a1082a42d2c39e0bf5a28632f72bdb3df934ddc046901b4ffa8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for unglueit matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/anarchist-library/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "396e4c052f41e8c60b56e4f701b43cdb919abedd301f1509d8db578d747be065",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for anarchist-library matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wikibooks/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "94b47eabfd4d381a88800f5290ef5d61519e5377a2102db518044f3b7f1e3cae",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for wikibooks matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/ccel/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "4cb258a9f05b7fc901af453da8664a051c30f3bc09876ae74c1501b786e0f697",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for ccel matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/internet-archive-magazines/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d8a1ab1bf565bd99aa5edec1cded735e9f039f003089fdeb1285521deda553e8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for internet-archive-magazines matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/fulllengthaudiobooks/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "c367e07547c8d4266116f69641a01ad6293888ad0a0681bd4d37bc25b810ea07",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for fulllengthaudiobooks matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/bookaudiobooks/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "21f331e9638113a024d620636c4be5eb60071fb60b2834a28eda4284de887205",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for bookaudiobooks matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/novelcool/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "665f49576110ede6c7c7e23bd57d66dad72842b95f899a3b8896ecb746b55b61",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for novelcool matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/readnovelfull/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "238b9183e3bd2bd7ced541130fd5491a548a3aeafbcb557b55239d73708ba98e",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for readnovelfull matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/scp-wiki/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "311d08a9f80b4cde48403f9c4852fd6e16bee888fedb10efb586d91a24a0781f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for scp-wiki matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/webtoons/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "ee5d5ca2cbc92ac0588f662d49038aebebb490476f61388d8bc320602c7592e0",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for webtoons matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangahere/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1dcb456ee13059337b33595b8d1f1f33705c1b83f8e88695473c9e9c8a12b3e1",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangahere matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/sushiscan/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "e01c660399ff15639c471dd40464387d113677ea73691eca554d9975a891c73c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for sushiscan matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/openlibrary/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "91f10967840b916dc0b5b04697bb9d2d19f7dc72902e36fe2583b0c98dd6927c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for openlibrary matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/pulpmags/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "c92ba7e9da0fba529e126e24b80268362f71e09c9e75efa43dc1df02768f84eb",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for pulpmags matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wikiquote/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "783e22c8b6fee27896d7e478525696dafd11b6d8482c15530b15c4bfead083e9",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for wikiquote matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/presidency-project/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "6a7d502736b57735691980fba5101b58857a518d655135dae13d733adb65472b",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for presidency-project matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/classicshorts/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "12c5d3f768c27d4a499038e8307fc4ead2aa8ca86d25c2017ae6ebeae233bc0f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for classicshorts matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wanderers-library/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "4d70a5929d2bbe33c32b88efcad3e703e11b2880d3ab3b2459877fbfb3853bf8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for wanderers-library matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/livius/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "182e3f67143db9c98035d9ec0c3cf2ebee4ab20f0336610f98e0b79da535b580",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for livius matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wuxiaworld/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "a528414c3f26497d18bcb7467039cd95ae85d1c2c1a897bcd639fe5c767ab409",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for wuxiaworld matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lightnovelheaven/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d002a97ea3f5c2cbd700f97dfcd031a74d5def92fbde5c70db23bc8132eea61a",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for lightnovelheaven matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/wuxiadreams/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d31a285e4d9a362313299b79fa3067ff17028be1e41a99518d77d9168eecb4a8",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for wuxiadreams matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/baka-tsuki/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "615fdb287d2a2fc9dd49b9171acf6f13e541408cc45022b5efe73c3af861838e",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for baka-tsuki matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/scan-vf/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "601ac78f7a5e8dfea8c552c6f7312c952db56daf51ec80d46b2f1ed78e1e8fa0",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for scan-vf matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/tcb-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "32c1816e57543dc25eff78d35365c93db07187cdcb543e2b53bd1758997c25ac",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for tcb-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/onma/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "045e15bcc56abe76b8cbe2e8777bd1590d93f33df85533c009ec963a55230a8b",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for onma matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/azora-manga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "ce64c3e4cba36a9b587ead1a9f124eb160a133093beef551a0afd0d2f952b3c3",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for azora-manga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/tortuga-ceviri/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "dfe4f60ec24af37f4ac5b3e8f74a5de4e0d93d501a1b78dea593a6919b54965b",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for tortuga-ceviri matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manga-scantrad/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "4fdc4ebcb6a61d9de6890442050d6182bdf91b46cbc0f75c4ba51524830a330c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for manga-scantrad matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/vortex-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "2d0ca9ce34cbd15acc6f312a5ab4ecb4cb6bd23c44911b5eee2f03b8d02c6d0f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for vortex-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/flame-comics/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "7d012c4816015bd87c71d09ed8d409aeb2dd04fb9befc2e314874fa577a384d7",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for flame-comics matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaverse/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "c01702e38e8e95d62a8a336ded10d60dcb0e66c605bcaa7c6351129501a1dd9f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaverse matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/team-x/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "78ac685fead50b8c1c3a5484608d915eff41535cc0aaf4024044bf404853c843",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for team-x matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/juinjutsu/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "75a7310cca95cfde35f83b8c5dbd5f03cb0636107b03010ed8889017a9f96d53",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for juinjutsu matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/openmanga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1ae72227fbafde55bb6af2ce1dc2c8ff3a6477bca2ff4a2b0a2e578764fd6783",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for openmanga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/hayalistic/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "3e81858dd12d45e1527ec3e9c032e5d2de8adfe6593728b878c0f5053151d750",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for hayalistic matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/webton/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "1aae60783b0a15d6ae5054b8419f1b8e5a85ffe5cf7dbec4956e087647d8fae1",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for webton matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lelmanga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "2d27c1147d338308c84b9cf8db9c7c6653c5741227aff55caffbd0b2a74510d4",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for lelmanga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/trmanga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "882111aa7cbcd4f1c66a613e2cc19358d9078c095fdf508ba8edbeafb8029a44",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for trmanga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangarw/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "93bf313a3f14ed4270da0e53d7517b64be19928969cfbf3ee16fd616d5ee4712",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangarw matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/in-manga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "8b6a575ca67efaaf0cb9108204d4a129cfa1af6ed9a1b7481dd54909f7610dbb",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for in-manga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/truyenqq/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "a442dcc5f51543c68dace31c35e693008d775fe2a19056e7938fd5c97f8b3685",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for truyenqq matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/toonary/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "3273a8c2debac1527a131fe8d72a6c1d4b3ef79f22cf89320e13dc4bfe575d1d",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for toonary matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaswan/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "bcefcb07f882dcab904fcf704fc5a6e9f18fde79b13d8c7e4777c5341b1f7362",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaswan matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/mangaclub/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "f978d0c9d037a61ae566dfc80d3bd18b840ad1a8ab33a68e401efa1f082a1f24",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for mangaclub matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/manhuapan/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "d20cba9a2893639f946fc6df49f71f8d171642bb5ea4bfc2e1c7e9cdac35de1e",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for manhuapan matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/komikcast/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "eb26aff0125c28d10c161b7a2d3465910f9e069a8d1b6fb2df0d62ee9d29b67c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for komikcast matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/leercapitulo/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "ff370cc682657f2f0655dc61f2489e3ba79718bf5fcdbe6b83eb43ae4fe1f0e2",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for leercapitulo matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/dreamscan/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "bca0f481b8d42496db5e8a3d85d54f1034251622b002737d43e6f4c1d0c5d107",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for dreamscan matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/thunder-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "515003a3379aaff6a28f2b96f9d6b5b3ce49bcfb255da28164e985b401d23bb1",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for thunder-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/magus-manga/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "edcc7347f70e279bd306afbaef66f3ac7d687a5536338bb074115abe5a312c30",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for magus-manga matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/madara-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "72f781970c9221fb4b046621e289bbe381949ca425cc9e45b481193c850409fb",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for madara-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/lagoon-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "2f1dfba814d5b604b1545d67a2122a7e16a868ad59f0d2fe36cf1178c4865932",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for lagoon-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/tritinia-scans/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "ff03908b72f982fe703597b460d9e2afda7e3979cdc4ad24125f60a551535b2c",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for tritinia-scans matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/bleach/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "0bec1fd4777cacc41268ff00ce20c10910e6ae2924219b50b96a0123b74554b5",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for bleach matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/24f1bfa6999606951a2b10d53592303ade210a2d/modules/jujutsu-kaisen/manifest.json",
+    "type": "module manifest",
+    "version": "main@24f1bfa6999606951a2b10d53592303ade210a2d",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "4b8abf0e614d0283b626a28d73d85b52313153fe8ccee347a8aca11e4c22494f",
+    "status": "VERIFIED",
+    "finding": "The exact published manifest for jujutsu-kaisen matches indexed SHA-256, Git blob ID and required identity and catalogue fields.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.12/Synthetiq-Anime-1.0.5-beta.12.zip",
+    "type": "GitHub release asset",
+    "version": "main@b333ff1d3900cc1acdb4aad32455e64a96e4184e",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb",
+    "status": "VERIFIED",
+    "finding": "HTTP 200, 26122 bytes. SHA-256 matches the pinned repository index and the exact checked-in ZIP.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Testing-Modules-1-2-3-4/releases/download/module-franime-v1-v1.0.0-beta.5/FRAnimeCodex-1.0.0-beta.5.zip",
+    "type": "GitHub release asset",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "8e9dbcdb653e26a8403c040355bc4a8b473d8319d172245b40c739e053d93913",
+    "status": "VERIFIED",
+    "finding": "HTTP 200, 37901 bytes. SHA-256 matches the pinned repository index and the exact checked-in ZIP.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Testing-Modules-1-2-3-4/releases/download/module-franime-hermes-v1-v1.0.0-beta.3/FRAnimeHermes-1.0.0-beta.3.zip",
+    "type": "GitHub release asset",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "22de7e30f1b4a6709bf55445b031a0cf57b90dd64373f333c81e6715ea185b5d",
+    "status": "VERIFIED",
+    "finding": "HTTP 200, 36780 bytes. SHA-256 matches the pinned repository index and the exact checked-in ZIP.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/kas021/Testing-Modules-1-2-3-4/releases/download/bundle-4/Testing-Modules-1-2-3-4-Bundle-4.zip",
+    "type": "GitHub release asset",
+    "version": "main@b5ea0371abfe37adbb95028c5857b9dfc88d1809",
+    "retrievedAt": "2026-12-26T19:31:39Z",
+    "sha256": "8465c30e4099dda5293ed09f2a43e4d8d49eb6faa77be670e391a8bf0a151c7c",
+    "status": "VERIFIED",
+    "finding": "HTTP 200, 75097 bytes. SHA-256 matches the pinned repository index and the exact checked-in ZIP.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kas021/AnyGo-Packs/75160641873baf5185fd3bb42695fc98fac77727/source/clip-db.json",
+    "type": "catalogue data",
+    "version": "75160641873baf5185fd3bb42695fc98fac77727",
+    "retrievedAt": "2026-12-26T19:27:37Z",
+    "sha256": "bc4da901a34a2ba4e6939fd9f858736f5a3db8f0cbb2363d2de89f04e14530b1",
+    "status": "VERIFIED",
+    "finding": "Independent metadata readback verified catalogue schema 2 with 294 shows and 57,348 clip rows. Resolver and playback are outside the evidence scope.",
+    "license": null
+  }
+]

@@ -17,6 +17,91 @@ test('reject DASH, unapproved media origins and credential-bearing URLs',async()
 test('duplicate identities and episode numbers rejected',async()=>{const b=build();b.data.titles.push(mk(1));await assert.rejects(b.adapter.discoveryHome(),/Duplicate title/);const c=build();c.data.titles[0].episodes.push({...c.data.titles[0].episodes[0],id:'ep2'});await assert.rejects(c.adapter.discoveryHome(),/episode number/);});
 test('MP4 and explicit dub routes supported without substituting languages',async()=>{const b=build();b.data.titles[0].episodes[0].audio.dub={streamType:'mp4',url:cdn+'/dub.mp4',subtitles:[]};const [c]=await b.adapter.searchResults('Anime 1');const [e]=await b.adapter.extractEpisodes(c.href);assert.equal(e.dubAvailable,true);assert.equal((await b.adapter.extractStreamUrl(e.href,'dub')).url,cdn+'/dub.mp4');});
 
+test('season labels and explicit unavailable episodes preserve exact source references', async () => {
+  const b = build();
+  const title = b.data.titles[0];
+  const original = title.episodes[0];
+  const alternate = {
+    id: 's2-ep1', season: 2, number: 1, title: 'Season debut',
+    audio: { dub: { url: cdn + '/season-2.mp4', streamType: 'mp4', subtitles: [] } }
+  };
+  const special = { id: 'bonus', season: 0, number: 0.5, title: 'Bonus', availability: 'unavailable', audio: {} };
+  title.episodes = [special, alternate, original];
+  b.data.titles[1].episodes = [];
+  const [card] = await b.adapter.searchResults('Anime 1');
+  const [first, second, bonus] = await b.adapter.extractEpisodes(card.href);
+  assert.equal(first.href, card.href + '&episode=ep1');
+  assert.equal(second.href, card.href + '&episode=s2-ep1');
+  assert.equal(second.title, 'Season 2 · Season debut');
+  assert.equal(bonus.number, 0.5);
+  assert.equal(bonus.title, 'Special · Bonus');
+  assert.deepEqual([second.subAvailable, second.dubAvailable, bonus.subAvailable, bonus.dubAvailable], [false, true, false, false]);
+  assert.equal((await b.adapter.extractStreamUrl(second.href, 'dub')).url, cdn + '/season-2.mp4');
+  await assert.rejects(b.adapter.extractStreamUrl(second.href, 'sub'), /unavailable/);
+  await assert.rejects(b.adapter.extractStreamUrl(bonus.href, 'sub'), /unavailable/);
+  const [announced] = await b.adapter.searchResults('Anime 2');
+  assert.deepEqual(await b.adapter.extractEpisodes(announced.href), []);
+});
+
+test('a reused episode identity, conflicting availability and obvious player paths fail closed', async () => {
+  for (const [mutate, error] of [
+    [episodes => episodes.push({ ...episodes[0], season: 2 }), /Duplicate episode ID/],
+    [episodes => { episodes[0].availability = 'unavailable'; }, /availability/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/iframe.html'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/segment.m4s'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/track.mp4'; }, /contradicts/]
+  ]) {
+    const b = build();
+    mutate(b.data.titles[0].episodes);
+    await assert.rejects(b.adapter.discoveryHome(), error);
+  }
+});
+
+test('honors seconds and HTTP-date Retry-After without network retries or losing valid cache', async () => {
+  const start = Date.UTC(2026, 11, 20, 12);
+  for (const retryAfter of ['5', new Date(start + 5000).toUTCString()]) {
+    let time = start, requests = 0;
+    const adapter = createPartnerAdapter({
+      catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => time,
+      fetcher: async () => {
+        requests++;
+        if (requests === 2) return { status: 429, headers: { 'Retry-After': retryAfter } };
+        return { status: 200, ok: true, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+      }
+    });
+    const [card] = await adapter.searchResults('Anime 1');
+    const [episode] = await adapter.extractEpisodes(card.href);
+    await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /429/);
+    assert.equal((await adapter.searchResults('Anime 1'))[0].id, card.id);
+    time += 4999;
+    await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /rate limited/);
+    assert.equal(requests, 2);
+    time++;
+    assert.equal((await adapter.extractStreamUrl(episode.href, 'sub', true)).url, cdn + '/test.m3u8');
+    assert.equal(requests, 3);
+  }
+});
+
+test('Retry-After zero or an elapsed HTTP date permits an immediate explicit refresh', async () => {
+  const start = Date.UTC(2026, 11, 20, 12);
+  for (const retryAfter of ['0', new Date(start - 1000).toUTCString()]) {
+    let requests = 0;
+    const adapter = createPartnerAdapter({
+      catalogueUrl: origin + '/catalog.json', mediaOrigins: [cdn], artworkOrigins: [cdn], now: () => start,
+      fetcher: async () => {
+        requests++;
+        if (requests === 2) return { status: 429, headers: { 'Retry-After': retryAfter } };
+        return { status: 200, ok: true, json: async () => ({ schemaVersion: 1, titles: [mk(1)] }) };
+      }
+    });
+    const [card] = await adapter.searchResults('Anime 1');
+    const [episode] = await adapter.extractEpisodes(card.href);
+    await assert.rejects(adapter.extractStreamUrl(episode.href, 'sub', true), /429/);
+    assert.equal((await adapter.extractStreamUrl(episode.href, 'sub', true)).url, cdn + '/test.m3u8');
+    assert.equal(requests, 3);
+  }
+});
+
 test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=>{
  const {buildPartnerModule}=await import('../scripts/build-partner-module.mjs');
  const {mkdtemp,rm}=await import('node:fs/promises');const {tmpdir}=await import('node:os');const {join}=await import('node:path');const {execFileSync}=await import('node:child_process');const {createContext,runInContext}=await import('node:vm');
@@ -32,6 +117,17 @@ test('standalone V4 ZIP runs in a VM without browser URL or Node APIs',async(t)=
 test('strict URL parser rejects ambiguous and non-HTTPS authorities',async()=>{for(const u of ['https://media.partner.invalid@other.invalid/test.m3u8','https://media.partner.invalid\\@other.invalid/test.m3u8','http://media.partner.invalid/test.m3u8','https://media.partner.invalid:443/test.m3u8','https://%6dedia.partner.invalid/test.m3u8']){const b=build();b.data.titles[0].episodes[0].audio.sub.url=u;await assert.rejects(b.adapter.discoveryHome(),/URL/);}});
 
 test('native JSON parse errors, redirects and oversized bodies fail closed',async()=>{await assert.rejects(build({json:async()=>{throw Error('EOF');}}).adapter.discoveryHome(),/JSON invalid/);await assert.rejects(build({json:async()=>null}).adapter.discoveryHome(),/schema/);await assert.rejects(build({finalUrlKnown:true,finalUrl:'https://other.invalid/catalog.json'}).adapter.discoveryHome(),/redirect/);await assert.rejects(build({bodyBytes:1048577}).adapter.discoveryHome(),/too large/);});
+
+test('requires a valid numeric HTTP status and checks available body metadata before reading JSON', async () => {
+  for (const patch of [{ status: undefined }, { status: '200' }, { status: 200.5 }, { ok: 'true' }]) {
+    await assert.rejects(build(patch).adapter.discoveryHome(), /Provider HTTP/);
+  }
+  for (const bodyBytes of [-1, NaN, '500']) {
+    await assert.rejects(build({ bodyBytes }).adapter.discoveryHome(), /Invalid catalogue body size/);
+  }
+  const legacy = build({ bodyBytes: undefined, finalUrlKnown: false });
+  assert.equal((await legacy.adapter.discoveryHome()).sections[0].items.length, 20);
+});
 
 test('editorial hero, trending and genre rows respect exact provider ordering and expose one-based feeds', async()=>{
  const b=build(), ids=b.data.titles.map(t=>t.id).reverse();

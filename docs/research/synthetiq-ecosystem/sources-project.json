@@ -1,0 +1,362 @@
+[
+  {
+    "url": "https://synthetiq.uk/modules/guide.md",
+    "type": "official-markdown",
+    "version": "V9/V9.1 guide citing 6fa31c5c",
+    "retrievedAt": "2026-12-26",
+    "sha256": "51c8687145831c7d3b21de2e903053943f43f2054d0b5cdbd262625a4b4627fd",
+    "status": "retrieved",
+    "finding": "Player authoring layout, manifest limits, handler, discovery, bridge and native playback contracts. Exact installed build evidence is separate.",
+    "license": "MIT guide text; CC0 1.0 for the declared original media fixture code and synthetic test instructions."
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/repository.json",
+    "type": "production-index",
+    "version": "7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb",
+    "retrievedAt": "2026-12-26",
+    "sha256": "eaca22f051825861ec0cde8b53f80ef376ffdd5d34c45a0ef026cf2dc28c1d17",
+    "status": "verified-live-index",
+    "finding": "Raw live bytes equal the exact remote main Git contents. Signed Bundle 23 serves Re:ANIME Discovery beta.15 only.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Ascendancy/bundles/Synthetiq-Modules-2-Bundle-23.zip",
+    "type": "release-bundle",
+    "version": "23 / 2d1cb60a14c84d192f16f18a4c1649f5650cf042",
+    "retrievedAt": "2026-12-26",
+    "sha256": "138820411c28ad9774b9fcda0090e4bd8161e432857ed376f806867d0d797533",
+    "status": "verified-local-artifact",
+    "finding": "Bundle ZIP integrity and SHA-256 checked against the active release baseline.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Ascendancy/modules/reanime-0.1.0-beta.15.zip",
+    "type": "release-module-package",
+    "version": "0.1.0-beta.15 / 2d1cb60a14c84d192f16f18a4c1649f5650cf042",
+    "retrievedAt": "2026-12-26",
+    "sha256": "31a7ca03890baad39617894896b3de858946336e16c02fe4cf7db46809723b2c",
+    "status": "verified-local-artifact",
+    "finding": "Folder-style Video V4 ZIP with discovery_v1, stable reanime-v1 identity 985732. Discovery only.",
+    "license": null
+  },
+  {
+    "url": "/workspace/artifacts/synthetiq-ascendancy/reanime-0.1.0-beta.17.zip",
+    "type": "candidate-module-package",
+    "version": "0.1.0-beta.17 / a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "047ac45ead2eb75b6b41cc9caf664a36908b018b2f453211884986ca7731fbd4",
+    "status": "verified-local-artifact",
+    "finding": "Exact local candidate ZIP and checksum. iOS Player import untested and provider playback blocked.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Ascendancy/catalog/reanime-discovery-beta17-verification.json",
+    "type": "candidate-verification-receipt",
+    "version": "0.1.0-beta.17 / a08eef8459b2de059b2a5bdf426581b429f20231",
+    "retrievedAt": "2026-12-26",
+    "sha256": "d6990d1ba0f1c1fac32daf499d2e6963942ef856d7a484ae0bc5775873bbd427",
+    "status": "reviewed-portable-receipt",
+    "finding": "Sandboxed Chromium metadata/discovery smoke and pinned static tester contract PASS. Device import and playback are separate.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Ascendancy/catalog/player-format-diagnostic-device-acceptance.json",
+    "type": "historical-device-receipt",
+    "version": "Player 9.0.112+292 / iOS 27.0 / diagnostic 0.1.0-beta.1",
+    "retrievedAt": "2026-12-26",
+    "sha256": "0f4a52bf15071e95eb32cdd8bd53cdd54b3920d2df10167ff632c76288fbc253",
+    "status": "reviewed-historical-device-receipt",
+    "finding": "Owner recorded signed diagnostic import and HLS playback, seek and audio. One direct DASH initialization failed.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Ascendancy/catalog/bridge-follow-redirects-verification.json",
+    "type": "historical-device-receipt",
+    "version": "Player 9.0.112+292 / diagnostic 0.1.0-beta.6",
+    "retrievedAt": "2026-12-26",
+    "sha256": "d3394a8a985eece6d0e80fc354f3f78266e3db57e7fd32e04e835616857635d0",
+    "status": "reviewed-historical-device-receipt",
+    "finding": "Owned diagnostic case 09 passed native JSON plus redirect following. Text case 10 failed upstream of native startup.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Modules-2/repository.json",
+    "type": "superseded-local-index",
+    "version": "1932dfe39ca01e802489fe4dc411a3b5ed868c46",
+    "retrievedAt": "2026-12-26",
+    "sha256": "c01e20da2652226247fe086270541e2f3eeaf8d50e31a8ebe8cf25c498f7c8bb",
+    "status": "verified-local-snapshot",
+    "finding": "Separate older same-origin worktree. Unsigned empty candidate index; 10 portable tests and empty index check passed.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Synthetiq-Modules-2/docs/ARCHIVE-CLASSICS.md",
+    "type": "candidate-qualification-record",
+    "version": "1932dfe39ca01e802489fe4dc411a3b5ed868c46",
+    "retrievedAt": "2026-12-26",
+    "sha256": "fb19008c1f0199c8805b4fc30cf71010e8ef0bd93917214109278076b6031ba7",
+    "status": "reviewed-portable-receipt",
+    "finding": "Archive Classics beta.2 reported bounded portable H.264/AAC decode for 51 exact US-scope film and TV files, plus final byte ranges and pinned static inspection. Native acceptance remains open.",
+    "license": null
+  },
+  {
+    "url": "/workspace/artifacts/genesis-v3-private/Archive-Classics-0.1.0-beta.2.zip",
+    "type": "candidate-module-package",
+    "version": "0.1.0-beta.2 / 1932dfe39ca01e802489fe4dc411a3b5ed868c46",
+    "retrievedAt": "2026-12-26",
+    "sha256": "edb517b9d35467d9aa765acbe8543a1d2a98ad92fd4a3d25f20ac0a5ed59371c",
+    "status": "verified-local-artifact",
+    "finding": "Exact ZIP integrity and SHA-256 checked. Player-specific layout; distinct community candidate.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/e8051e01cf502c3b9b4ac025197d5e0bc6165a00/repository.json",
+    "type": "production-index",
+    "version": "e8051e01cf502c3b9b4ac025197d5e0bc6165a00",
+    "retrievedAt": "2026-12-26",
+    "sha256": "ee5ee4fe9631cec3b70776ddbdf8a0d0bd3a9494379f0f10bde02354129401fa",
+    "status": "verified-live-revision",
+    "finding": "Remote main contains 47 candidate ZIP descriptors. All 20 offline tests and index checks passed. Candidate package runtime compatibility is separate.",
+    "license": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/e8051e01cf502c3b9b4ac025197d5e0bc6165a00/catalog/unified.json",
+    "type": "production-provenance-index",
+    "version": "e8051e01cf502c3b9b4ac025197d5e0bc6165a00",
+    "retrievedAt": "2026-12-26",
+    "sha256": "1b9f7473cc441c8080873eee25d36f3fcf6b0e4aa09b0850f80d39cf3d680927",
+    "status": "verified-live-revision",
+    "finding": "290 entries from eight upstream snapshots. Manga, connector and declarative source records are metadata inventory.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Kinetiq-Modules/repository.json",
+    "type": "private-candidate-index",
+    "version": "60275cfa0a0ffc952696709a72dd9b2e6fe7703e",
+    "retrievedAt": "2026-12-26",
+    "sha256": "f5f5f0ed7e7a84869b710e5a4dd46b7e0f6bdbaf02dc1826926fae54e4e5e336",
+    "status": "verified-local-snapshot",
+    "finding": "45 ZIP candidates and 162 full entries reconciled against selection diagnostics and eight retained snapshots. 34 offline tests passed.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Kinetiq-Modules/reference/prism-metadata-v1/manifest.json",
+    "type": "reference-module-manifest",
+    "version": "1.3.0 / 60275cfa0a0ffc952696709a72dd9b2e6fe7703e",
+    "retrievedAt": "2026-12-26",
+    "sha256": "05dc5db4761dd1e7ffe79dec3fdd94108b2a41a3432ab952c3049731ab8fcac4",
+    "status": "inspected-local-source",
+    "finding": "V4 fixture opts into discovery, PRISM evidence and search routing. Local, network-free fixture uses a reserved .invalid origin.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Kinetiq-Modules/live-forge/evidence/Blender-beta.2-Live-Receipt.json",
+    "type": "publisher-sample-receipt",
+    "version": "60275cfa0a0ffc952696709a72dd9b2e6fe7703e",
+    "retrievedAt": "2026-12-26",
+    "sha256": "a5e632c1373100253948aee49cd1cd473d72777cd237352c8b0bb6abb6c176da",
+    "status": "reviewed-portable-receipt",
+    "finding": "Measured exact authorized-route samples for 11 Blender titles and four Sprite Fright WebVTT tracks. Per-work licensing and credits are in the package profile.",
+    "license": "Per-work publisher attribution and licensing recorded in the source profile."
+  },
+  {
+    "url": "/workspace/work/Kinetiq-Modules/live-forge/evidence/NASA-Live-Receipt.json",
+    "type": "publisher-sample-receipt",
+    "version": "60275cfa0a0ffc952696709a72dd9b2e6fe7703e",
+    "retrievedAt": "2026-12-26",
+    "sha256": "c2411bbace081b08520be3dad0b5c63d750cbfb4725c7a21569dd31156a19423",
+    "status": "reviewed-portable-receipt",
+    "finding": "Measured five selected NASA H.264/AAC and SubRip samples. Publisher language and MP4 tag differ on the Spanish short.",
+    "license": "Item-specific NASA media terms and producer credits recorded in the source profile."
+  },
+  {
+    "url": "/workspace/work/Kinetiq-Modules/docs/CONTENT_PRIORITY.md",
+    "type": "publisher-candidate-evidence",
+    "version": "60275cfa0a0ffc952696709a72dd9b2e6fe7703e",
+    "retrievedAt": "2026-12-26",
+    "sha256": "3d9bebfbefe69506d38baa0f99c8874e76f59cf4ca52872d0b62009673426cab",
+    "status": "reviewed-local-evidence",
+    "finding": "TMS and Mosfilm catalogue and exact publisher URL bindings. Native/embedded playback acceptance remains open.",
+    "license": null
+  },
+  {
+    "url": "https://github.com/Haimiya612/Kinetiq-iOS/tree/main",
+    "type": "repository-ref",
+    "version": "4002751c87a640c13edde8a77e5ff4e3fe7dd900",
+    "retrievedAt": "2026-12-26",
+    "sha256": null,
+    "status": "verified-live-ref",
+    "finding": "Remote Kinetiq iOS main; the runtime comparison was made on the newer local R02 worktree.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-iOS/Kinetiq/Features/Modules/ModuleRuntime.swift",
+    "type": "application-runtime-source",
+    "version": "c63ceaa260bbaa50a8aa8306ca83dc8f9984bc97",
+    "retrievedAt": "2026-12-26",
+    "sha256": "f69144c3b9acc7cd4ae12c4f1fd9be841975f7b5dd6a8192ff002ee182afdc89",
+    "status": "inspected-older-source",
+    "finding": "Clean local R01 matches the remote branch. Earlier runtime-track reference; R02 changes the app runtime, installer, playback and downloads.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "https://github.com/Haimiya612/Kinetiq-iOS/tree/renaissance/r02-creative",
+    "type": "repository-ref",
+    "version": "e19df706d143c8d969fb8393b2987ffdab11e065",
+    "retrievedAt": "2026-12-26",
+    "sha256": null,
+    "status": "verified-live-ref",
+    "finding": "Remote R02 baseline and parent of reported private physical Build 29 source.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModulePackageManager.swift",
+    "type": "application-package-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "ecc0c26cce48c7b1cbbcbbdeb0cbc79a5f21f861b283c446ff54d623676f0ede",
+    "status": "inspected-local-source",
+    "finding": "Video V3+ validator, manifest-to-index identity, ZIP and checksum policy, exact package journal and recovery.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleSourcesView.swift",
+    "type": "application-trust-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "2d976f789c2c0dedd6a44dbeb6309861f6c7f47b9518e7b45b9139b4c4b3d2f8",
+    "status": "inspected-local-source",
+    "finding": "Repository schema, URL-plus-module-ID ownership, community approval, exact identity and independent pinned publisher-signature handling.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleRuntime.swift",
+    "type": "application-runtime-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "578262d8026c1d16d433a13647dbc9b15af2f5531fb5130b36892be86ef3f42f",
+    "status": "inspected-local-source",
+    "finding": "JavaScriptCore behavior, native/JS fetchv2 transport/policy, V4 live negotiation, stream and retry behavior.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleDiscoverySupport.swift",
+    "type": "application-discovery-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "5c9a0c2969ef57ba8419891e4c91d62217044b5469bc3dcdf9c3d833cca1b6a1",
+    "status": "inspected-local-source",
+    "finding": "VOD feed decoder, result bounds, explicit page echo validation, backward-compatible shapes and retryable stale/repeat edges.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/ModuleDiscoveryViews.swift",
+    "type": "application-discovery-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "08241d0151eed3ae6fb6f13e0d0b8a2bab51005a0f0037a42e02b106d26fa6de",
+    "status": "inspected-local-source",
+    "finding": "Source Home invokes VOD handler; Kinetiq feed and live UI call their exact handlers and preserve independent Search.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Home/KinetiqReadingModuleRuntime.swift",
+    "type": "application-reader-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "e18b838dc718fbd29c91ac36dadac0836a035aef3e7f47d7f5f663ef6d2adf6b",
+    "status": "inspected-local-source",
+    "finding": "Separate pageImages V1 contract with authorized hosts, redirect policy and scoped requests.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Library/ExternalSubtitleSupport.swift",
+    "type": "application-caption-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "c92662129a20b111cc840375156fc97538e4a65a697e9cac693750c65965f6cd",
+    "status": "inspected-local-source",
+    "finding": "Subtitle format parser and external track-specific request/redirect handling.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Modules/NativeHLSSubtitleBridge.swift",
+    "type": "application-caption-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "613ed5a162e76f1644ef8a1200866cab2f56dcc0e48858d16b95bef64ec3f53e",
+    "status": "inspected-local-source",
+    "finding": "Opt-in compatible HLS caption rendition bridge and native-playback eligibility.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Features/Downloads/KinetiqOfflineDownloads.swift",
+    "type": "application-offline-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "cdf2d2a6f12b619e7a2d558c44e5d0d35bc464950167fb542d0162cdaf43fd10",
+    "status": "inspected-local-source",
+    "finding": "Background file/HLS, caption sidecars and exact-generation completion, relaunch and retry routing.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/Kinetiq/Core/Media/Titan01LSourceContinuity.swift",
+    "type": "application-identity-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "c91ac82a27cc1e0c18858ca34e9b11f62218af5271d2aaf2ead62eaee8a0e253",
+    "status": "inspected-local-source",
+    "finding": "Continuity requires exact content/episode/edition/audio identity and source-scoped candidate relationships.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/KinetiqTests/ModuleDiscoveryContractTests.swift",
+    "type": "application-native-test-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "45d3523d46ab59d04dadb155a5ca521991b0d98c8d840f47fb5396b32bad93c7",
+    "status": "inspected-local-source",
+    "finding": "Native test definitions for exact Live Forge archive behavior, discovery, flattened stream pairs, trust and update identity.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/KinetiqTests/OfflineDownloadContractTests.swift",
+    "type": "application-native-test-source",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "56b450cce633f94e0555927016127b000c8c11dd85656eba6c8c42d2e3be9541",
+    "status": "inspected-local-source",
+    "finding": "Native test definitions for retained background sessions, captions, cancel/retry and exact offline identity.",
+    "license": "Kinetiq Proprietary Software License 1.0, original Kinetiq application code; third-party items separate"
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/docs/codex/BUILD29_REMEDIATION.md",
+    "type": "historical-device-and-successor-reconciliation",
+    "version": "6a92e0c6aa9777c2587beec02b058cdbd96ca1a5",
+    "retrievedAt": "2026-12-26",
+    "sha256": "c11ca5294838622c24300bbb8ee66d7b8f83b5900334d41c4384726425883b14",
+    "status": "reviewed-local-evidence",
+    "finding": "Separates reported private physical Build 29 1772b61cfbbf895a7c720ca181d1f128d2e20137 and the later portable source successor.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/docs/codex/evidence/build29-successor/PORTABLE.log",
+    "type": "portable-app-receipt",
+    "version": "a3c2b82a706edefe6230e79a97e202c2f2155de2",
+    "retrievedAt": "2026-12-26",
+    "sha256": "eb33227fea6712c3be2047e28b251e0718d8c3b6a171dbab20a5f5621e171380",
+    "status": "reviewed-portable-receipt",
+    "finding": "302 portable tests, Linux Swift syntax, project/plist lint and three original fixture decodes. App/test trees match 6a92e0c.",
+    "license": null
+  },
+  {
+    "url": "/workspace/work/Kinetiq-R02/docs/codex/evidence/build29-successor/NATIVE_PREFLIGHT.log",
+    "type": "native-app-preflight-receipt",
+    "version": "a3c2b82a706edefe6230e79a97e202c2f2155de2",
+    "retrievedAt": "2026-12-26",
+    "sha256": "16bf8eb38ef01f013b833c96d589270fdb401e91470be5c6c1944bbd98f61e9b",
+    "status": "reviewed-blocked-native-receipt",
+    "finding": "Linux environment lacks macOS Xcode SDKs. Simulator and unsigned iPhone compilation blocked; native XCTest untested.",
+    "license": null
+  }
+]

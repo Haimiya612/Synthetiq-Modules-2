@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "source": "https://fmhy.net/video#anime-streaming",
+  "archivalRows": "catalog/intake/fmhy-anime-direct-links-2026-12-20.json",
+  "assessmentMatrix": "catalog/ascendancy-provider-matrix.json",
+  "coverage": "catalog/ascendancy-upstream-coverage.json",
+  "browserReceipt": "catalog/intake/fmhy-browser-2026-12-27.json",
+  "statusLedger": "catalog/PROVIDER_STATUS.json",
+  "archivalRowCount": 72,
+  "trackedAnimeRows": 59,
+  "originalAnimeProviderAddresses": 66,
+  "currentAnimeListingChanges": [
+    {
+      "provider": "KickAssAnime",
+      "address": "https://kaa.al/",
+      "previous": {
+        "row": 21,
+        "address": "https://kaa.lt/"
+      }
+    },
+    {
+      "provider": "Lunar",
+      "address": "https://lunarx.cz/",
+      "previous": {
+        "row": 32,
+        "address": "https://lunarx.to/"
+      }
+    },
+    {
+      "provider": "AnimeHeaven",
+      "address": "https://animeheaven.me/",
+      "previous": null
+    }
+  ],
+  "scope": "Named Anime Streaming provider rows. Helpers, archival mirrors and the separately labeled Donghua inventory are preserved in archivalRows."
+}

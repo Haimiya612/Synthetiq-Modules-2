@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Exercise Nginx delivery of original fixture packages over verified TLS."""
+import argparse
 import hashlib
 import http.client
 import importlib.util
@@ -12,6 +13,7 @@ import subprocess
 import tempfile
 import time
 
+from qa_playback import check_routes, failures, run
 HERE = pathlib.Path(__file__).parent
 spec = importlib.util.spec_from_file_location('staging', HERE / 'stage-media-origin.py')
 staging = importlib.util.module_from_spec(spec)
@@ -21,12 +23,9 @@ verifier = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(verifier)
 
 
-def run(*args):
-    return subprocess.run(args, check=True, capture_output=True, text=True, timeout=90).stdout
-
-
-def check(fixtures):
+def check(fixtures, decoder="ffmpeg"):
     assets = [('/fixture/' + lang, fixtures / lang) for lang in ('sub', 'dub')]
+    playback = {}
     with tempfile.TemporaryDirectory(prefix='origin-qa-') as tmp:
         tmp = pathlib.Path(tmp)
         tmp.chmod(0o755)
@@ -43,8 +42,13 @@ def check(fixtures):
         for path, digest in lock.items():
             assert staging.digest(dest / 'public' / path[1:]) == digest
         config = tmp / 'nginx.conf'
-        config.write_text(f'pid {tmp}/nginx.pid;\nerror_log {tmp}/error.log;\nevents {{ worker_connections 128; }}\nhttp {{ access_log off; include {dest}/nginx-server.conf; }}\n')
-        run('nginx', '-t', '-c', str(config), '-p', str(tmp))
+        nginx_args = ['nginx', '-c', str(config), '-p', str(tmp), '-e', str(tmp / 'error.log')]
+        temporary_paths = '\n'.join(f'  {name}_temp_path {tmp}/{name};'
+                                    for name in ('client_body', 'proxy', 'fastcgi', 'uwsgi', 'scgi'))
+        config.write_text(f'pid {tmp}/nginx.pid;\nerror_log {tmp}/error.log;\n'
+                          'events { worker_connections 128; }\nhttp {\n  access_log off;\n'
+                          f'{temporary_paths}\n  include {dest}/nginx-server.conf;\n}}\n')
+        run(*nginx_args, '-t')
         context = ssl.create_default_context(cafile=str(cert))
         def request(path, method='GET', headers=None):
             conn = http.client.HTTPSConnection('127.0.0.1', port, context=context, timeout=10)
@@ -54,7 +58,7 @@ def check(fixtures):
                 return r.status, dict(r.getheaders()), r.read()
             finally:
                 conn.close()
-        process = subprocess.Popen(['nginx', '-c', str(config), '-p', str(tmp), '-g', 'daemon off;'], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+        process = subprocess.Popen([*nginx_args, '-g', 'daemon off;'], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
         try:
             for _ in range(50):
                 try:
@@ -86,12 +90,9 @@ def check(fixtures):
                     status, headers, body = request(prefix + 'video.mp4', headers={'Range': value})
                     assert status == 206 and body == expected
                 assert request(prefix + 'video.mp4', headers={'Range': 'bytes=999999999999-'})[0] == 416
-                for asset in ('video.mp4', 'index.m3u8'):
-                    common = ['ffmpeg', '-nostdin', '-v', 'error', '-xerror', '-tls_verify', '1', '-ca_file', str(cert)]
-                    url = f'https://127.0.0.1:{port}' + prefix + asset
-                    maps = ['-map', '0:v:0', '-map', '0:a:0', '-f', 'null', '-']
-                    run(*common, '-i', url, *maps)
-                    run(*common, '-ss', '5', '-i', url, '-t', '2', *maps)
+                routes = {asset: origin + prefix + asset for asset in ('video.mp4', 'index.m3u8')}
+                playback[lang] = check_routes(fixtures / lang / 'video.mp4', routes, decoder,
+                                              ('-tls_verify', '1', '-ca_file', str(cert)))
             for path in ('/asset-lock.json', '/fixture/sub/', '/fixture/sub/../dub/video.mp4', '/fixture/sub/%2e%2e/dub/video.mp4', '/fixture/sub/video.mp4?x=1', '/fixture/unknown/video.mp4'):
                 assert request(path)[0] == 404, path
             assert request('/fixture/sub/video.mp4', 'POST')[0] == 405
@@ -113,9 +114,19 @@ def check(fixtures):
             else:
                 raise AssertionError('Expected staging rejection')
         assert not (tmp / 'rejected').exists()
-    print(json.dumps({'scope': 'original fixture; Nginx over trusted local TLS', 'assetHashes': len(lock), 'nginxConfig': 'PASS', 'remoteLockVerifier': 'PASS (13 assets and altered-lock rejection)', 'rangeHead': 'PASS', 'decodeAndSeek': 'PASS (4 outputs)', 'routeAndMethodRejection': 'PASS', 'v4Route': 'PASS (both languages)', 'corruptAndExistingOutputRejected': 'PASS'}, indent=2))
+    failed = failures(playback)
+    print(json.dumps({'scope': 'original fixture over trusted local Nginx TLS', 'assetHashes': len(lock),
+                      'decoder': run(decoder, '-version').splitlines()[0], 'decodedPlayback': playback, 'failures': failed,
+                      'nginxConfig': 'PASS', 'remoteLockVerifier': 'PASS (13 assets and altered-lock rejection)',
+                      'rangeHead': 'PASS', 'routeAndMethodRejection': 'PASS', 'v4Route': 'PASS (both languages)',
+                      'corruptAndExistingOutputRejected': 'PASS'}, indent=2))
+    return int(bool(failed))
 
 
 if __name__ == '__main__':
-    import sys
-    check(pathlib.Path(sys.argv[1]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('fixture_root', type=pathlib.Path)
+    parser.add_argument('--decoder-dir', type=pathlib.Path)
+    args = parser.parse_args()
+    decoder = str(args.decoder_dir.resolve() / 'ffmpeg') if args.decoder_dir else 'ffmpeg'
+    raise SystemExit(check(args.fixture_root, decoder))

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Exercise the verified origin over loopback HTTP and trusted local TLS."""
+import argparse
 import concurrent.futures
 import hashlib
 import http.client
@@ -8,10 +9,10 @@ import json
 import pathlib
 import shutil
 import ssl
-import subprocess
 import tempfile
 import threading
 
+from qa_playback import check_routes, failures, run
 
 HERE = pathlib.Path(__file__).parent
 spec = importlib.util.spec_from_file_location('delivery', HERE / 'serve-packaged.py')
@@ -19,12 +20,9 @@ delivery = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(delivery)
 
 
-def run(*args):
-    return subprocess.run(args, check=True, capture_output=True, text=True, timeout=90).stdout
-
-
-def check(root):
+def check(root, decoder="ffmpeg"):
     registrations = [('/fixture/sub', root / 'sub'), ('/fixture/dub', root / 'dub')]
+    playback = {}
     with tempfile.TemporaryDirectory() as temp:
         temp = pathlib.Path(temp)
         cert, key = temp / 'cert.pem', temp / 'key.pem'
@@ -63,11 +61,8 @@ def check(root):
                     for value in ('bytes=9-3', 'bytes=999999999999-', 'bytes=0-1,4-5', 'bytes=-0'):
                         status, headers, data = request(prefix + 'video.mp4', headers={'Range': value})
                         assert status == 416 and not data and headers['Content-Range'] == f'bytes */{media.stat().st_size}'
-                    for asset in ('video.mp4', 'index.m3u8'):
-                        common = ['ffmpeg', '-nostdin', '-v', 'error', '-xerror', '-tls_verify', '1', '-ca_file', str(cert)]
-                        maps = ['-map', '0:v:0', '-map', '0:a:0', '-f', 'null', '-']
-                        run(*common, '-i', base + prefix + asset, *maps)
-                        run(*common, '-ss', '5', '-i', base + prefix + asset, '-t', '2', *maps)
+                    routes = {asset: base + prefix + asset for asset in ('video.mp4', 'index.m3u8')}
+                    playback[lang] = check_routes(media, routes, decoder, ('-tls_verify', '1', '-ca_file', str(cert)))
                 for path in ('/fixture/unknown/video.mp4', '/fixture/sub/../dub/video.mp4', '/fixture/sub/%2e%2e/dub/video.mp4', '/fixture/sub/video.mp4?x=1', '/fixture/sub/'):
                     assert request(path)[0] == 404
                 assert request('/fixture/dub/captions.vtt')[0] == 404
@@ -101,9 +96,19 @@ def check(root):
             finally:
                 server.shutdown()
                 thread.join()
-    print(json.dumps({'scope': 'original prepared assets over certificate-verified loopback HTTPS', 'manifestAndAllAssetHashes': 'PASS (both languages)', 'rangeAndHead': 'PASS', 'decodeToEOF': 'PASS (4 outputs)', 'seek5sDecode2s': 'PASS (4 outputs)', 'captionsAndMissingRoutes': 'PASS', 'concurrentRanges': 'PASS (8)', 'v4RouteOverTLS': 'PASS (both languages)', 'corruptionAndExternalPlaylistRejected': 'PASS'}, indent=2))
+    failed = failures(playback)
+    print(json.dumps({'scope': 'original prepared assets over certificate-verified loopback HTTPS',
+                      'decoder': run(decoder, '-version').splitlines()[0], 'decodedPlayback': playback, 'failures': failed,
+                      'manifestAndAllAssetHashes': 'PASS (both languages)', 'rangeAndHead': 'PASS',
+                      'captionsAndMissingRoutes': 'PASS', 'concurrentRanges': 'PASS (8)',
+                      'v4RouteOverTLS': 'PASS (both languages)', 'corruptionAndExternalPlaylistRejected': 'PASS'}, indent=2))
+    return int(bool(failed))
 
 
 if __name__ == '__main__':
-    import sys
-    check(pathlib.Path(sys.argv[1]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('fixture_root', type=pathlib.Path)
+    parser.add_argument('--decoder-dir', type=pathlib.Path)
+    args = parser.parse_args()
+    decoder = str(args.decoder_dir.resolve() / 'ffmpeg') if args.decoder_dir else 'ffmpeg'
+    raise SystemExit(check(args.fixture_root, decoder))

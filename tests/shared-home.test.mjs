@@ -30,6 +30,19 @@ test('independent remote search and real page sizes, not a local Home filter',as
 test('repeated, oversized and empty nonterminal pages fail closed',async()=>{
   const {a}=setup({pages:(_,p)=>({page:p,items:seq(0,20),hasMore:true})});await a.discoveryFeed('all',1);await assert.rejects(a.discoveryFeed('all',2),/Repeated/);for(const items of [[],seq(0,51)]){const b=setup({pages:(_,page)=>({page,items,hasMore:true})});await assert.rejects(b.a.discoveryFeed('all',1),/Empty|Invalid/);}
 });
+test('partially overlapping pages may retry without affecting separate feeds', async () => {
+  let corrected = false;
+  const { a } = setup({ pages: (_, page) => ({
+    page, items: seq(page === 1 ? 1 : corrected ? 3 : 2, 2), hasMore: page === 1
+  }) });
+  await a.discoveryFeed('all', 1);
+  assert.equal((await a.discoveryFeed('latest', 1)).items[0].id, 'id-1');
+  await assert.rejects(a.discoveryFeed('all', 2), /Repeated title across provider pages/);
+  corrected = true;
+  const last = await a.discoveryFeed('all', 2);
+  assert.deepEqual(last.items.map(item => item.id), ['id-3', 'id-4']);
+  assert.equal(last.hasMore, false);
+});
 test('bad feed and section contracts reject; no false viewAll',async()=>{
   const b=setup({sections:[{...section('latest',100,4),feedId:undefined}]});assert.equal((await b.a.discoveryHome()).sections[0].viewAll,undefined);await assert.rejects(b.a.discoveryFeed('invented',1),/Invalid/);await assert.rejects(b.a.discoveryFeed('all',0),/Invalid/);const bad=setup({home:()=>({sections:[{...section('latest',100,4),feedId:'missing'}]})});await assert.rejects(bad.a.discoveryHome(),/Unknown/);
 });

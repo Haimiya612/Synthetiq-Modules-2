@@ -15,6 +15,8 @@ Run the default read-only queue on the public matrix:
 node scripts/provider-queue.mjs
 ```
 
+Use `nextScoutOrder` for the pending queue. It excludes exact names already dispositioned in [the current status ledger](../catalog/PROVIDER_STATUS.json). `scoutOrder` retains the historical qualification view. Use `node scripts/screen-fmhy-anime.mjs --changes` for newly listed or renamed providers. A different address gets a fresh access observation before any contract review.
+
 With a local lead file, pass the path to the matrix and then the path to a JSON array of records shaped as `{row, provider, evidence}`. Evidence shape lives in `src/anime/native-lead.mjs` and the synthetic tests. Keep the local file out of Git and source control. Include no actual stream URLs or secrets. The queue prints only the selected names, dispositions and stable reason codes, not the underlying receipt contents.
 
 ```sh

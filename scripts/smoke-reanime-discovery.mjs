@@ -6,25 +6,58 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import vm from 'node:vm';
 import { build, manifest } from './build-reanime-cz-discovery-refresh.mjs';
+import { launchInspectionBrowser } from './screen-fmhy-anime.mjs';
 
 const origin = 'https://reanime.cz';
 const maximumBytes = manifest.config.caps.maxResponseBytes;
 const directory = await mkdtemp(join(tmpdir(), 'reanime-discovery-live-'));
+const args = process.argv.slice(2);
+const throughBrowser = args[0] === '--browser';
+if (throughBrowser) args.shift();
+let browser;
 const receipt = {
   module: manifest.id, version: manifest.moduleVersion,
   targetPlayer: '9.0.112+292 on iOS', checkedAt: new Date().toISOString(),
+  transport: throughBrowser ? 'sandboxed Chromium' : 'Node fetch',
   stages: {}, requests: [], playerImport: 'NOT TESTED', providerPlayback: 'BLOCKED'
 };
 
+function allowsMetadataPage(url) {
+  return url.origin === origin && !url.username && !url.password &&
+    /^\/(?:home|search|anime\/[a-z0-9-]+|watch\/[a-z0-9-]+)$/.test(url.pathname);
+}
+
+async function browserBridge(url, headers, result) {
+  const page = await browser.newPage({ acceptDownloads: false, serviceWorkers: 'block' });
+  try {
+    await page.route('**/*', route => {
+      const request = route.request();
+      if (request.isNavigationRequest() && request.frame() === page.mainFrame()
+          && allowsMetadataPage(new URL(request.url()))) return route.continue();
+      return route.abort();
+    });
+    await page.setExtraHTTPHeaders({ Accept: headers.Accept });
+    const response = await page.goto(url.href, { waitUntil: 'domcontentloaded', timeout: 10_000 });
+    result.status = response?.status() ?? 0;
+    const finalUrl = page.url();
+    if (!allowsMetadataPage(new URL(finalUrl))) throw Error('Navigation left the public catalogue scope');
+    const standard = { ok: response?.ok() ?? false, status: result.status, finalUrlKnown: true, finalUrl };
+    if (!standard.ok) return standard;
+    const bytes = await response.body();
+    if (bytes.length > maximumBytes) return { ...standard, bodyDropped: true, bodyBytes: bytes.length };
+    return { ...standard, bodyDropped: false, bodyBytes: bytes.length, text: async () => bytes.toString('utf8') };
+  } finally { await page.close(); }
+}
+
 async function bridge(reference, headers, method) {
   const url = new URL(reference);
-  if (method !== 'GET' || url.origin !== origin || url.username || url.password ||
-      !/^\/(?:home|search|anime\/[a-z0-9-]+|watch\/[a-z0-9-]+)$/.test(url.pathname)) {
+  if (method !== 'GET' || !allowsMetadataPage(url)) {
     throw Error('Request outside the public catalogue scope');
   }
   if (receipt.requests.length >= 8) throw Error('Live request budget exhausted');
   const result = { route: url.pathname.replace(/^(\/(?:anime|watch)\/).+$/, '$1:title'), status: 0 };
   receipt.requests.push(result);
+  if (throughBrowser) return browserBridge(url, headers, result);
   const response = await fetch(url, {
     headers: { Accept: headers.Accept }, redirect: 'manual', signal: AbortSignal.timeout(10_000)
   });
@@ -59,11 +92,11 @@ let stage = 'package';
 try {
   // Execute the reviewed, locally rebuilt source. The optional argument
   // verifies the distributable bytes before using the known package.
-  if (process.argv.length > 3) throw Error('Usage: node scripts/smoke-reanime-discovery.mjs [candidate.zip]');
+  if (args.length > 1) throw Error('Usage: node scripts/smoke-reanime-discovery.mjs [--browser] [candidate.zip]');
   const archive = join(directory, 'candidate.zip');
   await build(archive);
   const bytes = await readFile(archive);
-  if (process.argv[2]) assert.ok(bytes.equals(await readFile(process.argv[2])), 'Candidate differs from the local build');
+  if (args[0]) assert.ok(bytes.equals(await readFile(args[0])), 'Candidate differs from the local build');
   receipt.sha256 = createHash('sha256').update(bytes).digest('hex');
   const script = execFileSync('unzip', ['-p', archive, manifest.id + '/index.js'], { encoding: 'utf8' });
   const runtime = vm.createContext({ fetchv2: bridge });
@@ -71,6 +104,7 @@ try {
   receipt.stages.package = 'PASS';
 
   stage = 'home';
+  if (throughBrowser) browser = await launchInspectionBrowser();
   const home = await runtime.discoveryHome();
   const catalogue = home.sections.find(section => section.id === 'all-anime');
   assert.ok(catalogue?.items.length && catalogue.items.every(isCard), 'No verified direct catalogue in Home');
@@ -116,6 +150,7 @@ try {
     : 'The public response did not satisfy the exact catalogue contract';
   process.exitCode = 1;
 } finally {
+  if (browser) await browser.close();
   await rm(directory, { recursive: true, force: true });
   console.log(JSON.stringify(receipt, null, 2));
 }
