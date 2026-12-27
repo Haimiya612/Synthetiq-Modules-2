@@ -64,7 +64,7 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
       const status = Number.isInteger(r?.status) ? r.status : 0;
       if (r?.ok !== true || status < 200 || status >= 300) throw Error('Provider HTTP ' + status);
       if (r.bodyDropped || r.bodyBytes > limit) throw Error('Catalogue too large');
-      if (r.bodyBytes !== undefined && (!Number.isSafeInteger(r.bodyBytes) || r.bodyBytes < 0)) {
+      if (r.bodyBytes !== undefined && (!Number.isSafeInteger(r.bodyBytes) || r.bodyBytes <= 0)) {
         throw Error('Invalid catalogue body size');
       }
       let data;try{data=await r.json();}catch{throw Error('Provider JSON invalid');}

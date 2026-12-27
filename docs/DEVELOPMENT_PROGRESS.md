@@ -29,3 +29,7 @@ After resolving that integration, `npm test` passed 177/177 with no skips, `npm 
 ## Caption route validation
 
 The shared authorized partner adapter now rejects query-tokenized subtitle URLs unless a dedicated resolver is used, and rejects known HTML, playlist, segment or video-file routes in the subtitle role. Direct allowlisted caption routes remain unchanged. Deterministic fixtures cover tokenized VTT, MP4 and HLS-as-caption rejection plus a valid VTT response. Focused `tests/partner-adapter.test.mjs tests/module-packaging.test.mjs` passed 22/22; the full post-merge `npm test` passed 178/178 with no skips. `npm run check` reports the intentionally disabled catalogue (0 modules); no provider or native Player playback claim is made.
+
+## Reported catalogue-body boundaries
+
+The adapter now rejects an explicitly reported zero-byte catalogue body while retaining compatibility when the bridge omits optional `bodyBytes`. Exactly 1 MiB is accepted; larger responses still fail closed before JSON is read. Added deterministic tests for both boundary cases and the existing missing/invalid-size cases. Focused Partner V4/packaging verification passed 23/23; full `npm test` passed 179/179, 0 skipped. `npm run check` again confirmed the empty disabled catalogue.

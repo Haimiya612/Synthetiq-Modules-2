@@ -15,6 +15,7 @@ Continue the existing Synthetiq Modules 2 work without restarting, overwriting n
 - Newer remote `main` commit reconciled into the development branch: `434c79b9ebc9b1825e1879485324e500bea4c8f7` (“Retire Re:ANIME experiments and preserve reusable catalogue design”). Merge commit: `8dc495da18fb99408130617c95ae67b01501d6bc`.
 - Latest source/verification checkpoint before writing this handoff: `493c46aef890c08e9e97040d14aef837a5d60f24`.
 - At that checkpoint, remote `refs/heads/ascendancy/sol-max` was verified at the same SHA; remote `main` was `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The local `main` branch remains at `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`; it was not changed. The handoff and recovery manifest record the exact later documentation/archive checkpoint SHA.
+- The first handoff commit `51ba75bf607cdf3a78b62b4308f43b3f7bf38770` was a normal fast-forward update of the development branch. A later source/test follow-up rejects zero-byte body metadata, accepts exactly 1 MiB and adds a 23rd focused test; the exact resulting revision and verified remote ref are recorded in the recovery manifest.
 - No PR was created or merged. No production catalogue was published.
 
 The remote main update was merged into the development branch only. Its intentional catalogue reset and retirement of repository-hosted Re:ANIME experiments are preserved. Removed packages, source and historical receipts remain accessible through Git ancestry. A branch-only beta.17 refresh overlay and dependent smoke/test scripts were removed from the current tree because their base experiment had been retired upstream. The separately generated beta.17 ZIP is retained privately in the recovery archive, not restored to the repository catalogue.
@@ -23,6 +24,7 @@ The remote main update was merged into the development branch only. Its intentio
 
 - Hardened the reusable Partner V4 adapter with exact season/episode handling, explicit unavailable episodes, strict HTTP/body metadata checks, media-path contradiction rejection, coalesced requests, and `Retry-After` handling for seconds, zero and HTTP dates.
 - Added caption-route validation: query-tokenized subtitles require a dedicated authorized resolver, and known HTML, playlist, segment or video-file routes cannot be declared as subtitles. Valid allowlisted direct VTT remains supported.
+- Added a strict positive `bodyBytes` rule when the bridge supplies size metadata. A reported 0-byte JSON body now fails; exactly 1 MiB is accepted; larger bodies remain rejected. Missing optional bridge metadata continues to be supported.
 - Hardened shared Home pagination against overlapping episode/title identities while retaining independent feeds and permitting a corrected retry.
 - Added and preserved the browser-based FMHY anime screening harness, provider queue/inventory, provider evidence receipts, module contract references, package QA and deterministic regression coverage.
 - Captured a fresh FMHY Anime Streaming listing pass and provider-specific follow-up evidence. No new candidate met the authorization, supported-interface and native-playback requirements for a new module.
@@ -48,8 +50,8 @@ The Dec 27 browser receipt covers 66 provider addresses across 59 tracked names 
 
 ### Current local revision
 
-- `node --test tests/partner-adapter.test.mjs tests/module-packaging.test.mjs`: **PASS 22/22**.
-- Full `npm test`: **PASS 178/178**, 0 failures, 0 skipped.
+- `node --test tests/partner-adapter.test.mjs tests/module-packaging.test.mjs`: **PASS 23/23**.
+- Full `npm test`: **PASS 179/179**, 0 failures, 0 skipped.
 - `npm run check`: **PASS**; exact result is `Disabled catalog OK: 0 modules.` This is intentional and is not module delivery.
 - `git diff --check`: **PASS**.
 - Secret-pattern scan over the repository found no token/private-key patterns. Credentials are excluded from the archive.
@@ -72,7 +74,7 @@ The Dec 27 browser receipt covers 66 provider addresses across 59 tracked names 
 
 ## Remote synchronization status
 
-A normal push to the previously absent `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. The pushed SHA and remote main SHA were read back and matched the local checkpoint; Actions workflow/queue checks were zero. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication. If the documentation checkpoint in this ZIP is newer than the remote branch, reconcile it using the rules below and the archive manifest; do not assume the old SHA is still the remote tip.
+Normal non-force pushes to `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. The initial pushed SHA was `493c46aef890c08e9e97040d14aef837a5d60f24`, followed by the handoff documentation checkpoint `51ba75bf607cdf3a78b62b4308f43b3f7bf38770`; both the remote branch and unchanged remote `main` were read back. GitHub workflow, queued and in-progress run counts were zero after each push. The final source/documentation checkpoint and remote SHA at archive generation are in the recovery manifest. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication.
 
 ## Exact restore and integration instructions
 
@@ -88,11 +90,11 @@ A normal push to the previously absent `refs/heads/ascendancy/sol-max` succeeded
    The checkout must be clean and match the manifest’s final revision. The source snapshot is included for independent inspection, but the Git bundle is authoritative for history and refs.
 3. Before reconciling, run `git fetch origin` and record `origin/main` and `origin/ascendancy/sol-max`. Compare those exact refs with the archive manifest. If the remote development ref is the same, continue. If the remote is a descendant, fast-forward the fresh checkout only when it is clean. If local is a descendant, preserve it and use a normal push only if authorized. If refs diverged, make a backup ref and inspect/merge; never reset, force-push, or overwrite newer work.
 4. Keep `main` untouched and do not merge a PR. Preserve the remote main cleanup and the disabled catalogue. Recheck automatic workflow state before any future remote write; the repository settings/API 403 limitation above means Dot should obtain owner-side settings evidence if a future action depends on administrative CI state.
-5. Run `npm test` and `npm run check` locally. Expected current result is 178 tests passing and an intentionally disabled empty catalogue. Do not interpret that as provider playback, package import or native certification.
+5. Run `npm test` and `npm run check` locally. Expected current result is 179 tests passing and an intentionally disabled empty catalogue. Do not interpret that as provider playback, package import or native certification.
 
 ## Next actionable tasks
 
-1. Extend deterministic Partner V4 tests for optional fetch-bridge metadata and exact body-boundary behavior; keep failures fail-closed and retain the one-read JSON contract.
+1. Continue Partner V4 client-bridge testing for omitted, malformed and stale optional metadata; retain the exact 1 MiB boundary, fail-closed behavior and one-read JSON contract.
 2. Continue anime-only FMHY intake from new/changed listings. Start a provider module only after verifying a provider-attributable integration contract/permission, ordinary-access behavior, exact episode identity and an authorized native media path.
 3. Revisit `READY_FOR_DEVICE_TEST` Re:ANIME only when the target Player is available and the owner explicitly requests import; keep discovery and playback results separate.
 4. Continue local synthetic HTTPS/HLS/MP4 checks for transport behavior and exact decoder receipts. Do not label them provider or Player acceptance.

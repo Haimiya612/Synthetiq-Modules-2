@@ -132,11 +132,17 @@ test('subtitle URLs reject tokenized resolvers and media routes while retaining 
 
 test('native JSON parse errors, redirects and oversized bodies fail closed',async()=>{await assert.rejects(build({json:async()=>{throw Error('EOF');}}).adapter.discoveryHome(),/JSON invalid/);await assert.rejects(build({json:async()=>null}).adapter.discoveryHome(),/schema/);await assert.rejects(build({finalUrlKnown:true,finalUrl:'https://other.invalid/catalog.json'}).adapter.discoveryHome(),/redirect/);await assert.rejects(build({bodyBytes:1048577}).adapter.discoveryHome(),/too large/);});
 
+test('accepts a positively sized catalogue at the exact byte limit', async () => {
+  const b = build({ bodyBytes: 1048576 });
+  assert.equal((await b.adapter.discoveryHome()).sections[0].id, 'catalogue');
+  assert.equal(b.count(), 1);
+});
+
 test('requires a valid numeric HTTP status and checks available body metadata before reading JSON', async () => {
   for (const patch of [{ status: undefined }, { status: '200' }, { status: 200.5 }, { ok: 'true' }]) {
     await assert.rejects(build(patch).adapter.discoveryHome(), /Provider HTTP/);
   }
-  for (const bodyBytes of [-1, NaN, '500']) {
+  for (const bodyBytes of [0, -1, NaN, '500']) {
     await assert.rejects(build({ bodyBytes }).adapter.discoveryHome(), /Invalid catalogue body size/);
   }
   const legacy = build({ bodyBytes: undefined, finalUrlKnown: false });
