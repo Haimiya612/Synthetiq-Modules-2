@@ -49,3 +49,16 @@ test('fresh anime listing refresh accounts for the current page and does not reo
   assert.deepEqual(receipt.previouslyScreened.map(row => row.provider), ['KickAssAnime', 'Lunar', 'AnimeHeaven']);
   assert.ok(receipt.previouslyScreened.every(row => row.status && row.previous !== undefined));
 });
+
+test('supplemental screenshot intake stays separate and cannot imply provider playback', async () => {
+  const receipt = await json('catalog/intake/screenshot-provider-reassessment-2026-12-27.json');
+  assert.equal(receipt.source, 'owner-provided anime-provider screenshots');
+  assert.deepEqual(receipt.candidates.map(item => item.provider), ['Kuudere', 'AnimeWorld', 'Animetsu', 'AniWorld']);
+  assert.equal(new Set(receipt.candidates.map(item => item.provider)).size, receipt.candidates.length);
+  assert.ok(receipt.candidates.every(item => item.module === null));
+  assert.ok(receipt.candidates.every(item => item.validation.nativePlayback === 'NOT TESTED'));
+  assert.equal(receipt.candidates.find(item => item.provider === 'AniWorld').currentStatus, 'SKIPPED_ACCESS_RESTRICTION');
+  assert.match(receipt.candidates.find(item => item.provider === 'AniWorld').findings.join(' '), /automated content collection/);
+  assert.equal(receipt.candidates.find(item => item.provider === 'Kuudere').validation.providerIdentity, 'BLOCKED');
+  assert.equal(receipt.candidates.find(item => item.provider === 'Animetsu').validation.providerOwnedIntegration, 'NOT TESTED');
+});

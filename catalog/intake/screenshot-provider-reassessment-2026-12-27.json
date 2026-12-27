@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "source": "owner-provided anime-provider screenshots",
+  "asOf": "2026-12-27",
+  "method": "Targeted Firecrawl search and live public-page retrieval. No episode media or restricted API route was requested.",
+  "candidates": [
+    {
+      "provider": "Kuudere",
+      "domain": "https://kuudere.to/",
+      "previousStatus": "not present in the 69-row FMHY provider ledger",
+      "currentStatus": "BLOCKED",
+      "findings": [
+        "robots.txt returned HTTP 200; User-agent * allows /, while GPTBot is disallowed.",
+        "The homepage request returned HTTP 200 with final URL https://reanime.cz/home. This does not establish whether Kuudere is an authorized Re:ANIME alias.",
+        "Search surfaced https://github.com/sulvii/kuudere-api, described as an API that scrapes Kuudere. It is not provider-published integration documentation."
+      ],
+      "integrationEligibility": "BLOCKED: provider identity and a provider-owned integration contract are unresolved.",
+      "validation": {
+        "publicRoot": "PASS_WITH_REDIRECT",
+        "providerIdentity": "BLOCKED",
+        "nativePlayback": "NOT TESTED",
+        "playerImport": "NOT TESTED"
+      },
+      "module": null,
+      "nextAction": "Revisit only with provider confirmation of the domain redirect and a provider-owned supported interface."
+    },
+    {
+      "provider": "AnimeWorld",
+      "domain": null,
+      "previousStatus": "not present in the 69-row FMHY provider ledger",
+      "currentStatus": "BLOCKED",
+      "findings": [
+        "The screenshot name is not enough to resolve a unique first-party domain.",
+        "Search results surfaced third-party downloader/API projects, not an operator-published integration contract."
+      ],
+      "integrationEligibility": "BLOCKED: unique provider identity and provider-owned interface are unverified.",
+      "validation": {
+        "publicRoot": "NOT TESTED",
+        "providerIdentity": "BLOCKED",
+        "nativePlayback": "NOT TESTED",
+        "playerImport": "NOT TESTED"
+      },
+      "module": null,
+      "nextAction": "Resolve the exact provider domain before a website check."
+    },
+    {
+      "provider": "Animetsu",
+      "domain": "https://animetsu.site/",
+      "previousStatus": "not present in the 69-row FMHY provider ledger",
+      "currentStatus": "BLOCKED",
+      "findings": [
+        "The public homepage contains catalogue and episode-navigation content; this is catalogue evidence only.",
+        "robots.txt returns HTTP 200, gives use=reference, disallows GPTBot, and disallows /api/, /v2/api/, /auth/, /v2/auth/, and /private/ for User-agent *.",
+        "Search surfaced https://github.com/ullamua/animetsu-api, a third-party Go wrapper with an HLS proxy, not provider-published integration documentation."
+      ],
+      "integrationEligibility": "BLOCKED: no provider-owned permitted native HLS/MP4 interface is established; do not use the disallowed API routes or third-party proxy.",
+      "validation": {
+        "publicRoot": "PASS",
+        "catalogue": "PASS",
+        "providerOwnedIntegration": "NOT TESTED",
+        "nativePlayback": "NOT TESTED",
+        "playerImport": "NOT TESTED"
+      },
+      "module": null,
+      "nextAction": "Revisit only if the operator provides an allowed direct integration route and rights-cleared exact-episode test path."
+    },
+    {
+      "provider": "AniWorld",
+      "domain": "https://aniworld.to/",
+      "previousStatus": "not present in the 69-row FMHY provider ledger",
+      "currentStatus": "SKIPPED_ACCESS_RESTRICTION",
+      "findings": [
+        "The public homepage returned HTTP 200 with current German catalogue and episode-language labels.",
+        "robots.txt returned HTTP 200 and permits the general user-agent path.",
+        "The provider's own Nutzungsbedingungen, updated 2026-07-01, prohibit automated content collection, database creation, scripts/plugins that automate or alter the site, and other automated processes (Section 3). Section 6 limits use to personal, non-commercial use and excludes copying, distribution, or public performance without express permission.",
+        "The provider's legal FAQ is user-generated and is treated only as context, not an operator statement."
+      ],
+      "integrationEligibility": "SKIPPED: the intended automated module conflicts with the published Section 3 terms; no operator-issued exception or underlying content-rights evidence was available.",
+      "validation": {
+        "publicRoot": "PASS",
+        "catalogue": "PASS",
+        "termsReview": "PASS",
+        "nativePlayback": "NOT TESTED",
+        "playerImport": "NOT TESTED"
+      },
+      "module": null,
+      "nextAction": "Revisit only if the operator provides a written integration exception and rights-cleared exact-episode native-playback path."
+    }
+  ]
+}
