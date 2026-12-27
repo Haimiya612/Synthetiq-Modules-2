@@ -1,0 +1,99 @@
+# Dot Handoff — Synthetiq Modules 2 / Luna
+
+## Purpose
+
+Continue the existing Synthetiq Modules 2 work without restarting, overwriting newer work, reviving retired experiments, or claiming unsupported playback. This handoff accompanies a full source snapshot, complete Git bundle, the original and updated master directives, qualification receipts, the preserved private Re:ANIME beta.17 ZIP, and checksum manifest in `Synthetiq-Modules-2-LUNA-Recovery.zip`.
+
+## Repository and custody
+
+- Repository: `https://github.com/Haimiya612/Synthetiq-Modules-2`
+- Development branch: `ascendancy/sol-max`
+- Default branch: `main`
+- Primary account: `Haimiya612` (the GitHub connector reports repository push/admin permission for the Primary account). No authentication material is included.
+- Session baseline at recovery: `a08eef8459b2de059b2a5bdf426581b429f20231` on `ascendancy/sol-max`.
+- First durable implementation/documentation checkpoint: `4a439540ff9c4c28785798de567d1305f6508225`.
+- Newer remote `main` commit reconciled into the development branch: `434c79b9ebc9b1825e1879485324e500bea4c8f7` (“Retire Re:ANIME experiments and preserve reusable catalogue design”). Merge commit: `8dc495da18fb99408130617c95ae67b01501d6bc`.
+- Latest source/verification checkpoint before writing this handoff: `493c46aef890c08e9e97040d14aef837a5d60f24`.
+- At that checkpoint, remote `refs/heads/ascendancy/sol-max` was verified at the same SHA; remote `main` was `434c79b9ebc9b1825e1879485324e500bea4c8f7`. The local `main` branch remains at `7158f67c41dcff0b6cdc95d09fa2ea40ec9321bb`; it was not changed. The handoff and recovery manifest record the exact later documentation/archive checkpoint SHA.
+- No PR was created or merged. No production catalogue was published.
+
+The remote main update was merged into the development branch only. Its intentional catalogue reset and retirement of repository-hosted Re:ANIME experiments are preserved. Removed packages, source and historical receipts remain accessible through Git ancestry. A branch-only beta.17 refresh overlay and dependent smoke/test scripts were removed from the current tree because their base experiment had been retired upstream. The separately generated beta.17 ZIP is retained privately in the recovery archive, not restored to the repository catalogue.
+
+## Completed engineering work
+
+- Hardened the reusable Partner V4 adapter with exact season/episode handling, explicit unavailable episodes, strict HTTP/body metadata checks, media-path contradiction rejection, coalesced requests, and `Retry-After` handling for seconds, zero and HTTP dates.
+- Added caption-route validation: query-tokenized subtitles require a dedicated authorized resolver, and known HTML, playlist, segment or video-file routes cannot be declared as subtitles. Valid allowlisted direct VTT remains supported.
+- Hardened shared Home pagination against overlapping episode/title identities while retaining independent feeds and permitting a corrected retry.
+- Added and preserved the browser-based FMHY anime screening harness, provider queue/inventory, provider evidence receipts, module contract references, package QA and deterministic regression coverage.
+- Captured a fresh FMHY Anime Streaming listing pass and provider-specific follow-up evidence. No new candidate met the authorization, supported-interface and native-playback requirements for a new module.
+- Preserved synthetic local HTTPS/HLS/MP4 media preflight evidence. It is explicitly not provider media, Synthetiq Player playback certification or physical-device acceptance.
+- Saved the original `OMNISCIENCE_ASCENDANCY.md` and the complete `OMNISCIENCE_ASCENDANCY_LUNA_RESUME.md` (Sections 01–19) in the repository and recovery archive.
+
+## Current provider inventory
+
+`catalog/PROVIDER_STATUS.json` has 69 exact provider/URL rows. Counts:
+
+| Status | Count | Interpretation |
+| --- | ---: | --- |
+| `BLOCKED` | 18 | Bounded investigation found a challenge, inaccessible route, unavailable surface or other blocker; no bypass attempted. |
+| `SKIPPED_PERMISSION_UNCLEAR` | 24 | No provider-attributable permission and integration contract were established. |
+| `SKIPPED_ACCESS_RESTRICTION` | 20 | Ordinary access required a challenge, account, blocked route or unsupported browser/player flow. |
+| `SKIPPED_UNSUPPORTED` | 5 | No supported native integration path was established. |
+| `SKIPPED_CLOUDFLARE` | 1 | Interactive Cloudflare challenge; not circumvented. |
+| `READY_FOR_DEVICE_TEST` | 1 | Re:ANIME metadata/discovery-only beta.17 candidate; this does not mean playback is authorized or verified. |
+
+The Dec 27 browser receipt covers 66 provider addresses across 59 tracked names and records three changed/current listing entries: KAA `kaa.al`, Lunar `lunarx.cz`, and AnimeHeaven `animeheaven.me`. Four pages presented an explicit interactive challenge. KAA’s new domain produced `ERR_TUNNEL_CONNECTION_FAILED`; that is an environment route failure, not proof of a Cloudflare challenge or provider outage. Lunar and AnimeHeaven loaded, but no attributable native integration contract was found. NekoWatch, Tsukuyomi and Aniclover follow-up did not establish an eligible interface. Prior provider statuses and exclusions remain in the JSON receipts and should not be re-investigated without changed evidence.
+
+## Verification evidence
+
+### Current local revision
+
+- `node --test tests/partner-adapter.test.mjs tests/module-packaging.test.mjs`: **PASS 22/22**.
+- Full `npm test`: **PASS 178/178**, 0 failures, 0 skipped.
+- `npm run check`: **PASS**; exact result is `Disabled catalog OK: 0 modules.` This is intentional and is not module delivery.
+- `git diff --check`: **PASS**.
+- Secret-pattern scan over the repository found no token/private-key patterns. Credentials are excluded from the archive.
+
+### Preserved prior evidence
+
+- Before the upstream retirement was reconciled, the full suite passed 298/298. The current smaller count reflects the newer main commit’s deliberate removal of Re:ANIME experiments; those historical tests remain in Git history, not silently rewritten to pass.
+- FMHY screening used sandboxed repository Playwright Chromium because the Cloud Browser control interface failed to initialize. No media URLs were requested.
+- Re:ANIME beta.17 browser metadata/discovery evidence: six public metadata routes returned 200; Home/search/details/episodes and pagination were exercised, with 10 Home sections, 24 cards on page 2/search and 25 metadata episodes. Package SHA-256: `047ac45ead2eb75b6b41cc9caf664a36908b018b2f453211884986ca7731fbd4`. Synthetiq Player import: **NOT TESTED**. Provider playback: **BLOCKED**.
+- Local generated-media preflight decoded test MP4/fMP4 HLS to EOF and after a 5-second seek. This is synthetic media only; provider playback and native Player acceptance remain **NOT TESTED**.
+- The inherited diagnostic HLS device acceptance and direct DASH failure are historical evidence for that diagnostic revision only; they do not establish any anime-provider playback.
+
+## Blockers and release state
+
+- The public `repository.json` is intentionally disabled/empty (0 modules). No new full-feature provider module, signed release bundle, or production release was created.
+- No FMHY candidate currently has a verified combination of provider permission, a supported module contract and authorized native HLS/MP4 media. Do not equate public access, an iframe, metadata or a browser video URL with native playback rights.
+- Re:ANIME beta.17 is discovery-only and remains an unimported private candidate. Do not publish it, revive retired source, or claim playback.
+- Codemagic/Bitrise external account settings were not available for independent inspection in this session. The branch and remote `main` contain no GitHub workflow, `codemagic.yaml` or Bitrise YAML. GitHub’s current workflow API reported 0 workflows, 0 queued runs and 0 in-progress runs before and after the branch push. The Actions settings and webhook endpoints previously returned HTTP 403 to the available API identity, so their administrative controls are not independently certified.
+- No Apple/native Player execution was performed.
+
+## Remote synchronization status
+
+A normal push to the previously absent `refs/heads/ascendancy/sol-max` succeeded using the authenticated Primary account. GitHub reported repository admin/push permission. The pushed SHA and remote main SHA were read back and matched the local checkpoint; Actions workflow/queue checks were zero. There was no force-push, update to `main`, PR creation, CI dispatch, signing or production publication. If the documentation checkpoint in this ZIP is newer than the remote branch, reconcile it using the rules below and the archive manifest; do not assume the old SHA is still the remote tip.
+
+## Exact restore and integration instructions
+
+1. Extract the recovery ZIP and verify its outer SHA-256 sidecar. Inside, verify `RECOVERY_MANIFEST.json` and the `SHA256SUMS` entries.
+2. Verify the bundled Git history, then restore a fresh checkout from `git/repository.bundle`:
+   ```sh
+   git bundle verify git/repository.bundle
+   git clone --branch ascendancy/sol-max git/repository.bundle synthetiq-modules-2
+   cd synthetiq-modules-2
+   git status --short
+   git rev-parse HEAD
+   ```
+   The checkout must be clean and match the manifest’s final revision. The source snapshot is included for independent inspection, but the Git bundle is authoritative for history and refs.
+3. Before reconciling, run `git fetch origin` and record `origin/main` and `origin/ascendancy/sol-max`. Compare those exact refs with the archive manifest. If the remote development ref is the same, continue. If the remote is a descendant, fast-forward the fresh checkout only when it is clean. If local is a descendant, preserve it and use a normal push only if authorized. If refs diverged, make a backup ref and inspect/merge; never reset, force-push, or overwrite newer work.
+4. Keep `main` untouched and do not merge a PR. Preserve the remote main cleanup and the disabled catalogue. Recheck automatic workflow state before any future remote write; the repository settings/API 403 limitation above means Dot should obtain owner-side settings evidence if a future action depends on administrative CI state.
+5. Run `npm test` and `npm run check` locally. Expected current result is 178 tests passing and an intentionally disabled empty catalogue. Do not interpret that as provider playback, package import or native certification.
+
+## Next actionable tasks
+
+1. Extend deterministic Partner V4 tests for optional fetch-bridge metadata and exact body-boundary behavior; keep failures fail-closed and retain the one-read JSON contract.
+2. Continue anime-only FMHY intake from new/changed listings. Start a provider module only after verifying a provider-attributable integration contract/permission, ordinary-access behavior, exact episode identity and an authorized native media path.
+3. Revisit `READY_FOR_DEVICE_TEST` Re:ANIME only when the target Player is available and the owner explicitly requests import; keep discovery and playback results separate.
+4. Continue local synthetic HTTPS/HLS/MP4 checks for transport behavior and exact decoder receipts. Do not label them provider or Player acceptance.
+5. Update the inventory, this handoff, checkpoints and recovery archive after each meaningful batch. Keep the public catalogue disabled until an authorized, fully tested release is separately approved.
