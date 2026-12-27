@@ -49,7 +49,13 @@ test('a reused episode identity, conflicting availability and obvious player pat
     [episodes => { episodes[0].availability = 'unavailable'; }, /availability/],
     [episodes => { episodes[0].audio.sub.url = cdn + '/iframe.html'; }, /contradicts/],
     [episodes => { episodes[0].audio.sub.url = cdn + '/segment.m4s'; }, /contradicts/],
-    [episodes => { episodes[0].audio.sub.url = cdn + '/track.mp4'; }, /contradicts/]
+    [episodes => { episodes[0].audio.sub.url = cdn + '/track.mp4'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/video.mkv'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/video.webm'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/video.m4v'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub.url = cdn + '/video.mov'; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub = { ...episodes[0].audio.sub, url: cdn + '/video.mkv', streamType: 'mp4' }; }, /contradicts/],
+    [episodes => { episodes[0].audio.sub = { ...episodes[0].audio.sub, url: cdn + '/video.webm', streamType: 'mp4' }; }, /contradicts/]
   ]) {
     const b = build();
     mutate(b.data.titles[0].episodes);

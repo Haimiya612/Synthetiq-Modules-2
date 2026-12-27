@@ -91,9 +91,10 @@ export function createPartnerAdapter({catalogueUrl, mediaOrigins, artworkOrigins
             const parsedSource = parse(source);
             if(parsedSource.search) throw Error('Expiring or tokenized URLs require a dedicated authorized resolver');
             const path = parsedSource.path.toLowerCase();
-            if (/\.(?:html?|mpd|m4s|ts)$/.test(path) ||
-                (s.streamType === 'mp4' && path.endsWith('.m3u8')) ||
-                (s.streamType === 'hls' && path.endsWith('.mp4'))) throw Error('Media path contradicts the native format');
+            const unsupportedMediaPath = /\.(?:html?|mpd|m4s|ts|mkv|webm|mov|avi|ogv|flv|wmv)$/.test(path);
+            const wrongContainer = (s.streamType === 'mp4' && path.endsWith('.m3u8')) ||
+              (s.streamType === 'hls' && /\.(?:mp4|m4v)$/.test(path));
+            if (unsupportedMediaPath || wrongContainer) throw Error('Media path contradicts the native format');
             if(!Array.isArray(s.subtitles)||s.subtitles.length>30)throw Error('Invalid subtitle list');
             const subtitles=s.subtitles.map(c=>{
               const captionUrl=url(c.url,media);

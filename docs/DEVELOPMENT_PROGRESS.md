@@ -49,3 +49,7 @@ The Primary GitHub connection resolved to `Haimiya612` and reported admin/push p
 ## Playback bridge evidence alignment
 
 Corrected the bridge overview to cite the present focused playback suite (11/11) and repository suite (181/181). The B04 loopback TLS/FFmpeg result remains clearly labeled synthetic; provider playback and Player/device acceptance remain unverified.
+
+## Native media suffix validation
+
+Closed a generic adapter gap: HLS and MP4 declarations previously rejected only a subset of incompatible filename suffixes, allowing Matroska, WebM and MOV paths through static catalogue validation. The adapter now rejects those known incompatible video types for both declarations and rejects `.m4v` when declared as HLS, while preserving extensionless routes and valid HLS/MP4 suffixes. Deterministic cases exercise HLS and MP4 mismatches; package generation embeds the same checked adapter. Player import and provider playback remain untested.
