@@ -3,6 +3,20 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": false,
-  "publishedAtMs": 1798332591812,
-  "modules": []
+  "publishedAtMs": 1798475858534,
+  "bundle": {
+    "version": 24,
+    "minAppVersion": "9.0.112",
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Disabled-Index-24.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Disabled-Index-24.zip",
+    "sha256": "af264d8cf6e42be74b61bc1ecfc0f1bf13669398cec2dd6f689b955fd83c066b",
+    "signature": ""
+  },
+  "modules": [],
+  "signature": "",
+  "artworkModules": [],
+  "subtitleProviders": [],
+  "metadataProviders": [],
+  "defaultModules": {},
+  "defaultModulesSignature": ""
 }
