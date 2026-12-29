@@ -1,0 +1,35 @@
+{
+  "id": "moflix-board-v1",
+  "name": "Moflix Board",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.1.0",
+  "description": "Moflix Board (moflix-board.forum) German series & movie catalogue with layered safe fallbacks: multi-route series/episode discovery, JSON-LD/meta/board-thread parsers, search API/HTML/sitemap fallbacks, and Vidmoly/Filemoon/VOE/Doodstream + embedded player extraction.",
+  "moduleFamilyId": "moflix_board_v1",
+  "moduleIdentity": "SP-VID-052-MOFLIX-BOARD",
+  "moduleIdentityNumber": 52,
+  "releaseTrack": "beta",
+  "moduleStatus": "active",
+  "config": {
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 3000000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 3
+    },
+    "baseUrl": "https://moflix-board.forum"
+  },
+  "presentation": {
+    "category": "Series",
+    "purpose": "German Series",
+    "language": "German",
+    "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/moflix-board.png?v=20261229-1"
+  }
+}

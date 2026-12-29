@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1798574528000,
+  "publishedAtMs": 1798576553591,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "LsLqTe67lLnTTNz3fCDqi71rQZlPWIW3bfEBQW1KaSk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 24,
+    "version": 25,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-24.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-24.zip",
-    "sha256": "0cff2935aa39bbca65589b972983c9ace9f9da35e414d1c43298d4e863b067a3",
-    "signature": "uWdtE7Errt2QLwwqzxTTZlRvPbeOaYlxLOUaUftW+AiDpngFjQrBk1CH5Oqd91/7luRx0Eq9dxSp8ZWz9o/R3w=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-25.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-25.zip",
+    "sha256": "c1eea743fa27431262f40f39eed17054e7d4b9de051d0fa24dbc31e64a32c8b2",
+    "signature": "S6FYeX3bi2UAfGj4M+GmqCS50meiMv7T0xcmgvByfc4wHNW+6u2pKjVUtcm7FO684cj4YPQbOggdEdpE9p0/3w=="
   },
   "modules": [
     {
@@ -40,8 +40,25 @@
         "language": "German",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261229-1"
       },
-      "signature": "HqKk8FTF1z4lkXHDsZXjMM7saIvsWo+WLGRo8AFHVAnajKCYQ9jFmudbaSf9MlCRl3Okh4Pv4KFu2zu7Db/zLQ=="
+      "signature": "RqWdVhumPFNLAETyx2ESgjepOg2cHQBH/Wyay+6d7YOXJFObKNX0z/SWdNHUKOWxPXTVCxbcB6kcXz8a94rq6A=="
+    },
+    {
+      "moduleId": "moflix-board-v1",
+      "name": "Moflix Board",
+      "moduleFamilyId": "moflix_board_v1",
+      "moduleIdentity": "SP-VID-052-MOFLIX-BOARD",
+      "moduleIdentityNumber": 52,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/moflix-board-v1-v2.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/moflix-board-v1-v2.zip",
+      "sha256": "f9e9d6fe6ad32deda4f5ebadf0fc58d1bbee92de441b4973e1751674cbd55cc0",
+      "publishedAtMs": 1798576553591,
+      "releaseTrack": "beta",
+      "description": "Moflix Board (moflix-board.forum) German series & movie catalogue with layered safe fallbacks: multi-route series/episode discovery, JSON-LD/meta/board-thread parsers, search API/HTML/sitemap fallbacks, and Vidmoly/Filemoon/VOE/Doodstream + embedded player extraction.",
+      "signature": "Iy+AEnaniELFF2MfOa9egZZgAiUdJ1jQtkSyS6vAjZUWYoOpyZRC4oTtG5NfyIPVh7G+tj+sQvLNRd28dG6Iaw=="
     }
   ],
-  "signature": "brvH8G2rmZkEpXnNpcui8wAMXNdN2Kl2FkVw0/tLYD1n6wpZTp/cUsNCUKPZqB7uwVK8nkPaeSJ0PfWuTOBAfg=="
+  "signature": "CRNrW1cQGT8ii4K8JsezQojNMaTcopWNutsghkxzIhokJaRMjTJxmhis/dnax1MyqBjKdGl+OZgv4dzL7hOezQ=="
 }

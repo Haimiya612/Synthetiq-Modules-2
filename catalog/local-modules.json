@@ -23,7 +23,21 @@
         "language": "German",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261229-1"
       }
+    },
+    {
+      "packageFile": "moflix-board-v1-v2.zip",
+      "moduleId": "moflix-board-v1",
+      "name": "Moflix Board",
+      "moduleFamilyId": "moflix_board_v1",
+      "moduleIdentity": "SP-VID-052-MOFLIX-BOARD",
+      "moduleIdentityNumber": 52,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "publishedAtMs": 1798576553591,
+      "releaseTrack": "beta",
+      "description": "Moflix Board (moflix-board.forum) German series & movie catalogue with layered safe fallbacks: multi-route series/episode discovery, JSON-LD/meta/board-thread parsers, search API/HTML/sitemap fallbacks, and Vidmoly/Filemoon/VOE/Doodstream + embedded player extraction."
     }
   ],
-  "publishedAtMs": 1798574528000
+  "publishedAtMs": 1798576553591
 }
