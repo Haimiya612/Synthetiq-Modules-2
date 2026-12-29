@@ -1,0 +1,35 @@
+{
+  "id": "serienstream-v1",
+  "name": "Serienstream",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.0",
+  "description": "Serienstream.to German TV series catalogue: search, seasons, episodes + Vidmoly/Filemoon/VOE/Doodstream HLS hosters with per-host cooldowns, deterministic German-first route ordering, and verified subtitles. Deutsch / EN-Sub / DE-Sub audio tracks.",
+  "moduleFamilyId": "serienstream_v1",
+  "moduleIdentity": "SP-VID-051-SERIENSTREAM",
+  "moduleIdentityNumber": 51,
+  "releaseTrack": "beta",
+  "moduleStatus": "active",
+  "config": {
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 3000000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 3
+    },
+    "baseUrl": "https://s.to"
+  },
+  "presentation": {
+    "category": "Series",
+    "purpose": "German Series",
+    "language": "German",
+    "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261229-1"
+  }
+}
