@@ -113,10 +113,11 @@ globalThis.__trioMedia = (() => {
   const HOSTER_PRIORITY = ['Vidmoly', 'Filemoon', 'VOE', 'Doodstream'];
   const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 
-  const SERIES_PREFIXES = ['serie', 'anime', 'film', 'movie', 'show', 'title', 'threads', 'thread'];
+  const SERIES_PREFIXES = ['serien', 'serie', 'anime', 'show', 'title', 'threads', 'thread'];
+  const MOVIE_PREFIXES = ['filme', 'film', 'movie', 'title', 'threads', 'thread'];
   const HOME_PATHS = ['/', '/forum', '/serien', '/shows', '/catalog', '/katalog/A'];
-  const POPULAR_PATHS = ['/beliebte-serien', '/trending', '/popular', '/top', '/forum'];
-  const GENRE_PREFIXES = ['/genre/', '/genres/', '/category/', '/categories/', '/forums/'];
+  const POPULAR_PATHS = ['/beliebte-serien', '/trending', '/popular', '/top', '/serien', '/forum'];
+  const GENRE_PREFIXES = ['/genre/', '/genres/', '/category/', '/categories/', '/serien/', '/filme/', '/forums/'];
   const SEARCH_PATHS = [
     '/suche?term={q}&type=shows',
     '/search?q={q}',
@@ -218,17 +219,27 @@ globalThis.__trioMedia = (() => {
     return root + '/' + raw;
   }
 
-  function slugFromHref(input) {
+  function titleRoute(input) {
     const raw = String(input || '');
-    const m = raw.match(/\/(?:serie|anime|film|movie|show|title|threads|thread)\/(?:stream\/)?([a-z0-9][a-z0-9._-]*)(?=[\/?#"'\s]|$)/i);
-    if (!m || !m[1]) return '';
-    const slug = m[1].toLowerCase().replace(/\/+$/, '');
-    if (slug === 'stream' || /^(?:staffel-\d+|episode-\d+|filme?|film-\d+)$/.test(slug)) return '';
-    return slug;
+    const m = raw.match(/\/(serie|serien|anime|film|filme|movie|show|title|threads|thread)\/(?:stream\/)?([a-z0-9][a-z0-9._-]*)(?=[\/?#"'\s]|$)/i);
+    if (!m || !m[2]) return null;
+    const prefix = m[1].toLowerCase();
+    const slug = m[2].toLowerCase().replace(/\/+$/, '');
+    if (slug === 'stream' || /^(?:staffel-\d+|episode-\d+|filme?|film-\d+)$/.test(slug)) return null;
+    return { prefix, slug, isMovie: /^(?:film|filme|movie)$/.test(prefix) };
+  }
+
+  function slugFromHref(input) {
+    const route = titleRoute(input);
+    return route ? route.slug : '';
+  }
+
+  function titleUrl(slug, isMovie, base) {
+    return (base || activeBase || SITE) + (isMovie ? '/filme/' : '/serien/') + slug;
   }
 
   function seriesUrl(slug, base) {
-    return (base || activeBase || SITE) + '/serie/' + slug;
+    return titleUrl(slug, false, base);
   }
 
   function parseEpisodeHref(input) {
@@ -389,13 +400,15 @@ globalThis.__trioMedia = (() => {
         if (Array.isArray(node.itemListElement)) queue.push(...node.itemListElement);
         const item = node.item && typeof node.item === 'object' ? node.item : node;
         const url = item.url || item['@id'] || '';
-        const slug = slugFromHref(url);
+        const route = titleRoute(url);
+        const slug = route && route.slug;
         const title = cleanText(item.name || item.headline || '');
         if (slug && title) {
           const img = Array.isArray(item.image) ? item.image[0] : (item.image || '');
           const image = typeof img === 'string' ? img : (img && img.url) || '';
-          const href = seriesUrl(slug);
-          out.push({ id: href, href, title, image, poster: image, type: 'tv', mediaType: 'tv' });
+          const href = titleUrl(slug, route.isMovie);
+          const type = route.isMovie ? 'movie' : 'tv';
+          out.push({ id: href, href, title, image, poster: image, type, mediaType: type, isMovie: route.isMovie });
         }
       }
     }
@@ -405,21 +418,27 @@ globalThis.__trioMedia = (() => {
   function parseSeriesCards(html) {
     const src = String(html || '');
     const out = [], seen = Object.create(null);
-    const re = /href=["'](?:https?:\/\/(?:www\.)?moflix-board\.(?:forum|link))?\/(?:serie|anime|film|movie|show|title|threads|thread)\/([a-z0-9][a-z0-9._-]*)\/?["']/gi;
+    const re = /href=["'](?:https?:\/\/(?:www\.)?moflix-board\.(?:forum|link))?\/(serie|serien|anime|film|filme|movie|show|title|threads|thread)\/([a-z0-9][a-z0-9._-]*)\/?["']/gi;
     const hits = [];
     let m;
-    while ((m = re.exec(src))) hits.push({ slug: m[1].toLowerCase(), at: m.index });
+    while ((m = re.exec(src))) hits.push({ prefix: m[1].toLowerCase(), slug: m[2].toLowerCase(), at: m.index });
     for (let i = 0; i < hits.length; i++) {
-      const slug = hits[i].slug;
-      if (i > 0 && hits[i - 1].slug === slug) continue;
-      if (slug === 'stream' || seen[slug]) continue;
+      const slug = hits[i].slug, prefix = hits[i].prefix;
+      const key = prefix + ':' + slug;
+      if (i > 0 && hits[i - 1].slug === slug && hits[i - 1].prefix === prefix) continue;
+      if (slug === 'stream' || seen[key]) continue;
       let end = src.length;
       for (let j = i + 1; j < hits.length; j++) {
         if (hits[j].slug !== slug) { end = hits[j].at; break; }
       }
       const win = src.slice(hits[i].at, Math.min(end, hits[i].at + 8000));
-      const imgMatch = win.match(/(?:\/media\/images\/channel\/[a-z0-9-]+\/([A-Za-z0-9_-]+)\?|(?:data-src|src)=["'](https?:\/\/[^"']*(?:poster|cover|thumb|media|avatar)[^"']*)["'])/i);
-      const image = imgMatch ? (imgMatch[1] ? channelImage(imgMatch[1]) : imgMatch[2]) : '';
+      const channelImageMatch = win.match(/\/media\/images\/channel\/[a-z0-9-]+\/([A-Za-z0-9_-]+)\?/i);
+      const imageSource = (win.match(/(?:data-src|src)=["']([^"']+)["']/i) || [])[1] || '';
+      const image = channelImageMatch
+        ? channelImage(channelImageMatch[1])
+        : (/^(?:https?:\/\/cdn\.moflix-board\.(?:forum|link)\/|https?:\/\/[^"']*(?:poster|cover|thumb|media|avatar|tmdb))/i.test(imageSource)
+          ? toAbsolute(imageSource)
+          : '');
       const title =
         cleanText((win.match(/<img\b[^>]*\balt="([^"]+)"/i) || [])[1] || '') ||
         cleanText((win.match(/class="[^"]*(?:v2-poster__title|show-title|card-title|thread-title)[^"]*"[^>]*\btitle="([^"]+)"/i) || [])[1] || '') ||
@@ -427,9 +446,11 @@ globalThis.__trioMedia = (() => {
         cleanText((win.match(/class="[^"]*(?:v2-poster__title|title)[^"]*"[^>]*>([\s\S]*?)<\/(?:span|div|a)>/i) || [])[1] || '') ||
         cleanText((win.match(/>([^<]{2,100})<\/a>/i) || [])[1] || '');
       if (!title || /^(?:mehr|weiter|details|stream|watch|reply)$/i.test(title)) continue;
-      seen[slug] = true;
-      const href = seriesUrl(slug);
-      out.push({ id: href, href, title, image, poster: image, type: 'tv', mediaType: 'tv' });
+      seen[key] = true;
+      const isMovie = /^(?:film|filme|movie)$/.test(prefix);
+      const href = titleUrl(slug, isMovie);
+      const type = isMovie ? 'movie' : 'tv';
+      out.push({ id: href, href, title, image, poster: image, type, mediaType: type, isMovie });
     }
     if (out.length) return out;
 
@@ -438,15 +459,17 @@ globalThis.__trioMedia = (() => {
     if (ld.length) return ld;
 
     // Fallback 2: Generic anchor scan for title/show/forum threads
-    const altRe = /<a\b[^>]*href=["']([^"']*\/(?:serie|anime|film|movie|show|title|threads?)\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    const altRe = /<a\b[^>]*href=["']([^"']*\/(?:serie|serien|anime|film|filme|movie|show|title|threads?)\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
     const generic = [];
     while ((m = altRe.exec(src))) {
       const slug = slugFromHref(m[1]);
       const title = cleanText(m[2]);
       if (!slug || !title || title.length < 2 || seen[slug]) continue;
       seen[slug] = true;
-      const href = seriesUrl(slug);
-      generic.push({ id: href, href, title, image: '', poster: '', type: 'tv', mediaType: 'tv' });
+      const route = titleRoute(m[1]);
+      const href = titleUrl(slug, !!(route && route.isMovie));
+      const type = route && route.isMovie ? 'movie' : 'tv';
+      generic.push({ id: href, href, title, image: '', poster: '', type, mediaType: type, isMovie: type === 'movie' });
     }
     return generic;
   }
@@ -456,11 +479,13 @@ globalThis.__trioMedia = (() => {
     const locs = String(xml || '').match(/<loc>([^<]+)<\/loc>/gi) || [];
     for (const locTag of locs) {
       const loc = cleanText(locTag);
-      const slug = slugFromHref(loc);
-      if (!slug) continue;
+      const route = titleRoute(loc);
+      if (!route) continue;
+      const slug = route.slug;
       const title = slug.replace(/[-_]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-      const href = seriesUrl(slug);
-      out.push({ id: href, href, title, image: '', poster: '', type: 'tv', mediaType: 'tv' });
+      const href = titleUrl(slug, route.isMovie);
+      const type = route.isMovie ? 'movie' : 'tv';
+      out.push({ id: href, href, title, image: '', poster: '', type, mediaType: type, isMovie: route.isMovie });
     }
     return dedupeItems(out, 60);
   }
@@ -468,10 +493,10 @@ globalThis.__trioMedia = (() => {
   function parseHeroCards(html, posterBySlug) {
     const src = String(html || '');
     const out = [], seen = Object.create(null);
-    const re = /<a\s+href="\/(?:serie|anime|film|movie|show|title|threads?)\/([a-z0-9][a-z0-9._-]*)"[^>]*class="[^"]*hero[^"]*"[\s\S]*?<h[123][^>]*>([\s\S]*?)<\/h[123]>/gi;
+    const re = /<a\s+href="(?:https?:\/\/(?:www\.)?moflix-board\.(?:forum|link))?\/(serie|serien|anime|film|filme|movie|show|title|threads?)\/([a-z0-9][a-z0-9._-]*)"[^>]*class="[^"]*hero[^"]*"[\s\S]*?<h[123][^>]*>([\s\S]*?)<\/h[123]>/gi;
     let m, last = 0;
     while ((m = re.exec(src))) {
-      const slug = m[1].toLowerCase(), title = cleanText(m[2]);
+      const prefix = m[1].toLowerCase(), slug = m[2].toLowerCase(), title = cleanText(m[3]);
       const before = src.slice(last, m.index);
       last = m.index + m[0].length;
       if (!title || seen[slug]) continue;
@@ -479,8 +504,10 @@ globalThis.__trioMedia = (() => {
       const backdropPath = (before.match(/\/media\/images\/backdrop\/hero-desktop\/[A-Za-z0-9_-]+/g) || []).pop() || '';
       const backdrop = backdropPath ? activeBase + backdropPath + '?format=jpg' : '';
       const image = posterBySlug[slug] || backdrop;
-      const href = seriesUrl(slug);
-      out.push({ id: href, href, title, image, poster: image, backdrop: backdrop || image, type: 'tv', mediaType: 'tv' });
+      const isMovie = /^(?:film|filme|movie)$/.test(prefix);
+      const href = titleUrl(slug, isMovie);
+      const type = isMovie ? 'movie' : 'tv';
+      out.push({ id: href, href, title, image, poster: image, backdrop: backdrop || image, type, mediaType: type, isMovie });
     }
     return out;
   }
@@ -503,10 +530,13 @@ globalThis.__trioMedia = (() => {
     const seasons = [];
     const seen = Object.create(null);
     const esc = slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re = new RegExp('(?:\\/(?:serie|anime|film|movie|show|title|threads?)\\/' + esc + '\\/staffel-(\\d+)|\\bs(\\d+)e\\d+\\b|data-season=["\']?(\\d+))', 'gi');
+    const re = new RegExp(
+      `(?:\\/(?:serie|serien|anime|film|filme|movie|show|title|threads?)\\/${esc}\\/(?:staffel-(\\d+)|staffel\\/(\\d+))|\\bs(\\d+)e\\d+\\b|data-season=["']?(\\d+))`,
+      'gi'
+    );
     let m;
     while ((m = re.exec(String(html || '')))) {
-      const n = Number(m[1] || m[2] || m[3]);
+      const n = Number(m[1] || m[2] || m[3] || m[4]);
       if (n >= 0 && !seen[n]) { seen[n] = true; seasons.push(n); }
     }
     return seasons.sort((a, b) => a - b);
@@ -521,70 +551,53 @@ globalThis.__trioMedia = (() => {
   }
 
   function parseEpisodeRows(html, slug, season) {
-    const out = [];
-    const seen = Object.create(null);
-    const rows = String(html || '').split(/<tr\b/i).slice(1);
-    for (let i = 0; i < rows.length; i++) {
-      const row = rows[i].split(/<\/tr>/i)[0];
+    const src = String(html || '');
+    const out = [], seen = Object.create(null);
+    function add(number, seasonNumber, title, href, subAvailable, dubAvailable) {
+      const key = Number(seasonNumber) + ':' + Number(number);
+      if (!number || seen[key]) return;
+      seen[key] = true;
+      out.push({
+        number: Number(number),
+        season: Number(seasonNumber),
+        title: title || ('S' + seasonNumber + 'E' + number + ' - Episode ' + number),
+        href,
+        subAvailable: !!subAvailable,
+        dubAvailable: !!dubAvailable,
+      });
+    }
+
+    const rows = src.split(/<tr\b/i).slice(1);
+    for (const rawRow of rows) {
+      const row = rawRow.split(/<\/tr>/i)[0];
       if (!/episode-row/.test(row.slice(0, 200))) continue;
-      const match = row.match(/\/(?:serie|anime|film|movie|show|title|threads?)\/([a-z0-9._-]+)\/staffel-(\d+)\/episode-(\d+)(?=["'?#\s]|$)/i);
-      if (!match || match[1].toLowerCase() !== slug) continue;
-      const s = Number(match[2]), e = Number(match[3]);
-      if (s !== season || !e || seen[e]) continue;
-      seen[e] = true;
+      const match = row.match(/\/(?:serie|serien|anime|film|filme|movie|show|title|threads?)\/([a-z0-9._-]+)\/staffel-(\d+)\/episode-(\d+)(?=["'?#\s]|$)/i);
+      if (!match || match[1].toLowerCase() !== slug || Number(match[2]) !== Number(season)) continue;
+      const episode = Number(match[3]);
       const deTitle = cleanText((row.match(/<strong[^>]*episode-title-ger[^>]*>([\s\S]*?)<\/strong>/i) || [])[1] || '');
       const origTitle = cleanText((row.match(/<span[^>]*episode-title-eng[^>]*>([\s\S]*?)<\/span>/i) || [])[1] || '');
-      const title = (deTitle ? (origTitle && origTitle !== deTitle ? deTitle + ' (' + origTitle + ')' : deTitle) : origTitle) || ('Episode ' + e);
-      out.push({
-        number: e,
-        season: s,
-        title: (s === 0 ? 'Film ' + e : 'S' + s + 'E' + e) + ' - ' + title,
-        href: seriesUrl(slug) + '/staffel-' + s + '/episode-' + e,
-        subAvailable: /lang-chip--sub/.test(row),
-        dubAvailable: /lang-chip--dub/.test(row),
-      });
-    }
-    if (out.length) {
-      out.sort((a, b) => (Number(a.season) - Number(b.season)) || (Number(a.number) - Number(b.number)));
-      return out;
+      const label = deTitle ? (origTitle && origTitle !== deTitle ? deTitle + ' (' + origTitle + ')' : deTitle) : origTitle;
+      add(episode, match[2], 'S' + match[2] + 'E' + episode + ' - ' + (label || 'Episode ' + episode), seriesUrl(slug) + '/staffel-' + match[2] + '/episode-' + episode, /lang-chip--sub/.test(row), /lang-chip--dub/.test(row));
     }
 
-    // Fallback: scan any SxxExx / staffel-x/episode-y links on the page
+    const currentLinks = /<a\b[^>]*href=["']((?:https?:\/\/(?:www\.)?moflix-board\.(?:forum|link))?\/serien\/([a-z0-9][a-z0-9._-]*)\/staffel\/(\d+)\/episode\/(\d+)(?:[?#][^"']*)?)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    let link;
+    while ((link = currentLinks.exec(src))) {
+      if (link[2].toLowerCase() !== slug || Number(link[3]) !== Number(season)) continue;
+      const episode = Number(link[4]);
+      const label = cleanText(link[5]) || ('Episode ' + episode);
+      add(episode, link[3], 'S' + link[3] + 'E' + episode + ' - ' + label, toAbsolute(link[1]), false, false);
+    }
+
     const linkRe = /href=["']([^"']*(?:staffel-\d+\/episode-\d+|s\d+e\d+)[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
     let m;
-    while ((m = linkRe.exec(String(html || '')))) {
+    while ((m = linkRe.exec(src))) {
       const ep = parseEpisodeHref(m[1]);
-      if (!ep || ep.legacyFilm) continue;
-      const key = ep.season + ':' + ep.episode;
-      if (seen[key]) continue;
-      seen[key] = true;
-      const label = cleanText(m[2]) || ('Episode ' + ep.episode);
-      out.push({
-        number: ep.episode,
-        season: ep.season,
-        title: 'S' + ep.season + 'E' + ep.episode + ' - ' + label,
-        href: seriesUrl(slug) + '/staffel-' + ep.season + '/episode-' + ep.episode,
-        subAvailable: true,
-        dubAvailable: true,
-      });
-    }
-    if (out.length) {
-      out.sort((a, b) => (Number(a.season) - Number(b.season)) || (Number(a.number) - Number(b.number)));
-      return out;
+      if (!ep || ep.legacyFilm || Number(ep.season) !== Number(season)) continue;
+      add(ep.episode, ep.season, 'S' + ep.season + 'E' + ep.episode + ' - ' + (cleanText(m[2]) || ('Episode ' + ep.episode)), seriesUrl(slug) + '/staffel-' + ep.season + '/episode-' + ep.episode, true, true);
     }
 
-    // Safe fallback: single synthetic entry if page itself looks playable
-    if (/iframe|player|sources|m3u8|vidmoly|filemoon|voe|dood/i.test(String(html || ''))) {
-      return [{
-        number: 1,
-        season: season || 1,
-        title: 'S' + (season || 1) + 'E1 - Episode 1',
-        href: seriesUrl(slug) + '/staffel-' + (season || 1) + '/episode-1',
-        subAvailable: true,
-        dubAvailable: true,
-      }];
-    }
-    return [];
+    return out.sort((a, b) => (Number(a.season) - Number(b.season)) || (Number(a.number) - Number(b.number)));
   }
 
   /* -------------------- search & details -------------------- */
@@ -603,11 +616,15 @@ globalThis.__trioMedia = (() => {
       const out = [];
       for (const row of rawList) {
         if (!row || typeof row !== 'object') continue;
-        const slug = slugFromHref(row.url || row.href || row.slug || '');
+        const route = titleRoute(row.url || row.href || '');
+        const slug = (route && route.slug) || slugFromHref(row.slug || '');
         const title = cleanText(row.name || row.title || '');
         if (!slug || !title) continue;
         const image = channelImage(String(row.poster || row.image || '').replace(/[^A-Za-z0-9_./:-]/g, ''));
-        out.push({ id: seriesUrl(slug), href: seriesUrl(slug), title, image, poster: image, type: 'tv', mediaType: 'tv' });
+        const isMovie = !!(route && route.isMovie) || /^(movie|film)$/i.test(String(row.type || row.mediaType || ''));
+        const href = titleUrl(slug, isMovie);
+        const type = isMovie ? 'movie' : 'tv';
+        out.push({ id: href, href, title, image, poster: image, type, mediaType: type, isMovie });
       }
       if (out.length) return out;
     }
@@ -624,9 +641,10 @@ globalThis.__trioMedia = (() => {
     return score;
   }
 
-  async function fetchSeriesPage(slug) {
+  async function fetchSeriesPage(slug, isMovie) {
     const target = slugAlias[slug] || slug;
-    const candidates = SERIES_PREFIXES.map(p => '/' + p + '/' + target);
+    const prefixes = isMovie ? MOVIE_PREFIXES : SERIES_PREFIXES;
+    let candidates = prefixes.map(p => '/' + p + '/' + target);
     let res = await firstSuccessfulPath(candidates, { accept: 'text/html,*/*' });
     if ((!res || !res.body) && !slugAlias[slug]) {
       let picked = '';
@@ -639,13 +657,15 @@ globalThis.__trioMedia = (() => {
       } catch (_) {}
       if (picked && picked !== slug) {
         slugAlias[slug] = picked;
-        res = await firstSuccessfulPath(SERIES_PREFIXES.map(p => '/' + p + '/' + picked), { accept: 'text/html,*/*' });
+        candidates = prefixes.map(p => '/' + p + '/' + picked);
+        res = await firstSuccessfulPath(candidates, { accept: 'text/html,*/*' });
       }
     }
     return {
       slug: slugAlias[slug] || slug,
       html: res && res.status >= 200 && res.status < 300 ? (res.body || '') : '',
       status: (res && res.status) || 0,
+      url: (res && res.url) || (activeBase + candidates[0]),
     };
   }
 
@@ -720,11 +740,13 @@ globalThis.__trioMedia = (() => {
   }
 
   async function extractDetails(urlOrId) {
-    const inSlug = slugFromHref(urlOrId);
-    if (!inSlug) throw new Error('Moflix Board: unrecognised series link');
-    const page = await fetchSeriesPage(inSlug);
+    const inputRoute = titleRoute(urlOrId);
+    if (!inputRoute) throw new Error('Moflix Board: unrecognised title link');
+    const page = await fetchSeriesPage(inputRoute.slug, inputRoute.isMovie);
     const slug = page.slug, html = page.html;
-    if (!html) throw new Error('Moflix Board: series page unavailable (HTTP ' + (page.status || 0) + ')');
+    if (!html) throw new Error('Moflix Board: title page unavailable (HTTP ' + (page.status || 0) + ')');
+    const route = titleRoute(page.url) || inputRoute;
+    const isMovie = !!route.isMovie;
     const title =
       cleanText((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '') ||
       cleanText((html.match(/<meta\s+property="og:title"\s+content="([^"]*)"/i) || [])[1] || '') ||
@@ -737,11 +759,12 @@ globalThis.__trioMedia = (() => {
     const ogImg = (html.match(/<meta\s+property="og:image"\s+content="([^"]+)"/i) || [])[1] || '';
     const image = channelImage(heroPoster) || ogImg;
     const backdrop = ogImg || image;
-    const seasons = parseSeasonNumbers(html, slug);
-    const href = seriesUrl(slug);
+    const seasons = isMovie ? [] : parseSeasonNumbers(html, slug);
+    const href = page.url || titleUrl(slug, isMovie);
+    const type = isMovie ? 'movie' : 'tv';
     return {
       id: href, href, url: href, title, description, image, poster: image, backdrop,
-      type: 'tv', mediaType: 'tv', seasons: seasons.length || 1, seasonNumbers: seasons, isMovie: false,
+      type, mediaType: type, seasons: isMovie ? 0 : (seasons.length || 1), seasonNumbers: seasons, isMovie,
       _html: html, _slug: slug,
     };
   }
@@ -753,11 +776,13 @@ globalThis.__trioMedia = (() => {
   }
 
   async function extractEpisodes(seriesId) {
-    const inSlug = slugFromHref(seriesId);
-    if (!inSlug) return [];
+    const inputRoute = titleRoute(seriesId);
+    if (!inputRoute || inputRoute.isMovie) return [];
+    const inSlug = inputRoute.slug;
     let seasons = [], slug = inSlug, baseHtml = '';
     try {
-      const details = await extractDetails(seriesUrl(inSlug));
+      const details = await extractDetails(seriesId);
+      if (details.isMovie) return [];
       seasons = (details.seasonNumbers || []).slice();
       slug = details._slug || inSlug;
       baseHtml = details._html || '';
@@ -771,6 +796,7 @@ globalThis.__trioMedia = (() => {
       const pages = await Promise.all(chunk.map(async season => {
         if (season === baseSeason && baseHtml) return parseEpisodeRows(baseHtml, slug, season);
         const res = await firstSuccessfulPath([
+          '/serien/' + slug + '/staffel/' + season,
           '/serie/' + slug + '/staffel-' + season,
           '/show/' + slug + '/staffel-' + season,
           '/threads/' + slug + '/staffel-' + season,
@@ -1263,6 +1289,13 @@ globalThis.__trioMedia = (() => {
     'Neu auf SerienStream': { id: 'home-new', style: 'poster', feed: 'new' },
     'Neu auf s.to': { id: 'home-new', style: 'poster', feed: 'new' },
     'Entdecken': { id: 'home-discover', style: 'poster', feed: 'popular' },
+    'Filme des Tages': { id: 'home-movies', style: 'poster', feed: 'movies' },
+    'Serien des Tages': { id: 'home-series', style: 'poster', feed: 'series' },
+    'Neueste': { id: 'home-new', style: 'poster', feed: 'new' },
+    'Beliebteste Serien': { id: 'home-popular', style: 'top10', feed: 'popular' },
+    'Silvester-Filme': { id: 'home-silvester', style: 'poster', feed: 'movies' },
+    'Weihnachtszauber': { id: 'home-holidays', style: 'poster', feed: 'movies' },
+    'Golden-Globe-Hits': { id: 'home-awards', style: 'poster', feed: 'movies' },
   };
 
   function posterMap(sections) {
@@ -1297,7 +1330,7 @@ globalThis.__trioMedia = (() => {
       const cap = cfg.style === 'hero' ? 8 : cfg.style === 'top10' ? 10 : 30;
       sections.push({ id: cfg.id, title: s.heading, style: cfg.style, items: s.items.slice(0, cap), viewAll: { mode: 'feed', feedId: cfg.feed } });
     }
-    if (popular.length) {
+    if (popular.length && !sections.some(x => x.id === 'home-popular')) {
       sections.push({ id: 'popular', title: 'Beliebte Serien', style: 'top10', items: popular.slice(0, 10), viewAll: { mode: 'feed', feedId: 'popular' } });
     }
     let catalog = parseSeriesCards((kataRes && kataRes.body) || '');
@@ -1329,25 +1362,26 @@ globalThis.__trioMedia = (() => {
   const catalogResults = Object.create(null);
 
   async function buildCatalogPage(pageNum) {
-    for (let n = 1; n <= pageNum; n++) {
-      if (catalogResults[n]) continue;
-      const cursor = catalogCursors[n];
-      if (!cursor || cursor.letter >= LETTERS.length) {
-        const sm = await siteRequest('/sitemap.xml', { accept: 'application/xml,text/xml,*/*' }).catch(() => null);
-        const items = n === 1 ? parseSitemapCards((sm && sm.body) || '') : [];
-        catalogResults[n] = { items, page: n, hasMore: false };
-        continue;
-      }
-      const path = '/katalog/' + LETTERS[cursor.letter] + (cursor.inner > 1 ? '?page=' + cursor.inner : '');
-      const res = await siteRequest(path, { accept: 'text/html,*/*' });
-      const html = (res && res.body) || '';
-      const next = hasNextPage(html, cursor.inner)
-        ? { letter: cursor.letter, inner: cursor.inner + 1 }
-        : { letter: cursor.letter + 1, inner: 1 };
-      catalogCursors[n + 1] = next;
-      catalogResults[n] = { items: parseSeriesCards(html), page: n, hasMore: next.letter < LETTERS.length };
+    if (catalogResults[pageNum]) return catalogResults[pageNum];
+    const query = pageNum > 1 ? '?page=' + pageNum : '';
+    const [seriesRes, movieRes] = await Promise.all([
+      firstSuccessfulPath(['/serien' + query, '/katalog/' + LETTERS[0] + query], { accept: 'text/html,*/*' }),
+      firstSuccessfulPath(['/filme' + query], { accept: 'text/html,*/*' }),
+    ]);
+    const seriesHtml = (seriesRes && seriesRes.body) || '';
+    const movieHtml = (movieRes && movieRes.body) || '';
+    let items = dedupeItems(parseSeriesCards(seriesHtml).concat(parseSeriesCards(movieHtml)), 60);
+    if (!items.length && pageNum === 1) {
+      const sm = await siteRequest('/sitemap.xml', { accept: 'application/xml,text/xml,*/*' }).catch(() => null);
+      items = parseSitemapCards((sm && sm.body) || '');
     }
-    return catalogResults[pageNum] || { items: [], page: pageNum, hasMore: false };
+    const result = {
+      items,
+      page: pageNum,
+      hasMore: hasNextPage(seriesHtml, pageNum) || hasNextPage(movieHtml, pageNum),
+    };
+    catalogResults[pageNum] = result;
+    return result;
   }
 
   async function discoveryFeed(feedId, page) {
@@ -1356,6 +1390,10 @@ globalThis.__trioMedia = (() => {
 
     if (id === 'popular' || id === 'trending') {
       if (pageNum > 1) return { items: [], page: pageNum, hasMore: false };
+      const home = await firstSuccessfulPath(HOME_PATHS, { accept: 'text/html,*/*' });
+      const hs = parseHomeSections((home && home.body) || '');
+      const hit = hs.find(s => /beliebteste|angesagt|popular|trending/i.test(s.heading));
+      if (hit && hit.items.length) return { items: dedupeItems(hit.items, 60), page: 1, hasMore: false };
       const res = await firstSuccessfulPath(POPULAR_PATHS, { accept: 'text/html,*/*' });
       return { items: dedupeItems(parseSeriesCards((res && res.body) || ''), 60), page: 1, hasMore: false };
     }
@@ -1363,8 +1401,23 @@ globalThis.__trioMedia = (() => {
       if (pageNum > 1) return { items: [], page: pageNum, hasMore: false };
       const res = await firstSuccessfulPath(HOME_PATHS, { accept: 'text/html,*/*' });
       const hs = parseHomeSections((res && res.body) || '');
-      const hit = hs.find(s => /neu auf|latest|new|aktuell/i.test(s.heading));
+      let hit = hs.find(s => /neueste|neu auf|latest|new|aktuell/i.test(s.heading));
+      if (!hit) {
+        const latest = await firstSuccessfulPath(['/neueste', '/latest'], { accept: 'text/html,*/*' });
+        hit = { items: parseSeriesCards((latest && latest.body) || '') };
+      }
       return { items: dedupeItems((hit ? hit.items : []), 30), page: 1, hasMore: false };
+    }
+    if (id === 'movies' || id === 'series') {
+      const path = id === 'movies' ? '/filme' : '/serien';
+      const query = pageNum > 1 ? '?page=' + pageNum : '';
+      const res = await firstSuccessfulPath([path + query], { accept: 'text/html,*/*' });
+      const html = (res && res.body) || '';
+      return {
+        items: dedupeItems(parseSeriesCards(html), 60),
+        page: pageNum,
+        hasMore: hasNextPage(html, pageNum),
+      };
     }
     if (id === 'catalog') {
       if (pageNum > 300) return { items: [], page: pageNum, hasMore: false };

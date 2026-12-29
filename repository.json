@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1798576553591,
+  "publishedAtMs": 1798578846106,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "LsLqTe67lLnTTNz3fCDqi71rQZlPWIW3bfEBQW1KaSk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 25,
+    "version": 26,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-25.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-25.zip",
-    "sha256": "c1eea743fa27431262f40f39eed17054e7d4b9de051d0fa24dbc31e64a32c8b2",
-    "signature": "S6FYeX3bi2UAfGj4M+GmqCS50meiMv7T0xcmgvByfc4wHNW+6u2pKjVUtcm7FO684cj4YPQbOggdEdpE9p0/3w=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-26.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-26.zip",
+    "sha256": "06547d30eccc70f097ed78fdad9e0f4b9b9c4e1ad5c250a9f181079608e3881a",
+    "signature": "dH7b2cqV93hypR/DIzr7T4jmrkLgHPWz/UlbT/vgXhXPy43nhqmildB8ZdRVJj0wohmddsjoMy9xxtT9JIKfLg=="
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
         "language": "German",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261229-1"
       },
-      "signature": "RqWdVhumPFNLAETyx2ESgjepOg2cHQBH/Wyay+6d7YOXJFObKNX0z/SWdNHUKOWxPXTVCxbcB6kcXz8a94rq6A=="
+      "signature": "XD2dZUPGgh7+vTMK3pNrKmjRk/v3BXEnfEH39V+0UNYa9aFU9MwpgW58f1lhUVSFbLkFaLBRpptYrZNcElB8Ww=="
     },
     {
       "moduleId": "moflix-board-v1",
@@ -49,16 +49,22 @@
       "moduleIdentity": "SP-VID-052-MOFLIX-BOARD",
       "moduleIdentityNumber": 52,
       "contentType": "video",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/moflix-board-v1-v2.zip",
-      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/moflix-board-v1-v2.zip",
-      "sha256": "f9e9d6fe6ad32deda4f5ebadf0fc58d1bbee92de441b4973e1751674cbd55cc0",
-      "publishedAtMs": 1798576553591,
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/moflix-board-v1-1.2.0.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/moflix-board-v1-1.2.0.zip",
+      "sha256": "7ab5ae03667401497c57ed9abd4b38d9ad89f0c3e4f8fb8a9b28c3b055ef6a94",
+      "publishedAtMs": 1798578846106,
       "releaseTrack": "beta",
-      "description": "Moflix Board (moflix-board.forum) German series & movie catalogue with layered safe fallbacks: multi-route series/episode discovery, JSON-LD/meta/board-thread parsers, search API/HTML/sitemap fallbacks, and Vidmoly/Filemoon/VOE/Doodstream + embedded player extraction.",
-      "signature": "Iy+AEnaniELFF2MfOa9egZZgAiUdJ1jQtkSyS6vAjZUWYoOpyZRC4oTtG5NfyIPVh7G+tj+sQvLNRd28dG6Iaw=="
+      "description": "Moflix Board German film and series catalogue with current route parsing, home discovery, title details, and episode listing.",
+      "presentation": {
+        "category": "Movies & Series",
+        "purpose": "German Films and Series",
+        "language": "German",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/moflix-board.png?v=20261229-1"
+      },
+      "signature": "gp8Oo2Ix7OmXrR568hlocN2PVDIV6VKvkKg+SaAKoxSZhx5e8sJGu6ebgpnvqqG1ckQ69ihphAQLE8KzYru7Cw=="
     }
   ],
-  "signature": "CRNrW1cQGT8ii4K8JsezQojNMaTcopWNutsghkxzIhokJaRMjTJxmhis/dnax1MyqBjKdGl+OZgv4dzL7hOezQ=="
+  "signature": "blWTv3ULszGXdSDaxeV6Uz5v+qkwntoAoPA8ED0a1XpGpS0NhwUXp/OXkUxRtQYt4Fw0Sxu+NEfJftrf5LGOxA=="
 }

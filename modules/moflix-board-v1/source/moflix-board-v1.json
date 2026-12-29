@@ -3,8 +3,8 @@
   "name": "Moflix Board",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.1.0",
-  "description": "Moflix Board (moflix-board.forum) German series & movie catalogue with layered safe fallbacks: multi-route series/episode discovery, JSON-LD/meta/board-thread parsers, search API/HTML/sitemap fallbacks, and Vidmoly/Filemoon/VOE/Doodstream + embedded player extraction.",
+  "moduleVersion": "1.2.0",
+  "description": "Moflix Board German film and series catalogue with current route parsing, home discovery, title details, and episode listing.",
   "moduleFamilyId": "moflix_board_v1",
   "moduleIdentity": "SP-VID-052-MOFLIX-BOARD",
   "moduleIdentityNumber": 52,
@@ -27,8 +27,8 @@
     "baseUrl": "https://moflix-board.forum"
   },
   "presentation": {
-    "category": "Series",
-    "purpose": "German Series",
+    "category": "Movies & Series",
+    "purpose": "German Films and Series",
     "language": "German",
     "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/moflix-board.png?v=20261229-1"
   }
