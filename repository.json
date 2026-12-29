@@ -2,21 +2,46 @@
   "schemaVersion": 1,
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
-  "enabled": false,
-  "publishedAtMs": 1798475858534,
+  "enabled": true,
+  "publishedAtMs": 1798574528000,
+  "publicKeyJwk": {
+    "kty": "EC",
+    "x": "LsLqTe67lLnTTNz3fCDqi71rQZlPWIW3bfEBQW1KaSk",
+    "y": "mWVU-fNnMVZYGSlbFBYtPGL8S0M2bXaIbj3RNwciscY",
+    "crv": "P-256"
+  },
   "bundle": {
     "version": 24,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Disabled-Index-24.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Disabled-Index-24.zip",
-    "sha256": "af264d8cf6e42be74b61bc1ecfc0f1bf13669398cec2dd6f689b955fd83c066b",
-    "signature": ""
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-24.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-24.zip",
+    "sha256": "0cff2935aa39bbca65589b972983c9ace9f9da35e414d1c43298d4e863b067a3",
+    "signature": "uWdtE7Errt2QLwwqzxTTZlRvPbeOaYlxLOUaUftW+AiDpngFjQrBk1CH5Oqd91/7luRx0Eq9dxSp8ZWz9o/R3w=="
   },
-  "modules": [],
-  "signature": "",
-  "artworkModules": [],
-  "subtitleProviders": [],
-  "metadataProviders": [],
-  "defaultModules": {},
-  "defaultModulesSignature": ""
+  "modules": [
+    {
+      "moduleId": "serienstream-v1",
+      "name": "Serienstream",
+      "moduleFamilyId": "serienstream_v1",
+      "moduleIdentity": "SP-VID-051-SERIENSTREAM",
+      "moduleIdentityNumber": 51,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/serienstream-v1.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/serienstream-v1.zip",
+      "sha256": "e062e2e8b0a81aa9b58668014595350c12173379d8c1c251c748ac30e0ff4c76",
+      "publishedAtMs": 1798574528000,
+      "releaseTrack": "beta",
+      "description": "Serienstream.to German TV series catalogue: search, seasons, episodes + Vidmoly/Filemoon/VOE/Doodstream HLS hosters with per-host cooldowns, deterministic German-first route ordering, and verified subtitles. Deutsch / EN-Sub / DE-Sub audio tracks.",
+      "presentation": {
+        "category": "Series",
+        "purpose": "German Series",
+        "language": "German",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261229-1"
+      },
+      "signature": "HqKk8FTF1z4lkXHDsZXjMM7saIvsWo+WLGRo8AFHVAnajKCYQ9jFmudbaSf9MlCRl3Okh4Pv4KFu2zu7Db/zLQ=="
+    }
+  ],
+  "signature": "brvH8G2rmZkEpXnNpcui8wAMXNdN2Kl2FkVw0/tLYD1n6wpZTp/cUsNCUKPZqB7uwVK8nkPaeSJ0PfWuTOBAfg=="
 }
