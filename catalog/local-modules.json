@@ -43,7 +43,26 @@
         "language": "German",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/moflix-board.png?v=20261229-1"
       }
+    },
+    {
+      "packageFile": "yomi-to-v1-1.0.0-beta.1.zip",
+      "moduleId": "yomi-to-v1",
+      "name": "Yomi",
+      "moduleFamilyId": "yomi_to_v1",
+      "moduleIdentity": "SP-VID-053-YOMI",
+      "moduleIdentityNumber": 53,
+      "contentType": "video",
+      "version": "1.0.0-beta.1",
+      "minAppVersion": "9.0.112",
+      "publishedAtMs": 1798669667203,
+      "releaseTrack": "beta",
+      "description": "Yomi anime catalogue with source-backed discovery, search, complete episode lists, fresh native HLS playback, verified subtitles and per-episode audio availability.",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime catalogue and playback",
+        "language": "Japanese sub; English dub when verified per episode"
+      }
     }
   ],
-  "publishedAtMs": 1798578846106
+  "publishedAtMs": 1798669667203
 }

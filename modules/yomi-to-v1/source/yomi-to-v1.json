@@ -1,0 +1,34 @@
+{
+  "id": "yomi-to-v1",
+  "name": "Yomi",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.0-beta.1",
+  "description": "Yomi anime discovery, search, complete episode listings, and fresh native HLS playback resolution with verified subtitle tracks.",
+  "moduleFamilyId": "yomi_to_v1",
+  "moduleIdentity": "SP-VID-053-YOMI",
+  "moduleIdentityNumber": 53,
+  "releaseTrack": "beta",
+  "moduleStatus": "active",
+  "config": {
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 5242880,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 3
+    },
+    "baseUrl": "https://yomi.to"
+  },
+  "presentation": {
+    "category": "Anime",
+    "purpose": "Anime catalogue and playback",
+    "language": "Japanese sub; English dub when verified per episode"
+  }
+}

@@ -3,7 +3,7 @@
   "repositoryId": "synthetiq-modules-2",
   "name": "Synthetiq Modules 2",
   "enabled": true,
-  "publishedAtMs": 1798578846106,
+  "publishedAtMs": 1798669667203,
   "publicKeyJwk": {
     "kty": "EC",
     "x": "LsLqTe67lLnTTNz3fCDqi71rQZlPWIW3bfEBQW1KaSk",
@@ -11,12 +11,12 @@
     "crv": "P-256"
   },
   "bundle": {
-    "version": 26,
+    "version": 27,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-26.zip",
-    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-26.zip",
-    "sha256": "06547d30eccc70f097ed78fdad9e0f4b9b9c4e1ad5c250a9f181079608e3881a",
-    "signature": "dH7b2cqV93hypR/DIzr7T4jmrkLgHPWz/UlbT/vgXhXPy43nhqmildB8ZdRVJj0wohmddsjoMy9xxtT9JIKfLg=="
+    "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-27.zip",
+    "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/bundles/Synthetiq-Modules-2-Bundle-27.zip",
+    "sha256": "1bd738fffd5781899c5b989a9695f64d58c257cff68799e21f9db54f594a9395",
+    "signature": "HjrgQfKjT+KdAAWYAeKNUw8JSO/5V9nWjquoNPkHT9SrZRXLrdW5yqp/iu9YD9pJSTOBGLrsx/r+hS3I7NexyA=="
   },
   "modules": [
     {
@@ -40,7 +40,7 @@
         "language": "German",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/serienstream.png?v=20261229-1"
       },
-      "signature": "XD2dZUPGgh7+vTMK3pNrKmjRk/v3BXEnfEH39V+0UNYa9aFU9MwpgW58f1lhUVSFbLkFaLBRpptYrZNcElB8Ww=="
+      "signature": "Ok9u51mqNAUlVXmMGwbBNBdG1mtEnCXKN8dtixnWSb0/VbSsYC8U+lhwVTPUEtIwzDspW4Q9+3BuzdqMiu31iA=="
     },
     {
       "moduleId": "moflix-board-v1",
@@ -63,8 +63,30 @@
         "language": "German",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/moflix-board.png?v=20261229-1"
       },
-      "signature": "gp8Oo2Ix7OmXrR568hlocN2PVDIV6VKvkKg+SaAKoxSZhx5e8sJGu6ebgpnvqqG1ckQ69ihphAQLE8KzYru7Cw=="
+      "signature": "5mrcuIyncM902Er9Zc8fOnM7rZiovyx+dzdHEpG2EC9o5pd+DdZd8o+tU3/ygKTDU41OTvq34Zi8rmM1M4qHzQ=="
+    },
+    {
+      "moduleId": "yomi-to-v1",
+      "name": "Yomi",
+      "moduleFamilyId": "yomi_to_v1",
+      "moduleIdentity": "SP-VID-053-YOMI",
+      "moduleIdentityNumber": 53,
+      "contentType": "video",
+      "version": "1.0.0-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Synthetiq-Modules-2/main/modules/yomi-to-v1-1.0.0-beta.1.zip",
+      "packagePath": "/Haimiya612/Synthetiq-Modules-2/main/modules/yomi-to-v1-1.0.0-beta.1.zip",
+      "sha256": "ab4f7d3351d3ce930afdc65c9f4a791e59e5cacf46fdb0be6bd04d648b912d3f",
+      "publishedAtMs": 1798669667203,
+      "releaseTrack": "beta",
+      "description": "Yomi anime catalogue with source-backed discovery, search, complete episode lists, fresh native HLS playback, verified subtitles and per-episode audio availability.",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime catalogue and playback",
+        "language": "Japanese sub; English dub when verified per episode"
+      },
+      "signature": "u2PIyo7PfgoCX/y2dGQbYASEYW8IwtEG+UtgX9TOCoTQl+Ozi9M4aATianNutt5rEbTnl1CRMOpd1pVwITlLQw=="
     }
   ],
-  "signature": "blWTv3ULszGXdSDaxeV6Uz5v+qkwntoAoPA8ED0a1XpGpS0NhwUXp/OXkUxRtQYt4Fw0Sxu+NEfJftrf5LGOxA=="
+  "signature": "WT8UZg5V+b/CA7yCwXZQhmhRCXobOGdDQb2/KMRDX3zVwecR5ECPK4mlBBJ/ARhSHwWW1j0+lDBfd6wQiEkr2w=="
 }
